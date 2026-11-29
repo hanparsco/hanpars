@@ -1,7 +1,26 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "items": [
+    {
+      "id": "20261204-sfda-nams-ai-preclinical-closing",
+      "date": "2026-12-04",
+      "agency": "SFDA",
+      "tag": "closing",
+      "url": "https://istitlaa.scbc.gov.sa/en/health/sfda/NAMsAI",
+      "title": {
+        "en": "SFDA draft on NAMs and AI in nonclinical submissions: comments expected to close 4 December",
+        "fa": "پیش‌نویس SFDA دربارهٔ روش‌های جایگزین و هوش مصنوعی در داده‌های غیربالینی: پایان نظرخواهی احتمالاً 4 دسامبر",
+        "zh": "SFDA 非临床申报中新方法学与人工智能应用指南草案：意见征集预计 12 月 4 日截止",
+        "tr": "SFDA’nın klinik dışı başvurularda NAM ve yapay zekâ taslağı: görüşlerin 4 Aralık’ta kapanması bekleniyor"
+      },
+      "summary": {
+        "en": "Posted on Istitlaa, the draft covers context-of-use classes, technical assessment reports, AI/ML documentation and explainability, and eCTD placement for non-animal and AI-derived nonclinical evidence.",
+        "fa": "این پیش‌نویس که در سامانهٔ Istitlaa منتشر شده، طبقه‌بندی زمینهٔ کاربرد، گزارش‌های ارزیابی فنی، مستندسازی و تبیین‌پذیری مدل‌های AI/ML و جایگاه شواهد غیربالینی مبتنی بر روش‌های غیرحیوانی و هوش مصنوعی در eCTD را تعیین می‌کند.",
+        "zh": "该草案发布于 Istitlaa 平台，规定了非动物方法及人工智能衍生非临床证据的使用情境分类、技术评估报告、AI/ML 文档与可解释性要求以及在 eCTD 中的放置位置。",
+        "tr": "Istitlaa’da yayımlanan taslak, hayvan dışı yöntemlerle ve yapay zekâyla elde edilen klinik dışı kanıtlar için kullanım bağlamı sınıflarını, teknik değerlendirme raporlarını, AI/ML dokümantasyonu ve açıklanabilirliğini ve eCTD yerleşimini düzenliyor."
+      }
+    },
     {
       "id": "20261201-fda-hepatic-impairment-pk-draft-closing",
       "date": "2026-12-01",
@@ -95,25 +114,6 @@
         "fa": "در چارچوب قانون‌گذاری دارویی جدید اتحادیهٔ اروپا، پیش‌نویس معیارهای EMA/CHMP/241405/2026 مشخص می‌کند کدام ضدمیکروبی‌ها «اولویت‌دار» و مشمول واچر انحصار داده‌اند؛ دو سند کمیسیون دربارهٔ ظرفیت تأمین و حمایت مالی نیز همراه آن است. مهلت نظرات: 31 ژانویه 2027.",
         "zh": "根据欧盟新药品立法，草案 EMA/CHMP/241405/2026 界定了可获得可转让数据独占权凭证的“优先抗菌药物”，并附有欧盟委员会关于供应能力和资金支持的两份纲要。意见截止 2027 年 1 月 31 日。",
         "tr": "Yeni AB ilaç mevzuatı kapsamında EMA/CHMP/241405/2026 taslak kriterleri, devredilebilir veri münhasırlığı kuponuna uygun “öncelikli antimikrobiyalleri” tanımlıyor; tedarik ve finansmana dair iki AK taslağı da eşlik ediyor. Görüşler 31 Ocak 2027’ye kadar."
-      }
-    },
-    {
-      "id": "20261119-mhra-gtmp-definition-response",
-      "date": "2026-11-19",
-      "agency": "MHRA",
-      "tag": "final",
-      "url": "https://www.gov.uk/government/consultations/consultation-on-the-regulation-of-gene-therapy-medicinal-products",
-      "title": {
-        "en": "UK confirms wider gene therapy definition covering synthetic nucleic acids and editing",
-        "fa": "بریتانیا تعریف گسترده‌تر فرآوردهٔ ژن‌درمانی، شامل نوکلئیک‌اسیدهای سنتزی و ویرایش ژنوم را تأیید کرد",
-        "zh": "英国确认扩大基因治疗产品定义，纳入合成核酸和基因组编辑产品",
-        "tr": "Birleşik Krallık, sentetik nükleik asitleri ve genom düzenlemeyi kapsayan geniş gen tedavisi tanımını onayladı"
-      },
-      "summary": {
-        "en": "The consultation response confirms the Human Medicines Regulations will bring synthetic nucleic-acid and genome-editing products into the GTMP definition; non-transcribed oligonucleotides stay out and licensed products are not reclassified.",
-        "fa": "پاسخ رسمی به نظرخواهی تأیید می‌کند که مقررات Human Medicines Regulations اصلاح می‌شود تا فرآورده‌های نوکلئیک‌اسید سنتزی و ویرایش ژنوم در تعریف GTMP قرار گیرند؛ الیگونوکلئوتیدهای فاقد رونویسی خارج می‌مانند و فرآورده‌های دارای مجوز بازطبقه‌بندی نمی‌شوند.",
-        "zh": "征求意见答复确认将修订 Human Medicines Regulations，把合成核酸和基因组编辑产品纳入 GTMP 定义；不经转录或翻译起效的寡核苷酸不在其列，已获批产品不重新分类。",
-        "tr": "İstişare yanıtı, Human Medicines Regulations’ın sentetik nükleik asit ve genom düzenleme ürünlerini GTMP tanımına alacak şekilde değiştirileceğini doğruluyor; transkripsiyonsuz oligonükleotitler kapsam dışı kalıyor, ruhsatlı ürünler yeniden sınıflandırılmıyor."
       }
     }
   ]
