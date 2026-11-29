@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T02:57:13Z",
+ "updated": "2026-11-29T01:39:30Z",
  "global": [
   {
    "title": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
@@ -11,50 +11,50 @@
    "kind": "news"
   },
   {
-   "title": "Pharming pauses Ruconest production, warns of supply interruption",
-   "url": "https://endpoints.news/pharming-pauses-ruconest-production-warns-of-supply-interruption/",
-   "source": "Endpoints News",
-   "date": "2026-11-25",
-   "summary": "Pharming said Wednesday it has paused the production of its marketed drug for acute attacks of hereditary angioedema (HAE) due to issues at an unnamed third-party manufacturer. The drugmaker has notified the FDA that the ...",
-   "image": "/news/g-3ec1855c30.jpg",
+   "title": "Balaji Amines gets FDA approval to manufacture Propylene Glycol for pharma industry",
+   "url": "https://www.cnbctv18.com/market/stocks/balaji-amines-share-price-gets-fda-approval-to-manufacture-propylene-glycol-for-pharma-industry-20043254.htm",
+   "source": "CNBC TV18",
+   "date": "2026-11-27",
+   "summary": "Balaji Amines gets FDA approval to manufacture Propylene Glycol for pharma industry CNBC TV18",
+   "image": "/news/g-ef8928aa03.jpg",
    "kind": "news"
   },
   {
-   "title": "How Sanofi's new CEO struck a rapid $41 billion deal for Insmed",
-   "url": "https://lufkindailynews.com/news_reuters/business/how-sanofis-new-ceo-struck-a-rapid-41-billion-deal-for-insmed/article_ed5d8167-7145-5603-b5e5-8f7cf91d5853.html",
-   "source": "The Lufkin Daily News",
-   "date": "2026-11-27",
-   "summary": "How Sanofi's new CEO struck a rapid $41 billion deal for Insmed The Lufkin Daily News",
-   "image": "/news/g-35ec30dc41.jpg",
+   "title": "NRx Enters $400 Million Ketamine Market After FDA Approval",
+   "url": "https://www.mychesco.com/a/news/regional/nrx-enters-400-million-ketamine-market-after-fda-approval/",
+   "source": "MyChesCo",
+   "date": "2026-11-28",
+   "summary": "NRx Enters $400 Million Ketamine Market After FDA Approval MyChesCo",
+   "image": "/news/g-315839c57b.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Bayer signs $3.25bn oncology deal with Hansoh Pharma",
-   "url": "https://www.pharmaceutical-technology.com/news/bayer-oncology-deal-hansoh-pharma/",
-   "source": "Pharmaceutical Technology",
-   "date": "2026-11-26",
-   "summary": "Bayer has entered into an exclusive worldwide licensing agreement potentially valued at up to $3.25bn with Hansoh Pharma to develop, manufacture, and commercialise the Phase I oncology candidate HS-20122.",
-   "image": "/news/c-1eabb8d6d6.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Bayer plans up to €500 million Beijing plant, its biggest China pharma bet",
-   "url": "https://mlq.ai/news/bayer-plans-up-to-500-million-beijing-plant-its-biggest-china-pharma-bet/",
-   "source": "MLQ.ai",
-   "date": "2026-11-27",
-   "summary": "Bayer plans up to €500 million Beijing plant, its biggest China pharma bet MLQ.ai",
-   "image": "",
-   "kind": "news"
-  },
-  {
-   "title": "Sihuan Pharma Says NMPA Approves Meiyan Space's Xiangyayan As Class III Medical Device",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4752EC:0-sihuan-pharma-says-nmpa-approves-meiyan-space-s-xiangyayan-as-class-iii-medical-device/?mobileapp_new=true",
+   "title": "Simcere Pharmaceutical Announces Approval For Marketing Of Xianlinda In China By NMPA",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47713I:0-simcere-pharmaceutical-announces-approval-for-marketing-of-xianlinda-in-china-by-nmpa/",
    "source": "TradingView",
-   "date": "2026-11-24",
-   "summary": "Sihuan Pharma Says NMPA Approves Meiyan Space's Xiangyayan As Class III Medical Device TradingView",
-   "image": "/news/c-07cc870870.jpg",
+   "date": "2026-11-27",
+   "summary": "Simcere Pharmaceutical Announces Approval For Marketing Of Xianlinda In China By NMPA TradingView",
+   "image": "/news/c-035a0c013d.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Bayer to Invest €500 Million in Beijing Pharma Plant",
+   "url": "https://vohnetwork.com/news/finance/bayer-500-million-beijing-pharmaceutical-plant-expansion",
+   "source": "Voice of Healthcare",
+   "date": "2026-11-28",
+   "summary": "Bayer to Invest €500 Million in Beijing Pharma Plant Voice of Healthcare",
+   "image": "/news/c-f78664e892.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "GSK Wins China NMPA Approval for Hibsago (Bepirovirsen) as First-in-Class Functional Cure for Chronic Hepatitis B",
+   "url": "https://kalkine.co.uk/news/announcements/gsk-wins-china-nmpa-approval-for-hibsago-bepirovirsen-as-first-in-class-functional-cure-for-chronic-hepatitis-b",
+   "source": "kalkine.co.uk",
+   "date": "2026-11-26",
+   "summary": "GSK Wins China NMPA Approval for Hibsago (Bepirovirsen) as First-in-Class Functional Cure for Chronic Hepatitis B kalkine.co.uk",
+   "image": "",
    "kind": "news"
   }
  ]

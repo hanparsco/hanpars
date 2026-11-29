@@ -1,32 +1,33 @@
+  ! image https://kalkine.co.uk/featured_image/gallery/xlarge/announcement3_06_04_2026_07_: HTTP Error 404: Not Found
 global feeds
   Fierce Pharma: 25 items
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 21 items
+  Google News: 22 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 29 items
+  Google News: 49 items
 china feeds
   Fierce Pharma: 25 items
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 21 items
+  Google News: 22 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 29 items
-  Google News: 25 items
+  Google News: 49 items
+  Google News: 60 items
   Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
-  Google News: 53 items
-  Google News: 58 items
+  Google News: 52 items
+  Google News: 28 items
 global
   - TradingView | Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, U | img
-  - Endpoints News | Pharming pauses Ruconest production, warns of supply interruption | img
-  - The Lufkin Daily News | How Sanofi's new CEO struck a rapid $41 billion deal for Insmed | img
+  - CNBC TV18 | Balaji Amines gets FDA approval to manufacture Propylene Glycol for ph | img
+  - MyChesCo | NRx Enters $400 Million Ketamine Market After FDA Approval | img
 china
-  - Pharmaceutical Technology | Bayer signs $3.25bn oncology deal with Hansoh Pharma | img
-  - MLQ.ai | Bayer plans up to €500 million Beijing plant, its biggest China pharma | no image
-  - TradingView | Sihuan Pharma Says NMPA Approves Meiyan Space's Xiangyayan As Class II | img
+  - TradingView | Simcere Pharmaceutical Announces Approval For Marketing Of Xianlinda I | img
+  - Voice of Healthcare | Bayer to Invest €500 Million in Beijing Pharma Plant | img
+  - kalkine.co.uk | GSK Wins China NMPA Approval for Hibsago (Bepirovirsen) as First-in-Cl | no image
