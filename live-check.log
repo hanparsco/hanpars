@@ -36,7 +36,7 @@
 == external links (warnings only)
   regulatory watch as of 2026-11-29: 6 items
   news updated 2026-11-29T01:39:30Z
-  WARN ERR TimeoutError [watch] https://istitlaa.scbc.gov.sa/en/health/sfda/NAMsAI/Pages/default.aspx
+  ok  200 [watch] https://istitlaa.scbc.gov.sa/en/health/sfda/NAMsAI/Pages/default.aspx
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
   WARN ERR ConnectionResetError [watch] https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consultas-dirigidas-sobre-produtos-componentes-do-sangue-para-fins-terapeuticos-nao-transfusionais
   ok  200 [watch] https://www.federalregister.gov/documents/2026/11/27/2026-24021/individualized-human-genome-editing-products-considerations-for-bla-submission-and-postapproval
@@ -49,5 +49,5 @@
   ok  200 [news] https://vohnetwork.com/news/finance/bayer-500-million-beijing-pharmaceutical-plant-expansion
   ok  200 [news] https://kalkine.co.uk/news/announcements/gsk-wins-china-nmpa-approval-for-hibsago-bepirovirsen-as-first-in-class-functional-cure-for-chronic-hepatitis-b
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  2 external link warning(s)
+  1 external link warning(s)
 == result: OK
