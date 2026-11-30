@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "items": [
     {
       "id": "20261204-sfda-nams-ai-preclinical-closing",
@@ -41,44 +41,6 @@
       }
     },
     {
-      "id": "20261130-anvisa-blood-products-nontransfusional-cd13-14-closing",
-      "date": "2026-11-30",
-      "agency": "ANVISA",
-      "tag": "closing",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consultas-dirigidas-sobre-produtos-componentes-do-sangue-para-fins-terapeuticos-nao-transfusionais",
-      "title": {
-        "en": "ANVISA consultations on non-transfusional blood products close 30 November",
-        "fa": "نظرخواهی‌های ANVISA دربارهٔ فرآورده‌های خونی با کاربرد غیرانتقالی تا 30 نوامبر ادامه دارد",
-        "zh": "ANVISA 非输血用途血液制品定向征求意见 11 月 30 日截止",
-        "tr": "ANVISA’nın transfüzyon dışı kan ürünleri istişareleri 30 Kasım’da kapanıyor"
-      },
-      "summary": {
-        "en": "Targeted consultations CD 13 and 14/2026 feed an impact analysis for a binding rule on platelet-rich plasma, fibrin, autologous serum eye drops and similar products, now covered only by technical notes.",
-        "fa": "نظرخواهی‌های هدفمند CD 13 و 14/2026 مبنای ارزیابی اثرات برای تدوین مقرراتی الزام‌آور دربارهٔ پلاسمای غنی از پلاکت، فیبرین، قطرهٔ چشمی سرم اتولوگ و فرآورده‌های مشابه است که اکنون تنها با یادداشت‌های فنی تنظیم می‌شوند.",
-        "zh": "定向征求意见 CD 13 和 14/2026 将为制定富血小板血浆、纤维蛋白、自体血清滴眼液等产品的强制性法规提供影响分析依据，这些产品目前仅受技术说明规范。",
-        "tr": "CD 13 ve 14/2026 hedefli istişareleri, şu an yalnızca teknik notlarla düzenlenen trombositten zengin plazma, fibrin, otolog serum göz damlası ve benzeri ürünler için bağlayıcı bir düzenlemeye yönelik etki analizine girdi sağlayacak."
-      }
-    },
-    {
-      "id": "20261127-fda-genome-editing-bla-comment-extension",
-      "date": "2026-11-27",
-      "agency": "FDA · CBER",
-      "tag": "draft",
-      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24021/individualized-human-genome-editing-products-considerations-for-bla-submission-and-postapproval",
-      "title": {
-        "en": "FDA extends comments on CBER genome-editing BLA draft to 28 December",
-        "fa": "FDA مهلت نظرخواهی پیش‌نویس CBER دربارهٔ BLA فرآورده‌های ویرایش ژنوم را تا 28 دسامبر تمدید کرد",
-        "zh": "FDA 将 CBER 基因组编辑产品 BLA 指南草案意见征集延至 12 月 28 日",
-        "tr": "FDA, CBER’in genom düzenleme BLA taslağına görüş süresini 28 Aralık’a uzattı"
-      },
-      "summary": {
-        "en": "Following stakeholder requests, a Federal Register notice moves the deadline for docket FDA-2026-D-11783, on BLA content and post-approval management for individualised genome-editing products, from 27 November to 28 December.",
-        "fa": "در پی درخواست ذی‌نفعان، اطلاعیهٔ Federal Register مهلت ارسال نظر دربارهٔ پروندهٔ FDA-2026-D-11783، ناظر بر محتوای BLA و مدیریت پس از تأیید فرآورده‌های ویرایش ژنوم فردمحور، را از 27 نوامبر به 28 دسامبر منتقل کرد.",
-        "zh": "应利益相关方请求，FDA 在《联邦公报》发布通知，将案卷 FDA-2026-D-11783（个体化基因组编辑产品 BLA 内容及批准后管理）的意见截止日期由 11 月 27 日延至 12 月 28 日。",
-        "tr": "Paydaş talepleri üzerine Federal Register duyurusu, kişiye özel genom düzenleme ürünlerinde BLA içeriği ve onay sonrası yönetimi ele alan FDA-2026-D-11783 dosyası için görüş tarihini 27 Kasım’dan 28 Aralık’a taşıdı."
-      }
-    },
-    {
       "id": "20261125-ec-eu-pharma-package-parliament-adoption",
       "date": "2026-11-25",
       "agency": "EU · Parliament",
@@ -114,6 +76,44 @@
         "fa": "در چارچوب قانون‌گذاری دارویی جدید اتحادیهٔ اروپا، پیش‌نویس معیارهای EMA/CHMP/241405/2026 مشخص می‌کند کدام ضدمیکروبی‌ها «اولویت‌دار» و مشمول واچر انحصار داده‌اند؛ دو سند کمیسیون دربارهٔ ظرفیت تأمین و حمایت مالی نیز همراه آن است. مهلت نظرات: 31 ژانویه 2027.",
         "zh": "根据欧盟新药品立法，草案 EMA/CHMP/241405/2026 界定了可获得可转让数据独占权凭证的“优先抗菌药物”，并附有欧盟委员会关于供应能力和资金支持的两份纲要。意见截止 2027 年 1 月 31 日。",
         "tr": "Yeni AB ilaç mevzuatı kapsamında EMA/CHMP/241405/2026 taslak kriterleri, devredilebilir veri münhasırlığı kuponuna uygun “öncelikli antimikrobiyalleri” tanımlıyor; tedarik ve finansmana dair iki AK taslağı da eşlik ediyor. Görüşler 31 Ocak 2027’ye kadar."
+      }
+    },
+    {
+      "id": "20261119-ich-q1-step4-stability",
+      "date": "2026-11-19",
+      "agency": "ICH",
+      "tag": "final",
+      "url": "https://database.ich.org/sites/default/files/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+      "title": {
+        "en": "ICH Q1 stability guideline adopted at Step 4, replacing Q1A–Q1E and Q5C",
+        "fa": "رهنمود پایداری ICH Q1 در مرحلهٔ 4 تصویب شد و جایگزین Q1A تا Q1E و Q5C می‌شود",
+        "zh": "ICH Q1 稳定性指导原则进入第 4 阶段，取代 Q1A–Q1E 及 Q5C",
+        "tr": "ICH Q1 stabilite kılavuzu 4. aşamada kabul edildi; Q1A–Q1E ve Q5C’nin yerini alıyor"
+      },
+      "summary": {
+        "en": "One consolidated guideline now covers synthetic and biological products, including vaccines and ATMPs, adds stability modelling and extrapolation options, and requires real-time data through the claimed shelf life for biologics. Regional dates are pending.",
+        "fa": "این رهنمود یکپارچه، فرآورده‌های سنتزی و بیولوژیک از جمله واکسن‌ها و ATMPها را پوشش می‌دهد، امکان مدل‌سازی و برون‌یابی پایداری را فراهم می‌کند و برای فرآورده‌های بیولوژیک داده‌های بلندمدت تا پایان عمر قفسه‌ای ادعاشده را الزامی می‌داند. تاریخ اجرای منطقه‌ای هنوز اعلام نشده است.",
+        "zh": "整合后的指导原则涵盖化学药品和生物制品（包括疫苗和 ATMP），新增稳定性建模与外推选项，并要求生物制品提供覆盖所申报有效期的长期数据。各地区实施日期待定。",
+        "tr": "Tek bir kılavuz artık aşılar ve ATMP’ler dahil sentetik ve biyolojik ürünleri kapsıyor, stabilite modellemesi ve ekstrapolasyon seçenekleri getiriyor; biyolojikler için beyan edilen raf ömrü boyunca uzun dönem veri istiyor. Bölgesel uygulama tarihleri henüz belli değil."
+      }
+    },
+    {
+      "id": "20261118-ich-s13-oligonucleotide-draft",
+      "date": "2026-11-18",
+      "agency": "ICH",
+      "tag": "draft",
+      "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1118.pdf",
+      "title": {
+        "en": "ICH S13 draft on nonclinical safety of oligonucleotide therapeutics reaches Step 2",
+        "fa": "پیش‌نویس ICH S13 دربارهٔ ایمنی غیربالینی داروهای الیگونوکلئوتیدی به مرحلهٔ 2 رسید",
+        "zh": "ICH S13 寡核苷酸药物非临床安全性评价指导原则草案进入第 2 阶段",
+        "tr": "Oligonükleotid tedavilerinin klinik dışı güvenliğine ilişkin ICH S13 taslağı 2. aşamada"
+      },
+      "summary": {
+        "en": "The first harmonised framework for ASOs, siRNA and related products allows reduced packages for 'well-characterised' chemistries and requires transcriptome-wide off-target assessment before first-in-human. Regional comment deadlines are yet to be posted.",
+        "fa": "نخستین چارچوب هماهنگ برای ASO، siRNA و فرآورده‌های مشابه، برای شیمی‌های «به‌خوبی شناخته‌شده» بستهٔ مطالعاتی کوچک‌تری را مجاز می‌داند و پیش از نخستین تجویز در انسان، ارزیابی اثرات خارج از هدف در سطح کل ترنسکریپتوم را الزامی می‌کند. مهلت‌های نظرخواهی منطقه‌ای هنوز اعلام نشده است.",
+        "zh": "这是首个针对 ASO、siRNA 等产品的协调框架，允许“充分表征”的化学结构采用简化研究方案，并要求在首次人体试验前开展全转录组脱靶评估。各地区征求意见截止日期尚未公布。",
+        "tr": "ASO, siRNA ve benzeri ürünler için ilk uyumlaştırılmış çerçeve, “iyi karakterize edilmiş” kimyalar için daha dar çalışma paketlerine izin veriyor ve insanda ilk uygulamadan önce transkriptom genelinde hedef dışı etki değerlendirmesi istiyor. Bölgesel görüş süreleri henüz açıklanmadı."
       }
     }
   ]
