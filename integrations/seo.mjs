@@ -113,6 +113,18 @@ export default function seo({ site }) {
           await writeFile(dirIdx, `<!doctype html><html><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="${target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)})</script></head><body><a href="${target}">${target}</a></body></html>`);
           stubs++;
         }
+        // /home (the old site's address of the front page) is a noindex copy of "/", so it is not in `pages` and got no
+        // trailing-slash stub: Search Console reported https://hanpars.com/home/ as "Not found (404)" (1 Dec 2026). Same for the
+        // language copies, where they exist. /home/ and /home/index.html now lead to the front page.
+        for (const pre of ['', '/fa', '/zh', '/tr']) {
+          const page = join(root, (pre + '/home').slice(1) + '.html'), dirIdx = join(root, (pre + '/home').slice(1), 'index.html');
+          try { await access(page); } catch { continue; }
+          try { await access(dirIdx); continue; } catch {}
+          const target = site + (pre || '/');
+          await mkdir(join(root, (pre + '/home').slice(1)), { recursive: true });
+          await writeFile(dirIdx, `<!doctype html><html><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="${target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)})</script></head><body><a href="${target}">${target}</a></body></html>`);
+          stubs++;
+        }
         // renamed pages: keep old URLs alive as redirects (Search Console otherwise reports 404s)
         const MOVED = { '/vitamin': '/nutrition', '/fdf/-51992': '/fdf/cream-base-51992', '/fdf/-51993': '/fdf/cream-base-51993', '/fdf/-52309': '/fdf/cream-base-52309' };
         let moved = 0;
