@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "items": [
     {
       "id": "20261204-sfda-nams-ai-preclinical-closing",
@@ -41,6 +41,44 @@
       }
     },
     {
+      "id": "20261130-anvisa-moduclick-synthetic-semaglutide",
+      "date": "2026-11-30",
+      "agency": "ANVISA",
+      "tag": "approval",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1",
+      "title": {
+        "en": "ANVISA registers Brazil's first synthetic semaglutide, plus a liraglutide follow-on",
+        "fa": "ANVISA نخستین semaglutide سنتزی برزیل و یک فرآوردهٔ پیرو liraglutide را ثبت کرد",
+        "zh": "ANVISA 批准巴西首个合成 semaglutide，并同日批准一款 liraglutide 跟随产品",
+        "tr": "ANVISA, Brezilya’nın ilk sentetik semaglutide ürününü ve bir liraglutide muadilini kayda aldı"
+      },
+      "summary": {
+        "en": "Althaia's Moduclick was assessed against the biological references Ozempic/Wegovy and registered for type 2 diabetes, MASH and weight management; Farma Vision's liraglutide (Conlira) was registered the same day.",
+        "fa": "فرآوردهٔ Moduclick شرکت Althaia در مقایسه با فرآورده‌های مرجع بیولوژیک Ozempic/Wegovy ارزیابی و برای دیابت نوع 2، MASH و کنترل وزن ثبت شد؛ liraglutide شرکت Farma Vision با نام Conlira نیز در همان روز مجوز گرفت.",
+        "zh": "Althaia 公司的 Moduclick 以生物参照药 Ozempic/Wegovy 为对照完成评估，获批用于 2 型糖尿病、MASH 及体重管理；Farma Vision 公司的 liraglutide（Conlira）同日获批。",
+        "tr": "Althaia’nın Moduclick ürünü biyolojik referanslar Ozempic/Wegovy ile karşılaştırılarak değerlendirildi ve tip 2 diyabet, MASH ve kilo yönetimi için kayda alındı; Farma Vision’ın liraglutide ürünü Conlira da aynı gün onaylandı."
+      }
+    },
+    {
+      "id": "20261127-mhra-linvoseltamab-lynozyfic-mm",
+      "date": "2026-11-27",
+      "agency": "MHRA",
+      "tag": "approval",
+      "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
+      "title": {
+        "en": "MHRA authorises bispecific linvoseltamab (Lynozyfic) for relapsed multiple myeloma",
+        "fa": "MHRA آنتی‌بادی دوویژه‌ای linvoseltamab (Lynozyfic) را برای مولتیپل میلومای عودکننده تأیید کرد",
+        "zh": "MHRA 批准双特异性抗体 linvoseltamab（Lynozyfic）用于复发性多发性骨髓瘤",
+        "tr": "MHRA, nüks multipl miyelomda bispesifik linvoseltamab’a (Lynozyfic) onay verdi"
+      },
+      "summary": {
+        "en": "The BCMA×CD3 antibody was cleared through the International Recognition Procedure (Route B) as monotherapy after at least three prior lines, based on a 117-patient pivotal study with a response rate of about 71%.",
+        "fa": "این آنتی‌بادی BCMA×CD3 از مسیر شناسایی بین‌المللی (Route B) به‌صورت تک‌درمانی برای بیماران با دست‌کم سه خط درمان قبلی تأیید شد؛ مبنای تأیید، مطالعهٔ محوری روی 117 بیمار با پاسخ درمانی حدود 71 درصد بوده است.",
+        "zh": "该 BCMA×CD3 抗体经国际认可程序（Route B）获批，作为单药用于既往接受至少三线治疗的患者，依据为一项 117 例患者的关键研究，缓解率约 71%。",
+        "tr": "BCMA×CD3 antikoru, Uluslararası Tanıma Prosedürü (Route B) ile en az üç önceki tedavi basamağından sonra monoterapi olarak onaylandı; dayanak, yaklaşık %71 yanıt oranı gösteren 117 hastalık pivot çalışma."
+      }
+    },
+    {
       "id": "20261125-ec-eu-pharma-package-parliament-adoption",
       "date": "2026-11-25",
       "agency": "EU · Parliament",
@@ -60,25 +98,6 @@
       }
     },
     {
-      "id": "20261124-ema-tev-priority-antimicrobials-draft",
-      "date": "2026-11-24",
-      "agency": "EMA · CHMP",
-      "tag": "draft",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/public-health-threats/antimicrobial-resistance/priority-antimicrobials-transferable-data-exclusivity-vouchers",
-      "title": {
-        "en": "EMA consults on which antimicrobials qualify for transferable exclusivity vouchers",
-        "fa": "نظرخواهی EMA دربارهٔ معیارهای ضدمیکروبی‌های واجد شرایط دریافت واچر انحصار دادهٔ قابل انتقال",
-        "zh": "EMA 就可获得可转让数据独占权凭证的优先抗菌药物标准征求意见",
-        "tr": "EMA, devredilebilir veri münhasırlığı kuponuna uygun antimikrobiyalleri görüşe açtı"
-      },
-      "summary": {
-        "en": "Under the new EU pharmaceutical legislation, draft criteria EMA/CHMP/241405/2026 define 'priority antimicrobials' eligible for a transferable data-exclusivity voucher; EC outlines on supply and funding accompany it. Comments by 31 January 2027.",
-        "fa": "در چارچوب قانون‌گذاری دارویی جدید اتحادیهٔ اروپا، پیش‌نویس معیارهای EMA/CHMP/241405/2026 مشخص می‌کند کدام ضدمیکروبی‌ها «اولویت‌دار» و مشمول واچر انحصار داده‌اند؛ دو سند کمیسیون دربارهٔ ظرفیت تأمین و حمایت مالی نیز همراه آن است. مهلت نظرات: 31 ژانویه 2027.",
-        "zh": "根据欧盟新药品立法，草案 EMA/CHMP/241405/2026 界定了可获得可转让数据独占权凭证的“优先抗菌药物”，并附有欧盟委员会关于供应能力和资金支持的两份纲要。意见截止 2027 年 1 月 31 日。",
-        "tr": "Yeni AB ilaç mevzuatı kapsamında EMA/CHMP/241405/2026 taslak kriterleri, devredilebilir veri münhasırlığı kuponuna uygun “öncelikli antimikrobiyalleri” tanımlıyor; tedarik ve finansmana dair iki AK taslağı da eşlik ediyor. Görüşler 31 Ocak 2027’ye kadar."
-      }
-    },
-    {
       "id": "20261119-ich-q1-step4-stability",
       "date": "2026-11-19",
       "agency": "ICH",
@@ -95,25 +114,6 @@
         "fa": "این رهنمود یکپارچه، فرآورده‌های سنتزی و بیولوژیک از جمله واکسن‌ها و ATMPها را پوشش می‌دهد، امکان مدل‌سازی و برون‌یابی پایداری را فراهم می‌کند و برای فرآورده‌های بیولوژیک داده‌های بلندمدت تا پایان عمر قفسه‌ای ادعاشده را الزامی می‌داند. تاریخ اجرای منطقه‌ای هنوز اعلام نشده است.",
         "zh": "整合后的指导原则涵盖化学药品和生物制品（包括疫苗和 ATMP），新增稳定性建模与外推选项，并要求生物制品提供覆盖所申报有效期的长期数据。各地区实施日期待定。",
         "tr": "Tek bir kılavuz artık aşılar ve ATMP’ler dahil sentetik ve biyolojik ürünleri kapsıyor, stabilite modellemesi ve ekstrapolasyon seçenekleri getiriyor; biyolojikler için beyan edilen raf ömrü boyunca uzun dönem veri istiyor. Bölgesel uygulama tarihleri henüz belli değil."
-      }
-    },
-    {
-      "id": "20261118-ich-s13-oligonucleotide-draft",
-      "date": "2026-11-18",
-      "agency": "ICH",
-      "tag": "draft",
-      "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1118.pdf",
-      "title": {
-        "en": "ICH S13 draft on nonclinical safety of oligonucleotide therapeutics reaches Step 2",
-        "fa": "پیش‌نویس ICH S13 دربارهٔ ایمنی غیربالینی داروهای الیگونوکلئوتیدی به مرحلهٔ 2 رسید",
-        "zh": "ICH S13 寡核苷酸药物非临床安全性评价指导原则草案进入第 2 阶段",
-        "tr": "Oligonükleotid tedavilerinin klinik dışı güvenliğine ilişkin ICH S13 taslağı 2. aşamada"
-      },
-      "summary": {
-        "en": "The first harmonised framework for ASOs, siRNA and related products allows reduced packages for 'well-characterised' chemistries and requires transcriptome-wide off-target assessment before first-in-human. Regional comment deadlines are yet to be posted.",
-        "fa": "نخستین چارچوب هماهنگ برای ASO، siRNA و فرآورده‌های مشابه، برای شیمی‌های «به‌خوبی شناخته‌شده» بستهٔ مطالعاتی کوچک‌تری را مجاز می‌داند و پیش از نخستین تجویز در انسان، ارزیابی اثرات خارج از هدف در سطح کل ترنسکریپتوم را الزامی می‌کند. مهلت‌های نظرخواهی منطقه‌ای هنوز اعلام نشده است.",
-        "zh": "这是首个针对 ASO、siRNA 等产品的协调框架，允许“充分表征”的化学结构采用简化研究方案，并要求在首次人体试验前开展全转录组脱靶评估。各地区征求意见截止日期尚未公布。",
-        "tr": "ASO, siRNA ve benzeri ürünler için ilk uyumlaştırılmış çerçeve, “iyi karakterize edilmiş” kimyalar için daha dar çalışma paketlerine izin veriyor ve insanda ilk uygulamadan önce transkriptom genelinde hedef dışı etki değerlendirmesi istiyor. Bölgesel görüş süreleri henüz açıklanmadı."
       }
     }
   ]
