@@ -1,7 +1,26 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "items": [
+    {
+      "id": "20261207-fda-nonclinical-terminology-rule-closing",
+      "date": "2026-12-07",
+      "agency": "FDA",
+      "tag": "closing",
+      "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology",
+      "title": {
+        "en": "FDA proposed rule swapping 'animal' for 'nonclinical' terminology: comments close 7 December",
+        "fa": "قاعدهٔ پیشنهادی FDA برای جایگزینی اصطلاح «حیوانی» با «غیربالینی»: مهلت نظرخواهی تا 7 دسامبر",
+        "zh": "FDA 以“非临床”替代“动物”术语的拟议规则：意见征集 12 月 7 日截止",
+        "tr": "FDA’nın “hayvan” yerine “klinik dışı” terimini getiren kural önerisi: görüşler 7 Aralık’ta kapanıyor"
+      },
+      "summary": {
+        "en": "Docket FDA-2026-N-5347, with a companion direct final rule, replaces animal-study wording with defined nonclinical test and study terms across 21 CFR 312, 314, 315, 361 and 601, including BLA rules, without adding new substantive requirements.",
+        "fa": "این قاعده (پروندهٔ FDA-2026-N-5347) که همراه با یک قاعدهٔ نهایی مستقیم منتشر شده، ارجاع به مطالعات حیوانی را در بخش‌های 312، 314، 315، 361 و 601 از 21 CFR، از جمله مقررات BLA، با اصطلاحات تعریف‌شدهٔ آزمون و مطالعهٔ غیربالینی جایگزین می‌کند و الزام ماهوی تازه‌ای نمی‌افزاید.",
+        "zh": "该规则（案卷号 FDA-2026-N-5347）与一项配套直接最终规则同步发布，将 21 CFR 312、314、315、361 和 601 部分（含 BLA 相关条款）中的动物研究表述替换为明确定义的非临床试验和研究术语，不新增实质性要求。",
+        "tr": "FDA-2026-N-5347 sayılı öneri, eşlik eden doğrudan nihai kuralla birlikte, BLA hükümleri dahil 21 CFR 312, 314, 315, 361 ve 601’deki hayvan çalışması ifadelerini tanımlı klinik dışı test ve çalışma terimleriyle değiştiriyor; yeni esaslı yükümlülük getirmiyor."
+      }
+    },
     {
       "id": "20261204-sfda-nams-ai-preclinical-closing",
       "date": "2026-12-04",
@@ -22,60 +41,41 @@
       }
     },
     {
-      "id": "20261201-fda-hepatic-impairment-pk-draft-closing",
+      "id": "20261201-fda-wl-hunan-bio-essential",
       "date": "2026-12-01",
       "agency": "FDA · CDER",
-      "tag": "closing",
-      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pharmacokinetics-patients-impaired-hepatic-function-study-design-data-analysis-and-impact-dosing",
+      "tag": "gmp",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
       "title": {
-        "en": "FDA draft on PK studies in hepatic impairment: comments close 1 December",
-        "fa": "پیش‌نویس FDA دربارهٔ مطالعات فارماکوکینتیک در نارسایی کبدی: مهلت نظرخواهی تا 1 دسامبر",
-        "zh": "FDA 肝功能损害药代动力学研究指南草案：意见征集 12 月 1 日截止",
-        "tr": "FDA’nın karaciğer yetmezliğinde PK çalışmaları taslağı: görüşler 1 Aralık’ta kapanıyor"
+        "en": "FDA warning letter to Hunan Bio-Essential over endotoxin control in API for compounding",
+        "fa": "نامهٔ هشدار FDA به Hunan Bio-Essential به دلیل نبود کنترل اندوتوکسین در مادهٔ مؤثرهٔ ترکیب‌سازی",
+        "zh": "FDA 就复配用原料药内毒素控制缺陷向 Hunan Bio-Essential 发出警告信",
+        "tr": "FDA’dan magistral üretime API tedarik eden Hunan Bio-Essential’a endotoksin uyarı mektubu"
       },
       "summary": {
-        "en": "The draft would replace the 2003 guidance: studies needed when over 30% of elimination is hepatic, no reduced design, NCI/MELD classification, and explicit coverage of therapeutic proteins, mAbs and ADCs.",
-        "fa": "این پیش‌نویس جایگزین راهنمای 2003 می‌شود: انجام مطالعه برای داروهایی با بیش از 30 درصد حذف کبدی، کنار گذاشتن طرح کاهش‌یافته، طبقه‌بندی NCI/MELD و شمول صریح پروتئین‌های درمانی، آنتی‌بادی‌های مونوکلونال و ADCها.",
-        "zh": "草案将取代 2003 年指南：肝脏消除超过 30% 时须开展研究，取消简化设计，引入 NCI/MELD 分级，并明确涵盖治疗性蛋白、单抗和 ADC。",
-        "tr": "Taslak 2003 kılavuzunun yerini alacak: eliminasyonun %30’undan fazlası hepatik ise çalışma gerekecek, azaltılmış tasarım kalkacak, NCI/MELD sınıflaması gelecek; terapötik proteinler, mAb’ler ve ADC’ler açıkça kapsanacak."
+        "en": "Issued after a records request, the amended letter cites no endotoxin limit in the API release specification and no endotoxin monitoring of process water, which FDA links to over 30 serious adverse reactions after compounding.",
+        "fa": "این نامهٔ اصلاح‌شده که بر پایهٔ درخواست سوابق صادر شده، به نبود حد اندوتوکسین در مشخصات آزادسازی API و پایش نکردن اندوتوکسین در آب فرایند اشاره دارد؛ FDA این کاستی‌ها را با بیش از 30 عارضهٔ جدی پس از ترکیب‌سازی دارو مرتبط می‌داند.",
+        "zh": "该修订版警告信基于记录调阅发出，指出原料药放行标准未设内毒素限度、工艺用水未开展内毒素监测；FDA 认为这与 30 余例复配后严重不良反应相关。",
+        "tr": "Kayıt talebine dayanan güncellenmiş mektup, API serbest bırakma spesifikasyonunda endotoksin limiti olmamasını ve proses suyunda endotoksin izlemesi yapılmamasını belirtiyor; FDA bunu magistral hazırlama sonrası 30’dan fazla ciddi advers reaksiyonla ilişkilendiriyor."
       }
     },
     {
-      "id": "20261130-anvisa-moduclick-synthetic-semaglutide",
+      "id": "20261130-nmpa-major-innovative-projects-draft",
       "date": "2026-11-30",
-      "agency": "ANVISA",
-      "tag": "approval",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1",
+      "agency": "NMPA",
+      "tag": "draft",
+      "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html",
       "title": {
-        "en": "ANVISA registers Brazil's first synthetic semaglutide, plus a liraglutide follow-on",
-        "fa": "ANVISA نخستین semaglutide سنتزی برزیل و یک فرآوردهٔ پیرو liraglutide را ثبت کرد",
-        "zh": "ANVISA 批准巴西首个合成 semaglutide，并同日批准一款 liraglutide 跟随产品",
-        "tr": "ANVISA, Brezilya’nın ilk sentetik semaglutide ürününü ve bir liraglutide muadilini kayda aldı"
+        "en": "NMPA draft measures to fast-track 'major innovative' first-in-class drugs",
+        "fa": "پیش‌نویس NMPA برای حمایت ویژه از داروهای «نوآورانهٔ بزرگ» و نخستین در کلاس",
+        "zh": "NMPA 发布支持“重大创新”首创新药项目措施征求意见稿",
+        "tr": "NMPA’dan “büyük yenilikçi” sınıfının ilki ilaçları hızlandıracak önlem taslağı"
       },
       "summary": {
-        "en": "Althaia's Moduclick was assessed against the biological references Ozempic/Wegovy and registered for type 2 diabetes, MASH and weight management; Farma Vision's liraglutide (Conlira) was registered the same day.",
-        "fa": "فرآوردهٔ Moduclick شرکت Althaia در مقایسه با فرآورده‌های مرجع بیولوژیک Ozempic/Wegovy ارزیابی و برای دیابت نوع 2، MASH و کنترل وزن ثبت شد؛ liraglutide شرکت Farma Vision با نام Conlira نیز در همان روز مجوز گرفت.",
-        "zh": "Althaia 公司的 Moduclick 以生物参照药 Ozempic/Wegovy 为对照完成评估，获批用于 2 型糖尿病、MASH 及体重管理；Farma Vision 公司的 liraglutide（Conlira）同日获批。",
-        "tr": "Althaia’nın Moduclick ürünü biyolojik referanslar Ozempic/Wegovy ile karşılaştırılarak değerlendirildi ve tip 2 diyabet, MASH ve kilo yönetimi için kayda alındı; Farma Vision’ın liraglutide ürünü Conlira da aynı gün onaylandı."
-      }
-    },
-    {
-      "id": "20261127-mhra-linvoseltamab-lynozyfic-mm",
-      "date": "2026-11-27",
-      "agency": "MHRA",
-      "tag": "approval",
-      "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
-      "title": {
-        "en": "MHRA authorises bispecific linvoseltamab (Lynozyfic) for relapsed multiple myeloma",
-        "fa": "MHRA آنتی‌بادی دوویژه‌ای linvoseltamab (Lynozyfic) را برای مولتیپل میلومای عودکننده تأیید کرد",
-        "zh": "MHRA 批准双特异性抗体 linvoseltamab（Lynozyfic）用于复发性多发性骨髓瘤",
-        "tr": "MHRA, nüks multipl miyelomda bispesifik linvoseltamab’a (Lynozyfic) onay verdi"
-      },
-      "summary": {
-        "en": "The BCMA×CD3 antibody was cleared through the International Recognition Procedure (Route B) as monotherapy after at least three prior lines, based on a 117-patient pivotal study with a response rate of about 71%.",
-        "fa": "این آنتی‌بادی BCMA×CD3 از مسیر شناسایی بین‌المللی (Route B) به‌صورت تک‌درمانی برای بیماران با دست‌کم سه خط درمان قبلی تأیید شد؛ مبنای تأیید، مطالعهٔ محوری روی 117 بیمار با پاسخ درمانی حدود 71 درصد بوده است.",
-        "zh": "该 BCMA×CD3 抗体经国际认可程序（Route B）获批，作为单药用于既往接受至少三线治疗的患者，依据为一项 117 例患者的关键研究，缓解率约 71%。",
-        "tr": "BCMA×CD3 antikoru, Uluslararası Tanıma Prosedürü (Route B) ile en az üç önceki tedavi basamağından sonra monoterapi olarak onaylandı; dayanak, yaklaşık %71 yanıt oranı gösteren 117 hastalık pivot çalışma."
+        "en": "A proposed catalogue of first-in-class and strategically important drugs would get tracking from early development and priority CDE meetings (pre-IND, end-of-phase 2, pre-NDA) within 30 working days. Comments are due 30 December.",
+        "fa": "طبق این پیش‌نویس، داروهای نخستین در کلاس و راهبردی در فهرستی ویژه قرار می‌گیرند، از مراحل اولیهٔ توسعه پیگیری می‌شوند و جلسات اولویت‌دار CDE (پیش از IND، پایان فاز 2 و پیش از NDA) ظرف 30 روز کاری برایشان برگزار می‌شود. مهلت ارسال نظر 30 دسامبر است.",
+        "zh": "征求意见稿拟建立首创及战略性重要药物目录，自早期研发阶段起提供跟踪服务，并在 30 个工作日内安排 CDE 优先沟通会议（IND 前、II 期结束、NDA 前）。意见反馈截至 12 月 30 日。",
+        "tr": "Taslak, sınıfının ilki ve stratejik öneme sahip ilaçlar için bir katalog öngörüyor; bu ürünler erken geliştirmeden itibaren izlenecek ve 30 iş günü içinde öncelikli CDE toplantıları (IND öncesi, faz 2 sonu, NDA öncesi) alacak. Görüşler 30 Aralık’a kadar."
       }
     },
     {
