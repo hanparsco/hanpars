@@ -1,35 +1,44 @@
 {
- "updated": "2026-12-02T21:31:54Z",
+ "updated": "2026-12-03T20:44:18Z",
  "global": [
   {
-   "title": "FDA Approves Bacfenssi",
-   "url": "https://www.pharmexec.com/view/daily-fda-approves-bacfenssi",
-   "source": "Pharmaceutical Executive",
-   "date": "2026-12-02",
-   "summary": "FDA Approves Bacfenssi | PharmExec Pharmaceutical Executive",
-   "image": "/news/g-0e19a29789.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
-   "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+   "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+   "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
    "source": "Endpoints News",
-   "date": "2026-12-01",
-   "summary": "Lundbeck’s 2024 acquisition of Longboard Pharmaceuticals for $2.6 billion, twice as much as initially offered, led to a Phase 3 success on Tuesday in a set of epilepsy conditions. The Danish ...",
-   "image": "/news/g-10c5c80e6c.jpg",
+   "date": "2026-12-03",
+   "summary": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ...",
+   "image": "/news/g-1a481b0901.jpg",
    "kind": "news"
   },
   {
-   "title": "Zydus Life Sciences Enters Swiss Pharmaceutical Market with US$ 0.22 Billion Deal",
-   "url": "https://www.sphericalinsights.com/news/zydus-life-sciences-enters-swiss-pharmaceutical-market-with-us-0-22-billion-deal-strategic-acquisition-to-strengthen-global-sterile-injectables-business",
-   "source": "Spherical Insights",
-   "date": "2026-12-02",
-   "summary": "Zydus Life Sciences Enters Swiss Pharmaceutical Market with US$ 0.22 Billion Deal Spherical Insights",
-   "image": "/news/g-51af46be1b.jpg",
+   "title": "Novo nabs FDA approval for higher-dose Ozempic pill, opens R&D lab",
+   "url": "https://www.pharmaceutical-technology.com/news/novo-ozempic-pill-fda-approval-massachusetts-randd-lab/",
+   "source": "Pharmaceutical Technology",
+   "date": "2026-12-03",
+   "summary": "Novo plans to roll out the newly approved 25mg dose of the Ozempic pill in January 2027. It has also opened an R&D centre in Massachusetts.",
+   "image": "/news/g-2e56d39a9a.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "FDA Approves Bacfenssi to Reduce Surgical Site Infections After Colorectal Surgery",
+   "url": "https://www.pharmexec.com/view/fda-approves-bacfenssi-reduce-surgical-site-infections-colorectal-surgery",
+   "source": "Pharmaceutical Executive",
+   "date": "2026-12-01",
+   "summary": "FDA approves Azurity Pharmaceuticals’ Bacfenssi to reduce surgical site infections after colorectal surgery based on Phase III trial data.",
+   "image": "/news/g-f09919a135.jpg",
    "kind": "news"
   }
  ],
  "china": [
+  {
+   "title": "Pharmaceutical Executive Daily: Bayer Expands Beijing Production Site",
+   "url": "https://www.pharmexec.com/view/daily-bayer-expands-beijing-production-site",
+   "source": "Pharmaceutical Executive",
+   "date": "2026-11-30",
+   "summary": "Bayer plans a $559 million expansion of its Beijing production site, a feature examines how the EU’s Joint Clinical Assessment and its evidence gaps are reshaping European launch strategy, and Thani Jambulingam argues clinical-trial prediction markets pose governance risks beyond…",
+   "image": "/news/c-c5530e0bb2.jpg",
+   "kind": "news"
+  },
   {
    "title": "China's Mabwell Gets NMPA Clinical Approval for 9MW5211 in Alopecia Areata, World's First Clinical-Stage Candidate Targeting the Molecule",
    "url": "https://finance.biggo.com/news/9e40aa2b-c927-471b-8b48-497c46e8843c",
@@ -46,15 +55,6 @@
    "date": "2026-12-01",
    "summary": "Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatment scanx.trade",
    "image": "/news/c-dc521063c8.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Pharmaceutical Executive Daily: Bayer Expands Beijing Production Site",
-   "url": "https://www.pharmexec.com/view/daily-bayer-expands-beijing-production-site",
-   "source": "Pharmaceutical Executive",
-   "date": "2026-11-30",
-   "summary": "Bayer plans a $559 million expansion of its Beijing production site, a feature examines how the EU’s Joint Clinical Assessment and its evidence gaps are reshaping European launch strategy, and Thani Jambulingam argues clinical-trial prediction markets pose governance risks beyond…",
-   "image": "/news/c-c5530e0bb2.jpg",
    "kind": "news"
   }
  ]

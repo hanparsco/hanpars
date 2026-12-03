@@ -1,15 +1,20 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
+  ! Google News: HTTP Error 503: Service Unavailable
+  ! Google News: HTTP Error 503: Service Unavailable
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! Google News: HTTP Error 429: Too Many Requests
+  ! Google News: HTTP Error 503: Service Unavailable
+  ! Google News: HTTP Error 503: Service Unavailable
+  ! Google News: HTTP Error 503: Service Unavailable
+  ! Google News: HTTP Error 503: Service Unavailable
+  ! Google News: HTTP Error 503: Service Unavailable
+  ! Google News: HTTP Error 503: Service Unavailable
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 45 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 20 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
@@ -17,16 +22,11 @@ china feeds
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 20 items
-  Google News: 54 items
-  Google News: 3 items
-  Google News: 25 items
-  Google News: 19 items
 global
-  - Pharmaceutical Executive | FDA Approves Bacfenssi | img
-  - Endpoints News | Lundbeck scores Phase 3 win for epilepsy drug from Longboard | img
-  - Spherical Insights | Zydus Life Sciences Enters Swiss Pharmaceutical Market with US$ 0.22 B | img
+  - Endpoints News | Ono's Deciphera wins FDA's first approval for rare CNS cancer | img
+  - Pharmaceutical Technology | Novo nabs FDA approval for higher-dose Ozempic pill, opens R&D lab | img
+  - Pharmaceutical Executive | FDA Approves Bacfenssi to Reduce Surgical Site Infections After Colore | img
 china
+  - Pharmaceutical Executive | Pharmaceutical Executive Daily: Bayer Expands Beijing Production Site | img
   - BigGo Finance | China's Mabwell Gets NMPA Clinical Approval for 9MW5211 in Alopecia Ar | img
   - scanx.trade | Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatmen | img
-  - Pharmaceutical Executive | Pharmaceutical Executive Daily: Bayer Expands Beijing Production Site | img
