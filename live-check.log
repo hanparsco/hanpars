@@ -30,11 +30,11 @@
   200 https://hanpars.com/sitemap-tr-api.xml: 1502 URLs
   total 21677 URLs, 21677 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 726 alternates
+  checked 200 pages and 722 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
-  regulatory watch as of 2026-12-02: 6 items
+  regulatory watch as of 2026-12-03: 6 items
   news updated 2026-12-02T21:31:54Z
   ok  200 [watch] https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology
   ok  200 [watch] https://istitlaa.scbc.gov.sa/en/health/sfda/NAMsAI/Pages/default.aspx
