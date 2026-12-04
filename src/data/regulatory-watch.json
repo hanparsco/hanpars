@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "items": [
     {
       "id": "20261207-fda-nonclinical-terminology-rule-closing",
@@ -22,98 +22,98 @@
       }
     },
     {
-      "id": "20261204-sfda-nams-ai-preclinical-closing",
-      "date": "2026-12-04",
-      "agency": "SFDA",
-      "tag": "closing",
-      "url": "https://istitlaa.scbc.gov.sa/en/health/sfda/NAMsAI",
+      "id": "20261203-ec-eu-pharma-package-official-journal",
+      "date": "2026-12-03",
+      "agency": "EU · Official Journal",
+      "tag": "final",
+      "url": "https://eur-lex.europa.eu/eli/dir/2026/2649/oj",
       "title": {
-        "en": "SFDA draft on NAMs and AI in nonclinical submissions: comments expected to close 4 December",
-        "fa": "پیش‌نویس SFDA دربارهٔ روش‌های جایگزین و هوش مصنوعی در داده‌های غیربالینی: پایان نظرخواهی احتمالاً 4 دسامبر",
-        "zh": "SFDA 非临床申报中新方法学与人工智能应用指南草案：意见征集预计 12 月 4 日截止",
-        "tr": "SFDA’nın klinik dışı başvurularda NAM ve yapay zekâ taslağı: görüşlerin 4 Aralık’ta kapanması bekleniyor"
+        "en": "EU pharma package published in the Official Journal: Regulation 2026/2648 and Directive 2026/2649",
+        "fa": "بستهٔ جدید قوانین دارویی اتحادیهٔ اروپا در روزنامهٔ رسمی منتشر شد: مقررات 2026/2648 و دستورالعمل 2026/2649",
+        "zh": "欧盟药品立法一揽子方案在《官方公报》发布：条例 2026/2648 与指令 2026/2649",
+        "tr": "AB ilaç paketi Resmî Gazete’de yayımlandı: 2026/2648 sayılı Tüzük ve 2026/2649 sayılı Direktif"
       },
       "summary": {
-        "en": "Posted on Istitlaa, the draft covers context-of-use classes, technical assessment reports, AI/ML documentation and explainability, and eCTD placement for non-animal and AI-derived nonclinical evidence.",
-        "fa": "این پیش‌نویس که در سامانهٔ Istitlaa منتشر شده، طبقه‌بندی زمینهٔ کاربرد، گزارش‌های ارزیابی فنی، مستندسازی و تبیین‌پذیری مدل‌های AI/ML و جایگاه شواهد غیربالینی مبتنی بر روش‌های غیرحیوانی و هوش مصنوعی در eCTD را تعیین می‌کند.",
-        "zh": "该草案发布于 Istitlaa 平台，规定了非动物方法及人工智能衍生非临床证据的使用情境分类、技术评估报告、AI/ML 文档与可解释性要求以及在 eCTD 中的放置位置。",
-        "tr": "Istitlaa’da yayımlanan taslak, hayvan dışı yöntemlerle ve yapay zekâyla elde edilen klinik dışı kanıtlar için kullanım bağlamı sınıflarını, teknik değerlendirme raporlarını, AI/ML dokümantasyonu ve açıklanabilirliğini ve eCTD yerleşimini düzenliyor."
+        "en": "The new Regulation replaces 726/2004 and the orphan and paediatric rules, and the new Directive replaces 2001/83/EC. Both enter into force around 23 December 2026, with general application roughly 24 months later.",
+        "fa": "مقررات تازه جایگزین مقررات 726/2004 و قواعد داروهای یتیم و کودکان می‌شود و دستورالعمل جدید جای 2001/83/EC را می‌گیرد. هر دو حدود 23 دسامبر 2026 لازم‌الاجرا می‌شوند و اعمال عمومی آن‌ها نزدیک به 24 ماه بعد آغاز خواهد شد.",
+        "zh": "新条例取代第 726/2004 号条例及孤儿药、儿科药相关规定，新指令取代 2001/83/EC。两者约于 2026 年 12 月 23 日生效，约 24 个月后全面适用。",
+        "tr": "Yeni Tüzük 726/2004 ile yetim ve pediatrik ilaç kurallarının, yeni Direktif ise 2001/83/EC’nin yerini alıyor. Her ikisi yaklaşık 23 Aralık 2026’da yürürlüğe giriyor; genel uygulama yaklaşık 24 ay sonra başlayacak."
       }
     },
     {
-      "id": "20261201-fda-wl-hunan-bio-essential",
-      "date": "2026-12-01",
-      "agency": "FDA · CDER",
-      "tag": "gmp",
-      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
+      "id": "20261203-tga-shortage-reporting-guidance",
+      "date": "2026-12-03",
+      "agency": "TGA",
+      "tag": "final",
+      "url": "https://www.tga.gov.au/resources/guidance/reporting-medicine-shortages-and-discontinued-supply-australia",
       "title": {
-        "en": "FDA warning letter to Hunan Bio-Essential over endotoxin control in API for compounding",
-        "fa": "نامهٔ هشدار FDA به Hunan Bio-Essential به دلیل نبود کنترل اندوتوکسین در مادهٔ مؤثرهٔ ترکیب‌سازی",
-        "zh": "FDA 就复配用原料药内毒素控制缺陷向 Hunan Bio-Essential 发出警告信",
-        "tr": "FDA’dan magistral üretime API tedarik eden Hunan Bio-Essential’a endotoksin uyarı mektubu"
+        "en": "TGA reissues shortage and discontinuation reporting guidance as Act amendments commence",
+        "fa": "TGA همزمان با اجرای اصلاحیهٔ قانون، راهنمای گزارش کمبود و توقف عرضهٔ دارو را بازنشر کرد",
+        "zh": "TGA 随法案修订生效重新发布药品短缺与停供报告指南",
+        "tr": "TGA, yasa değişikliklerinin yürürlüğe girmesiyle ilaç kıtlığı ve arz kesintisi bildirim kılavuzunu yeniledi"
       },
       "summary": {
-        "en": "Issued after a records request, the amended letter cites no endotoxin limit in the API release specification and no endotoxin monitoring of process water, which FDA links to over 30 serious adverse reactions after compounding.",
-        "fa": "این نامهٔ اصلاح‌شده که بر پایهٔ درخواست سوابق صادر شده، به نبود حد اندوتوکسین در مشخصات آزادسازی API و پایش نکردن اندوتوکسین در آب فرایند اشاره دارد؛ FDA این کاستی‌ها را با بیش از 30 عارضهٔ جدی پس از ترکیب‌سازی دارو مرتبط می‌داند.",
-        "zh": "该修订版警告信基于记录调阅发出，指出原料药放行标准未设内毒素限度、工艺用水未开展内毒素监测；FDA 认为这与 30 余例复配后严重不良反应相关。",
-        "tr": "Kayıt talebine dayanan güncellenmiş mektup, API serbest bırakma spesifikasyonunda endotoksin limiti olmamasını ve proses suyunda endotoksin izlemesi yapılmamasını belirtiyor; FDA bunu magistral hazırlama sonrası 30’dan fazla ciddi advers reaksiyonla ilişkilendiriyor."
+        "en": "From 3 December a 12-month discontinuation notice applies to all reportable medicines and TGA may require supply information for any ARTG-listed medicine; the 2- and 10-working-day shortage deadlines are unchanged.",
+        "fa": "از 3 دسامبر، اعلام 12 ماه پیش از توقف عرضه برای همهٔ داروهای مشمول گزارش الزامی است و TGA می‌تواند برای هر دارویی که در ARTG ثبت شده، اطلاعات تأمین مطالبه کند. مهلت‌های 2 و 10 روز کاری برای گزارش کمبود تغییری نکرده است.",
+        "zh": "自 12 月 3 日起，所有须报告药品停供均需提前 12 个月通知，TGA 可要求任何 ARTG 登记药品提交供应信息；短缺报告的 2 个和 10 个工作日时限保持不变。",
+        "tr": "3 Aralık’tan itibaren bildirime tabi tüm ilaçlar için 12 ay önceden arz kesintisi bildirimi zorunlu; TGA, ARTG’de kayıtlı her ilaç için tedarik bilgisi isteyebilecek. 2 ve 10 iş günlük kıtlık bildirim süreleri değişmedi."
       }
     },
     {
-      "id": "20261130-nmpa-major-innovative-projects-draft",
-      "date": "2026-11-30",
-      "agency": "NMPA",
+      "id": "20261203-tmmda-administrative-review-deficiencies-guide",
+      "date": "2026-12-03",
+      "agency": "TİTCK",
+      "tag": "final",
+      "url": "https://titck.gov.tr/duyuru/5419",
+      "title": {
+        "en": "TİTCK revises guide on common deficiencies at administrative review of MA dossiers",
+        "fa": "TİTCK راهنمای نواقص رایج در بررسی اداری پرونده‌های مجوز فروش را بازنگری کرد",
+        "zh": "TİTCK 修订上市许可申报资料行政审查常见缺陷指南",
+        "tr": "TİTCK, ruhsat dosyalarının idari incelemesinde sık görülen eksiklikler kılavuzunu güncelledi"
+      },
+      "summary": {
+        "en": "Version 2 lists the checks made before scientific assessment and the errors applicants most often make, so dossiers can be corrected before filing. It adds no new obligations.",
+        "fa": "نسخهٔ 2 این راهنما، کنترل‌های مرحلهٔ اداری پیش از ارزیابی علمی و خطاهای پرتکرار متقاضیان را برمی‌شمارد تا پرونده‌ها پیش از ثبت اصلاح شوند. الزام جدیدی در آن پیش‌بینی نشده است.",
+        "zh": "第 2 版列出了科学审评前行政审查环节的核查要点及申请人常见错误，便于在递交前修正资料，未新增任何义务。",
+        "tr": "Kılavuzun 2. sürümü, bilimsel değerlendirme öncesindeki idari kontrolleri ve başvuru sahiplerinin en sık yaptığı hataları sıralıyor; böylece dosyalar başvurudan önce düzeltilebiliyor. Yeni bir yükümlülük getirmiyor."
+      }
+    },
+    {
+      "id": "20261202-fda-ich-e6r3-annex2-final",
+      "date": "2026-12-02",
+      "agency": "FDA",
+      "tag": "final",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2",
+      "title": {
+        "en": "FDA finalises ICH E6(R3) Annex 2 on decentralised, pragmatic and RWD trials",
+        "fa": "FDA پیوست 2 رهنمود ICH E6(R3) دربارهٔ کارآزمایی‌های غیرمتمرکز، عمل‌گرا و مبتنی بر RWD را نهایی کرد",
+        "zh": "FDA 发布 ICH E6(R3) 附件 2 最终指南：去中心化、实用性及真实世界数据试验",
+        "tr": "FDA, merkezi olmayan, pragmatik ve RWD kullanan çalışmalara ilişkin ICH E6(R3) Ek 2’yi nihaileştirdi"
+      },
+      "summary": {
+        "en": "Annex 2 joins the E6(R3) principles and Annex 1 finalised in 2025, adding GCP considerations for trials with decentralised or pragmatic elements and for those that use real-world data.",
+        "fa": "پیوست 2 در کنار اصول E6(R3) و پیوست 1 که در سال 2025 نهایی شدند قرار می‌گیرد و ملاحظات GCP را برای کارآزمایی‌های دارای اجزای غیرمتمرکز یا عمل‌گرا و کارآزمایی‌های متکی بر داده‌های دنیای واقعی تبیین می‌کند.",
+        "zh": "附件 2 与 2025 年定稿的 E6(R3) 原则及附件 1 共同构成完整框架，补充了含去中心化或实用性要素以及使用真实世界数据的试验的 GCP 考量。",
+        "tr": "Ek 2, 2025’te nihaileşen E6(R3) ilkeleri ve Ek 1’e ekleniyor; merkezi olmayan veya pragmatik unsurlar içeren ve gerçek dünya verisi kullanan çalışmalar için İKU değerlendirmeleri sunuyor."
+      }
+    },
+    {
+      "id": "20261202-ema-radiolabelled-mass-balance-draft",
+      "date": "2026-12-02",
+      "agency": "EMA",
       "tag": "draft",
-      "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf",
       "title": {
-        "en": "NMPA draft measures to fast-track 'major innovative' first-in-class drugs",
-        "fa": "پیش‌نویس NMPA برای حمایت ویژه از داروهای «نوآورانهٔ بزرگ» و نخستین در کلاس",
-        "zh": "NMPA 发布支持“重大创新”首创新药项目措施征求意见稿",
-        "tr": "NMPA’dan “büyük yenilikçi” sınıfının ilki ilaçları hızlandıracak önlem taslağı"
+        "en": "EMA draft guideline on human radiolabelled mass-balance studies, open to 28 February",
+        "fa": "پیش‌نویس رهنمود EMA دربارهٔ مطالعات تعادل جرمی با داروی نشان‌دار در انسان؛ نظرخواهی تا 28 فوریه",
+        "zh": "EMA 人体放射性标记物质平衡研究指南草案，征求意见至 2 月 28 日",
+        "tr": "EMA’dan insanda radyoişaretli kütle dengesi çalışmalarına ilişkin kılavuz taslağı; görüşler 28 Şubat’a kadar"
       },
       "summary": {
-        "en": "A proposed catalogue of first-in-class and strategically important drugs would get tracking from early development and priority CDE meetings (pre-IND, end-of-phase 2, pre-NDA) within 30 working days. Comments are due 30 December.",
-        "fa": "طبق این پیش‌نویس، داروهای نخستین در کلاس و راهبردی در فهرستی ویژه قرار می‌گیرند، از مراحل اولیهٔ توسعه پیگیری می‌شوند و جلسات اولویت‌دار CDE (پیش از IND، پایان فاز 2 و پیش از NDA) ظرف 30 روز کاری برایشان برگزار می‌شود. مهلت ارسال نظر 30 دسامبر است.",
-        "zh": "征求意见稿拟建立首创及战略性重要药物目录，自早期研发阶段起提供跟踪服务，并在 30 个工作日内安排 CDE 优先沟通会议（IND 前、II 期结束、NDA 前）。意见反馈截至 12 月 30 日。",
-        "tr": "Taslak, sınıfının ilki ve stratejik öneme sahip ilaçlar için bir katalog öngörüyor; bu ürünler erken geliştirmeden itibaren izlenecek ve 30 iş günü içinde öncelikli CDE toplantıları (IND öncesi, faz 2 sonu, NDA öncesi) alacak. Görüşler 30 Aralık’a kadar."
-      }
-    },
-    {
-      "id": "20261125-ec-eu-pharma-package-parliament-adoption",
-      "date": "2026-11-25",
-      "agency": "EU · Parliament",
-      "tag": "final",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49040/background-pharmaceutical-package-and-critical-medicines-act",
-      "title": {
-        "en": "European Parliament approves EU pharma package and adopts Critical Medicines Act",
-        "fa": "پارلمان اروپا بستهٔ اصلاح قوانین دارویی اتحادیه را نهایی و قانون داروهای حیاتی را تصویب کرد",
-        "zh": "欧洲议会最终批准欧盟药品立法一揽子方案并通过《关键药品法》",
-        "tr": "Avrupa Parlamentosu AB ilaç paketini onayladı, Kritik İlaçlar Yasası’nı kabul etti"
-      },
-      "summary": {
-        "en": "The new regulation and directive set 8+1 years of baseline regulatory protection, add exclusivity vouchers for priority antimicrobials and tighten supply duties; they apply about 24 months after entry into force. The Critical Medicines Act still needs Council sign-off.",
-        "fa": "مقررات و دستورالعمل جدید، حمایت پایهٔ 8+1 ساله از داده‌ها، واچر انحصار برای ضدمیکروبی‌های اولویت‌دار و تعهدات سخت‌گیرانه‌تر تأمین را پیش‌بینی می‌کنند و حدود 24 ماه پس از لازم‌الاجرا شدن اعمال خواهند شد. قانون داروهای حیاتی هنوز به تأیید رسمی شورا نیاز دارد.",
-        "zh": "新条例和指令规定 8+1 年基础监管保护期，引入优先抗菌药物独占权凭证并强化供应义务，将于生效约 24 个月后适用；《关键药品法》仍需理事会正式批准。",
-        "tr": "Yeni tüzük ve direktif 8+1 yıllık temel düzenleyici koruma, öncelikli antimikrobiyaller için münhasırlık kuponları ve daha sıkı tedarik yükümlülükleri getiriyor; yürürlükten yaklaşık 24 ay sonra uygulanacak. Kritik İlaçlar Yasası henüz Konsey onayı bekliyor."
-      }
-    },
-    {
-      "id": "20261119-ich-q1-step4-stability",
-      "date": "2026-11-19",
-      "agency": "ICH",
-      "tag": "final",
-      "url": "https://database.ich.org/sites/default/files/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
-      "title": {
-        "en": "ICH Q1 stability guideline adopted at Step 4, replacing Q1A–Q1E and Q5C",
-        "fa": "رهنمود پایداری ICH Q1 در مرحلهٔ 4 تصویب شد و جایگزین Q1A تا Q1E و Q5C می‌شود",
-        "zh": "ICH Q1 稳定性指导原则进入第 4 阶段，取代 Q1A–Q1E 及 Q5C",
-        "tr": "ICH Q1 stabilite kılavuzu 4. aşamada kabul edildi; Q1A–Q1E ve Q5C’nin yerini alıyor"
-      },
-      "summary": {
-        "en": "One consolidated guideline now covers synthetic and biological products, including vaccines and ATMPs, adds stability modelling and extrapolation options, and requires real-time data through the claimed shelf life for biologics. Regional dates are pending.",
-        "fa": "این رهنمود یکپارچه، فرآورده‌های سنتزی و بیولوژیک از جمله واکسن‌ها و ATMPها را پوشش می‌دهد، امکان مدل‌سازی و برون‌یابی پایداری را فراهم می‌کند و برای فرآورده‌های بیولوژیک داده‌های بلندمدت تا پایان عمر قفسه‌ای ادعاشده را الزامی می‌داند. تاریخ اجرای منطقه‌ای هنوز اعلام نشده است.",
-        "zh": "整合后的指导原则涵盖化学药品和生物制品（包括疫苗和 ATMP），新增稳定性建模与外推选项，并要求生物制品提供覆盖所申报有效期的长期数据。各地区实施日期待定。",
-        "tr": "Tek bir kılavuz artık aşılar ve ATMP’ler dahil sentetik ve biyolojik ürünleri kapsıyor, stabilite modellemesi ve ekstrapolasyon seçenekleri getiriyor; biyolojikler için beyan edilen raf ömrü boyunca uzun dönem veri istiyor. Bölgesel uygulama tarihleri henüz belli değil."
+        "en": "EMA's first standalone guidance on designing, conducting and reporting human ADME mass-balance studies fills the gap left when ICH M12 replaced the interaction guideline. It covers small molecules, not biologics or ATMPs.",
+        "fa": "این نخستین رهنمود مستقل EMA برای طراحی، اجرا و گزارش مطالعات ADME و تعادل جرمی در انسان است و خلأ ناشی از جایگزینی رهنمود تداخلات با ICH M12 را پر می‌کند. دامنهٔ آن مولکول‌های کوچک است و فرآورده‌های بیولوژیک و ATMPها را در بر نمی‌گیرد.",
+        "zh": "这是 EMA 首份关于人体 ADME 物质平衡研究设计、实施与报告的独立指南，填补了 ICH M12 取代原相互作用指南后留下的空白；适用于小分子药物，不涵盖生物制品和 ATMP。",
+        "tr": "EMA’nın insanda ADME/kütle dengesi çalışmalarının tasarımı, yürütülmesi ve raporlanmasına dair ilk bağımsız kılavuzu, ICH M12’nin etkileşim kılavuzunun yerini almasıyla oluşan boşluğu dolduruyor. Kapsamı küçük moleküller; biyolojikler ve ATMP’ler dahil değil."
       }
     }
   ]
