@@ -46,7 +46,7 @@
   ok  200 [news] https://www.pharmaceutical-technology.com/news/novo-ozempic-pill-fda-approval-massachusetts-randd-lab/
   ok  200 [news] https://www.pharmexec.com/view/fda-approves-bacfenssi-reduce-surgical-site-infections-colorectal-surgery
   ok  200 [news] https://www.pharmexec.com/view/daily-bayer-expands-beijing-production-site
-  ok  200 [news] https://finance.biggo.com/news/9e40aa2b-c927-471b-8b48-497c46e8843c
+  blocked 429 [news] https://finance.biggo.com/news/9e40aa2b-c927-471b-8b48-497c46e8843c
   ok  200 [news] https://scanx.trade/stock-market-news/companies/ciprocopan-wins-china-approval-for-pnh-treatment/46357717
   ok  200 [webmail] https://secureserver.titan.email/mail/
   1 external link warning(s)
