@@ -39,14 +39,15 @@
   ok  200 [watch] https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio
   ok  200 [watch] https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology
   ok  200 [watch] https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=495260253&Mode=0
-  blocked 202 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
+  ok  200 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf
   ok  200 [news] https://www.pharmexec.com/view/daily-fda-approves-jyelei
   ok  200 [news] https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus
   ok  200 [news] https://grafa.com/en/news/united-states/alvotech-fda-approves-jyelei-eylea-biosimilar
   ok  200 [news] https://www.contractpharma.com/breaking-news/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection/
-  ok  200 [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
+  WARN ERR TimeoutError [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
   ok  200 [news] https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/2483682
   ok  200 [webmail] https://secureserver.titan.email/mail/
+  1 external link warning(s)
 == result: OK
