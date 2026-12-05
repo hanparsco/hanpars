@@ -1,7 +1,26 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "items": [
+    {
+      "id": "20261211-anvisa-sandbox-cp-closing",
+      "date": "2026-12-11",
+      "agency": "ANVISA",
+      "tag": "closing",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio",
+      "title": {
+        "en": "ANVISA consultation CP 1.427/2026 on a regulatory sandbox rule closes 11 December",
+        "fa": "مهلت نظرخواهی ANVISA دربارهٔ مقررات سندباکس تنظیم‌گری (CP 1.427/2026) در 11 دسامبر به پایان می‌رسد",
+        "zh": "ANVISA 监管沙盒法规草案（CP 1.427/2026）征求意见 12 月 11 日截止",
+        "tr": "ANVISA’nın düzenleyici sandbox yönetmeliği taslağına (CP 1.427/2026) görüşler 11 Aralık’ta kapanıyor"
+      },
+      "summary": {
+        "en": "The draft RDC sets out governance, participant selection, temporary authorisation, monitoring and exit rules for experimental regulatory environments in Brazil.",
+        "fa": "پیش‌نویس این RDC چارچوب حاکمیتی، شیوهٔ انتخاب مشارکت‌کنندگان، مجوز موقت، پایش و قواعد خروج از محیط‌های آزمایشی تنظیم‌گری در برزیل را مشخص می‌کند.",
+        "zh": "该 RDC 草案规定了巴西实验性监管环境的治理架构、参与者遴选、临时许可、监测及退出规则。",
+        "tr": "RDC taslağı, Brezilya’daki deneysel düzenleyici ortamlar için yönetişim, katılımcı seçimi, geçici izin, izleme ve çıkış kurallarını belirliyor."
+      }
+    },
     {
       "id": "20261207-fda-nonclinical-terminology-rule-closing",
       "date": "2026-12-07",
@@ -22,6 +41,25 @@
       }
     },
     {
+      "id": "20261207-pmda-mhlw-regen-med-enforcement-order-closing",
+      "date": "2026-12-07",
+      "agency": "MHLW",
+      "tag": "closing",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=495260253&Mode=0",
+      "title": {
+        "en": "MHLW consultation on amending the Regenerative Medicine Safety Act order closes 7 December",
+        "fa": "نظرخواهی MHLW دربارهٔ اصلاح آیین‌نامهٔ اجرایی قانون ایمنی پزشکی بازساختی تا 7 دسامبر ادامه دارد",
+        "zh": "MHLW 再生医疗安全法施行令修订草案征求意见 12 月 7 日截止",
+        "tr": "MHLW’nin Rejeneratif Tıp Güvenliği Kanunu uygulama kararnamesi değişikliğine görüşler 7 Aralık’ta kapanıyor"
+      },
+      "summary": {
+        "en": "Comments on a draft Cabinet Order partly amending the enforcement order of the Act on the Safety of Regenerative Medicine, published 6 November, were extended by one day after a system outage.",
+        "fa": "مهلت ارسال نظر دربارهٔ پیش‌نویس فرمان هیئت دولت برای اصلاح بخشی از آیین‌نامهٔ اجرایی قانون ایمنی پزشکی بازساختی، که 6 نوامبر منتشر شد، به دلیل اختلال سامانه یک روز تمدید شده است.",
+        "zh": "关于部分修订《再生医疗安全法》施行令的内阁令草案于 11 月 6 日发布，因系统故障，意见征集期延长一天。",
+        "tr": "Rejeneratif Tıp Güvenliği Kanunu’nun uygulama kararnamesini kısmen değiştiren ve 6 Kasım’da yayımlanan Bakanlar Kurulu kararı taslağına görüş süresi, sistem arızası nedeniyle bir gün uzatıldı."
+      }
+    },
+    {
       "id": "20261203-ec-eu-pharma-package-official-journal",
       "date": "2026-12-03",
       "agency": "EU · Official Journal",
@@ -38,44 +76,6 @@
         "fa": "مقررات تازه جایگزین مقررات 726/2004 و قواعد داروهای یتیم و کودکان می‌شود و دستورالعمل جدید جای 2001/83/EC را می‌گیرد. هر دو حدود 23 دسامبر 2026 لازم‌الاجرا می‌شوند و اعمال عمومی آن‌ها نزدیک به 24 ماه بعد آغاز خواهد شد.",
         "zh": "新条例取代第 726/2004 号条例及孤儿药、儿科药相关规定，新指令取代 2001/83/EC。两者约于 2026 年 12 月 23 日生效，约 24 个月后全面适用。",
         "tr": "Yeni Tüzük 726/2004 ile yetim ve pediatrik ilaç kurallarının, yeni Direktif ise 2001/83/EC’nin yerini alıyor. Her ikisi yaklaşık 23 Aralık 2026’da yürürlüğe giriyor; genel uygulama yaklaşık 24 ay sonra başlayacak."
-      }
-    },
-    {
-      "id": "20261203-tga-shortage-reporting-guidance",
-      "date": "2026-12-03",
-      "agency": "TGA",
-      "tag": "final",
-      "url": "https://www.tga.gov.au/resources/guidance/reporting-medicine-shortages-and-discontinued-supply-australia",
-      "title": {
-        "en": "TGA reissues shortage and discontinuation reporting guidance as Act amendments commence",
-        "fa": "TGA همزمان با اجرای اصلاحیهٔ قانون، راهنمای گزارش کمبود و توقف عرضهٔ دارو را بازنشر کرد",
-        "zh": "TGA 随法案修订生效重新发布药品短缺与停供报告指南",
-        "tr": "TGA, yasa değişikliklerinin yürürlüğe girmesiyle ilaç kıtlığı ve arz kesintisi bildirim kılavuzunu yeniledi"
-      },
-      "summary": {
-        "en": "From 3 December a 12-month discontinuation notice applies to all reportable medicines and TGA may require supply information for any ARTG-listed medicine; the 2- and 10-working-day shortage deadlines are unchanged.",
-        "fa": "از 3 دسامبر، اعلام 12 ماه پیش از توقف عرضه برای همهٔ داروهای مشمول گزارش الزامی است و TGA می‌تواند برای هر دارویی که در ARTG ثبت شده، اطلاعات تأمین مطالبه کند. مهلت‌های 2 و 10 روز کاری برای گزارش کمبود تغییری نکرده است.",
-        "zh": "自 12 月 3 日起，所有须报告药品停供均需提前 12 个月通知，TGA 可要求任何 ARTG 登记药品提交供应信息；短缺报告的 2 个和 10 个工作日时限保持不变。",
-        "tr": "3 Aralık’tan itibaren bildirime tabi tüm ilaçlar için 12 ay önceden arz kesintisi bildirimi zorunlu; TGA, ARTG’de kayıtlı her ilaç için tedarik bilgisi isteyebilecek. 2 ve 10 iş günlük kıtlık bildirim süreleri değişmedi."
-      }
-    },
-    {
-      "id": "20261203-tmmda-administrative-review-deficiencies-guide",
-      "date": "2026-12-03",
-      "agency": "TİTCK",
-      "tag": "final",
-      "url": "https://titck.gov.tr/duyuru/5419",
-      "title": {
-        "en": "TİTCK revises guide on common deficiencies at administrative review of MA dossiers",
-        "fa": "TİTCK راهنمای نواقص رایج در بررسی اداری پرونده‌های مجوز فروش را بازنگری کرد",
-        "zh": "TİTCK 修订上市许可申报资料行政审查常见缺陷指南",
-        "tr": "TİTCK, ruhsat dosyalarının idari incelemesinde sık görülen eksiklikler kılavuzunu güncelledi"
-      },
-      "summary": {
-        "en": "Version 2 lists the checks made before scientific assessment and the errors applicants most often make, so dossiers can be corrected before filing. It adds no new obligations.",
-        "fa": "نسخهٔ 2 این راهنما، کنترل‌های مرحلهٔ اداری پیش از ارزیابی علمی و خطاهای پرتکرار متقاضیان را برمی‌شمارد تا پرونده‌ها پیش از ثبت اصلاح شوند. الزام جدیدی در آن پیش‌بینی نشده است.",
-        "zh": "第 2 版列出了科学审评前行政审查环节的核查要点及申请人常见错误，便于在递交前修正资料，未新增任何义务。",
-        "tr": "Kılavuzun 2. sürümü, bilimsel değerlendirme öncesindeki idari kontrolleri ve başvuru sahiplerinin en sık yaptığı hataları sıralıyor; böylece dosyalar başvurudan önce düzeltilebiliyor. Yeni bir yükümlülük getirmiyor."
       }
     },
     {
