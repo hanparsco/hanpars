@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-03T20:44:18Z",
+ "updated": "2026-12-05T02:39:57Z",
  "global": [
   {
-   "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
-   "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
-   "source": "Endpoints News",
-   "date": "2026-12-03",
-   "summary": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ...",
-   "image": "/news/g-1a481b0901.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Novo nabs FDA approval for higher-dose Ozempic pill, opens R&D lab",
-   "url": "https://www.pharmaceutical-technology.com/news/novo-ozempic-pill-fda-approval-massachusetts-randd-lab/",
-   "source": "Pharmaceutical Technology",
-   "date": "2026-12-03",
-   "summary": "Novo plans to roll out the newly approved 25mg dose of the Ozempic pill in January 2027. It has also opened an R&D centre in Massachusetts.",
-   "image": "/news/g-2e56d39a9a.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "FDA Approves Bacfenssi to Reduce Surgical Site Infections After Colorectal Surgery",
-   "url": "https://www.pharmexec.com/view/fda-approves-bacfenssi-reduce-surgical-site-infections-colorectal-surgery",
+   "title": "Pharmaceutical Executive Daily: FDA Approves Jyelei",
+   "url": "https://www.pharmexec.com/view/daily-fda-approves-jyelei",
    "source": "Pharmaceutical Executive",
-   "date": "2026-12-01",
-   "summary": "FDA approves Azurity Pharmaceuticals’ Bacfenssi to reduce surgical site infections after colorectal surgery based on Phase III trial data.",
-   "image": "/news/g-f09919a135.jpg",
+   "date": "2026-12-04",
+   "summary": "FDA approves Jyelei as an interchangeable biosimilar to Eylea, Insilico Medicine and Hansa Biopharma launch an AI-driven enzyme discovery collaboration, and Sinopia Biosciences’ Aarash Bordbar discusses using AI to target Parkinson’s disease.",
+   "image": "/news/g-d4d429b33f.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
+   "url": "https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus",
+   "source": "Fierce Pharma",
+   "date": "2026-12-04",
+   "summary": "Building on its lupus nephritis label, Roche’s cancer-turned-autoimmune drug Gazyva has won FDA approval for systemic lupus erythematosus, the most common form of lupus.",
+   "image": "/news/g-ce26859c53.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Alvotech Wins FDA Approval for JYELEI Biosimilar",
+   "url": "https://grafa.com/en/news/united-states/alvotech-fda-approves-jyelei-eylea-biosimilar",
+   "source": "grafa.com",
+   "date": "2026-12-04",
+   "summary": "Alvotech Wins FDA Approval for JYELEI Biosimilar grafa.com",
+   "image": "/news/g-92e5626cfc.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Pharmaceutical Executive Daily: Bayer Expands Beijing Production Site",
-   "url": "https://www.pharmexec.com/view/daily-bayer-expands-beijing-production-site",
-   "source": "Pharmaceutical Executive",
-   "date": "2026-11-30",
-   "summary": "Bayer plans a $559 million expansion of its Beijing production site, a feature examines how the EU’s Joint Clinical Assessment and its evidence gaps are reshaping European launch strategy, and Thani Jambulingam argues clinical-trial prediction markets pose governance risks beyond…",
-   "image": "/news/c-c5530e0bb2.jpg",
+   "title": "Six WuXi Biologics Manufacturing Facilities in China Pass EMA GMP Inspection",
+   "url": "https://www.contractpharma.com/breaking-news/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection/",
+   "source": "Contract Pharma",
+   "date": "2026-12-03",
+   "summary": "Six WuXi Biologics Manufacturing Facilities in China Pass EMA GMP Inspection Contract Pharma",
+   "image": "/news/c-a306e4c401.jpg",
    "kind": "news"
   },
   {
-   "title": "China's Mabwell Gets NMPA Clinical Approval for 9MW5211 in Alopecia Areata, World's First Clinical-Stage Candidate Targeting the Molecule",
-   "url": "https://finance.biggo.com/news/9e40aa2b-c927-471b-8b48-497c46e8843c",
+   "title": "MicroPort NeuroTech's Cerebral Hemorrhage Visualization Device Wins China NMPA Marketing Approval",
+   "url": "https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4",
    "source": "BigGo Finance",
-   "date": "2026-12-02",
-   "summary": "China's Mabwell Gets NMPA Clinical Approval for 9MW5211 in Alopecia Areata, World's First Clinical-Stage Candidate Targeting the Molecule BigGo Finance",
-   "image": "/news/c-ad742b44e5.jpg",
+   "date": "2026-12-03",
+   "summary": "MicroPort NeuroTech's Cerebral Hemorrhage Visualization Device Wins China NMPA Marketing Approval BigGo Finance",
+   "image": "/news/c-75456df828.jpg",
    "kind": "news"
   },
   {
-   "title": "Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatment",
-   "url": "https://scanx.trade/stock-market-news/companies/ciprocopan-wins-china-approval-for-pnh-treatment/46357717",
-   "source": "scanx.trade",
-   "date": "2026-12-01",
-   "summary": "Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatment scanx.trade",
-   "image": "/news/c-dc521063c8.jpg",
+   "title": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL®",
+   "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/2483682",
+   "source": "The Manila Times",
+   "date": "2026-12-04",
+   "summary": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL® The Manila Times",
+   "image": "/news/c-aa56a7056d.jpg",
    "kind": "news"
   }
  ]
