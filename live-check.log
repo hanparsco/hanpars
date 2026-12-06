@@ -36,7 +36,7 @@
 == external links (warnings only)
   regulatory watch as of 2026-12-06: 6 items
   news updated 2026-12-06T01:53:51Z
-  ok  200 [watch] https://www.federalregister.gov/documents/2026/10/16/2026-21142/fit-for-purpose-rare-disease-framework-initiative-public-meeting-request-for-information-and
+  ok  200 [watch] https://unblock.federalregister.gov
   ok  200 [watch] https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio
   ok  200 [watch] https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=495260253&Mode=0
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d
@@ -47,6 +47,6 @@
   ok  200 [news] https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus
   ok  200 [news] https://www.contractpharma.com/breaking-news/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection/
   ok  200 [news] https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/2483682
-  blocked 429 [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
+  ok  200 [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
   ok  200 [webmail] https://secureserver.titan.email/mail/
 == result: OK
