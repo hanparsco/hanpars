@@ -34,17 +34,17 @@
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
-  regulatory watch as of 2026-12-05: 6 items
+  regulatory watch as of 2026-12-06: 6 items
   news updated 2026-12-06T01:53:51Z
+  ok  200 [watch] https://www.federalregister.gov/documents/2026/10/16/2026-21142/fit-for-purpose-rare-disease-framework-initiative-public-meeting-request-for-information-and
   ok  200 [watch] https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio
-  ok  200 [watch] https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology
   ok  200 [watch] https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=495260253&Mode=0
+  blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d
   ok  200 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
-  ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf
   ok  200 [news] https://mugglehead.com/alvotech-avt05-avt03-simponi-prolia-biosimilars-fda-approval/
   ok  200 [news] https://www.pharmexec.com/view/daily-fda-approves-jyelei
-  blocked 403 [news] https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus
+  ok  200 [news] https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus
   ok  200 [news] https://www.contractpharma.com/breaking-news/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection/
   ok  200 [news] https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/2483682
   blocked 429 [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
