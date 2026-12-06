@@ -1,7 +1,26 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "items": [
+    {
+      "id": "20261211-fda-rare-disease-framework-closing",
+      "date": "2026-12-11",
+      "agency": "FDA",
+      "tag": "closing",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21142/fit-for-purpose-rare-disease-framework-initiative-public-meeting-request-for-information-and",
+      "title": {
+        "en": "FDA Fit-for-Purpose Rare Disease Framework: comments close 11 December",
+        "fa": "چارچوب «متناسب با هدف» FDA برای بیماری‌های نادر: مهلت ارسال نظر تا 11 دسامبر",
+        "zh": "FDA“适用性”罕见病框架倡议：意见征集 12 月 11 日截止",
+        "tr": "FDA’nın Amaca Uygun Nadir Hastalık Çerçevesi: görüşler 11 Aralık’ta kapanıyor"
+      },
+      "summary": {
+        "en": "Docket FDA-2026-N-12214, opened alongside the October FDA and Reagan-Udall public meeting, seeks input on a framework for developing and reviewing therapies for rare diseases.",
+        "fa": "پروندهٔ FDA-2026-N-12214 که همزمان با نشست عمومی مهرماه FDA و بنیاد Reagan-Udall گشوده شد، دیدگاه‌ها را دربارهٔ چارچوبی برای توسعه و ارزیابی درمان‌های بیماری‌های نادر گردآوری می‌کند.",
+        "zh": "案卷 FDA-2026-N-12214 随 10 月 FDA 与 Reagan-Udall 基金会公开会议同步开放，就罕见病疗法开发与审评框架征求意见。",
+        "tr": "Ekim ayındaki FDA ve Reagan-Udall kamu toplantısıyla birlikte açılan FDA-2026-N-12214 sayılı dosya, nadir hastalık tedavilerinin geliştirilmesi ve değerlendirilmesine yönelik bir çerçeve için görüş topluyor."
+      }
+    },
     {
       "id": "20261211-anvisa-sandbox-cp-closing",
       "date": "2026-12-11",
@@ -22,25 +41,6 @@
       }
     },
     {
-      "id": "20261207-fda-nonclinical-terminology-rule-closing",
-      "date": "2026-12-07",
-      "agency": "FDA",
-      "tag": "closing",
-      "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology",
-      "title": {
-        "en": "FDA proposed rule swapping 'animal' for 'nonclinical' terminology: comments close 7 December",
-        "fa": "قاعدهٔ پیشنهادی FDA برای جایگزینی اصطلاح «حیوانی» با «غیربالینی»: مهلت نظرخواهی تا 7 دسامبر",
-        "zh": "FDA 以“非临床”替代“动物”术语的拟议规则：意见征集 12 月 7 日截止",
-        "tr": "FDA’nın “hayvan” yerine “klinik dışı” terimini getiren kural önerisi: görüşler 7 Aralık’ta kapanıyor"
-      },
-      "summary": {
-        "en": "Docket FDA-2026-N-5347, with a companion direct final rule, replaces animal-study wording with defined nonclinical test and study terms across 21 CFR 312, 314, 315, 361 and 601, including BLA rules, without adding new substantive requirements.",
-        "fa": "این قاعده (پروندهٔ FDA-2026-N-5347) که همراه با یک قاعدهٔ نهایی مستقیم منتشر شده، ارجاع به مطالعات حیوانی را در بخش‌های 312، 314، 315، 361 و 601 از 21 CFR، از جمله مقررات BLA، با اصطلاحات تعریف‌شدهٔ آزمون و مطالعهٔ غیربالینی جایگزین می‌کند و الزام ماهوی تازه‌ای نمی‌افزاید.",
-        "zh": "该规则（案卷号 FDA-2026-N-5347）与一项配套直接最终规则同步发布，将 21 CFR 312、314、315、361 和 601 部分（含 BLA 相关条款）中的动物研究表述替换为明确定义的非临床试验和研究术语，不新增实质性要求。",
-        "tr": "FDA-2026-N-5347 sayılı öneri, eşlik eden doğrudan nihai kuralla birlikte, BLA hükümleri dahil 21 CFR 312, 314, 315, 361 ve 601’deki hayvan çalışması ifadelerini tanımlı klinik dışı test ve çalışma terimleriyle değiştiriyor; yeni esaslı yükümlülük getirmiyor."
-      }
-    },
-    {
       "id": "20261207-pmda-mhlw-regen-med-enforcement-order-closing",
       "date": "2026-12-07",
       "agency": "MHLW",
@@ -57,6 +57,25 @@
         "fa": "مهلت ارسال نظر دربارهٔ پیش‌نویس فرمان هیئت دولت برای اصلاح بخشی از آیین‌نامهٔ اجرایی قانون ایمنی پزشکی بازساختی، که 6 نوامبر منتشر شد، به دلیل اختلال سامانه یک روز تمدید شده است.",
         "zh": "关于部分修订《再生医疗安全法》施行令的内阁令草案于 11 月 6 日发布，因系统故障，意见征集期延长一天。",
         "tr": "Rejeneratif Tıp Güvenliği Kanunu’nun uygulama kararnamesini kısmen değiştiren ve 6 Kasım’da yayımlanan Bakanlar Kurulu kararı taslağına görüş süresi, sistem arızası nedeniyle bir gün uzatıldı."
+      }
+    },
+    {
+      "id": "20261204-nmpa-cde-cgt-pioneer-plan-final",
+      "date": "2026-12-04",
+      "agency": "NMPA · CDE",
+      "tag": "final",
+      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d",
+      "title": {
+        "en": "CDE finalises 'Pioneer Plan' support programme for cell and gene therapies",
+        "fa": "CDE برنامهٔ حمایتی «پیشگام» برای درمان‌های سلولی و ژنی را نهایی کرد",
+        "zh": "CDE 正式发布细胞和基因治疗产品“先锋计划”支持方案",
+        "tr": "CDE, hücre ve gen tedavileri için ‘Öncü Plan’ destek programını nihaileştirdi"
+      },
+      "summary": {
+        "en": "A five-year pilot admits up to 15 CGT products a year — novel products for serious unmet needs or major process changes to marketed ones — with Type I meetings at key milestones and support at filing and post-approval.",
+        "fa": "این طرح آزمایشی پنج‌ساله سالانه تا 15 فرآوردهٔ CGT را می‌پذیرد، شامل فرآورده‌های نوآورانه برای نیازهای درمانی برآورده‌نشده یا تغییرات عمدهٔ فرایند در فرآورده‌های موجود در بازار، و جلسات Type I در مراحل کلیدی و پشتیبانی در ثبت و پس از تأیید فراهم می‌کند.",
+        "zh": "为期五年的试点每年最多纳入 15 个细胞和基因治疗产品（针对严重未满足需求的创新产品或已上市产品的重大工艺变更），在关键节点提供 I 类沟通会议，并在申报受理及上市后变更阶段给予支持。",
+        "tr": "Beş yıllık pilot, yılda en fazla 15 HGT ürününü (karşılanmamış ciddi ihtiyaçlara yönelik yenilikçi ürünler veya pazardaki ürünlerde büyük süreç değişiklikleri) kabul ediyor; kilit aşamalarda Tip I toplantılar ile başvuru ve onay sonrası destek sunuyor."
       }
     },
     {
@@ -95,25 +114,6 @@
         "fa": "پیوست 2 در کنار اصول E6(R3) و پیوست 1 که در سال 2025 نهایی شدند قرار می‌گیرد و ملاحظات GCP را برای کارآزمایی‌های دارای اجزای غیرمتمرکز یا عمل‌گرا و کارآزمایی‌های متکی بر داده‌های دنیای واقعی تبیین می‌کند.",
         "zh": "附件 2 与 2025 年定稿的 E6(R3) 原则及附件 1 共同构成完整框架，补充了含去中心化或实用性要素以及使用真实世界数据的试验的 GCP 考量。",
         "tr": "Ek 2, 2025’te nihaileşen E6(R3) ilkeleri ve Ek 1’e ekleniyor; merkezi olmayan veya pragmatik unsurlar içeren ve gerçek dünya verisi kullanan çalışmalar için İKU değerlendirmeleri sunuyor."
-      }
-    },
-    {
-      "id": "20261202-ema-radiolabelled-mass-balance-draft",
-      "date": "2026-12-02",
-      "agency": "EMA",
-      "tag": "draft",
-      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf",
-      "title": {
-        "en": "EMA draft guideline on human radiolabelled mass-balance studies, open to 28 February",
-        "fa": "پیش‌نویس رهنمود EMA دربارهٔ مطالعات تعادل جرمی با داروی نشان‌دار در انسان؛ نظرخواهی تا 28 فوریه",
-        "zh": "EMA 人体放射性标记物质平衡研究指南草案，征求意见至 2 月 28 日",
-        "tr": "EMA’dan insanda radyoişaretli kütle dengesi çalışmalarına ilişkin kılavuz taslağı; görüşler 28 Şubat’a kadar"
-      },
-      "summary": {
-        "en": "EMA's first standalone guidance on designing, conducting and reporting human ADME mass-balance studies fills the gap left when ICH M12 replaced the interaction guideline. It covers small molecules, not biologics or ATMPs.",
-        "fa": "این نخستین رهنمود مستقل EMA برای طراحی، اجرا و گزارش مطالعات ADME و تعادل جرمی در انسان است و خلأ ناشی از جایگزینی رهنمود تداخلات با ICH M12 را پر می‌کند. دامنهٔ آن مولکول‌های کوچک است و فرآورده‌های بیولوژیک و ATMPها را در بر نمی‌گیرد.",
-        "zh": "这是 EMA 首份关于人体 ADME 物质平衡研究设计、实施与报告的独立指南，填补了 ICH M12 取代原相互作用指南后留下的空白；适用于小分子药物，不涵盖生物制品和 ATMP。",
-        "tr": "EMA’nın insanda ADME/kütle dengesi çalışmalarının tasarımı, yürütülmesi ve raporlanmasına dair ilk bağımsız kılavuzu, ICH M12’nin etkileşim kılavuzunun yerini almasıyla oluşan boşluğu dolduruyor. Kapsamı küçük moleküller; biyolojikler ve ATMP’ler dahil değil."
       }
     }
   ]
