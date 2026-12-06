@@ -44,9 +44,9 @@
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf
   ok  200 [news] https://mugglehead.com/alvotech-avt05-avt03-simponi-prolia-biosimilars-fda-approval/
   ok  200 [news] https://www.pharmexec.com/view/daily-fda-approves-jyelei
-  ok  200 [news] https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus
+  blocked 403 [news] https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus
   ok  200 [news] https://www.contractpharma.com/breaking-news/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection/
   ok  200 [news] https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/2483682
-  ok  200 [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
+  blocked 429 [news] https://finance.biggo.com/news/e562efab-374b-4e73-9278-9a2820e704c4
   ok  200 [webmail] https://secureserver.titan.email/mail/
 == result: OK
