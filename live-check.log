@@ -40,7 +40,7 @@
   ok  200 [watch] https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio
   ok  200 [watch] https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=495260253&Mode=0
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d
-  blocked 202 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
+  ok  200 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
   ok  200 [news] https://mugglehead.com/alvotech-avt05-avt03-simponi-prolia-biosimilars-fda-approval/
   ok  200 [news] https://casrai.org/news/fda-approves-jyelei-aflibercept-cyyn-interchangeable-eylea-biosimilar-2026
