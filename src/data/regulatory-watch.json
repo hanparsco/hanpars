@@ -1,7 +1,26 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "items": [
+    {
+      "id": "20261214-ema-dqf-adr-reports-closing",
+      "date": "2026-12-14",
+      "agency": "EMA",
+      "tag": "closing",
+      "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf",
+      "title": {
+        "en": "EMA draft Data Quality Framework chapter on ADR reports: comments close 14 December",
+        "fa": "پیش‌نویس فصل گزارش‌های عوارض ناخواستهٔ دارویی در چارچوب کیفیت داده EMA: مهلت نظر تا 14 دسامبر",
+        "zh": "EMA 药品不良反应报告数据质量框架章节草案：意见征集 12 月 14 日截止",
+        "tr": "EMA Veri Kalitesi Çerçevesi’nin advers ilaç reaksiyonu raporları bölümü taslağı: görüşler 14 Aralık’ta kapanıyor"
+      },
+      "summary": {
+        "en": "Opened on 19 October, the draft chapter sets data-quality expectations for collecting, managing and submitting adverse drug reaction reports for all medicines, biologics included.",
+        "fa": "این پیش‌نویس که از 19 اکتبر به نظرخواهی گذاشته شده، الزامات کیفیت داده را برای گردآوری، مدیریت و ارسال گزارش‌های عوارض ناخواستهٔ دارویی در همهٔ فرآورده‌ها، از جمله فرآورده‌های بیولوژیک، تعیین می‌کند.",
+        "zh": "该章节草案于 10 月 19 日开始征求意见，针对包括生物制品在内的所有药品，规定了不良反应报告收集、管理和提交的数据质量要求。",
+        "tr": "19 Ekim’de görüşe açılan taslak bölüm, biyolojik ürünler dahil tüm ilaçlar için advers ilaç reaksiyonu raporlarının toplanması, yönetilmesi ve sunulmasına ilişkin veri kalitesi beklentilerini belirliyor."
+      }
+    },
     {
       "id": "20261211-fda-rare-disease-framework-closing",
       "date": "2026-12-11",
@@ -38,25 +57,6 @@
         "fa": "پیش‌نویس این RDC چارچوب حاکمیتی، شیوهٔ انتخاب مشارکت‌کنندگان، مجوز موقت، پایش و قواعد خروج از محیط‌های آزمایشی تنظیم‌گری در برزیل را مشخص می‌کند.",
         "zh": "该 RDC 草案规定了巴西实验性监管环境的治理架构、参与者遴选、临时许可、监测及退出规则。",
         "tr": "RDC taslağı, Brezilya’daki deneysel düzenleyici ortamlar için yönetişim, katılımcı seçimi, geçici izin, izleme ve çıkış kurallarını belirliyor."
-      }
-    },
-    {
-      "id": "20261207-pmda-mhlw-regen-med-enforcement-order-closing",
-      "date": "2026-12-07",
-      "agency": "MHLW",
-      "tag": "closing",
-      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=495260253&Mode=0",
-      "title": {
-        "en": "MHLW consultation on amending the Regenerative Medicine Safety Act order closes 7 December",
-        "fa": "نظرخواهی MHLW دربارهٔ اصلاح آیین‌نامهٔ اجرایی قانون ایمنی پزشکی بازساختی تا 7 دسامبر ادامه دارد",
-        "zh": "MHLW 再生医疗安全法施行令修订草案征求意见 12 月 7 日截止",
-        "tr": "MHLW’nin Rejeneratif Tıp Güvenliği Kanunu uygulama kararnamesi değişikliğine görüşler 7 Aralık’ta kapanıyor"
-      },
-      "summary": {
-        "en": "Comments on a draft Cabinet Order partly amending the enforcement order of the Act on the Safety of Regenerative Medicine, published 6 November, were extended by one day after a system outage.",
-        "fa": "مهلت ارسال نظر دربارهٔ پیش‌نویس فرمان هیئت دولت برای اصلاح بخشی از آیین‌نامهٔ اجرایی قانون ایمنی پزشکی بازساختی، که 6 نوامبر منتشر شد، به دلیل اختلال سامانه یک روز تمدید شده است.",
-        "zh": "关于部分修订《再生医疗安全法》施行令的内阁令草案于 11 月 6 日发布，因系统故障，意见征集期延长一天。",
-        "tr": "Rejeneratif Tıp Güvenliği Kanunu’nun uygulama kararnamesini kısmen değiştiren ve 6 Kasım’da yayımlanan Bakanlar Kurulu kararı taslağına görüş süresi, sistem arızası nedeniyle bir gün uzatıldı."
       }
     },
     {
