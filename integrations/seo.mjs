@@ -118,9 +118,11 @@ export default function seo({ site }) {
         // language copies, where they exist. /home/ and /home/index.html now lead to the front page.
         for (const pre of ['', '/fa', '/zh', '/tr']) {
           const page = join(root, (pre + '/home').slice(1) + '.html'), dirIdx = join(root, (pre + '/home').slice(1), 'index.html');
-          try { await access(page); } catch { continue; }
-          try { await access(dirIdx); continue; } catch {}
           const target = site + (pre || '/');
+          const stub = `<!doctype html><html><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="${target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)})</script></head><body><a href="${target}">${target}</a></body></html>`;
+          // /fa/home, /zh/home, /tr/home never existed but Google found them (Not found (404), 8 Dec 2026): lead them to the language's front page too
+          try { await access(page); } catch { await writeFile(page, stub); stubs++; }
+          try { await access(dirIdx); continue; } catch {}
           await mkdir(join(root, (pre + '/home').slice(1)), { recursive: true });
           await writeFile(dirIdx, `<!doctype html><html><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="${target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)})</script></head><body><a href="${target}">${target}</a></body></html>`);
           stubs++;
