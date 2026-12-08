@@ -20,8 +20,8 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
   const fa = lang === 'en' ? null : key ? infoFa[key] : (edAll[edKey]?.[lang] || null);
   const fForm = lang === 'en' ? '' : formL[lang](p.form, p.route);
   const fRouteRaw = lang === 'en' ? '' : (ROUTE_L[lang][p.route] || '');
-  const fRoute = lang === 'tr' || fForm.includes(fRouteRaw) ? '' : fRouteRaw;  // Turkish KÜB form names already carry the route
-  const nameFa = (lang === 'tr' ? ((x: string) => x.charAt(0).toLocaleUpperCase('tr') + x.slice(1)) : (x: string) => x)(locName(lang, name).trim());
+  const fRoute = lang === 'tr' || lang === 'ru' || fForm.includes(fRouteRaw) ? '' : fRouteRaw;  // Turkish KÜB and Russian ГРЛС form names already carry the route
+  const nameFa = ((lang === 'tr' || lang === 'ru') ? ((x: string) => x.charAt(0).toLocaleUpperCase(lang) + x.slice(1)) : (x: string) => x)(locName(lang, name).trim());
   const fFormShort = fForm || prettyName(p.form).split(',')[0];
   const eForm = prettyName(p.form).split(',')[0];
   const dupe0 = duplicateInfo(entry);
@@ -34,15 +34,19 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
   const sz = strength ? ' ' + strength : '';
   const title = lang === 'zh'
     ? pick([nameFa ? `${nameFa}（${name}）${fFormShort}${sz}${extraFa}${dupe.code ? ' 编号' + entry.code : ''} | 伊朗供应 | 汉帕斯` : '', `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' 编号' + entry.code : ''} | 汉帕斯`].filter(Boolean))
+    : lang === 'ru'
+    ? pick([`${nameFa || name}, ${fFormShort}${sz}${extraFa}${dupe.code ? ', код ' + entry.code : ''} | Поставки в Иран | Hanpars`, `${nameFa || name}, ${fFormShort}${sz}${extraFa}${dupe.code ? ', код ' + entry.code : ''} | Hanpars`, `${nameFa || name}, ${fFormShort}${sz}${extraFa}${dupe.code ? ', код ' + entry.code : ''}`])
     : lang === 'tr'
     ? pick([`${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''} | İran tedarikçisi | Hanpars`, `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''} | Hanpars`, `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''}`])
     : lang === 'fa'
     ? pick([nameFa ? `${nameFa} (${name}) ${fFormShort}${strength ? ' ' + strength : ''}${extraFa}${codeFa} | هانیا پرسان دارو` : '', `${core} | تأمین و واردات | هانیا پرسان دارو`, `${core} | هانیا پرسان دارو`, `${core} | تأمین و واردات`, core].filter(Boolean))
     : pick([`${coreEn} | Supplier in Iran | Hanpars`, `${coreEn} | Hanpars`, coreEn]);
   const ind0 = lang === 'en' ? (en?.indications || '') : (fa?.indications || en?.indications || '');
-  const ind = ind0.replace(/^\s*(موارد مصرف|适应症(?:[与和及]用法(?:用量)?)?|Endikasyonlar(?: ve kullanım)?|Indications(?: and usage)?)\s*[:：]\s*/i, '');
+  const ind = ind0.replace(/^\s*(موارد مصرف|适应症(?:[与和及]用法(?:用量)?)?|Endikasyonlar(?: ve kullanım)?|Показания(?: к применению)?|Indications(?: and usage)?)\s*[:：]\s*/i, '');
   const description = lang === 'zh'
     ? clip(`${nameFa ? nameFa + '（' + name + '）' : name}${fForm ? fForm : ''}${strength ? ' ' + strength : ''}${p.pack ? '，' + p.pack : ''}：伊朗药品目录编号 ${entry.code}。汉帕斯负责该药品在伊朗的采购、进口与注册，欢迎中国生产企业洽谈出口伊朗。${ind ? '适应症：' + ind : ''}`, 150)
+    : lang === 'ru'
+    ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}, код ${entry.code}, ${fForm}${strength ? ', ' + strength : ''}${p.pack ? ', ' + p.pack : ''}. ${ind ? 'Показания: ' + ind + ' ' : ''}Поставки и импорт в Иран: Hanpars.`, 158)
     : lang === 'tr'
     ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}, kod ${entry.code}, ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? ', ' + strength : ''}${p.pack ? ', ' + p.pack : ''}. ${ind ? 'Endikasyonlar: ' + ind + ' ' : ''}İran’da tedarik ve ithalat: Hanpars.`, 158)
     : lang === 'fa'
@@ -51,6 +55,8 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
   const nl = nameFa || name;
   const keywords = lang === 'zh'
     ? [nameFa, name, `${nl}${fFormShort}`, `${nl}供应商`, `${nl}出口伊朗`, `伊朗${nl}进口`, `${nl} ${strength}`, '伊朗药品进口', '伊朗药品注册', '汉帕斯'].filter(Boolean).join('，')
+    : lang === 'ru'
+    ? [nameFa, name, `${nl} ${fFormShort}`, `${nl} поставщик`, `${nl} экспорт в Иран`, `${nl} ${strength}`, 'экспорт лекарств в Иран', 'импорт лекарств в Иран', 'Hanpars'].filter(Boolean).join(', ')
     : lang === 'tr'
     ? [nameFa, name, `${nl} ${fFormShort}`, `${nl} tedarikçisi`, `${nl} İran ihracatı`, `${nl} ${strength}`, 'İran’a ilaç ihracatı', 'İran ilaç ithalatı', 'Hanpars'].filter(Boolean).join(', ')
     : lang === 'fa'
@@ -77,11 +83,13 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
 export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) {
   const pretty = (n: string) => /[a-z]/.test(n) ? n : n.charAt(0) + n.slice(1).toLowerCase().replace(/\bhcl\b/g, 'HCl');
   const name = pretty(mol.name);
-  const nameFa = (lang === 'tr' ? ((x: string) => x.charAt(0).toLocaleUpperCase('tr') + x.slice(1)) : (x: string) => x)(locName(lang, name).trim() || locName(lang, mol.name).trim());
+  const nameFa = ((lang === 'tr' || lang === 'ru') ? ((x: string) => x.charAt(0).toLocaleUpperCase(lang) + x.slice(1)) : (x: string) => x)(locName(lang, name).trim() || locName(lang, mol.name).trim());
   const pick = (c: string[]) => c.find(x => x.length <= 65) || c[c.length - 1];
   const cas = mol.cas ? ` CAS ${mol.cas}` : '';
   const title = lang === 'zh'
     ? pick([nameFa ? `${nameFa}原料药（${name}）${cas} | 生产厂家与供应商 | 出口伊朗 | 汉帕斯` : '', nameFa ? `${nameFa}原料药（${name}）${cas} | 生产厂家与供应商 | 汉帕斯` : '', nameFa ? `${nameFa}原料药（${name}）${cas} | 汉帕斯` : '', `${nameFa || name}原料药${cas} | 汉帕斯`, `${nameFa || name}${cas}`].filter(Boolean))
+    : lang === 'ru'
+    ? pick([nameFa && nameFa.toLowerCase() !== name.toLowerCase() ? `${nameFa} (${name})${cas} | Субстанция | Hanpars` : '', nameFa && nameFa.toLowerCase() !== name.toLowerCase() ? `${nameFa} (${name})${cas} | Hanpars` : '', `${nameFa || name}${cas} | Поставки субстанции | Hanpars`, `${nameFa || name}${cas} | Hanpars`, `${nameFa || name}${cas}`].filter(Boolean))
     : lang === 'tr'
     ? pick([nameFa && nameFa.toLowerCase() !== name.toLowerCase() ? `${nameFa} (${name})${cas} | Hanpars` : '', `${nameFa || name}${cas} | Etkin madde tedariki | Hanpars`, `${nameFa || name}${cas} | Hanpars`, `${nameFa || name}${cas}`].filter(Boolean))
     : lang === 'fa'
@@ -89,6 +97,8 @@ export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) 
     : pick([`${name} API${cas ? ' (' + cas.trim() + ')' : ''} | Manufacturers & suppliers for Iran | Hanpars`, `${name} API${cas ? ' (' + cas.trim() + ')' : ''} | Suppliers for Iran | Hanpars`, `${name} API${cas ? ' (' + cas.trim() + ')' : ''} | Supplier | Hanpars`, `${name} API | Supplier | Hanpars`, `${name} API${cas ? ' (' + cas.trim() + ')' : ''}`]);
   const keywords = lang === 'zh'
     ? [nameFa, name, mol.cas, `${nameFa || name}原料药`, `${nameFa || name}原料药供应商`, `${nameFa || name} CAS ${mol.cas || ''}`.trim(), `${nameFa || name}出口伊朗`, '原料药出口伊朗', '汉帕斯'].filter(Boolean).join('，')
+    : lang === 'ru'
+    ? [nameFa, name, mol.cas, `${nameFa || name} субстанция`, `${nameFa || name} поставщик`, `${nameFa || name} CAS ${mol.cas || ''}`.trim(), 'экспорт субстанций в Иран', 'Hanpars'].filter(Boolean).join(', ')
     : lang === 'tr'
     ? [nameFa, name, mol.cas, `${nameFa || name} etkin madde`, `${nameFa || name} tedarikçisi`, `${nameFa || name} CAS ${mol.cas || ''}`.trim(), 'İran’a hammadde ihracatı', 'Hanpars'].filter(Boolean).join(', ')
     : lang === 'fa'
@@ -105,6 +115,8 @@ export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) 
   };
   const description = lang === 'zh'
     ? compose(`${nameFa ? nameFa + '（' + name + '）' : name}${mol.cas ? '，CAS 号 ' + mol.cas : ''}${mol.formula ? '，分子式 ' + mol.formula : ''}。`, faDesc, ['汉帕斯从中国、印度、土耳其和欧洲 GMP 生产厂家采购该原料药供伊朗制药企业使用，附 DMF/CEP、GMP 证书及 COA，并办理进口与注册。欢迎生产厂家联系供货。', '汉帕斯采购该原料药出口伊朗，附 DMF/CEP 和 GMP 文件；欢迎生产厂家联系。'], 120, '')
+    : lang === 'ru'
+    ? compose(`${nameFa ? nameFa + ' (' + name + ')' : name}${mol.cas ? ', CAS ' + mol.cas : ''}${mol.formula ? ', ' + mol.formula : ''}.`, faDesc, ['Поставки и импорт субстанции для фармацевтических производителей Ирана с DMF/CEP, сертификатом GMP и сертификатом анализа: Hanpars.', 'Поставки субстанции с документами DMF/CEP и GMP: Hanpars.'], 160)
     : lang === 'tr'
     ? compose(`${nameFa ? nameFa + ' (' + name + ')' : name}${mol.cas ? ', CAS ' + mol.cas : ''}${mol.formula ? ', ' + mol.formula : ''}.`, faDesc, ['İran’daki ilaç üreticileri için DMF/CEP, GMP ve analiz sertifikalı etkin madde tedariki ve ithalatı: Hanpars.', 'DMF/CEP ve GMP belgeli etkin madde tedariki: Hanpars.'], 160)
     : lang === 'fa'
@@ -130,7 +142,7 @@ function localizedDuplicate(lang: Lang, key: string, entry: { name: string; code
     const m = new Map<string, number>();
     for (const e of fdfAll as { name: string; code: string }[]) {
       const q = parseFdf(e.name); const n = prettyName(q.ingredient);
-      const nf = (lang === 'tr' ? ((x: string) => x.charAt(0).toLocaleUpperCase('tr') + x.slice(1)) : (x: string) => x)(locName(lang, n).trim());
+      const nf = ((lang === 'tr' || lang === 'ru') ? ((x: string) => x.charAt(0).toLocaleUpperCase(lang) + x.slice(1)) : (x: string) => x)(locName(lang, n).trim());
       const ff = formL[lang](q.form, q.route) || prettyName(q.form).split(',')[0];
       const k = `${nf || n}|${ff}|${q.strength.replace(/\bug\b/g, 'µg')}`;
       m.set(k, (m.get(k) || 0) + 1);

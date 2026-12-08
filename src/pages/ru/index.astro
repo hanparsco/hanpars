@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Home from '../../components/Home.astro';
+import { pageKeywords } from '../../data/seo-keywords';
+const lang = 'ru' as const;
+const meta = {
+  zh: { title: 'Hanpars | 伊朗药品进口、原料药供应与药品注册服务', description: 'Hanpars（Haniya Parsan Darou）总部位于德黑兰，为伊朗市场进口制剂、原料药（API）、药用辅料和营养原料，并负责伊朗食品药品监督管理局（IFDA）注册。' },
+  ru: { title: 'Hanpars | Импорт лекарственных средств в Иран, поставки субстанций и регистрация', description: 'Hanpars (Тегеран) импортирует в Иран готовые лекарственные препараты, фармацевтические субстанции (АФС), вспомогательные вещества и сырьё для БАД и готовит регистрационные досье для IFDA.' },
+}[lang];
+---
+<Layout title={meta.title} description={meta.description} keywords={pageKeywords('home', lang)}><Home /></Layout>

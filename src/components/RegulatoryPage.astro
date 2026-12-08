@@ -17,8 +17,8 @@ import { raServices, raUi } from '../data/ra-services';
 import { raRegHub } from '../data/ra-countries';
 import { raFaq } from '../data/ra-faq';
 // Regulatory watch: one shared file, refreshed daily by the "Regulatory Watch daily scan" scheduled task
-type WL = 'en' | 'fa' | 'zh' | 'tr';
-const wl = (['en', 'fa', 'zh', 'tr'].includes(lang) ? lang : 'en') as WL;
+type WL = 'en' | 'fa' | 'zh' | 'tr' | 'ru';
+const wl = (['en', 'fa', 'zh', 'tr', 'ru'].includes(lang) ? lang : 'en') as WL;
 const iso = (d: string) => new Date(d + 'T00:00:00Z');
 const fmtDay = (d: string, long = false) => {
   const t = iso(d); if (isNaN(+t)) return d;
@@ -26,16 +26,16 @@ const fmtDay = (d: string, long = false) => {
     const p = t.toLocaleDateString('fa-IR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
     return long ? `${p} (${t.toLocaleDateString('fa-IR-u-ca-gregory', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })})` : p;
   }
-  const loc = { en: 'en-GB', zh: 'zh-CN', tr: 'tr-TR' }[wl];
+  const loc = { en: 'en-GB', zh: 'zh-CN', tr: 'tr-TR', ru: 'ru-RU' }[wl];
   return t.toLocaleDateString(loc, { day: 'numeric', month: long || wl === 'zh' ? 'long' : 'short', year: 'numeric', timeZone: 'UTC' });
 };
 const TAGS: Record<string, Record<WL, string>> = {
-  final: { en: 'Final guidance', fa: 'راهنمای نهایی', zh: '最终指导原则', tr: 'Nihai kılavuz' },
-  draft: { en: 'Draft for comment', fa: 'پیش‌نویس برای نظرخواهی', zh: '征求意见稿', tr: 'Görüşe açık taslak' },
-  closing: { en: 'Consultation closing', fa: 'پایان مهلت نظرخواهی', zh: '征求意见即将截止', tr: 'Danışma kapanıyor' },
-  approval: { en: 'Approval', fa: 'تأییدیه', zh: '批准', tr: 'Onay' },
-  gmp: { en: 'GMP & inspections', fa: 'GMP و بازرسی', zh: 'GMP 与检查', tr: 'GMP ve denetimler' },
-  news: { en: 'Agency news', fa: 'خبر مرجع', zh: '监管动态', tr: 'Otorite haberi' },
+  final: { en: 'Final guidance', fa: 'راهنمای نهایی', zh: '最终指导原则', tr: 'Nihai kılavuz', ru: 'Окончательная редакция руководства' },
+  draft: { en: 'Draft for comment', fa: 'پیش‌نویس برای نظرخواهی', zh: '征求意见稿', tr: 'Görüşe açık taslak', ru: 'Проект для публичного обсуждения' },
+  closing: { en: 'Consultation closing', fa: 'پایان مهلت نظرخواهی', zh: '征求意见即将截止', tr: 'Danışma kapanıyor', ru: 'Завершается публичное обсуждение' },
+  approval: { en: 'Approval', fa: 'تأییدیه', zh: '批准', tr: 'Onay', ru: 'Одобрение' },
+  gmp: { en: 'GMP & inspections', fa: 'GMP و بازرسی', zh: 'GMP 与检查', tr: 'GMP ve denetimler', ru: 'GMP и инспекции' },
+  news: { en: 'Agency news', fa: 'خبر مرجع', zh: '监管动态', tr: 'Otorite haberi', ru: 'Новости регулятора' },
 };
 const watchItems = (watchData.items as any[]).map(it => ({
   date: fmtDay(it.date), agency: it.agency, url: it.url,
@@ -87,7 +87,18 @@ const RECORD = {
     gmpItems: ['EU-GMP (AEA otoritesi)', 'MHRA (Birleşik Krallık)', 'ANVISA (Brezilya)', 'Minpromtorg (Rusya)', 'TİTCK (Türkiye)'], gmpMore: '· ve diğerleri',
     adv: 'Bilimsel danışmanlık ve otorite toplantıları yapılan kurumlar:',
     advItems: ['EMA (CHMP/SAWP)', 'MHRA', 'AGES (Avusturya)', 'HPRA (İrlanda)', 'Rusya Sağlık Bakanlığı', 'TİTCK'], advMore: 've diğerleri',
+  },  ru: {
+    title: 'Регуляторная практика с доказанным результатом',
+    lede: 'Ценность регуляторной консультации определяется только тем, чего она позволила добиться перед регулятором.',
+    body: 'Опыт нашей команды подтверждён пройденными инспекциями, одобренными досье и встречами непосредственно с регуляторными органами — на строго регулируемых, региональных и национальных рынках.',
+    note: 'Каждая цифра ниже — достигнутый результат, а не план.',
+    stats: ['регистрационных удостоверений получено в разных странах мира', 'досье CTD подготовлено и скомпоновано, модули 1–5', 'публикация eCTD и подачи в рамках жизненного цикла для EMA, MHRA и национальных регуляторов', 'регистрационное удостоверение EMA, полученное по централизованной процедуре'],
+    gmp: 'Успешно проведённые и закрытые инспекции GMP; полученные сертификаты GMP использованы во многих регистрациях:',
+    gmpItems: ['GMP ЕС (уполномоченный орган ЕЭЗ)', 'MHRA (Великобритания)', 'ANVISA (Бразилия)', 'Минпромторг России', 'TİTCK (Турция)'], gmpMore: '· и другие',
+    adv: 'Научные консультации и встречи с регуляторами:',
+    advItems: ['EMA (CHMP/SAWP)', 'MHRA', 'AGES (Австрия)', 'HPRA (Ирландия)', 'Минздрав России', 'TİTCK'], advMore: 'и другие',
   },
+
 } as const;
 const R0 = RECORD[lang as keyof typeof RECORD] || RECORD.en;
 const record = {
@@ -121,7 +132,7 @@ const record = {
 
 <section class="section section-paper" id="services"><div class="container">
   <div class="section-head"><h2>{r.cover}</h2><p class="lede">{data.coverIntro}</p></div>
-  <ul class="ra-svc-links" aria-label={raUi[wl].servicesTitle}>{raServices.map(sv => <li><a href={L(`/regulatory-affairs/${sv.slug}`)}><span class="ra-ico" aria-hidden="true"><Icon name={sv.icon} size={20}/></span><span>{sv.t[wl].nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li>)}</ul>
+  <ul class="ra-svc-links" aria-label={raUi[wl].servicesTitle}>{raServices.map(sv => <li><a href={L(`/regulatory-affairs/${sv.slug}`)}><span class="ra-ico" aria-hidden="true"><Icon name={sv.icon} size={20}/></span><span>{(sv.t[wl] || sv.t.en).nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li>)}</ul>
   <ul class="ra-svc-links"><li><a href={L('/regulatory-affairs/drug-registration')}><span class="ra-ico" aria-hidden="true"><Icon name="globe" size={20}/></span><span>{raRegHub[wl].nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li></ul>
   <div class="ra-services">{data.services.map((group, gi) => <article class:list={['ra-group', { 'ra-group-wide': group.items.length > 5 }]}><div class="ra-group-head"><span class="ra-ico" aria-hidden="true"><Icon name={svcIcons[gi % svcIcons.length]} size={20}/></span><div><h3>{group.title}</h3>{group.kicker && <p class="ra-kicker" dir="ltr">{group.kicker}</p>}</div></div><ul class="ra-list">{group.items.map(item => <li>{item}</li>)}</ul></article>)}</div>
 </div></section>

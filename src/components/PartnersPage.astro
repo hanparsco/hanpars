@@ -4,13 +4,13 @@ import { partners } from '../data/partners';
 import portfolio from '../data/portfolio.json';
 import imports from '../data/imports-2026.json';
 import { langFromPath, localePath, numLocale } from '../i18n';
-const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr';
+const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr' | 'ru';
 const c = partners[lang] || partners.en;
 const L = (p: string) => localePath(p, lang);
 const num = (i: number) => (lang === 'fa' ? String(i + 1) : String(i + 1).padStart(2, '0'));
 const units = (imports as { units: number }[]).reduce((a, x) => a + x.units, 0);
 const fmt = (n: number) => n.toLocaleString(numLocale(lang));
-const million = ({ en: 'M', fa: ' میلیون', zh: ' 百万', tr: ' Mn' } as const)[lang];
+const million = ({ en: 'M', fa: ' میلیون', zh: ' 百万', tr: ' Mn', ru: ' млн' } as const)[lang];
 const values: Record<string, string> = {
   registered: fmt(portfolio.counts.total), available: fmt(portfolio.counts.available),
   units: lang === 'zh' ? (units / 1e8).toLocaleString('zh-CN', { maximumFractionDigits: 3 }) + ' 亿' : (units / 1e6).toLocaleString(numLocale(lang), { maximumFractionDigits: 1 }) + million, molecules: fmt(imports.length), shipments: fmt((imports as { ship?: number }[]).reduce((a, x) => a + (x.ship || 0), 0)),
@@ -20,6 +20,7 @@ const links = ({
   fa: [['/fdf#product-portfolio', 'سبد محصولات ثبت‌شده'], ['/import-activity', 'گزارش فعالیت ۲۰۲۶'], ['/regulatory-affairs', 'امور رگولاتوری'], ['/fdf-cdmo', 'تولید تحت لیسانس در ایران']],
   zh: [['/fdf#product-portfolio', '已注册产品组合'], ['/import-activity', '进口动态'], ['/regulatory-affairs', '注册事务'], ['/fdf-cdmo', '在伊朗授权生产']],
   tr: [['/fdf#product-portfolio', 'Ruhsatlı portföy'], ['/import-activity', '2026 ithalat faaliyeti'], ['/regulatory-affairs', 'Ruhsatlandırma'], ['/fdf-cdmo', 'İran’da lisanslı üretim']],
+  ru: [['/fdf#product-portfolio', 'Зарегистрированный портфель'], ['/import-activity', 'Импорт в 2026 году'], ['/regulatory-affairs', 'Регистрация'], ['/fdf-cdmo', 'Контрактное производство в Иране']],
 } as const)[lang];
 const whyIcons = ['shield', 'file', 'check', 'box', 'layers', 'globe'];
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };

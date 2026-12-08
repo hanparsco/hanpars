@@ -4,7 +4,7 @@ import apis from '../data/apis.json';
 import { langFromPath, t, numLocale, htmlLang } from '../i18n';
 import { catalogueName } from '../data/locale';
 const lang = langFromPath(Astro.url.pathname);
-const topLoc = lang === 'zh' || lang === 'tr';
+const topLoc = lang === 'zh' || lang === 'tr' || lang === 'ru';
 const s = t(lang).apiClasses;
 const counts: Record<string, number> = {};
 for (const a of apis as { class?: string }[]) counts[a.class || 'other'] = (counts[a.class || 'other'] || 0) + 1;

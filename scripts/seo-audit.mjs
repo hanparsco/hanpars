@@ -56,7 +56,7 @@ const byPath = new Map(pages.map(p => [p.path, p]));
 const noindexInSitemap = [...sitemapUrls].filter(u => /noindex/.test(byPath.get(u)?.robots || ''));
 const sitemapMissingFile = [...sitemapUrls].filter(u => !byPath.has(u));
 const compat = []; // slash + index.html fallbacks must exist for every language root/hub and the A–Z pages
-for (const pre of ['', '/fa', '/zh', '/tr']) for (const q of ['', '/api', '/fdf', '/fdf-cdmo', '/api/a-z/a', '/fdf/a-z/a']) {
+for (const pre of ['', '/fa', '/zh', '/tr', '/ru']) for (const q of ['', '/api', '/fdf', '/fdf-cdmo', '/api/a-z/a', '/fdf/a-z/a']) {
   const path = (pre + q) || '/'; if (path === '/') continue;
   const f = join(root, path.slice(1), 'index.html');
   if (!existsSync(f)) { compat.push(path + '/ (no stub)'); continue; }
@@ -64,12 +64,12 @@ for (const pre of ['', '/fa', '/zh', '/tr']) for (const q of ['', '/api', '/fdf'
   if (!/http-equiv="refresh"/.test(h) || !/noindex/.test(h) || !new RegExp(`<link rel="canonical" href="[^"]*${path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`).test(h)) compat.push(path + '/ (bad stub)');
 }
 const placeholders = []; // FDF pages without product information must be noindex and out of the sitemaps
-for (const p of pages) if (/^\/(?:(?:fa|zh|tr)\/)?fdf\/[^/]+$/.test(p.path) && /cream-base-(?:52309|51992|51993)$/.test(p.path)) {
+for (const p of pages) if (/^\/(?:(?:fa|zh|tr|ru)\/)?fdf\/[^/]+$/.test(p.path) && /cream-base-(?:52309|51992|51993)$/.test(p.path)) {
   if (!/noindex/.test(p.robots)) placeholders.push(p.path + ' (indexable)');
   if (sitemapUrls.has(p.path)) placeholders.push(p.path + ' (in sitemap)');
 }
 const contactQ = []; // the plain contact page is indexable and self-canonical in every language
-for (const pre of ['', '/fa', '/zh', '/tr']) { const c = byPath.get(pre + '/contact-us-1'); if (!c || /noindex/.test(c.robots) || new URL(c.canonical).pathname !== pre + '/contact-us-1') contactQ.push(pre + '/contact-us-1'); }
+for (const pre of ['', '/fa', '/zh', '/tr', '/ru']) { const c = byPath.get(pre + '/contact-us-1'); if (!c || /noindex/.test(c.robots) || new URL(c.canonical).pathname !== pre + '/contact-us-1') contactQ.push(pre + '/contact-us-1'); }
 const gate = [
   issue('BLOCK title missing', report.issues[0].sample.length ? idx.filter(p => !p.title).map(p => p.path) : []),
   issue('BLOCK description missing', idx.filter(p => !p.desc).map(p => p.path)),

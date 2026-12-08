@@ -12,13 +12,15 @@
         "en": "EMA draft Data Quality Framework chapter on ADR reports: comments close 14 December",
         "fa": "پیش‌نویس فصل گزارش‌های عوارض ناخواستهٔ دارویی در چارچوب کیفیت داده EMA: مهلت نظر تا 14 دسامبر",
         "zh": "EMA 药品不良反应报告数据质量框架章节草案：意见征集 12 月 14 日截止",
-        "tr": "EMA Veri Kalitesi Çerçevesi’nin advers ilaç reaksiyonu raporları bölümü taslağı: görüşler 14 Aralık’ta kapanıyor"
+        "tr": "EMA Veri Kalitesi Çerçevesi’nin advers ilaç reaksiyonu raporları bölümü taslağı: görüşler 14 Aralık’ta kapanıyor",
+        "ru": "Проект главы о сообщениях о нежелательных лекарственных реакциях в Рамочном документе EMA по качеству данных (Data Quality Framework): приём комментариев завершается 14 декабря"
       },
       "summary": {
         "en": "Opened on 19 October, the draft chapter sets data-quality expectations for collecting, managing and submitting adverse drug reaction reports for all medicines, biologics included.",
         "fa": "این پیش‌نویس که از 19 اکتبر به نظرخواهی گذاشته شده، الزامات کیفیت داده را برای گردآوری، مدیریت و ارسال گزارش‌های عوارض ناخواستهٔ دارویی در همهٔ فرآورده‌ها، از جمله فرآورده‌های بیولوژیک، تعیین می‌کند.",
         "zh": "该章节草案于 10 月 19 日开始征求意见，针对包括生物制品在内的所有药品，规定了不良反应报告收集、管理和提交的数据质量要求。",
-        "tr": "19 Ekim’de görüşe açılan taslak bölüm, biyolojik ürünler dahil tüm ilaçlar için advers ilaç reaksiyonu raporlarının toplanması, yönetilmesi ve sunulmasına ilişkin veri kalitesi beklentilerini belirliyor."
+        "tr": "19 Ekim’de görüşe açılan taslak bölüm, biyolojik ürünler dahil tüm ilaçlar için advers ilaç reaksiyonu raporlarının toplanması, yönetilmesi ve sunulmasına ilişkin veri kalitesi beklentilerini belirliyor.",
+        "ru": "Открытый 19 октября проект главы устанавливает требования к качеству данных при сборе, обработке и представлении сообщений о нежелательных лекарственных реакциях по всем лекарственным препаратам, включая биологические."
       }
     },
     {
@@ -31,13 +33,15 @@
         "en": "FDA Fit-for-Purpose Rare Disease Framework: comments close 11 December",
         "fa": "چارچوب «متناسب با هدف» FDA برای بیماری‌های نادر: مهلت ارسال نظر تا 11 دسامبر",
         "zh": "FDA“适用性”罕见病框架倡议：意见征集 12 月 11 日截止",
-        "tr": "FDA’nın Amaca Uygun Nadir Hastalık Çerçevesi: görüşler 11 Aralık’ta kapanıyor"
+        "tr": "FDA’nın Amaca Uygun Nadir Hastalık Çerçevesi: görüşler 11 Aralık’ta kapanıyor",
+        "ru": "Рамочный документ FDA для терапии редких заболеваний (Fit-for-Purpose Rare Disease Framework): приём комментариев завершается 11 декабря"
       },
       "summary": {
         "en": "Docket FDA-2026-N-12214, opened alongside the October FDA and Reagan-Udall public meeting, seeks input on a framework for developing and reviewing therapies for rare diseases.",
         "fa": "پروندهٔ FDA-2026-N-12214 که همزمان با نشست عمومی ماه اکتبر FDA و بنیاد Reagan-Udall گشوده شد، دیدگاه‌ها را دربارهٔ چارچوبی برای توسعه و ارزیابی درمان‌های بیماری‌های نادر گردآوری می‌کند.",
         "zh": "案卷 FDA-2026-N-12214 随 10 月 FDA 与 Reagan-Udall 基金会公开会议同步开放，就罕见病疗法开发与审评框架征求意见。",
-        "tr": "Ekim ayındaki FDA ve Reagan-Udall kamu toplantısıyla birlikte açılan FDA-2026-N-12214 sayılı dosya, nadir hastalık tedavilerinin geliştirilmesi ve değerlendirilmesine yönelik bir çerçeve için görüş topluyor."
+        "tr": "Ekim ayındaki FDA ve Reagan-Udall kamu toplantısıyla birlikte açılan FDA-2026-N-12214 sayılı dosya, nadir hastalık tedavilerinin geliştirilmesi ve değerlendirilmesine yönelik bir çerçeve için görüş topluyor.",
+        "ru": "Докет FDA-2026-N-12214, открытый одновременно с проведённым в октябре публичным совещанием FDA и фонда Reagan-Udall, предусматривает сбор мнений о рамочном подходе к разработке и экспертизе терапии редких заболеваний."
       }
     },
     {
@@ -50,13 +54,15 @@
         "en": "ANVISA consultation CP 1.427/2026 on a regulatory sandbox rule closes 11 December",
         "fa": "مهلت نظرخواهی ANVISA دربارهٔ مقررات سندباکس تنظیم‌گری (CP 1.427/2026) در 11 دسامبر به پایان می‌رسد",
         "zh": "ANVISA 监管沙盒法规草案（CP 1.427/2026）征求意见 12 月 11 日截止",
-        "tr": "ANVISA’nın düzenleyici sandbox yönetmeliği taslağına (CP 1.427/2026) görüşler 11 Aralık’ta kapanıyor"
+        "tr": "ANVISA’nın düzenleyici sandbox yönetmeliği taslağına (CP 1.427/2026) görüşler 11 Aralık’ta kapanıyor",
+        "ru": "Консультация ANVISA CP 1.427/2026 по проекту нормативного акта о регуляторной «песочнице» завершается 11 декабря"
       },
       "summary": {
         "en": "The draft RDC sets out governance, participant selection, temporary authorisation, monitoring and exit rules for experimental regulatory environments in Brazil.",
         "fa": "پیش‌نویس این RDC چارچوب حاکمیتی، شیوهٔ انتخاب مشارکت‌کنندگان، مجوز موقت، پایش و قواعد خروج از محیط‌های آزمایشی تنظیم‌گری در برزیل را مشخص می‌کند.",
         "zh": "该 RDC 草案规定了巴西实验性监管环境的治理架构、参与者遴选、临时许可、监测及退出规则。",
-        "tr": "RDC taslağı, Brezilya’daki deneysel düzenleyici ortamlar için yönetişim, katılımcı seçimi, geçici izin, izleme ve çıkış kurallarını belirliyor."
+        "tr": "RDC taslağı, Brezilya’daki deneysel düzenleyici ortamlar için yönetişim, katılımcı seçimi, geçici izin, izleme ve çıkış kurallarını belirliyor.",
+        "ru": "Проект резолюции RDC устанавливает правила управления, отбора участников, временного разрешения, мониторинга и выхода для экспериментальных регуляторных сред в Бразилии."
       }
     },
     {
@@ -69,13 +75,15 @@
         "en": "CDE finalises 'Pioneer Plan' support programme for cell and gene therapies",
         "fa": "CDE برنامهٔ حمایتی «پیشگام» برای درمان‌های سلولی و ژنی را نهایی کرد",
         "zh": "CDE 正式发布细胞和基因治疗产品“先锋计划”支持方案",
-        "tr": "CDE, hücre ve gen tedavileri için ‘Öncü Plan’ destek programını nihaileştirdi"
+        "tr": "CDE, hücre ve gen tedavileri için ‘Öncü Plan’ destek programını nihaileştirdi",
+        "ru": "CDE утвердил программу поддержки клеточной и генной терапии «Pioneer Plan»"
       },
       "summary": {
         "en": "A five-year pilot admits up to 15 CGT products a year — novel products for serious unmet needs or major process changes to marketed ones — with Type I meetings at key milestones and support at filing and post-approval.",
         "fa": "این طرح آزمایشی پنج‌ساله سالانه تا 15 فرآوردهٔ CGT را می‌پذیرد، شامل فرآورده‌های نوآورانه برای نیازهای درمانی برآورده‌نشده یا تغییرات عمدهٔ فرایند در فرآورده‌های موجود در بازار، و جلسات Type I در مراحل کلیدی و پشتیبانی در ثبت و پس از تأیید فراهم می‌کند.",
         "zh": "为期五年的试点每年最多纳入 15 个细胞和基因治疗产品（针对严重未满足需求的创新产品或已上市产品的重大工艺变更），在关键节点提供 I 类沟通会议，并在申报受理及上市后变更阶段给予支持。",
-        "tr": "Beş yıllık pilot, yılda en fazla 15 HGT ürününü (karşılanmamış ciddi ihtiyaçlara yönelik yenilikçi ürünler veya pazardaki ürünlerde büyük süreç değişiklikleri) kabul ediyor; kilit aşamalarda Tip I toplantılar ile başvuru ve onay sonrası destek sunuyor."
+        "tr": "Beş yıllık pilot, yılda en fazla 15 HGT ürününü (karşılanmamış ciddi ihtiyaçlara yönelik yenilikçi ürünler veya pazardaki ürünlerde büyük süreç değişiklikleri) kabul ediyor; kilit aşamalarda Tip I toplantılar ile başvuru ve onay sonrası destek sunuyor.",
+        "ru": "Пятилетняя пилотная программа предусматривает включение до 15 препаратов CGT в год — это новые препараты, отвечающие серьёзным неудовлетворённым медицинским потребностям, либо зарегистрированные препараты с существенными изменениями технологического процесса, — а также совещания типа I на ключевых этапах и поддержку при подаче регистрационного досье и после одобрения."
       }
     },
     {
@@ -88,13 +96,15 @@
         "en": "EU pharma package published in the Official Journal: Regulation 2026/2648 and Directive 2026/2649",
         "fa": "بستهٔ جدید قوانین دارویی اتحادیهٔ اروپا در روزنامهٔ رسمی منتشر شد: مقررات 2026/2648 و دستورالعمل 2026/2649",
         "zh": "欧盟药品立法一揽子方案在《官方公报》发布：条例 2026/2648 与指令 2026/2649",
-        "tr": "AB ilaç paketi Resmî Gazete’de yayımlandı: 2026/2648 sayılı Tüzük ve 2026/2649 sayılı Direktif"
+        "tr": "AB ilaç paketi Resmî Gazete’de yayımlandı: 2026/2648 sayılı Tüzük ve 2026/2649 sayılı Direktif",
+        "ru": "Фармацевтический пакет ЕС опубликован в Официальном журнале: Регламент 2026/2648 и Директива 2026/2649"
       },
       "summary": {
         "en": "The new Regulation replaces 726/2004 and the orphan and paediatric rules, and the new Directive replaces 2001/83/EC. Both enter into force around 23 December 2026, with general application roughly 24 months later.",
         "fa": "مقررات تازه جایگزین مقررات 726/2004 و قواعد داروهای یتیم و کودکان می‌شود و دستورالعمل جدید جای 2001/83/EC را می‌گیرد. هر دو حدود 23 دسامبر 2026 لازم‌الاجرا می‌شوند و اعمال عمومی آن‌ها نزدیک به 24 ماه بعد آغاز خواهد شد.",
         "zh": "新条例取代第 726/2004 号条例及孤儿药、儿科药相关规定，新指令取代 2001/83/EC。两者约于 2026 年 12 月 23 日生效，约 24 个月后全面适用。",
-        "tr": "Yeni Tüzük 726/2004 ile yetim ve pediatrik ilaç kurallarının, yeni Direktif ise 2001/83/EC’nin yerini alıyor. Her ikisi yaklaşık 23 Aralık 2026’da yürürlüğe giriyor; genel uygulama yaklaşık 24 ay sonra başlayacak."
+        "tr": "Yeni Tüzük 726/2004 ile yetim ve pediatrik ilaç kurallarının, yeni Direktif ise 2001/83/EC’nin yerini alıyor. Her ikisi yaklaşık 23 Aralık 2026’da yürürlüğe giriyor; genel uygulama yaklaşık 24 ay sonra başlayacak.",
+        "ru": "Новый Регламент заменяет Регламент 726/2004, а также правила в отношении орфанных и педиатрических препаратов; новая Директива заменяет Директиву 2001/83/EC. Оба акта вступают в силу ориентировочно 23 декабря 2026 года, а их повсеместное применение начнётся примерно через 24 месяца."
       }
     },
     {
@@ -107,13 +117,15 @@
         "en": "FDA finalises ICH E6(R3) Annex 2 on decentralised, pragmatic and RWD trials",
         "fa": "FDA پیوست 2 رهنمود ICH E6(R3) دربارهٔ کارآزمایی‌های غیرمتمرکز، عمل‌گرا و مبتنی بر RWD را نهایی کرد",
         "zh": "FDA 发布 ICH E6(R3) 附件 2 最终指南：去中心化、实用性及真实世界数据试验",
-        "tr": "FDA, merkezi olmayan, pragmatik ve RWD kullanan çalışmalara ilişkin ICH E6(R3) Ek 2’yi nihaileştirdi"
+        "tr": "FDA, merkezi olmayan, pragmatik ve RWD kullanan çalışmalara ilişkin ICH E6(R3) Ek 2’yi nihaileştirdi",
+        "ru": "FDA утвердил Приложение 2 к ICH E6(R3) о децентрализованных, прагматичных исследованиях и исследованиях с данными реальной клинической практики"
       },
       "summary": {
         "en": "Annex 2 joins the E6(R3) principles and Annex 1 finalised in 2025, adding GCP considerations for trials with decentralised or pragmatic elements and for those that use real-world data.",
         "fa": "پیوست 2 در کنار اصول E6(R3) و پیوست 1 که در سال 2025 نهایی شدند قرار می‌گیرد و ملاحظات GCP را برای کارآزمایی‌های دارای اجزای غیرمتمرکز یا عمل‌گرا و کارآزمایی‌های متکی بر داده‌های دنیای واقعی تبیین می‌کند.",
         "zh": "附件 2 与 2025 年定稿的 E6(R3) 原则及附件 1 共同构成完整框架，补充了含去中心化或实用性要素以及使用真实世界数据的试验的 GCP 考量。",
-        "tr": "Ek 2, 2025’te nihaileşen E6(R3) ilkeleri ve Ek 1’e ekleniyor; merkezi olmayan veya pragmatik unsurlar içeren ve gerçek dünya verisi kullanan çalışmalar için İKU değerlendirmeleri sunuyor."
+        "tr": "Ek 2, 2025’te nihaileşen E6(R3) ilkeleri ve Ek 1’e ekleniyor; merkezi olmayan veya pragmatik unsurlar içeren ve gerçek dünya verisi kullanan çalışmalar için İKU değerlendirmeleri sunuyor.",
+        "ru": "Приложение 2 дополняет принципы E6(R3) и Приложение 1, утверждённые в 2025 году, вводя положения надлежащей клинической практики (GCP) для исследований с децентрализованными или прагматичными элементами, а также для исследований, использующих данные реальной клинической практики."
       }
     }
   ]

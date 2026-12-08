@@ -6,9 +6,9 @@ import portfolioData from '../data/portfolio.json';
 import { portfolioL } from '../data/locale';
 interface Props { variant?: 'about' | 'page' | 'bubbles' }
 const { variant = 'about' } = Astro.props;
-const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr';
+const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr' | 'ru';
 const FA = '۰۱۲۳۴۵۶۷۸۹';
-const digits = (x: string) => lang === 'fa' ? x.replace(/[0-9]/g, d => FA[+d]).replace(/\./g, '٫') : lang === 'tr' ? x.replace(/\./g, ',') : x;
+const digits = (x: string) => lang === 'fa' ? x.replace(/[0-9]/g, d => FA[+d]).replace(/\./g, '٫') : lang === 'tr' || lang === 'ru' ? x.replace(/\./g, ',') : x;
 const n1 = (v: number, d = 1) => digits(v.toFixed(d));
 
 const T = {
@@ -55,7 +55,18 @@ const T = {
     note: '2026’da 30 molekül ve 110,3 milyon birim ithal edildi. Hidrokortizon, iyodiksanol ve klopidogrel değer olarak en büyük kalemlerdir; kontrast maddeler ise birlikte portföyün en hızlı dönen bölümünü oluşturur.',
     units: (u: number) => u >= 1e6 ? `${n1(u / 1e6)} mn` : `${Math.round(u / 1e3)} bin`, unitWord: 'birim',
     groups: { contrast: 'Kontrast maddeler', hormones: 'Hormonlar ve endokrinoloji', cns: 'MSS ve psikiyatri', cardio: 'Kardiyovasküler', antiinf: 'Anti-enfektifler', emergency: 'Acil ve yoğun bakım', immuno: 'İmmünoloji ve onkoloji desteği', other: 'Diğer uzmanlık alanları' },
+  },  ru: {
+    name: 'Импортная деятельность', yAxis: 'Ввезено единиц (логарифмическая шкала)', ticks: ['10 тыс.', '100 тыс.', '1 млн', '10 млн'], hint: 'Потяните, чтобы повернуть · нажмите на сферу', more: 'Подробнее об импортной деятельности', title: 'Импорт в 2026 году',
+    p: ['HANPARS начал импорт в конце 2025 года с двух препаратов срочного импорта — мизопростола и налоксона. В течение 2026 года, по мере получения новых регистрационных удостоверений (IRC), портфель стабильно расширялся, а во втором полугодии темпы импорта заметно ускорились.',
+        'В 2026 году компания ввезла лекарственные препараты на сумму более 36 млн евро — свыше 110 млн единиц по 30 молекулам, включая рентгеноконтрастные средства, гормональные препараты, препараты для лечения заболеваний ЦНС, противомикробные средства и препараты для интенсивной терапии, — от производителей из Турции, Китая и Великобритании. Новые зарегистрированные заказы запланированы на ближайшие месяцы.'],
+    stats: [['36,3 млн €', 'общая стоимость импорта, 2026 г.'], ['110,3 млн', 'ввезено единиц'], ['30', 'ввезено молекул']],
+    h3: 'Что мы импортируем — по молекулам',
+    sub: 'Каждый шар — одна генерическая молекула, ввезённая в 2026 году. Размер шара отражает относительный объём импорта, цвет — терапевтическую область. Наведите курсор или нажмите на шар, чтобы увидеть объём.',
+    note: 'В 2026 году ввезено 30 молекул и 110,3 млн единиц. Крупнейшие позиции по стоимости — гидрокортизон, йодиксанол и клопидогрел; рентгеноконтрастные средства в совокупности образуют наиболее быстро оборачивающуюся часть портфеля.',
+    units: (u: number) => u >= 1e6 ? `${n1(u / 1e6)} млн` : `${Math.round(u / 1e3)} тыс.`, unitWord: 'ед.',
+    groups: { contrast: 'Рентгеноконтрастные средства', hormones: 'Гормоны и эндокринология', cns: 'ЦНС и психиатрия', cardio: 'Сердечно-сосудистые препараты', antiinf: 'Противомикробные препараты', emergency: 'Неотложная помощь и интенсивная терапия', immuno: 'Иммунология и поддерживающая терапия в онкологии', other: 'Другие специализации' },
   },
+
 }[lang];
 
 const COL: Record<string, string> = { contrast: '#2a78d6', hormones: '#eb6834', cns: '#1baf7a', cardio: '#eda100', antiinf: '#e87ba4', emergency: '#008300', immuno: '#6250d6', gi: '#e34948', bone: '#a9b4c2' };

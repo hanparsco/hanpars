@@ -5,7 +5,7 @@ const { item, dark = false, eager = false, fa = false } = Astro.props;
 const lang = langFromPath(Astro.url.pathname);
 const tl = fa ? { lang: 'fa', dir: 'rtl' } : lang === 'zh' && /[\u4e00-\u9fff]/.test(item.title) ? { lang: 'zh-Hans', dir: 'ltr' } : { lang: 'en', dir: 'ltr' };
 const s = t(lang).news;
-const pressLabel = ({ en: 'Press release', fa: 'بیانیهٔ شرکت', zh: '企业公告', tr: 'Basın bülteni' } as Record<string, string>)[lang];
+const pressLabel = ({ en: 'Press release', fa: 'بیانیهٔ شرکت', zh: '企业公告', tr: 'Basın bülteni', ru: 'Пресс-релиз' } as Record<string, string>)[lang];
 const date = item.date ? new Date(item.date + 'T00:00:00Z').toLocaleDateString(dateLocale(lang), { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' }) : '';
 const host = (() => { try { return new URL(item.url).hostname.replace(/^www\./,''); } catch { return ''; } })();
 ---

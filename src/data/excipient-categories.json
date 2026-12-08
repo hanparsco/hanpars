@@ -16,7 +16,8 @@
    "Dextrates"
   ],
   "zh": "稀释剂和填充剂",
-  "tr": "Seyrelticiler ve dolgu maddeleri"
+  "tr": "Seyrelticiler ve dolgu maddeleri",
+  "ru": "Разбавители и наполнители"
  },
  {
   "id": "binders",
@@ -35,7 +36,8 @@
    "Polyethylene glycol"
   ],
   "zh": "黏合剂",
-  "tr": "Bağlayıcılar"
+  "tr": "Bağlayıcılar",
+  "ru": "Связующие вещества"
  },
  {
   "id": "disintegrants",
@@ -54,7 +56,8 @@
    "Magnesium aluminum silicate"
   ],
   "zh": "崩解剂",
-  "tr": "Parçalayıcılar"
+  "tr": "Parçalayıcılar",
+  "ru": "Разрыхлители"
  },
  {
   "id": "lubricants",
@@ -73,7 +76,8 @@
    "Sodium lauryl sulfate"
   ],
   "zh": "润滑剂和助流剂",
-  "tr": "Kayganlaştırıcılar ve akışkanlaştırıcılar"
+  "tr": "Kayganlaştırıcılar ve akışkanlaştırıcılar",
+  "ru": "Смазывающие и скользящие вещества"
  },
  {
   "id": "coatings",
@@ -92,7 +96,8 @@
    "Ready-to-use systems (Opadry® and equivalents)"
   ],
   "zh": "薄膜包衣材料及缓控释聚合物",
-  "tr": "Film kaplama ve salım kontrol edici polimerler"
+  "tr": "Film kaplama ve salım kontrol edici polimerler",
+  "ru": "Пленкообразующие полимеры и полимеры, регулирующие высвобождение"
  },
  {
   "id": "plasticisers",
@@ -111,7 +116,8 @@
    "Castor oil"
   ],
   "zh": "增塑剂",
-  "tr": "Plastikleştiriciler"
+  "tr": "Plastikleştiriciler",
+  "ru": "Пластификаторы"
  },
  {
   "id": "solvents",
@@ -130,7 +136,8 @@
    "Medium-chain triglycerides"
   ],
   "zh": "溶剂和潜溶剂",
-  "tr": "Çözücüler ve yardımcı çözücüler"
+  "tr": "Çözücüler ve yardımcı çözücüler",
+  "ru": "Растворители и сорастворители"
  },
  {
   "id": "surfactants",
@@ -149,7 +156,8 @@
    "Cyclodextrins (HP-β-CD, SBE-β-CD)"
   ],
   "zh": "表面活性剂、乳化剂和增溶剂",
-  "tr": "Yüzey aktif maddeler, emülgatörler ve çözündürücüler"
+  "tr": "Yüzey aktif maddeler, emülgatörler ve çözündürücüler",
+  "ru": "Поверхностно-активные вещества, эмульгаторы и солюбилизаторы"
  },
  {
   "id": "preservatives",
@@ -168,7 +176,8 @@
    "Chlorhexidine"
   ],
   "zh": "抗菌防腐剂",
-  "tr": "Antimikrobiyal koruyucular"
+  "tr": "Antimikrobiyal koruyucular",
+  "ru": "Антимикробные консерванты"
  },
  {
   "id": "antioxidants",
@@ -187,7 +196,8 @@
    "Citric acid"
   ],
   "zh": "抗氧剂和螯合剂",
-  "tr": "Antioksidanlar ve şelatlayıcı ajanlar"
+  "tr": "Antioksidanlar ve şelatlayıcı ajanlar",
+  "ru": "Антиоксиданты и комплексообразующие агенты"
  },
  {
   "id": "buffers",
@@ -206,7 +216,8 @@
    "Tartaric acid"
   ],
   "zh": "pH调节剂和缓冲剂",
-  "tr": "pH ayarlayıcılar ve tamponlar"
+  "tr": "pH ayarlayıcılar ve tamponlar",
+  "ru": "Регуляторы pH и буферные вещества"
  },
  {
   "id": "sweeteners",
@@ -225,7 +236,8 @@
    "Pharmaceutical flavours (fruit, mint, masking)"
   ],
   "zh": "甜味剂和芳香剂",
-  "tr": "Tatlandırıcılar ve aroma verici maddeler"
+  "tr": "Tatlandırıcılar ve aroma verici maddeler",
+  "ru": "Подсластители и ароматизаторы"
  },
  {
   "id": "colourants",
@@ -244,7 +256,8 @@
    "Riboflavin / curcumin / caramel (natural)"
   ],
   "zh": "着色剂和遮光剂",
-  "tr": "Renklendiriciler ve opaklaştırıcılar"
+  "tr": "Renklendiriciler ve opaklaştırıcılar",
+  "ru": "Красители и опакифицирующие вещества"
  },
  {
   "id": "thickeners",
@@ -263,7 +276,8 @@
    "Gelatin"
   ],
   "zh": "助悬剂、胶凝剂和增稠剂",
-  "tr": "Süspansiyon yapıcı, jelleştirici ve viskozite artırıcı maddeler"
+  "tr": "Süspansiyon yapıcı, jelleştirici ve viskozite artırıcı maddeler",
+  "ru": "Суспендирующие агенты, гелеобразователи и загустители"
  },
  {
   "id": "bases",
@@ -282,7 +296,8 @@
    "Beeswax (white / yellow)"
   ],
   "zh": "软膏、乳膏和栓剂基质",
-  "tr": "Merhem, krem ve süpozituvar bazları"
+  "tr": "Merhem, krem ve süpozituvar bazları",
+  "ru": "Основы для мазей, кремов и суппозиториев"
  },
  {
   "id": "capsules",
@@ -301,7 +316,8 @@
    "Enteric capsules"
   ],
   "zh": "胶囊壳和空白丸芯",
-  "tr": "Kapsül kabukları ve pelet çekirdekleri"
+  "tr": "Kapsül kabukları ve pelet çekirdekleri",
+  "ru": "Оболочки капсул и ядра пеллет"
  },
  {
   "id": "parenteral",
@@ -320,7 +336,8 @@
    "Benzyl alcohol / m-cresol"
   ],
   "zh": "注射用及生物制品用辅料",
-  "tr": "Parenteral ve biyolojik ürün yardımcı maddeleri"
+  "tr": "Parenteral ve biyolojik ürün yardımcı maddeleri",
+  "ru": "Вспомогательные вещества для парентеральных и биологических препаратов"
  },
  {
   "id": "propellants",
@@ -339,6 +356,7 @@
    "Carbon dioxide"
   ],
   "zh": "抛射剂和吸入载体",
-  "tr": "İtici gazlar ve inhalasyon taşıyıcıları"
+  "tr": "İtici gazlar ve inhalasyon taşıyıcıları",
+  "ru": "Пропелленты и носители для ингаляционных препаратов"
  }
 ]

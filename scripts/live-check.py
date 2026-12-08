@@ -28,7 +28,7 @@ def expect(url, status, loc=None):
 print('== key URLs')
 for u, s, l in [
     (BASE + '/', 200, None), ('http://hanpars.com/', 301, BASE + '/'), ('https://www.hanpars.com/', 301, BASE + '/'),
-    (BASE + '/fa', 200, None), (BASE + '/zh', 200, None), (BASE + '/tr', 200, None),
+    (BASE + '/fa', 200, None), (BASE + '/zh', 200, None), (BASE + '/tr', 200, None), (BASE + '/ru', 200, None),
     (BASE + '/fdf', 200, None), (BASE + '/api', 200, None), (BASE + '/fa/fdf', 200, None),
     (BASE + '/robots.txt', 200, None), (BASE + '/sitemap.xml', 200, None), (BASE + '/this-page-does-not-exist', 404, None),
 ]: expect(u, s, l)
@@ -70,7 +70,7 @@ for u in sample:
     if issues: problems.append(f'{u}: ' + '; '.join(issues)); print(f'  BAD {u}: ' + '; '.join(issues))
 print(f'  checked {len(sample)} pages and {len(alts_checked)} alternates')
 print('== repaired cohorts (regression fixtures)')
-for pre in ('', '/fa', '/zh', '/tr'):
+for pre in ('', '/fa', '/zh', '/tr', '/ru'):
     for q in ('/api', '/fdf-cdmo', '/api/a-z/a', '/fdf/a-z/a'):
         for u in (BASE + pre + q + '/', BASE + pre + q + '/index.html'):
             try:

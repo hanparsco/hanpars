@@ -1,6 +1,7 @@
-// Regulatory-affairs service pages (/regulatory-affairs/<slug> in en/fa/zh/tr).
+// Regulatory-affairs service pages (/regulatory-affairs/<slug> in en/fa/zh/tr/ru; ru from site.ru.json).
+import ruSite from './site.ru.json';
 // Claims stay within what the main regulatory page states (team record, scoped); everything else is general method text.
-export type RaLang = 'en' | 'fa' | 'zh' | 'tr';
+export type RaLang = 'en' | 'fa' | 'zh' | 'tr' | 'ru';
 export interface RaServiceText {
   nav: string; metaTitle: string; metaDesc: string; title: string; lead: string;
   introTitle: string; intro: string[];
@@ -11,13 +12,14 @@ export interface RaServiceText {
   extra?: { h: string; p: string; items: string[] }[];
   market?: string;
 }
-export interface RaService { slug: string; icon: string; formItem?: number; serviceType: string; group?: 'service' | 'country'; areaServed?: string[]; t: Record<RaLang, RaServiceText> }
+export interface RaService { slug: string; icon: string; formItem?: number; serviceType: string; group?: 'service' | 'country'; areaServed?: string[]; t: Record<Exclude<RaLang, 'ru'>, RaServiceText> & { ru?: RaServiceText } }
 
 export const raUi: Record<RaLang, { crumb: string; category: string; related: string; back: string; cta: string; ctaText: string; faqTitle: string; record: string; recordNote: string; servicesTitle: string; servicesLede: string; more: string }> = {
   en: { crumb: 'Regulatory affairs', category: 'Regulatory affairs', related: 'Related regulatory services', back: 'All regulatory affairs services', cta: 'Discuss your project', ctaText: 'Tell us the product, the target market and where the dossier stands. A regulatory specialist replies; technical data is exchanged under a confidentiality agreement.', faqTitle: 'Common questions', record: 'Team record', recordNote: 'Figures are the cumulative professional record of our regulatory team members, including work done before they joined Hanpars.', servicesTitle: 'Service pages', servicesLede: 'Each core service has its own page with scope, deliverables, process and common questions.', more: 'Read more' },
   fa: { crumb: 'امور رگولاتوری', category: 'امور رگولاتوری', related: 'خدمات رگولاتوری مرتبط', back: 'همهٔ خدمات امور رگولاتوری', cta: 'گفت‌وگو دربارهٔ پروژهٔ شما', ctaText: 'نام فرآورده، بازار هدف و وضعیت فعلی پرونده را بفرستید. پاسخ را کارشناس رگولاتوری می‌دهد و اطلاعات فنی در چارچوب قرارداد محرمانگی تبادل می‌شود.', faqTitle: 'پرسش‌های متداول', record: 'کارنامهٔ تیم', recordNote: 'این ارقام کارنامهٔ حرفه‌ای مجموع اعضای تیم رگولاتوری ما، از جمله سوابق پیش از پیوستن به هانیا پرسان دارو است.', servicesTitle: 'صفحه‌های خدمات', servicesLede: 'هر خدمت اصلی صفحهٔ جداگانه دارد: دامنهٔ کار، خروجی‌ها، مراحل و پرسش‌های متداول.', more: 'بیشتر بخوانید' },
   zh: { crumb: '注册事务', category: '注册事务', related: '相关注册服务', back: '全部注册事务服务', cta: '咨询您的项目', ctaText: '请告诉我们产品、目标市场以及资料目前的进展。由注册专员回复；技术资料在签署保密协议后交换。', faqTitle: '常见问题', record: '团队业绩', recordNote: '以上数字为我们注册团队成员的累计职业业绩，包括加入汉帕斯之前的工作。', servicesTitle: '服务页面', servicesLede: '每项核心服务都有独立页面，介绍范围、交付成果、流程和常见问题。', more: '了解更多' },
   tr: { crumb: 'Ruhsatlandırma', category: 'Ruhsatlandırma ve regülasyon', related: 'İlgili ruhsatlandırma hizmetleri', back: 'Tüm ruhsatlandırma hizmetleri', cta: 'Projenizi görüşelim', ctaText: 'Ürünü, hedef pazarı ve dosyanın bulunduğu aşamayı iletin. Bir ruhsatlandırma uzmanı yanıt verir; teknik veriler gizlilik sözleşmesi kapsamında paylaşılır.', faqTitle: 'Sık sorulan sorular', record: 'Ekip deneyimi', recordNote: 'Rakamlar, Hanpars’a katılmadan önceki çalışmaları da dahil olmak üzere ruhsatlandırma ekibimizin toplam mesleki deneyimidir.', servicesTitle: 'Hizmet sayfaları', servicesLede: 'Her temel hizmetin kapsamı, çıktıları, süreci ve sık sorulan soruları ayrı bir sayfada.', more: 'Devamını okuyun' },
+  ru: (ruSite as Record<string, any>)['raUi'],   // Russian (8 Dec 2026): from site.ru.json
 };
 
 export const raServices: RaService[] = [
@@ -760,3 +762,6 @@ export const raServices: RaService[] = [
   },
 ];
 export const raServiceBySlug = Object.fromEntries(raServices.map(s => [s.slug, s]));
+// Russian (8 Dec 2026): the texts live in site.ru.json, keyed like the English source.
+const ruS = ruSite as Record<string, any>;
+for (const s of raServices) s.t.ru = ruS['ra-service:' + s.slug] || s.t.en;

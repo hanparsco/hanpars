@@ -16,7 +16,8 @@
    "Colecalciferol"
   ],
   "zh": "消化道和代谢",
-  "tr": "Sindirim sistemi ve metabolizma"
+  "tr": "Sindirim sistemi ve metabolizma",
+  "ru": "Препараты, влияющие на пищеварительный тракт и обмен веществ"
  },
  {
   "id": "B",
@@ -35,7 +36,8 @@
    "Deferasirox"
   ],
   "zh": "血液和造血器官",
-  "tr": "Kan ve kan yapıcı organlar"
+  "tr": "Kan ve kan yapıcı organlar",
+  "ru": "Препараты, влияющие на кровь и систему кроветворения"
  },
  {
   "id": "C",
@@ -54,7 +56,8 @@
    "Amiodarone"
   ],
   "zh": "心血管系统",
-  "tr": "Kardiyovasküler sistem"
+  "tr": "Kardiyovasküler sistem",
+  "ru": "Препараты для лечения заболеваний сердечно-сосудистой системы"
  },
  {
   "id": "D",
@@ -73,7 +76,8 @@
    "Permethrin"
   ],
   "zh": "皮肤病用药",
-  "tr": "Dermatolojik ilaçlar"
+  "tr": "Dermatolojik ilaçlar",
+  "ru": "Дерматологические препараты"
  },
  {
   "id": "G",
@@ -92,7 +96,8 @@
    "Letrozole"
   ],
   "zh": "泌尿生殖系统和性激素",
-  "tr": "Genitoüriner sistem ve cinsiyet hormonları"
+  "tr": "Genitoüriner sistem ve cinsiyet hormonları",
+  "ru": "Препараты, влияющие на мочеполовую систему и половые гормоны"
  },
  {
   "id": "H",
@@ -111,7 +116,8 @@
    "Cinacalcet"
   ],
   "zh": "全身用激素类制剂",
-  "tr": "Sistemik hormonal preparatlar"
+  "tr": "Sistemik hormonal preparatlar",
+  "ru": "Гормональные препараты системного действия"
  },
  {
   "id": "J",
@@ -130,7 +136,8 @@
    "Tenofovir"
   ],
   "zh": "全身用抗感染药",
-  "tr": "Sistemik antienfektifler"
+  "tr": "Sistemik antienfektifler",
+  "ru": "Противомикробные препараты для системного применения"
  },
  {
   "id": "L",
@@ -149,7 +156,8 @@
    "Tacrolimus"
   ],
   "zh": "抗肿瘤药和免疫调节剂",
-  "tr": "Antineoplastik ve immünomodülatör ajanlar"
+  "tr": "Antineoplastik ve immünomodülatör ajanlar",
+  "ru": "Противоопухолевые препараты и иммуномодулирующие средства"
  },
  {
   "id": "M",
@@ -168,7 +176,8 @@
    "Rocuronium"
   ],
   "zh": "肌肉-骨骼系统",
-  "tr": "Kas-iskelet sistemi"
+  "tr": "Kas-iskelet sistemi",
+  "ru": "Костно-мышечная система"
  },
  {
   "id": "N",
@@ -187,7 +196,8 @@
    "Fentanyl"
   ],
   "zh": "神经系统",
-  "tr": "Sinir sistemi"
+  "tr": "Sinir sistemi",
+  "ru": "Нервная система"
  },
  {
   "id": "P",
@@ -206,7 +216,8 @@
    "Atovaquone"
   ],
   "zh": "抗寄生虫药",
-  "tr": "Antiparaziter ürünler"
+  "tr": "Antiparaziter ürünler",
+  "ru": "Противопаразитарные препараты"
  },
  {
   "id": "R",
@@ -225,7 +236,8 @@
    "Dextromethorphan"
   ],
   "zh": "呼吸系统",
-  "tr": "Solunum sistemi"
+  "tr": "Solunum sistemi",
+  "ru": "Дыхательная система"
  },
  {
   "id": "S",
@@ -244,7 +256,8 @@
    "Sodium hyaluronate"
   ],
   "zh": "感觉器官",
-  "tr": "Duyu organları"
+  "tr": "Duyu organları",
+  "ru": "Органы чувств"
  },
  {
   "id": "V",
@@ -263,6 +276,7 @@
    "Methylthioninium chloride"
   ],
   "zh": "诊断用药、解毒剂及其他",
-  "tr": "Tanı ajanları, antidotlar ve diğerleri"
+  "tr": "Tanı ajanları, antidotlar ve diğerleri",
+  "ru": "Прочие (рентгеноконтрастные средства, антидоты и др.)"
  }
 ]

@@ -4,7 +4,7 @@ import excipients from '../data/excipients.json';
 import { langFromPath, t, numLocale, htmlLang } from '../i18n';
 import { catalogueName } from '../data/locale';
 const lang = langFromPath(Astro.url.pathname);
-const topLoc = lang === 'zh' || lang === 'tr';
+const topLoc = lang === 'zh' || lang === 'tr' || lang === 'ru';
 const s = t(lang).excipientCats;
 const counts: Record<string, number> = {};
 for (const e of excipients as { group?: string }[]) counts[e.group || 'other'] = (counts[e.group || 'other'] || 0) + 1;

@@ -1,3 +1,4 @@
+import ruSite from './site.ru.json';
 /** Contract development & manufacturing (CDMO) page — content per language.
  *  en: general; fa: formal standard Persian for Iranian sponsors and partners;
  *  zh: addressed to Chinese manufacturers going abroad (出海); tr: addressed to Turkish pharmaceutical manufacturers.
@@ -30,7 +31,7 @@ export type CdmoContent = {
   briefTitle: string; brief: string[]; briefCta: string;
 };
 
-export const cdmo: Record<'en' | 'fa' | 'zh' | 'tr', CdmoContent> = {
+export const cdmo: Record<'en' | 'fa' | 'zh' | 'tr' | 'ru', CdmoContent> = {
   en: {
     kicker: 'Contract development and manufacturing',
     introTitle: 'One accountable coordinator from formulation to an approved product in Iran.',
@@ -300,4 +301,5 @@ export const cdmo: Record<'en' | 'fa' | 'zh' | 'tr', CdmoContent> = {
     brief: ['Ürün, doz ve dozaj formu', 'Ruhsat durumu (TİTCK, AB vb.) ve mevcut dokümanlar', 'Hedef endikasyon ve tahmini yıllık hacim', 'Tercih edilen takvim ve model (ithalat veya yerel üretim)'],
     briefCta: 'Projeyi görüşelim',
   },
+  ru: (ruSite as Record<string, any>)['cdmo'],   // Russian (8 Dec 2026): from site.ru.json
 };

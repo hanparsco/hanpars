@@ -7,7 +7,7 @@ import { catalogueName } from '../../data/locale';
 import { canonicalMolecule } from '../../data/seo-schema';
 import type { Lang } from '../../i18n';
 
-export function getStaticPaths() { return ['fdf', 'api'].flatMap(l => ['', '-fa', '-zh', '-tr'].map(sfx => ({ params: { list: l + sfx } }))); }
+export function getStaticPaths() { return ['fdf', 'api'].flatMap(l => ['', '-fa', '-zh', '-tr', '-ru'].map(sfx => ({ params: { list: l + sfx } }))); }
 
 const mols = molecules as Record<string, { cid?: number | null }>;
 export const GET: APIRoute = ({ params }) => {
