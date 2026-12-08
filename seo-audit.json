@@ -1,6 +1,6 @@
 {
- "pages": 22276,
- "indexable": 21677,
+ "pages": 27844,
+ "indexable": 27090,
  "issues": [
   {
    "name": "title missing",
@@ -9,7 +9,7 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 1266,
+   "count": 2519,
    "sample": [
     "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
     "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
@@ -30,8 +30,9 @@
   },
   {
    "name": "title < 25 chars",
-   "count": 19,
+   "count": 20,
    "sample": [
+    "/ru/about-us О Hanpars | Hanpars",
     "/zh/blog-1 文章存档 | 汉帕斯",
     "/zh/contact-us-1 联系我们 | 汉帕斯",
     "/zh/culture 合作原则 | 汉帕斯",
@@ -45,8 +46,7 @@
     "/zh/fdf/thrombocytes-platelet-phresis-and-irradiated-52967 单采辐照血小板 注射液 | 汉帕斯",
     "/zh/import-activity 进口动态 | 汉帕斯",
     "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side IMPD 与 CTD：质量要求对照 | 汉帕斯",
-    "/zh/news 今日医药资讯 | 汉帕斯",
-    "/zh/nutrition 营养与保健品原料 | 汉帕斯"
+    "/zh/news 今日医药资讯 | 汉帕斯"
    ]
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "name": "description > 165 chars",
-   "count": 22,
+   "count": 38,
    "sample": [
     "/china-to-iran (222)",
     "/fa/regulatory-affairs/development-strategy (170)",
@@ -72,7 +72,7 @@
     "/regulatory-affairs/gmp-inspection-readiness (180)",
     "/regulatory-affairs/regulatory-training (178)",
     "/regulatory-affairs (207)",
-    "/tr/fdf-cdmo (170)"
+    "/ru/about-us (188)"
    ]
   },
   {
@@ -103,7 +103,7 @@
   },
   {
    "name": "duplicate descriptions",
-   "count": 31,
+   "count": 36,
    "sample": [
     "2× واکسن دیفتری / هموفیلوس آنفلوانزای نوع b / سیاه‌سرفه / فلج اطفال / کزاز / هپاتیت :: /fa/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-t-53418, /fa/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-t-53419",
     "3× واکسن توکسوئید دیفتری / توکسوئید کزاز / سیاه‌سرفه / هموفیلوس آنفلوانزای نوع b /  :: /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-19428, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-21561, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-52461",
@@ -154,12 +154,13 @@
   },
   {
    "name": "heavy pages (> 600 KB)",
-   "count": 4,
+   "count": 5,
    "sample": [
-    "/excipient (796 KB)",
-    "/fa/excipient (908 KB)",
-    "/tr/excipient (932 KB)",
-    "/zh/excipient (831 KB)"
+    "/excipient (797 KB)",
+    "/fa/excipient (909 KB)",
+    "/ru/excipient (946 KB)",
+    "/tr/excipient (933 KB)",
+    "/zh/excipient (832 KB)"
    ]
   }
  ],
@@ -225,5 +226,5 @@
    "sample": []
   }
  ],
- "sha": "39411f5126ec9eb766318bd744a452708fc5227d"
+ "sha": "e4aa0c1efe0f7ed29ff1317446bd5cf86e106149"
 }
