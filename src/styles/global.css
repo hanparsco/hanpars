@@ -1720,3 +1720,6 @@ html[lang^=zh] .brand .original-logo { width:auto; height:112px; margin:6px 0; }
 /* Persian footer: no company/contact block and no offices strip — the link columns span the full width. */
 @media(min-width:1001px) { .site-footer[dir=rtl] .ft-inner:not(:has(.ft-top)) .ft-links { grid-column:1/-1; grid-row:auto; } }
 .site-footer[dir=rtl] .ft-inner:not(:has(.ft-top)) .ft-links { border-bottom:1px solid var(--line-dark); padding-bottom:20px; }
+/* Russian labels are longer: tighter navigation on desktop so the enquiry button keeps its place (8 Dec 2026) */
+@media(min-width:1001px) { html[lang=ru] .nav-link { padding:0 10px; letter-spacing:0; } html[lang=ru] .main-nav { gap:0; } }
+@media(min-width:1001px) and (max-width:1140px) { html[lang=ru] .nav-link { padding:0 8px; } }
