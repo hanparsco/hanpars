@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-07T02:04:14Z",
+ "updated": "2026-12-08T06:54:14Z",
  "global": [
   {
-   "title": "Alvotech wins FDA approval for Simponi and Prolia biosimilars but gives no launch dates",
-   "url": "https://mugglehead.com/alvotech-avt05-avt03-simponi-prolia-biosimilars-fda-approval/",
-   "source": "Mugglehead Investment Magazine",
-   "date": "2026-12-05",
-   "summary": "Alvotech wins FDA approval for Simponi and Prolia biosimilars but gives no launch dates Mugglehead Investment Magazine",
-   "image": "/news/g-d0c6defb3d.jpg",
+   "title": "Pharmaceutical Executive Daily: FDA Approves Oral Arayhu for ADHD",
+   "url": "https://www.pharmexec.com/view/daily-fda-approves-oral-arayhu-adhd",
+   "source": "Pharmaceutical Executive",
+   "date": "2026-12-07",
+   "summary": "FDA approves Arayhu, a new oral ADHD treatment from Rosemont Pharmaceuticals and Hyloris Pharmaceuticals, Halozyme signs a global Enhanze licensing deal with AbbVie, and Mark Mikhael makes the case for opening the compounded peptide market to 503B.",
+   "image": "/news/g-cbe29aba6e.jpg",
    "kind": "news"
   },
   {
-   "title": "FDA Approves Jyelei (Aflibercept-cyyn) as Interchangeable Biosimilar to Eylea 2 mg",
-   "url": "https://casrai.org/news/fda-approves-jyelei-aflibercept-cyyn-interchangeable-eylea-biosimilar-2026",
-   "source": "CASRAI",
-   "date": "2026-12-06",
-   "summary": "FDA Approves Jyelei (Aflibercept-cyyn) as Interchangeable Biosimilar to Eylea 2 mg CASRAI",
-   "image": "/news/g-9dddf28e72.jpg",
+   "title": "US FDA clears Dr. Reddy’s denosumab biosimilars",
+   "url": "https://www.pharmaceutical-technology.com/news/us-fda-dr-reddys-denosumab/",
+   "source": "Pharmaceutical Technology",
+   "date": "2026-12-07",
+   "summary": "Dr. Reddy’s Laboratories has secured approval from the US FDA for two denosumab biosimilars, Fidoncy and Sybdensi.",
+   "image": "/news/g-c67319850b.jpg",
    "kind": "news"
   },
   {
-   "title": "Hyloris Pharmaceuticals SA Announces US FDA Approval Of Atomoxetine Oral Solution",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1Z2:0-hyloris-pharmaceuticals-sa-announces-us-fda-approval-of-atomoxetine-oral-solution/",
-   "source": "TradingView",
-   "date": "2026-12-06",
-   "summary": "Hyloris Pharmaceuticals SA Announces US FDA Approval Of Atomoxetine Oral Solution TradingView",
-   "image": "/news/g-3736b777c1.jpg",
+   "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+   "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+   "source": "Endpoints News",
+   "date": "2026-12-07",
+   "summary": "Fabric announced last week that it had acquired fellow virtual care company PlushCare. The deal, which closed at the end of July, marks Fabric’s sixth acquisition, and its largest to date by price, Fabric CEO ...",
+   "image": "/news/g-f053f24e2a.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Six WuXi Biologics Manufacturing Facilities in China Pass EMA GMP Inspection",
-   "url": "https://www.contractpharma.com/breaking-news/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection/",
-   "source": "Contract Pharma",
-   "date": "2026-12-03",
-   "summary": "Six WuXi Biologics Manufacturing Facilities in China Pass EMA GMP Inspection Contract Pharma",
-   "image": "/news/c-a306e4c401.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Eli Lilly's Oral Weight-Loss Drug Begins Supply in China as Chinese CDMOs Race for Slice of 50 Billion Yuan Upstream Market",
-   "url": "https://finance.biggo.com/news/d1ef4b1e-476d-4e0c-9903-e90b00ff7635",
+   "title": "Japan's Only Domestic Active Pharmaceutical Ingredient Plant for Antibiotics Completed in Toyama, Supply to Begin in 2028 to Reduce Reliance on China",
+   "url": "https://finance.biggo.com/news/ec70aa7d-57b5-41ee-aa6f-d4a257f25ca6",
    "source": "BigGo Finance",
-   "date": "2026-12-06",
-   "summary": "Eli Lilly's Oral Weight-Loss Drug Begins Supply in China as Chinese CDMOs Race for Slice of 50 Billion Yuan Upstream Market BigGo Finance",
-   "image": "/news/c-b794921bb7.jpg",
+   "date": "2026-12-07",
+   "summary": "Japan's Only Domestic Active Pharmaceutical Ingredient Plant for Antibiotics Completed in Toyama, Supply to Begin in 2028 to Reduce Reliance on China BigGo Finance",
+   "image": "/news/c-b765132805.jpg",
    "kind": "news"
   },
   {
-   "title": "Lerodalcibep PCSK9 Inhibitor Autoinjector BLA Accepted by China NMPA",
-   "url": "https://www.biopharminternational.com/view/pcsk9-inhibitor-lerodalcibep-autoinjector-bla-china-nmpa",
-   "source": "BioPharm International",
+   "title": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL",
+   "url": "https://www.kosmo.com.my/2026/12/04/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/",
+   "source": "Kosmo Online",
    "date": "2026-12-04",
-   "summary": "Lerodalcibep PCSK9 Inhibitor Autoinjector BLA Accepted by China NMPA BioPharm International",
-   "image": "/news/c-29df60d06e.jpg",
+   "summary": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL Kosmo Online",
+   "image": "/news/c-c01cbb1444.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "The global weight-loss drug market is entering a supercycle, with Chinese companies having secured a leading position in production capacity.",
+   "url": "https://news.futunn.com/en/post/1006603876/the-global-weight-loss-drug-market-is-entering-a-supercycle",
+   "source": "富途牛牛",
+   "date": "2026-12-06",
+   "summary": "The global weight-loss drug market is entering a supercycle, with Chinese companies having secured a leading position in production capacity. 富途牛牛",
+   "image": "",
    "kind": "news"
   }
  ]
