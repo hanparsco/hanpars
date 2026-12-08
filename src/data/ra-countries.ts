@@ -315,7 +315,7 @@ export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDes
    }
   ],
   "note": "Pazarınız listede yok mu? Ülkeyi ve ürünü bize bildirin; yaklaşım aynıdır: yol seçimi, dosya, başvuru ve gerekirse yerel ortak veya acente."
- }
+ },
  ru: (ruSite as Record<string, any>)['ra-countries:raRegHub'],   // Russian (8 Dec 2026): from site.ru.json
 };
 // Russian (8 Dec 2026): from site.ru.json.

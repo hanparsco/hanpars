@@ -132,7 +132,7 @@ const record = {
 
 <section class="section section-paper" id="services"><div class="container">
   <div class="section-head"><h2>{r.cover}</h2><p class="lede">{data.coverIntro}</p></div>
-  <ul class="ra-svc-links" aria-label={raUi[wl].servicesTitle}>{raServices.map(sv => <li><a href={L(`/regulatory-affairs/${sv.slug}`)}><span class="ra-ico" aria-hidden="true"><Icon name={sv.icon} size={20}/></span><span>{sv.t[wl].nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li>)}</ul>
+  <ul class="ra-svc-links" aria-label={raUi[wl].servicesTitle}>{raServices.map(sv => <li><a href={L(`/regulatory-affairs/${sv.slug}`)}><span class="ra-ico" aria-hidden="true"><Icon name={sv.icon} size={20}/></span><span>{(sv.t[wl] || sv.t.en).nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li>)}</ul>
   <ul class="ra-svc-links"><li><a href={L('/regulatory-affairs/drug-registration')}><span class="ra-ico" aria-hidden="true"><Icon name="globe" size={20}/></span><span>{raRegHub[wl].nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li></ul>
   <div class="ra-services">{data.services.map((group, gi) => <article class:list={['ra-group', { 'ra-group-wide': group.items.length > 5 }]}><div class="ra-group-head"><span class="ra-ico" aria-hidden="true"><Icon name={svcIcons[gi % svcIcons.length]} size={20}/></span><div><h3>{group.title}</h3>{group.kicker && <p class="ra-kicker" dir="ltr">{group.kicker}</p>}</div></div><ul class="ra-list">{group.items.map(item => <li>{item}</li>)}</ul></article>)}</div>
 </div></section>
