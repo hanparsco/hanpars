@@ -1,644 +1,644 @@
 {
- "intro": "Regulatory affairs is present at every stage of a medicine's life. We shape the development plan and regulatory strategy before the first study, build the CMC, non-clinical and clinical evidence into the dossier, steer the application through authority review towards approval, and then keep the authorisation current through every variation, renewal and change.",
- "coverIntro": "End-to-end regulatory strategy for biologics, biosimilars and small molecules, from development through approval and beyond.",
+ "intro": "Регуляторное сопровождение присутствует на каждом этапе жизненного цикла лекарственного препарата. Ещё до начала первого исследования мы формируем план разработки и регуляторную стратегию, включаем в регистрационное досье данные по качеству (CMC), доклинические и клинические материалы, сопровождаем заявку при экспертизе в уполномоченном органе вплоть до её одобрения, а затем поддерживаем актуальность регистрационного удостоверения — при каждом внесении изменений в досье, подтверждении регистрации и любых иных изменениях.",
+ "coverIntro": "Комплексная регуляторная стратегия для биологических препаратов, биоаналогов и низкомолекулярных лекарственных средств — от разработки до регистрации и на протяжении всего жизненного цикла препарата.",
  "services": [
   {
-   "title": "Development & CMC strategy",
    "items": [
-    "Regulatory design and review of comparative studies: analytical and functional biosimilarity exercises for biologics; pharmaceutical equivalence and bioequivalence programmes for small molecules",
-    "Regulatory oversight of CMC development, from cell-bank characterisation or drug-substance route selection, through specification setting and stability, to process validation and technology transfer",
-    "Comparability and change-control protocols for process, site and scale changes, for both biological and synthetic products"
-   ]
+    "Регуляторное проектирование и экспертиза сравнительных исследований: аналитические и функциональные исследования биоаналогичности для биологических препаратов; программы фармацевтической эквивалентности и биоэквивалентности для низкомолекулярных препаратов",
+    "Регуляторное сопровождение CMC-разработки: от охарактеризования банков клеток или выбора способа получения субстанции, через установление спецификаций и исследования стабильности, до валидации процесса и трансфера технологии",
+    "Протоколы сопоставимости и управления изменениями при изменениях процесса, производственной площадки и масштаба — как для биологических, так и для синтетических препаратов"
+   ],
+   "title": "Стратегия разработки и CMC"
   },
   {
-   "title": "Dossier authoring & readiness",
    "items": [
-    "CTD technical authoring and review, Modules 1–4; eCTD preparation",
-    "Regulatory and quality gap analysis prior to filing",
-    "Pre-assessment review of dossiers from the assessor's perspective"
-   ]
+    "Техническое составление и вычитка досье в формате CTD (модули 1–4); подготовка досье в формате eCTD",
+    "Анализ регуляторных и качественных пробелов до подачи досье",
+    "Предварительная экспертиза досье с позиции эксперта"
+   ],
+   "title": "Составление регистрационного досье и готовность к подаче"
   },
   {
-   "title": "Agency interaction & intelligence",
    "items": [
-    "Scientific advice and pre-submission meeting strategy, briefing documents and preparation (EMA, MHRA, national agencies)",
-    "Structured responses to agency questions and deficiency letters",
-    "Local requirement mapping and regional regulatory intelligence"
-   ]
+    "Стратегия научных консультаций и встреч до подачи досье, подготовка брифинг-документов (EMA, MHRA, национальные уполномоченные органы)",
+    "Структурированные ответы на запросы регулятора и замечания экспертной организации",
+    "Систематизация локальных требований и региональная регуляторная аналитика"
+   ],
+   "title": "Взаимодействие с регуляторами и регуляторная аналитика"
   },
   {
-   "title": "Post-approval & lifecycle",
    "items": [
-    "Variations, amendments and renewals across regions",
-    "Post-approval commitments and their follow-up with agencies",
-    "Regulatory assessment of post-approval process, site and supplier changes"
-   ]
+    "Внесение изменений в регистрационное досье, поправки и подтверждение регистрации в различных регионах",
+    "Послерегистрационные обязательства и контроль их исполнения во взаимодействии с регуляторами",
+    "Регуляторная оценка послерегистрационных изменений процесса, производственной площадки и поставщиков"
+   ],
+   "title": "Послерегистрационное сопровождение и жизненный цикл препарата"
   },
   {
-   "title": "GMP & quality compliance",
+   "items": [
+    "Анализ пробелов GMP: оценка производственных и контрольных площадок на соответствие требованиям EU GMP (включая Приложения 1 и 2), PIC/S и WHO",
+    "Готовность к инспекциям: тренировочные инспекции, подготовка к предрегистрационным инспекциям и тренинг команд front room / back room (взаимодействие с инспекторами и оперативное документальное обеспечение)",
+    "Ответы на замечания по итогам инспекций: анализ первопричин, планы корректирующих и предупреждающих действий (CAPA) и пакеты подтверждающих материалов для последующего представления регулятору",
+    "Site Master File, заявления на получение сертификата GMP и разрешения на производство; декларации QP для импортируемой продукции",
+    "Проектирование и анализ фармацевтической системы качества: управление изменениями, отклонения, OOS, рекламации и обзор качества продукции",
+    "Оценка целостности данных",
+    "Квалификация поставщиков и контрактных производственных организаций (CMO): аудиты, соглашения по качеству и технические соглашения, постоянный контроль",
+    "Согласованность GMP-документации с регистрационным досье: валидация, стабильность и серийные записи, полностью соответствующие данным CTD"
+   ],
    "kicker": "EU GMP · PIC/S · WHO GMP · ICH Q7–Q12",
-   "items": [
-    "GMP gap assessment of manufacturing and testing sites against EU GMP (including Annex 1 and Annex 2), PIC/S and WHO requirements",
-    "Inspection readiness: mock inspections, pre-approval inspection preparation and front-room / back-room coaching",
-    "Response to inspection findings: root-cause analysis, CAPA plans and follow-up evidence packages for the agency",
-    "Site Master File, GMP certificate and manufacturing-authorisation applications; QP declarations for imported products",
-    "Pharmaceutical quality system design and review: change control, deviations, OOS, complaints and product quality review",
-    "Data integrity assessment",
-    "Supplier and CMO qualification: audits, quality and technical agreements, and ongoing oversight",
-    "Alignment of GMP documentation with the dossier: validation, stability and batch records that say the same thing the CTD says"
-   ]
+   "title": "Соответствие требованиям GMP и качества"
   }
  ],
- "fileIntro": "Select an authority to see the submission routes we handle there. Authorities are grouped the way the industry ranks them: WHO-Listed Authorities and long-standing ICH regulators first, then other ICH members and observers, regional procedures and national reliance routes.",
+ "fileIntro": "Выберите регуляторный орган, чтобы увидеть процедуры подачи регистрационных досье, по которым мы работаем в этой юрисдикции. Органы сгруппированы в соответствии с принятой в отрасли системой ранжирования: сначала — органы, включённые в перечень ВОЗ, и регуляторы с многолетним участием в ICH, затем — остальные члены и наблюдатели ICH, а также региональные процедуры и национальные процедуры, основанные на признании решений других регуляторных органов.",
  "tiers": [
   {
-   "num": "01",
-   "name": "Stringent regulatory authorities",
-   "sub": "WHO-Listed Authorities · established ICH regulators",
    "authorities": [
     {
-     "id": "ema",
-     "short": "EMA",
-     "name": "European Medicines Agency",
-     "region": "European Union · EEA",
+     "footnote": "Все процедуры ЕС, включая CEP и ASMF (EDQM) для фармацевтических субстанций (АФС).",
      "format": "eCTD",
-     "footnote": "All EU procedures, including EDQM CEP and ASMF for active substances.",
+     "id": "ema",
+     "name": "Европейское агентство по лекарственным средствам",
      "procedures": [
       {
-       "name": "Centralised Procedure (CP)",
-       "note": "Single application assessed by CHMP; mandatory for biotech-derived products and biosimilars. One authorisation valid in all EU/EEA states."
+       "name": "Централизованная процедура (CP)",
+       "note": "Единая заявка, которую рассматривает CHMP; обязательна для биотехнологических препаратов и биоаналогов. Одно регистрационное удостоверение действительно во всех государствах ЕС/ЕЭЗ."
       },
       {
-       "name": "Decentralised Procedure (DCP)",
-       "note": "Simultaneous application in several member states with a Reference Member State; the usual route for generics."
+       "name": "Децентрализованная процедура (DCP)",
+       "note": "Одновременная подача заявки в несколько государств-членов с назначением референтного государства-члена; обычный путь для воспроизведённых препаратов."
       },
       {
-       "name": "Mutual Recognition Procedure (MRP)",
-       "note": "Extension of an existing national authorisation to further member states."
+       "name": "Процедура взаимного признания (MRP)",
+       "note": "Распространение уже выданного национального регистрационного удостоверения на другие государства-члены."
       },
       {
-       "name": "National procedure",
-       "note": "Single-country authorisation where the product is not intended for other EU markets."
+       "name": "Национальная процедура",
+       "note": "Регистрация в одной стране, если вывод препарата на другие рынки ЕС не планируется."
       },
       {
-       "name": "Scientific advice & pre-submission",
-       "note": "CHMP/SAWP scientific advice, pre-submission meetings and eligibility requests before filing."
+       "name": "Научные консультации и подготовка к подаче досье",
+       "note": "Научные консультации CHMP/SAWP, встречи до подачи досье и запросы о применимости процедуры."
       },
       {
-       "name": "CEP and ASMF (EDQM)",
-       "note": "Certificate of Suitability or Active Substance Master File so the API can be referenced in any EU dossier."
+       "name": "Сертификаты CEP и досье ASMF (EDQM)",
+       "note": "Сертификат пригодности или досье на субстанцию (ASMF), позволяющие ссылаться на фармацевтическую субстанцию в любом регистрационном досье ЕС."
       }
-     ]
+     ],
+     "region": "Европейский союз · ЕЭЗ",
+     "short": "EMA"
     },
     {
-     "id": "fda",
-     "short": "FDA",
-     "name": "U.S. Food and Drug Administration",
-     "region": "United States",
+     "footnote": "Процедуры CDER и CBER; DMF типа II на фармацевтические субстанции (АФС).",
      "format": "eCTD",
-     "footnote": "CDER and CBER routes; Type II DMFs for active substances.",
+     "id": "fda",
+     "name": "Управление по контролю за качеством пищевых продуктов и лекарственных средств США",
      "procedures": [
       {
        "name": "NDA — 505(b)(1)",
-       "note": "Full new drug application with complete safety and efficacy data."
+       "note": "Полная заявка на регистрацию нового препарата с полным комплектом данных о безопасности и эффективности."
       },
       {
        "name": "NDA — 505(b)(2)",
-       "note": "Relies in part on published data or a listed drug; the route for reformulations and new indications."
+       "note": "Частично опирается на опубликованные данные или данные препарата из перечня; путь для новых лекарственных форм и новых показаний к применению."
       },
       {
        "name": "ANDA — 505(j)",
-       "note": "Abbreviated application for generics, demonstrating bioequivalence to the reference listed drug."
+       "note": "Упрощённая заявка на воспроизведённый препарат, подтверждающая биоэквивалентность референтному препарату из перечня."
       },
       {
-       "name": "BLA — 351(a) and 351(k)",
-       "note": "Biologics License Application (the FDA's formal name); 351(k) is the biosimilar and interchangeable pathway."
+       "name": "BLA — 351(a) и 351(k)",
+       "note": "Заявка на лицензирование биологического препарата (официальное наименование FDA); 351(k) — путь для биоаналогов и взаимозаменяемых биопрепаратов."
       },
       {
-       "name": "Pre-IND / Type B–C meetings",
-       "note": "Formal meeting requests, briefing packages and written responses."
+       "name": "Встречи Pre-IND / встречи типов B–C",
+       "note": "Официальные запросы на проведение встреч, брифинг-пакеты и письменные ответы."
       },
       {
-       "name": "Drug Master File (Type II)",
-       "note": "Confidential API, intermediate or packaging information referenced by the applicant."
+       "name": "Drug Master File (тип II)",
+       "note": "Конфиденциальные сведения о фармацевтической субстанции, промежуточных продуктах или упаковке, на которые ссылается заявитель."
       }
-     ]
+     ],
+     "region": "США",
+     "short": "FDA"
     },
     {
+     "footnote": "Процедуры после брексита для Великобритании и Северной Ирландии.",
+     "format": "eCTD",
      "id": "mhra",
-     "short": "MHRA",
-     "name": "Medicines and Healthcare products Regulatory Agency",
-     "region": "United Kingdom",
-     "format": "eCTD",
-     "footnote": "Post-Brexit routes for Great Britain and Northern Ireland.",
+     "name": "Агентство по регулированию лекарственных средств и изделий медицинского назначения",
      "procedures": [
       {
-       "name": "National marketing authorisation",
-       "note": "Full UK assessment under the 150-day national procedure."
+       "name": "Национальная регистрация",
+       "note": "Полная экспертиза в Великобритании по национальной процедуре продолжительностью 150 дней."
       },
       {
-       "name": "International Recognition Procedure (IRP)",
-       "note": "Reliance on an approval from a Reference Regulator (EMA, FDA, Swissmedic, Health Canada, TGA and others); Route A or B."
+       "name": "Процедура международного признания (IRP)",
+       "note": "Признание одобрения, выданного референтным регулятором (EMA, FDA, Swissmedic, Health Canada, TGA и др.); маршрут A или B."
       },
       {
-       "name": "Scientific advice",
-       "note": "MHRA scientific advice meetings and written advice before submission."
+       "name": "Научные консультации",
+       "note": "Встречи по научным консультациям MHRA и письменные рекомендации до подачи досье."
       },
       {
-       "name": "Variations and renewals",
-       "note": "Type IA/IB/II variations and renewals aligned to the EU framework."
+       "name": "Внесение изменений в регистрационное досье и подтверждение регистрации",
+       "note": "Изменения типов IA/IB/II и подтверждение регистрации в соответствии с нормативной базой ЕС."
       }
-     ]
+     ],
+     "region": "Великобритания",
+     "short": "MHRA"
     },
     {
+     "footnote": "Стандартная, ускоренная процедуры и процедура на основе иностранной регистрации.",
+     "format": "eCTD",
      "id": "swissmedic",
-     "short": "Swissmedic",
-     "name": "Swiss Agency for Therapeutic Products",
-     "region": "Switzerland",
-     "format": "eCTD",
-     "footnote": "Standard, fast-track and foreign-approval-based procedures.",
+     "name": "Швейцарское агентство по терапевтическим продуктам",
      "procedures": [
       {
-       "name": "Standard authorisation",
-       "note": "Full assessment of a new active substance or a known active substance."
+       "name": "Стандартная регистрация",
+       "note": "Полная экспертиза новой или уже известной фармацевтической субстанции (АФС)."
       },
       {
-       "name": "Procedure with prior foreign approval (Art. 13 TPA)",
-       "note": "Reduced assessment relying on an authorisation from a comparable foreign authority."
+       "name": "Процедура на основе ранее полученной иностранной регистрации (ст. 13 TPA)",
+       "note": "Сокращённая экспертиза на основе регистрационного удостоверения, выданного сопоставимым иностранным регулятором."
       },
       {
-       "name": "Fast-track and temporary authorisation",
-       "note": "Accelerated routes for medicines meeting an urgent medical need."
+       "name": "Ускоренная и временная регистрация",
+       "note": "Ускоренные пути регистрации для препаратов, отвечающих неотложной медицинской потребности."
       },
       {
-       "name": "Pre-submission meeting",
-       "note": "Scientific and procedural advice before filing."
+       "name": "Встреча до подачи досье",
+       "note": "Научные и процедурные консультации до подачи досье."
       }
-     ]
+     ],
+     "region": "Швейцария",
+     "short": "Swissmedic"
     },
     {
+     "footnote": "Экспертиза в PMDA, одобрение в MHLW; модули 1 и 2 на японском языке.",
+     "format": "eCTD",
      "id": "pmda",
-     "short": "PMDA",
-     "name": "Pharmaceuticals and Medical Devices Agency",
-     "region": "Japan",
-     "format": "eCTD",
-     "footnote": "PMDA review, MHLW approval; Japanese-language Module 1 and 2.",
+     "name": "Агентство по лекарственным средствам и медицинским изделиям",
      "procedures": [
       {
-       "name": "New drug application (J-NDA)",
-       "note": "Full application including Japanese bridging or local clinical data where required."
+       "name": "Заявка на регистрацию нового препарата (J-NDA)",
+       "note": "Полная заявка, включающая при необходимости данные бриджинга для Японии или локальные клинические данные."
       },
       {
-       "name": "Biosimilar application",
-       "note": "Comparability-based application under the Japanese biosimilar guideline."
+       "name": "Заявка на биоаналоговый препарат",
+       "note": "Заявка, основанная на сопоставимости, в соответствии с японским руководством по биоаналоговым препаратам."
       },
       {
-       "name": "Generic application",
-       "note": "Bioequivalence-based application with Japanese specification requirements."
+       "name": "Заявка на воспроизведённый препарат",
+       "note": "Заявка на основе биоэквивалентности с учётом японских требований к спецификациям."
       },
       {
-       "name": "PMDA consultation",
-       "note": "Formal clinical and quality consultations before submission."
+       "name": "Консультации PMDA",
+       "note": "Официальные консультации по клиническим вопросам и качеству до подачи досье."
       }
-     ]
+     ],
+     "region": "Япония",
+     "short": "PMDA"
     },
     {
-     "id": "hc",
-     "short": "Health Canada",
-     "name": "Health Canada",
-     "region": "Canada",
+     "footnote": "Единый шлюз для электронных заявок; двуязычная маркировка.",
      "format": "eCTD",
-     "footnote": "Common Electronic Submissions Gateway; bilingual labelling.",
+     "id": "hc",
+     "name": "Министерство здравоохранения Канады",
      "procedures": [
       {
-       "name": "New Drug Submission (NDS)",
-       "note": "Full submission for a new active substance or new indication."
+       "name": "Заявка на новый лекарственный препарат (NDS)",
+       "note": "Полная заявка для новой фармацевтической субстанции (АФС) или нового показания к применению."
       },
       {
-       "name": "Abbreviated New Drug Submission (ANDS)",
-       "note": "Generic submission demonstrating bioequivalence to the Canadian reference product."
+       "name": "Упрощённая заявка на новый лекарственный препарат (ANDS)",
+       "note": "Заявка на воспроизведённый препарат, подтверждающая биоэквивалентность канадскому референтному препарату."
       },
       {
-       "name": "Biosimilar NDS",
-       "note": "Comparability-based submission under the Canadian biosimilar guidance."
+       "name": "Заявка NDS на биоаналоговый препарат",
+       "note": "Заявка, основанная на сопоставимости, в соответствии с канадским руководством по биоаналоговым препаратам."
       },
       {
        "name": "Drug Master File",
-       "note": "API and other master files referenced in the submission."
+       "note": "Мастер-файлы на фармацевтические субстанции и другие мастер-файлы, на которые есть ссылки в заявке."
       }
-     ]
+     ],
+     "region": "Канада",
+     "short": "Health Canada"
     },
     {
+     "footnote": "Регистрация в реестре ARTG; признание решений сопоставимых зарубежных регуляторов.",
+     "format": "eCTD",
      "id": "tga",
-     "short": "TGA",
-     "name": "Therapeutic Goods Administration",
-     "region": "Australia",
-     "format": "eCTD",
-     "footnote": "Registration on the ARTG; comparable-overseas-regulator reliance.",
+     "name": "Управление по контролю за терапевтическими товарами",
      "procedures": [
       {
-       "name": "Category 1 registration",
-       "note": "Full evaluation of a new prescription medicine."
+       "name": "Регистрация по категории 1",
+       "note": "Полная экспертиза нового рецептурного препарата."
       },
       {
-       "name": "COR-A / COR-B reliance pathways",
-       "note": "Abbreviated evaluation relying on an unredacted assessment report from a comparable overseas regulator."
+       "name": "Процедуры признания решений COR-A / COR-B",
+       "note": "Сокращённая экспертиза на основе полного отчёта об экспертизе сопоставимого зарубежного регулятора."
       },
       {
-       "name": "Generic registration",
-       "note": "Bioequivalence-based application against the Australian reference product."
+       "name": "Регистрация воспроизведённого препарата",
+       "note": "Заявка на основе биоэквивалентности австралийскому референтному препарату."
       },
       {
-       "name": "Pre-submission planning form",
-       "note": "Mandatory pre-submission step defining the dossier and timetable."
+       "name": "Форма планирования до подачи досье",
+       "note": "Обязательный этап до подачи, определяющий содержание досье и график работ."
       }
-     ]
+     ],
+     "region": "Австралия",
+     "short": "TGA"
     }
-   ]
+   ],
+   "name": "Строгие регуляторные органы",
+   "num": "01",
+   "sub": "Органы, включённые в перечень ВОЗ · признанные регуляторы, применяющие стандарты ICH"
   },
   {
-   "num": "02",
-   "name": "ICH members and observers",
-   "sub": "WHO maturity level 3–4 national authorities",
    "authorities": [
     {
+     "footnote": "Досье на португальском языке; обязательное условие — сертификация GMP всех производственных площадок.",
+     "format": "CTD",
      "id": "anvisa",
-     "short": "ANVISA",
      "name": "Agência Nacional de Vigilância Sanitária",
-     "region": "Brazil",
-     "format": "CTD",
-     "footnote": "Portuguese-language dossier; GMP certification of all sites is a prerequisite.",
      "procedures": [
       {
-       "name": "New medicine registration",
-       "note": "Full registration of a new synthetic molecule or a new fixed-dose combination."
+       "name": "Регистрация нового лекарственного препарата",
+       "note": "Полная регистрация новой синтетической молекулы или новой фиксированной комбинированной лекарственной формы."
       },
       {
-       "name": "Generic and similar medicines",
-       "note": "Bioequivalence and pharmaceutical equivalence against the Brazilian comparator."
+       "name": "Генерические и аналогичные препараты",
+       "note": "Биоэквивалентность и фармацевтическая эквивалентность в сравнении с бразильским референтным препаратом."
       },
       {
-       "name": "Biological products",
-       "note": "Comparability (biosimilar) or individual development pathway."
+       "name": "Биологические лекарственные препараты",
+       "note": "Путь на основе сопоставимости (биоаналоговый) либо путь самостоятельной разработки."
       },
       {
-       "name": "Optimised analysis (reliance)",
-       "note": "Reduced assessment for products approved by an Equivalent Foreign Regulatory Authority."
+       "name": "Оптимизированная экспертиза (reliance)",
+       "note": "Сокращённая экспертиза для препаратов, зарегистрированных эквивалентным иностранным регуляторным органом."
       },
       {
-       "name": "Post-registration changes",
-       "note": "Variations and renewals under the ANVISA change categories."
+       "name": "Пострегистрационные изменения",
+       "note": "Внесение изменений в регистрационное досье и подтверждение регистрации в соответствии с категориями изменений ANVISA."
       }
-     ]
+     ],
+     "region": "Бразилия",
+     "short": "ANVISA"
     },
     {
+     "footnote": "Досье на китайском языке; техническая экспертиза в CDE.",
+     "format": "eCTD",
      "id": "nmpa",
-     "short": "NMPA",
      "name": "National Medical Products Administration",
-     "region": "China",
-     "format": "eCTD",
-     "footnote": "Chinese-language dossier; CDE technical review.",
      "procedures": [
       {
-       "name": "Imported drug registration (Class 5)",
-       "note": "Registration of a product already approved abroad, with Chinese clinical data where required."
+       "name": "Регистрация импортируемого препарата (категория 5)",
+       "note": "Регистрация препарата, уже зарегистрированного за рубежом; при необходимости представляются китайские клинические данные."
       },
       {
-       "name": "New drug application (Class 1–2)",
-       "note": "Innovative or improved new drugs under the 2020 Drug Registration Regulation."
+       "name": "Заявка на новый препарат (категории 1–2)",
+       "note": "Инновационные или улучшенные новые препараты в соответствии с Положением о регистрации лекарственных препаратов 2020 года."
       },
       {
-       "name": "Biosimilar application",
-       "note": "Comparability-based application under NMPA biosimilar guidance."
+       "name": "Заявка на биоаналоговый препарат",
+       "note": "Заявка на основе сопоставимости в соответствии с руководством NMPA по биоаналоговым препаратам."
       },
       {
-       "name": "API / excipient / packaging platform filing",
-       "note": "DMF-type registration on the CDE platform, linked to the drug application."
+       "name": "Подача сведений об АФС, вспомогательных веществах и упаковке через платформу",
+       "note": "Регистрация по типу DMF на платформе CDE с привязкой к заявке на лекарственный препарат."
       },
       {
-       "name": "Pre-submission communication",
-       "note": "CDE consultation meetings before filing."
+       "name": "Консультации до подачи заявки",
+       "note": "Консультационные совещания с CDE до подачи досье."
       }
-     ]
+     ],
+     "region": "Китай",
+     "short": "NMPA"
     },
     {
+     "footnote": "Нормативная база, гармонизированная с ЕС; инспекция производственной площадки на соответствие GMP до регистрации.",
+     "format": "eCTD",
      "id": "titck",
-     "short": "TİTCK",
      "name": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
-     "region": "Türkiye",
-     "format": "eCTD",
-     "footnote": "EU-aligned framework; on-site GMP inspection before authorisation.",
      "procedures": [
       {
-       "name": "Marketing authorisation application",
-       "note": "National application in CTD/eCTD format under the EU-aligned regulation."
+       "name": "Заявка на получение регистрационного удостоверения",
+       "note": "Национальная заявка в формате CTD/eCTD в соответствии с регламентом, гармонизированным с законодательством ЕС."
       },
       {
-       "name": "Biosimilar application",
-       "note": "Comparability-based application under the Turkish biosimilar guideline."
+       "name": "Заявка на биоаналоговый препарат",
+       "note": "Заявка на основе сопоставимости в соответствии с турецким руководством по биоаналоговым препаратам."
       },
       {
-       "name": "GMP certificate application",
-       "note": "Inspection of foreign manufacturing sites as a prerequisite to authorisation."
+       "name": "Заявка на получение сертификата GMP",
+       "note": "Инспекция зарубежных производственных площадок — обязательное условие регистрации."
       },
       {
-       "name": "Variations and renewals",
-       "note": "Type IA/IB/II variations mirroring the EU classification."
+       "name": "Внесение изменений и подтверждение регистрации",
+       "note": "Изменения типов IA/IB/II по аналогии с классификацией ЕС."
       }
-     ]
+     ],
+     "region": "Турция",
+     "short": "TİTCK"
     },
     {
+     "footnote": "Национальная процедура наряду с централизованной процедурой ССАГПЗ.",
+     "format": "eCTD",
      "id": "sfda",
-     "short": "SFDA",
      "name": "Saudi Food and Drug Authority",
-     "region": "Saudi Arabia",
-     "format": "eCTD",
-     "footnote": "National route alongside the GCC centralised procedure.",
      "procedures": [
       {
-       "name": "New drug registration",
-       "note": "Full national application for a new active substance."
+       "name": "Регистрация нового препарата",
+       "note": "Полная национальная заявка на новую активную субстанцию."
       },
       {
-       "name": "Generic and biosimilar registration",
-       "note": "Bioequivalence or comparability-based applications."
+       "name": "Регистрация генерических и биоаналоговых препаратов",
+       "note": "Заявки на основе биоэквивалентности или сопоставимости."
       },
       {
-       "name": "Verification and abridged pathways",
-       "note": "Reduced review for products approved by a reference authority."
+       "name": "Процедуры верификации и сокращённой экспертизы",
+       "note": "Сокращённая экспертиза для препаратов, зарегистрированных референтным регуляторным органом."
       },
       {
-       "name": "Site registration and GMP",
-       "note": "Registration of the manufacturing site and GMP clearance before filing."
+       "name": "Регистрация производственной площадки и GMP",
+       "note": "Регистрация производственной площадки и подтверждение соответствия GMP до подачи заявки."
       }
-     ]
+     ],
+     "region": "Саудовская Аравия",
+     "short": "SFDA"
     },
     {
+     "footnote": "Досье на испанском языке; соглашения об эквивалентности с референтными регуляторными органами.",
+     "format": "CTD",
      "id": "cofepris",
-     "short": "COFEPRIS",
      "name": "Comisión Federal para la Protección contra Riesgos Sanitarios",
-     "region": "Mexico",
-     "format": "CTD",
-     "footnote": "Spanish-language dossier; equivalence agreements with reference regulators.",
      "procedures": [
       {
-       "name": "New molecule registration",
-       "note": "Full registration after the New Molecule Committee opinion."
+       "name": "Регистрация новой молекулы",
+       "note": "Полная регистрация после заключения Комитета по новым молекулам."
       },
       {
-       "name": "Generic registration",
-       "note": "Bioequivalence-based registration against the Mexican reference product."
+       "name": "Регистрация генерического препарата",
+       "note": "Регистрация на основе биоэквивалентности в сравнении с мексиканским референтным препаратом."
       },
       {
-       "name": "Biotechnological and biocomparable products",
-       "note": "Comparability-based application for biosimilars."
+       "name": "Биотехнологические и биоаналогичные препараты",
+       "note": "Заявка на основе сопоставимости для биоаналоговых препаратов."
       },
       {
-       "name": "Equivalence-agreement reliance",
-       "note": "Expedited review for products approved by FDA, EMA, Health Canada, Swissmedic, TGA and others."
+       "name": "Признание решений в рамках соглашений об эквивалентности",
+       "note": "Ускоренная экспертиза для препаратов, зарегистрированных FDA, EMA, Health Canada, Swissmedic, TGA и другими органами."
       }
-     ]
+     ],
+     "region": "Мексика",
+     "short": "COFEPRIS"
     },
     {
+     "footnote": "Уполномоченный орган уровня зрелости 3 по классификации ВОЗ.",
+     "format": "CTD",
      "id": "eda",
-     "short": "EDA",
      "name": "Egyptian Drug Authority",
-     "region": "Egypt",
-     "format": "CTD",
-     "footnote": "WHO maturity level 3 authority.",
      "procedures": [
       {
-       "name": "Marketing authorisation",
-       "note": "National registration in CTD format."
+       "name": "Получение регистрационного удостоверения",
+       "note": "Национальная регистрация в формате CTD."
       },
       {
-       "name": "Biosimilar registration",
-       "note": "Comparability-based application under EDA biosimilar guidelines."
+       "name": "Регистрация биоаналогового препарата",
+       "note": "Заявка на основе сопоставимости в соответствии с руководством EDA по биоаналоговым препаратам."
       },
       {
-       "name": "Reliance pathway",
-       "note": "Abridged review for products approved by a stringent authority."
+       "name": "Процедура reliance",
+       "note": "Сокращённая экспертиза для препаратов, зарегистрированных органом строгого регулирования."
       },
       {
-       "name": "Variations and re-registration",
-       "note": "Post-approval changes and periodic re-registration."
+       "name": "Внесение изменений и перерегистрация",
+       "note": "Послерегистрационные изменения и периодическая перерегистрация."
       }
-     ]
+     ],
+     "region": "Египет",
+     "short": "EDA"
     },
     {
+     "footnote": "Процедуры reliance и совместной экспертизы.",
+     "format": "eCTD",
      "id": "sahpra",
-     "short": "SAHPRA",
      "name": "South African Health Products Regulatory Authority",
-     "region": "South Africa",
-     "format": "eCTD",
-     "footnote": "Reliance and collaborative review routes.",
      "procedures": [
       {
-       "name": "New registration application",
-       "note": "Full national assessment in eCTD format."
+       "name": "Новая заявка на регистрацию",
+       "note": "Полная национальная экспертиза в формате eCTD."
       },
       {
-       "name": "Reliance (abridged) review",
-       "note": "Reduced assessment for products approved by a recognised regulatory authority."
+       "name": "Сокращённая экспертиза (reliance)",
+       "note": "Сокращённая экспертиза для препаратов, зарегистрированных признанным регуляторным органом."
       },
       {
-       "name": "Biosimilar application",
-       "note": "Comparability-based application under SAHPRA biosimilar guidance."
+       "name": "Заявка на биоаналоговый препарат",
+       "note": "Заявка на основе сопоставимости в соответствии с руководством SAHPRA по биоаналоговым препаратам."
       },
       {
-       "name": "Amendments and renewals",
-       "note": "Post-registration changes and periodic renewals."
+       "name": "Внесение изменений и подтверждение регистрации",
+       "note": "Пострегистрационные изменения и периодическое подтверждение регистрации."
       }
-     ]
+     ],
+     "region": "ЮАР",
+     "short": "SAHPRA"
     }
-   ]
+   ],
+   "name": "Члены и наблюдатели ICH",
+   "num": "02",
+   "sub": "Национальные уполномоченные органы уровня зрелости 3–4 по классификации ВОЗ"
   },
   {
-   "num": "03",
-   "name": "Regional harmonised procedures",
-   "sub": "One dossier, several member states",
    "authorities": [
     {
+     "footnote": "Централизованная процедура GCC-DR с параллельной подачей заявок на национальном уровне.",
+     "format": "eCTD",
      "id": "gcc",
-     "short": "GCC centralised",
-     "name": "GCC Centralised Registration",
-     "region": "Saudi Arabia · UAE · Kuwait · Qatar · Oman · Bahrain",
-     "format": "eCTD",
-     "footnote": "GCC-DR centralised procedure with national filings alongside.",
+     "name": "Централизованная регистрация в странах Персидского залива (ССАГПЗ)",
      "procedures": [
       {
-       "name": "Centralised registration (GCC-DR)",
-       "note": "Single application assessed for all member states, followed by national pricing and listing."
+       "name": "Централизованная регистрация (GCC-DR)",
+       "note": "Единая заявка проходит экспертизу для всех государств-членов, далее следуют национальные процедуры ценообразования и включения в перечни."
       },
       {
-       "name": "National registration",
-       "note": "Direct filings with each national authority where the centralised route is not used."
+       "name": "Национальная регистрация",
+       "note": "Прямая подача заявок в уполномоченные органы каждого государства в случаях, когда централизованная процедура не применяется."
       },
       {
-       "name": "Site registration and GMP",
-       "note": "Registration of manufacturing sites, including GCC GMP inspections."
+       "name": "Регистрация производственных площадок и GMP",
+       "note": "Регистрация производственных площадок, включая инспекции GMP ССАГПЗ."
       },
       {
-       "name": "CPP and legalisation",
-       "note": "Certificates of Pharmaceutical Product and document legalisation requirements."
+       "name": "CPP и легализация документов",
+       "note": "Требования к сертификатам фармацевтического продукта (CPP) и легализации документов."
       }
-     ]
+     ],
+     "region": "Саудовская Аравия · ОАЭ · Кувейт · Катар · Оман · Бахрейн",
+     "short": "Централизованная процедура ССАГПЗ"
     },
     {
-     "id": "eaeu",
-     "short": "EAEU unified",
-     "name": "EAEU Unified Registration",
-     "region": "Russia · Kazakhstan · Belarus · Armenia · Kyrgyzstan",
+     "footnote": "Единые правила Евразийского экономического союза.",
      "format": "eCTD",
-     "footnote": "Common rules of the Eurasian Economic Union.",
+     "id": "eaeu",
+     "name": "Единая регистрация в ЕАЭС",
      "procedures": [
       {
-       "name": "Mutual recognition procedure",
-       "note": "Assessment by a Reference State, recognised by the chosen Recognition States."
+       "name": "Процедура взаимного признания",
+       "note": "Экспертиза проводится референтным государством-членом, её результаты признаются выбранными государствами признания."
       },
       {
-       "name": "Decentralised procedure",
-       "note": "Simultaneous assessment by several member states."
+       "name": "Децентрализованная процедура",
+       "note": "Одновременная экспертиза в нескольких государствах-членах."
       },
       {
-       "name": "Bringing national registrations into line",
-       "note": "Transition of legacy national dossiers to the Union format."
+       "name": "Приведение национальных регистраций в соответствие",
+       "note": "Перевод ранее сформированных национальных досье в формат Союза."
       },
       {
-       "name": "GMP inspection (EAEU)",
-       "note": "Union GMP certificate as a prerequisite for registration."
+       "name": "Инспекция GMP (ЕАЭС)",
+       "note": "Сертификат GMP Союза — обязательное условие регистрации."
       }
-     ]
+     ],
+     "region": "Россия · Казахстан · Беларусь · Армения · Кыргызстан",
+     "short": "Единая процедура ЕАЭС"
     }
-   ]
+   ],
+   "name": "Региональные гармонизированные процедуры",
+   "num": "03",
+   "sub": "Одно регистрационное досье — несколько государств-членов"
   },
   {
-   "num": "04",
-   "name": "National authorities with reliance pathways",
-   "sub": "Build on a reference approval",
    "authorities": [
     {
+     "footnote": "Досье на испанском языке; требуются сертификат фармацевтической продукции (CPP) и сертификат GMP.",
+     "format": "CTD",
      "id": "latam",
-     "short": "LATAM",
-     "name": "Latin America — national authorities",
+     "name": "Латинская Америка — национальные уполномоченные органы",
+     "procedures": [
+      {
+       "name": "Национальная регистрация",
+       "note": "Полная заявка в каждый национальный уполномоченный орган."
+      },
+      {
+       "name": "Опора на референтное одобрение и сокращённая экспертиза",
+       "note": "Сокращённая экспертиза на основе одобрения органом строгого регулирования и публичного отчёта об экспертизе."
+      },
+      {
+       "name": "Подтверждение регистрации и внесение изменений",
+       "note": "Категории пострегистрационных изменений, специфичные для каждой страны."
+      }
+     ],
      "region": "INVIMA · ANMAT · DIGEMID · ISP",
-     "format": "CTD",
-     "footnote": "Spanish-language dossiers; CPP and GMP certification required.",
-     "procedures": [
-      {
-       "name": "National registration",
-       "note": "Full application with each national authority."
-      },
-      {
-       "name": "Reliance and abridged review",
-       "note": "Reduced assessment relying on a stringent-authority approval and public assessment report."
-      },
-      {
-       "name": "Renewals and variations",
-       "note": "Country-specific post-approval change categories."
-      }
-     ]
+     "short": "LATAM"
     },
     {
+     "footnote": "Включая получение регистрационного удостоверения (IRC) в Иране и каналы экстренного импорта.",
+     "format": "CTD",
      "id": "mena",
-     "short": "MENA",
-     "name": "Middle East and North Africa — national authorities",
-     "region": "IFDA (Iran) · Iraq · Jordan · Lebanon",
-     "format": "CTD",
-     "footnote": "Including Iran’s IRC registration and emergency-import routes.",
+     "name": "Ближний Восток и Северная Африка — национальные уполномоченные органы",
      "procedures": [
       {
-       "name": "IFDA registration (IRC)",
-       "note": "Iranian registration via the IRC, including import licensing and pricing."
+       "name": "Регистрация в IFDA (IRC)",
+       "note": "Регистрация в Иране на основе IRC, включая лицензирование импорта и согласование цены."
       },
       {
-       "name": "Emergency and unlicensed import",
-       "note": "Case-by-case import authorisation for urgently needed medicines."
+       "name": "Экстренный импорт и импорт незарегистрированных препаратов",
+       "note": "Разрешение на импорт в индивидуальном порядке для остро необходимых лекарственных средств."
       },
       {
-       "name": "National registration",
-       "note": "Direct filings with Iraqi, Jordanian and Lebanese authorities."
+       "name": "Национальная регистрация",
+       "note": "Прямая подача заявок в уполномоченные органы Ирака, Иордании и Ливана."
       },
       {
-       "name": "Variations and renewals",
-       "note": "Post-approval changes under each national framework."
+       "name": "Внесение изменений и подтверждение регистрации",
+       "note": "Пострегистрационные изменения в рамках национальных требований каждой страны."
       }
-     ]
+     ],
+     "region": "IFDA (Иранское управление по контролю за продуктами и лекарствами) · Ирак · Иордания · Ливан",
+     "short": "MENA"
     },
     {
+     "footnote": "Досье на русском языке и требования к местным референтным препаратам.",
+     "format": "CTD",
      "id": "cis",
-     "short": "CIS",
-     "name": "CIS — national authorities outside the EAEU",
-     "region": "Uzbekistan · Azerbaijan · Georgia",
-     "format": "CTD",
-     "footnote": "Russian-language dossiers and local reference requirements.",
+     "name": "СНГ — национальные уполномоченные органы вне ЕАЭС",
      "procedures": [
       {
-       "name": "National registration",
-       "note": "Full application under each national regulation."
+       "name": "Национальная регистрация",
+       "note": "Полная заявка в соответствии с национальными нормативными требованиями каждой страны."
       },
       {
-       "name": "Accelerated registration",
-       "note": "Reduced review for products approved by a stringent authority."
+       "name": "Ускоренная регистрация",
+       "note": "Сокращённая экспертиза для препаратов, одобренных органом строгого регулирования."
       },
       {
-       "name": "Re-registration",
-       "note": "Periodic renewal of national authorisations."
+       "name": "Перерегистрация",
+       "note": "Периодическое подтверждение действия национальных регистрационных удостоверений."
       }
-     ]
+     ],
+     "region": "Узбекистан · Азербайджан · Грузия",
+     "short": "CIS"
     },
     {
-     "id": "africa",
-     "short": "Africa",
-     "name": "Africa — national and collaborative routes",
-     "region": "NAFDAC · PPB · FDA Ghana · TMDA",
+     "footnote": "Национальные и совместные (ZaZiBoNa, AMA) процедуры экспертизы.",
      "format": "CTD",
-     "footnote": "National and collaborative (ZaZiBoNa, AMA) assessment routes.",
+     "id": "africa",
+     "name": "Африка — национальные и совместные процедуры регистрации",
      "procedures": [
       {
-       "name": "National registration",
-       "note": "Full application with each national authority."
+       "name": "Национальная регистрация",
+       "note": "Полная заявка в каждый национальный уполномоченный орган."
       },
       {
-       "name": "Collaborative and joint assessment",
-       "note": "Work-sharing procedures such as ZaZiBoNa and African Medicines Agency initiatives."
+       "name": "Совместная и объединённая экспертиза",
+       "note": "Процедуры совместной экспертизы, такие как ZaZiBoNa и инициативы African Medicines Agency."
       },
       {
-       "name": "Reliance on WHO prequalification or SRA approval",
-       "note": "Abridged review for prequalified or stringent-authority-approved products."
+       "name": "Опора на преквалификацию ВОЗ или одобрение SRA",
+       "note": "Сокращённая экспертиза для препаратов, прошедших преквалификацию или одобренных органом строгого регулирования."
       }
-     ]
+     ],
+     "region": "NAFDAC · PPB · FDA Ghana · TMDA",
+     "short": "Африка"
     }
-   ]
+   ],
+   "name": "Национальные уполномоченные органы с процедурами опоры на референтные решения",
+   "num": "04",
+   "sub": "Опора на одобрение референтного органа"
   }
  ],
  "intelligence": {
-  "intro": "A dossier is only as good as the guidance it was written against. We track what the agencies change, and we use AI tools, under qualified human review, to turn that information into faster, more consistent regulatory work.",
   "groups": [
    {
-    "title": "Regulatory intelligence",
     "items": [
-     "Continuous monitoring of EMA, FDA, MHRA, WHO, PMDA, TGA and ICH guideline publications, concept papers and public consultations, with a focus on biologics, biosimilars and GMP",
-     "Impact assessment of each change on your pipeline and marketed products, with a recommended action and deadline",
-     "Country requirement mapping and regulatory landscape reports for market-entry decisions",
-     "Precedent analysis: EPARs, assessment reports, approval histories and public agency correspondence on comparable products",
-     "Periodic intelligence briefings tailored to your portfolio and target regions"
-    ]
+     "Непрерывный мониторинг публикаций руководств, концептуальных документов и материалов публичных консультаций EMA, FDA, MHRA, WHO, PMDA, TGA и ICH с особым вниманием к биологическим препаратам, биоаналогам и требованиям GMP",
+     "Оценка влияния каждого изменения на ваши препараты в разработке и на выведенные на рынок препараты с указанием рекомендуемого действия и срока его выполнения",
+     "Систематизация требований по странам и обзоры регуляторной среды для принятия решений о выходе на рынки",
+     "Анализ прецедентов: отчёты EPAR, отчёты об экспертизе, истории одобрений и общедоступная переписка регуляторных органов по сопоставимым препаратам",
+     "Периодические аналитические обзоры, адаптированные под ваш продуктовый портфель и целевые регионы"
+    ],
+    "title": "Регуляторный мониторинг"
    },
    {
-    "title": "AI in regulatory work",
     "items": [
-     "AI-assisted screening of dossiers against current guidelines and agency expectations before filing: a faster first pass that our assessors then verify",
-     "Automated consistency checks across CTD modules: specifications, batch data, stability claims and cross-references",
-     "Structured first drafts of responses to agency questions, built from your source data and finalised by a regulatory professional",
-     "Advice on using AI in GxP-regulated work: validation expectations, data-integrity safeguards and documentation in line with emerging EMA and FDA guidance",
-     "Regulatory data standardisation: IDMP/SPOR-ready product data and eCTD-compliant publishing"
-    ]
+     "Проверка досье с применением ИИ на соответствие действующим руководствам и ожиданиям регуляторов перед подачей: ускоренный первичный анализ, результаты которого затем проверяют и подтверждают наши эксперты",
+     "Автоматизированный контроль согласованности между модулями CTD: спецификации, данные по сериям, выводы по стабильности и перекрёстные ссылки",
+     "Структурированные первичные проекты ответов на запросы регулятора на основе ваших исходных данных; финальную версию готовит специалист по регистрации",
+     "Консультации по применению ИИ в процессах, регулируемых требованиями GxP: ожидания в отношении валидации, меры обеспечения целостности данных и документирование в соответствии с новыми руководствами EMA и FDA",
+     "Стандартизация регуляторных данных: данные о препаратах в форматах, соответствующих IDMP/SPOR, и публикация в формате eCTD"
+    ],
+    "title": "ИИ в регуляторной работе"
    }
   ],
-  "principleTitle": "Human accountability, always.",
-  "principle": "AI accelerates review and drafting. It never decides. Every regulatory decision and every page that reaches an agency is owned, reviewed and signed off by a qualified regulatory professional."
+  "intro": "Качество регистрационного досье определяется качеством руководств, в соответствии с которыми оно составлено. Мы отслеживаем изменения, вносимые регуляторными органами, и с помощью инструментов искусственного интеллекта (ИИ) под контролем квалифицированных специалистов используем эту информацию, чтобы выполнять регуляторную работу быстрее и с более стабильным качеством.",
+  "principle": "ИИ ускоряет проверку и подготовку документов. Решения он не принимает. Каждое регуляторное решение и каждый документ, направляемый в регуляторный орган, находятся в зоне ответственности квалифицированного специалиста по регистрации, который их проверяет и утверждает.",
+  "principleTitle": "Ответственность — всегда за человеком."
  },
- "ctaTitle": "Tell us the product and the market",
- "ctaText": "We will come back with the pathway, the document list and an indicative timeline, before any commitment."
+ "ctaTitle": "Расскажите нам о продукте и рынке",
+ "ctaText": "Мы вернёмся к вам с предложением по пути регистрации, перечнем необходимых документов и ориентировочным графиком работ — до принятия каких-либо обязательств."
 }
