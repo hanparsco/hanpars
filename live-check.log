@@ -5,6 +5,7 @@
   ok  200 https://hanpars.com/fa
   ok  200 https://hanpars.com/zh
   ok  200 https://hanpars.com/tr
+  ok  200 https://hanpars.com/ru
   ok  200 https://hanpars.com/fdf
   ok  200 https://hanpars.com/api
   ok  200 https://hanpars.com/fa/fdf
@@ -28,9 +29,12 @@
   200 https://hanpars.com/sitemap-tr.xml: 29 URLs
   200 https://hanpars.com/sitemap-tr-fdf.xml: 3882 URLs
   200 https://hanpars.com/sitemap-tr-api.xml: 1502 URLs
-  total 21677 URLs, 21677 unique
+  200 https://hanpars.com/sitemap-ru.xml: 29 URLs
+  200 https://hanpars.com/sitemap-ru-fdf.xml: 3882 URLs
+  200 https://hanpars.com/sitemap-ru-api.xml: 1502 URLs
+  total 27090 URLs, 27090 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 722 alternates
+  checked 200 pages and 891 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
