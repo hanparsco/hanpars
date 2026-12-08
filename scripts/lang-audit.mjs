@@ -4,8 +4,8 @@
 import { readdir, readFile, writeFile, access } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 const [root = 'dist', lang = 'zh'] = process.argv.slice(2);
-const HTML_LANG = { zh: 'zh-Hans', tr: 'tr', fa: 'fa' }[lang];
-const SCRIPT = { zh: /[一-鿿]/, tr: /[çğışöüİ]|\b(ve|için|ile|bir)\b/i, fa: /[؀-ۿ]/ }[lang];
+const HTML_LANG = { zh: 'zh-Hans', tr: 'tr', fa: 'fa', ru: 'ru' }[lang];
+const SCRIPT = { zh: /[一-鿿]/, tr: /[çğışöüİ]|\b(ve|için|ile|bir)\b/i, fa: /[؀-ۿ]/, ru: /[А-Яа-яЁё]/ }[lang];
 async function walk(d, acc = []) { for (const e of await readdir(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) await walk(p, acc); else if (e.name.endsWith('.html')) acc.push(p); } return acc; }
 const exists = async (p) => { try { await access(p); return true; } catch { return false; } };
 const files = (await walk(join(root, lang))).concat(await exists(join(root, `${lang}.html`)) ? [join(root, `${lang}.html`)] : []);
@@ -30,7 +30,7 @@ for (const f of files) {
     const canon = g(/<link rel="canonical" href="([^"]+)"/);
     if (canon && new URL(canon).pathname !== rel) add('canonical mismatch', `${rel} -> ${canon}`);
     const hl = (h.match(/rel="alternate" hreflang="/g) || []).length;
-    if (hl < 5) add('hreflang set incomplete', `${rel} (${hl})`);
+    if (hl < 6) add('hreflang set incomplete', `${rel} (${hl})`);
   }
   // links
   for (const m of h.matchAll(/<a\b[^>]*>/g)) {

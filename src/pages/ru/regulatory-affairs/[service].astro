@@ -1,0 +1,12 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import RaServicePage from '../../../components/RaServicePage.astro';
+import { raServices, raServiceBySlug, raUi } from '../../../data/ra-services';
+export function getStaticPaths() { return raServices.map(s => ({ params: { service: s.slug } })); }
+const svc = raServiceBySlug[Astro.params.service!];
+const c = svc.t.ru || svc.t.en;
+const crumbs = [{ name: 'Главная', path: '/ru' }, { name: raUi.ru.crumb, path: '/ru/regulatory-affairs' }, { name: c.nav, path: '/ru/regulatory-affairs/' + svc.slug }];
+---
+<Layout title={c.metaTitle} description={c.metaDesc} breadcrumbs={crumbs} brand="regulatory">
+  <RaServicePage service={svc}/>
+</Layout>

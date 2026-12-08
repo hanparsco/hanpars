@@ -1,0 +1,9 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import AzIndex from '../../../../components/AzIndex.astro';
+import { azPaths } from '../../../../data/az';
+export function getStaticPaths() { return azPaths('fdf'); }
+const { letter } = Astro.params;
+const label = letter === '0-9' ? '0–9' : String(letter).toUpperCase();
+---
+<Layout noindex title={`Готовые лекарственные формы A–Z: ${label} | Hanpars`} description={`Справочный перечень готовых лекарственных форм на букву ${label}`}><AzIndex type="fdf" letter={letter!} /></Layout>

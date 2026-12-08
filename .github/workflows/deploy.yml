@@ -83,7 +83,7 @@ jobs:
         if: github.ref == 'refs/heads/main'
         continue-on-error: true
         run: |
-          for l in zh tr fa; do node scripts/lang-audit.mjs dist $l; done
+          for l in zh tr fa ru; do node scripts/lang-audit.mjs dist $l; done
           git config user.name "hanpars-bot"; git config user.email "actions@users.noreply.github.com"
           mkdir -p /tmp/la && cp lang-audit-*.json /tmp/la/
           git fetch -q origin ci-report && git worktree add -q /tmp/rep2 origin/ci-report

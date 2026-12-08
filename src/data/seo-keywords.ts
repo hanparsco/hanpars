@@ -1,10 +1,12 @@
 import kwZh from './keywords.zh.json';
 import kwTr from './keywords.tr.json';
+import kwRu from './keywords.ru.json';
 import type { Lang } from '../i18n';
 /** Keyword sets per page (meta keywords; also the vocabulary used in titles, descriptions and copy). */
 const brandFa = ['هانیا پرسان دارو', 'شرکت هانیا پرسان دارو', 'هانپارس', 'Hanpars'];
 const brandZh = ['汉帕斯', '汉尼亚帕尔桑药业有限公司', 'Hanpars', 'HANPARS', 'Haniya Parsan Darou', '伊朗汉帕斯'];
 const brandTr = ['Hanpars', 'HANPARS', 'Haniya Parsan Darou', 'Hanpars İran'];
+const brandRu = ['Hanpars', 'HANPARS', 'Ханпарс', 'Haniya Parsan Darou'];
 const brandEn = ['Hanpars', 'HANPARS', 'Haniya Parsan Darou', 'Haniya Parsan Darou Co.', 'هانیا پرسان دارو'];
 
 const fa: Record<string, string[]> = {
@@ -44,8 +46,8 @@ const en: Record<string, string[]> = {
   'blog-1': ['China API market', 'pharmaceutical market insights'],
 };
 export function pageKeywords(page: string, lang: Lang): string {
-  const sets: Record<Lang, Record<string, string[]>> = { en, fa, zh: kwZh as Record<string, string[]>, tr: kwTr as Record<string, string[]> };
-  const brands: Record<Lang, string[]> = { en: brandEn, fa: brandFa, zh: brandZh, tr: brandTr };
+  const sets: Record<Lang, Record<string, string[]>> = { en, fa, zh: kwZh as Record<string, string[]>, tr: kwTr as Record<string, string[]>, ru: kwRu as Record<string, string[]> };
+  const brands: Record<Lang, string[]> = { en: brandEn, fa: brandFa, zh: brandZh, tr: brandTr, ru: brandRu };
   const list = sets[lang][page] || [];
   return [...new Set([...list, ...brands[lang]])].join(lang === 'fa' ? '، ' : lang === 'zh' ? '，' : ', ');
 }

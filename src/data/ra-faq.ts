@@ -1,5 +1,6 @@
+import ruSite from './site.ru.json';
 // FAQ for the main Regulatory affairs page (visible questions + FAQPage structured data).
-export const raFaq: Record<'en' | 'fa' | 'zh' | 'tr', { title: string; items: { q: string; a: string }[] }> = {
+export const raFaq: Record<'en' | 'fa' | 'zh' | 'tr' | 'ru', { title: string; items: { q: string; a: string }[] }> = {
   en: { title: 'Common questions', items: [
     { q: 'What regulatory services does Hanpars offer?', a: 'Development strategy and study planning, CTD/eCTD dossier and IMPD writing, dossier review and responses to deficiency letters, GMP inspection readiness, post-approval variations and renewals, and regulatory training. Each core service has its own page.' },
     { q: 'In which countries can you register a medicine or API?', a: 'In any country or region. We work most often with the EMA and EU member states, the MHRA, the Iran FDA, TİTCK, the EAEU and the Gulf authorities, and also with the FDA, NMPA, PMDA and agencies in Latin America and Africa. Where a local company or agent is required, we can help you find one.' },
@@ -32,4 +33,5 @@ export const raFaq: Record<'en' | 'fa' | 'zh' | 'tr', { title: string; items: { 
     { q: 'Teknik verilerimizin gizliliğini nasıl sağlıyorsunuz?', a: 'Teknik veriler yalnızca gizlilik sözleşmesi imzalandıktan sonra paylaşılır ve yalnızca projenizde çalışan kişiler erişebilir.' },
     { q: 'Nasıl başlarız, sizin bizden neye ihtiyacınız var?', a: 'Ürünü, hedef pazarı ve dosyanın bulunduğu aşamayı iletin. Bir ruhsatlandırma uzmanı, herhangi bir taahhütten önce olası yolu, gereken belgeleri ve yaklaşık süreyi bildirir.' },
   ] },
+  ru: (ruSite as Record<string, any>)['raFaq'],   // Russian (8 Dec 2026): from site.ru.json
 };

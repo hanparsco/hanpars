@@ -25,7 +25,7 @@ export default function seo({ site }) {
         const dupTo = new Map();
         for (const f of files) {
           const rel0 = '/' + relative(root, f).split(sep).join('/').replace(/\.html$/, '');
-          if (!/^\/(?:(?:fa|zh|tr)\/)?api\//.test(rel0)) continue;
+          if (!/^\/(?:(?:fa|zh|tr|ru)\/)?api\//.test(rel0)) continue;
           const h = await readFile(f, 'utf8');
           if (/http-equiv="refresh"/.test(h) || !/<meta name="robots" content="noindex/.test(h)) continue;
           const c = (/<link rel="canonical" href="([^"]+)"/.exec(h) || [])[1];
@@ -34,7 +34,7 @@ export default function seo({ site }) {
         let relinked = 0;
         for (const f of files) {
           const h = await readFile(f, 'utf8');
-          let out = h.replace(/href="(\/(?:(?:fa|zh|tr)\/)?api\/[^"#?]+)"/g, (m, p) => dupTo.has(p) ? (relinked++, `href="${dupTo.get(p)}"`) : m);
+          let out = h.replace(/href="(\/(?:(?:fa|zh|tr|ru)\/)?api\/[^"#?]+)"/g, (m, p) => dupTo.has(p) ? (relinked++, `href="${dupTo.get(p)}"`) : m);
           // (enquiry links stay followable; their canonical points to the plain contact page)
           if (out !== h) await writeFile(f, out);
         }
@@ -72,7 +72,7 @@ export default function seo({ site }) {
         }
         if (!havePrev) logger.warn('no previous sitemap-lastmod.json: <lastmod> omitted this time');
         await writeFile(join(root, 'sitemap-lastmod.json'), JSON.stringify(Object.fromEntries(Object.entries(lastmod).map(([p, [h, d]]) => [p, [h, d || today]]))));
-        const LANGS = [['en', 'en', ''], ['fa', 'fa-IR', '/fa'], ['zh', 'zh-Hans', '/zh'], ['tr', 'tr-TR', '/tr']];
+        const LANGS = [['en', 'en', ''], ['fa', 'fa-IR', '/fa'], ['zh', 'zh-Hans', '/zh'], ['tr', 'tr-TR', '/tr'], ['ru', 'ru-RU', '/ru']];
         const langOf = (p) => (LANGS.find(([, , pre]) => pre && (p === pre || p.startsWith(pre + '/'))) || LANGS[0]);
         const strip = (p) => { const [, , pre] = langOf(p); return pre ? (p === pre ? '/' : p.slice(pre.length)) : p; };
         const withPre = (pre, en) => (pre ? (en === '/' ? pre : pre + en) : en);
@@ -103,7 +103,7 @@ export default function seo({ site }) {
         // trailing-slash and /index.html stubs: /x/ and /x/index.html -> /x, all languages (GitHub Pages cannot send 301s)
         let stubs = 0;
         // also cover the noindex A–Z browse pages (not in the sitemap, but linked from every catalogue)
-        const azPaths = files.map(f => '/' + relative(root, f).split(sep).join('/').replace(/\.html$/, '')).filter(p => /^\/(?:(?:fa|zh|tr)\/)?(?:api|fdf)\/a-z\/[^/]+$/.test(p));
+        const azPaths = files.map(f => '/' + relative(root, f).split(sep).join('/').replace(/\.html$/, '')).filter(p => /^\/(?:(?:fa|zh|tr|ru)\/)?(?:api|fdf)\/a-z\/[^/]+$/.test(p));
         for (const p of [...pages.keys(), ...azPaths]) {
           if (p === '/') continue;
           const dirIdx = join(root, p.slice(1), 'index.html');
@@ -116,7 +116,7 @@ export default function seo({ site }) {
         // /home (the old site's address of the front page) is a noindex copy of "/", so it is not in `pages` and got no
         // trailing-slash stub: Search Console reported https://hanpars.com/home/ as "Not found (404)" (1 Dec 2026). Same for the
         // language copies, where they exist. /home/ and /home/index.html now lead to the front page.
-        for (const pre of ['', '/fa', '/zh', '/tr']) {
+        for (const pre of ['', '/fa', '/zh', '/tr', '/ru']) {
           const page = join(root, (pre + '/home').slice(1) + '.html'), dirIdx = join(root, (pre + '/home').slice(1), 'index.html');
           const target = site + (pre || '/');
           const stub = `<!doctype html><html><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="${target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)})</script></head><body><a href="${target}">${target}</a></body></html>`;
@@ -130,9 +130,9 @@ export default function seo({ site }) {
         // renamed pages: keep old URLs alive as redirects (Search Console otherwise reports 404s)
         const MOVED = { '/vitamin': '/nutrition', '/fdf/-51992': '/fdf/cream-base-51992', '/fdf/-51993': '/fdf/cream-base-51993', '/fdf/-52309': '/fdf/cream-base-52309' };
         let moved = 0;
-        const ONLY = [['/fa', '/partners', '/regulatory-affairs'], ['/fa', '/china-to-iran', '/regulatory-affairs'], ['/tr', '/china-to-iran', '/partners']]; // pages that do not exist in one language
+        const ONLY = [['/fa', '/partners', '/regulatory-affairs'], ['/fa', '/china-to-iran', '/regulatory-affairs'], ['/tr', '/china-to-iran', '/partners'], ['/ru', '/china-to-iran', '/partners']]; // pages that do not exist in one language
         for (const [pre, from, to] of ONLY) { const target = site + pre + to, file = join(root, (pre + from).slice(1) + '.html'); try { await access(file); } catch { await writeFile(file, `<!doctype html><html><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="${target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)})</script></head><body><a href="${target}">${target}</a></body></html>`); moved++; } }
-        for (const [from, to] of Object.entries(MOVED)) for (const pre of ['', '/fa', '/zh', '/tr']) {
+        for (const [from, to] of Object.entries(MOVED)) for (const pre of ['', '/fa', '/zh', '/tr', '/ru']) {
           const target = site + pre + to, file = join(root, (pre + from).slice(1) + '.html');
           try { await access(file); continue; } catch {}
           await mkdir(join(file, '..'), { recursive: true });

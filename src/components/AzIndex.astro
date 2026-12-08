@@ -13,6 +13,7 @@ const T = ({
   fa: { fdf: 'فرآورده‌های دارویی', api: 'مواد مؤثره', az: 'فهرست الفبایی', back: type === 'fdf' ? 'بازگشت به فرآورده‌های دارویی' : 'بازگشت به مواد مؤثره', n: (k: number) => `${k} مورد` },
   zh: { fdf: '成品药', api: '原料药', az: 'A–Z 索引', back: type === 'fdf' ? '返回制剂成品' : '返回原料药', n: (k: number) => `${k} 条` },
   tr: { fdf: 'Bitmiş ürünler', api: 'Etkin maddeler', az: 'A–Z dizini', back: type === 'fdf' ? 'Bitmiş ürünlere dön' : 'Etkin maddelere dön', n: (k: number) => `${k} kayıt` },
+  ru: { fdf: 'Готовые лекарственные формы', api: 'Фармацевтические субстанции', az: 'Указатель A–Z', back: type === 'fdf' ? 'Вернуться к ГЛФ' : 'Вернуться к субстанциям', n: (k: number) => `Позиций: ${k}` },
 } as Record<string, any>)[lang];
 const label = letter === '0-9' ? '0–9' : letter.toUpperCase();
 ---

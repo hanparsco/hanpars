@@ -1,3 +1,4 @@
+import ruSite from './site.ru.json';
 /** "For foreign manufacturers" page — the trust page addressed to pharmaceutical companies abroad that consider
  *  Hanpars as their importer, registration holder and partner in Iran.
  *  Every figure shown on the page is read from the data files (portfolio.json, imports-2026.json) at build time;
@@ -18,7 +19,7 @@ export type PartnersContent = {
   cta: string; ctaNote: string;
 };
 
-export const partners: Record<'en' | 'fa' | 'zh' | 'tr', PartnersContent> = {
+export const partners: Record<'en' | 'fa' | 'zh' | 'tr' | 'ru', PartnersContent> = {
   en: {
     kicker: 'For foreign manufacturers',
     introTitle: 'A licensed, accountable partner for your products in Iran.',
@@ -249,4 +250,5 @@ export const partners: Record<'en' | 'fa' | 'zh' | 'tr', PartnersContent> = {
     cta: 'Gizli değerlendirme başlatın',
     ctaNote: 'Ürünü, ruhsat durumunu ve İran hedefinizi gönderin; bir sonraki adımla yanıt veririz.',
   },
+  ru: (ruSite as Record<string, any>)['partners'],   // Russian (8 Dec 2026): from site.ru.json
 };

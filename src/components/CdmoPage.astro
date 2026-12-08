@@ -3,7 +3,7 @@ import Icon from './Icon.astro';
 import { cdmo } from '../data/cdmo';
 import { cdmoFaq } from '../data/cdmo-faq';
 import { langFromPath, localePath } from '../i18n';
-const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr';
+const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr' | 'ru';
 const c = cdmo[lang] || cdmo.en;
 const L = (p: string) => localePath(p, lang);
 const num = (i: number) => (lang === 'fa' ? String(i + 1) : String(i + 1).padStart(2, '0'));
@@ -12,8 +12,8 @@ const formIcons = ['capsule', 'shield', 'box'];
 const routeIcons = ['globe', 'layers', 'shield'];
 const faq = cdmoFaq[lang] || cdmoFaq.en;
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.items.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const cdLinks = ({ en: { ctd: 'CTD/eCTD dossiers and IMPD', gmp: 'GMP inspection readiness' }, fa: { ctd: 'تهیهٔ پروندهٔ CTD/eCTD و IMPD', gmp: 'آمادگی بازرسی GMP' }, zh: { ctd: 'CTD/eCTD 注册资料与 IMPD', gmp: 'GMP 检查准备' }, tr: { ctd: 'CTD/eCTD dosyaları ve IMPD', gmp: 'GMP denetim hazırlığı' } } as const)[lang as 'en'] || { ctd: 'CTD/eCTD dossiers and IMPD', gmp: 'GMP inspection readiness' };
-const regLink = ({ en: 'Regulatory affairs services', fa: 'خدمات امور رگولاتوری', zh: '注册事务', tr: 'Ruhsatlandırma hizmetleri' } as const)[lang];
+const cdLinks = ({ en: { ctd: 'CTD/eCTD dossiers and IMPD', gmp: 'GMP inspection readiness' }, fa: { ctd: 'تهیهٔ پروندهٔ CTD/eCTD و IMPD', gmp: 'آمادگی بازرسی GMP' }, zh: { ctd: 'CTD/eCTD 注册资料与 IMPD', gmp: 'GMP 检查准备' }, tr: { ctd: 'CTD/eCTD dosyaları ve IMPD', gmp: 'GMP denetim hazırlığı' }, ru: { ctd: 'Досье CTD/eCTD и IMPD', gmp: 'Подготовка к инспекциям GMP' } } as const)[lang as 'en'] || { ctd: 'CTD/eCTD dossiers and IMPD', gmp: 'GMP inspection readiness' };
+const regLink = ({ en: 'Regulatory affairs services', fa: 'خدمات امور رگولاتوری', zh: '注册事务', tr: 'Ruhsatlandırma hizmetleri', ru: 'Услуги по регистрации' } as const)[lang];
 ---
 <section class="section cd-intro">
   <div class="container cd-intro-grid">

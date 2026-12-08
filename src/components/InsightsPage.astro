@@ -8,7 +8,7 @@ import { langFromPath, localePath, t } from '../i18n';
 const lang = langFromPath(Astro.url.pathname);
 const s = t(lang).insights;
 const sorted = [...articles].sort((a,b)=>new Date(b.date).getTime()-new Date(a.date).getTime());
-const matchingSuffix: string = ({ en: ' matching your search', fa: ' مطابق جست‌وجو', zh: '（符合搜索条件）', tr: ' (aramanızla eşleşen)' } as Record<string, string>)[lang];
+const matchingSuffix: string = ({ en: ' matching your search', fa: ' مطابق جست‌وجو', zh: '（符合搜索条件）', tr: ' (aramanızla eşleşen)', ru: ' по вашему запросу' } as Record<string, string>)[lang];
 ---
 <PageHero title={s.title} category={s.category} description={s.lede} action={s.action}/>
 <section class="section"><div class="container">

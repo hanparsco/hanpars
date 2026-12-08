@@ -9,6 +9,6 @@ export function getStaticPaths() {
 }
 const { article } = Astro.props;
 const langsWithBody = fullLangs(article.slug);   // en + any language with a full translated body
-const skip = ['fa', 'zh', 'tr'].filter(l => !langsWithBody.includes(l));
+const skip = ['fa', 'zh', 'tr', 'ru'].filter(l => !langsWithBody.includes(l));
 ---
 <Layout title={`${article.title} | Hanpars Insights`} description={articleSummary(article).slice(0,155)} onlyLang={langsWithBody.length > 1 ? undefined : "en"} skipLangs={langsWithBody.length > 1 ? skip as any : []}><Article article={article}/></Layout>

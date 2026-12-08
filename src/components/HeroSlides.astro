@@ -1,12 +1,13 @@
 ---
 /** Homepage hero carousel: twelve single-product slides, cross-fading every 5 s, soft faded edges. */
 import { langFromPath } from '../i18n';
-const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr';
+const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr' | 'ru';
 const t = ({
   en: { label: 'Product highlights', go: 'Show slide', alts: [] as string[] },
   fa: { label: 'نمونه محصولات', go: 'نمایش اسلاید', alts: [] as string[] },
   zh: { label: '产品展示', go: '显示幻灯片', alts: [] as string[] },
   tr: { label: 'Ürünlerden örnekler', go: 'Slaydı göster', alts: [] as string[] },
+  ru: { label: 'Примеры продукции', go: 'Показать слайд', alts: [] as string[] },
 } as const)[lang];
 const ALTS = ['Asentrix (sertraline) tablets', 'CalFolin (calcium folinate) for injection', 'Iodixanol injection', 'Calcitonin (salmon) injection', 'Ampicillin and sulbactam for injection', 'Exemestane tablets', 'Planor (clopidogrel) tablets', 'Olanova (olanzapine) tablets', 'Selectra 100 mg (sertraline) tablets', 'Daiana (cyproterone acetate and ethinylestradiol) tablets', 'Alendrohan (alendronate sodium) tablets', 'Hexarin (heparin sodium) injection'];
 const N = ALTS.length;

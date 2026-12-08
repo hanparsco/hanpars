@@ -1,6 +1,7 @@
+import ruSite from './site.ru.json';
 // FAQ for the FDF CDMO page (rendered as visible questions and as FAQPage structured data).
 // Claims stay within what the CDMO page itself states; no timelines or guarantees.
-export const cdmoFaq: Record<'en' | 'fa' | 'zh' | 'tr', { title: string; items: { q: string; a: string }[] }> = {
+export const cdmoFaq: Record<'en' | 'fa' | 'zh' | 'tr' | 'ru', { title: string; items: { q: string; a: string }[] }> = {
   en: {
     title: 'FDF CDMO services: common questions',
     items: [
@@ -41,4 +42,5 @@ export const cdmoFaq: Record<'en' | 'fa' | 'zh' | 'tr', { title: string; items: 
       { q: 'İlk değerlendirme için ne gerekiyor?', a: 'Ürün, doz ve dozaj formu; geliştirme aşaması ve mevcut belgeler; hedef pazar ve beklenen yıllık hacim; tercih edilen takvim ve düşünülen bir ortak varsa adı. Teknik veriler paylaşılmadan önce gizlilik sözleşmesi imzalanır.' },
     ],
   },
+  ru: (ruSite as Record<string, any>)['cdmoFaq'],   // Russian (8 Dec 2026): from site.ru.json
 };

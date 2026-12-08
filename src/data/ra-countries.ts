@@ -1,7 +1,8 @@
 // Drug registration by country (/regulatory-affairs/drug-registration): main markets + other regions.
-export type RegLang = 'en' | 'fa' | 'zh' | 'tr';
+export type RegLang = 'en' | 'fa' | 'zh' | 'tr' | 'ru';
+import ruSite from './site.ru.json';
 
-export const raMarkets: { slug: string; t: Record<RegLang, { name: string; text: string }> }[] = [
+export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name: string; text: string }> & { ru?: { name: string; text: string } } }[] = [
  {
   "slug": "iran",
   "t": {
@@ -315,4 +316,8 @@ export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDes
   ],
   "note": "Pazarınız listede yok mu? Ülkeyi ve ürünü bize bildirin; yaklaşım aynıdır: yol seçimi, dosya, başvuru ve gerekirse yerel ortak veya acente."
  }
+ ru: (ruSite as Record<string, any>)['ra-countries:raRegHub'],   // Russian (8 Dec 2026): from site.ru.json
 };
+// Russian (8 Dec 2026): from site.ru.json.
+const ruC = ruSite as Record<string, any>;
+for (const m of raMarkets) m.t.ru = ruC['ra-countries:raMarkets:' + m.slug] || m.t.en;

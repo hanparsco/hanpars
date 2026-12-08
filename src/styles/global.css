@@ -10,6 +10,17 @@
 @font-face { font-family:'Inter'; src:url('/fonts/inter/Inter-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
 @font-face { font-family:'Inter'; src:url('/fonts/inter/Inter-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
 @font-face { font-family:'Inter'; src:url('/fonts/inter/Inter-Italic.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+/* Russian pages (8 Dec 2026): Inter's Cyrillic letters (only downloaded when a page has Cyrillic text) and Manrope for headings
+   (Sora has no Cyrillic). Fontsource builds of the official files, OFL (licences in /fonts/cyrillic). */
+@font-face { font-family:'Inter'; src:url('/fonts/cyrillic/inter-cyrillic-400-normal.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Inter'; src:url('/fonts/cyrillic/inter-cyrillic-500-normal.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Inter'; src:url('/fonts/cyrillic/inter-cyrillic-600-normal.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Inter'; src:url('/fonts/cyrillic/inter-cyrillic-700-normal.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Inter'; src:url('/fonts/cyrillic/inter-cyrillic-400-italic.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Manrope'; src:url('/fonts/cyrillic/manrope-cyrillic-600-normal.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Manrope'; src:url('/fonts/cyrillic/manrope-cyrillic-700-normal.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family:'Manrope'; src:url('/fonts/cyrillic/manrope-latin-600-normal.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:'Manrope'; src:url('/fonts/cyrillic/manrope-latin-700-normal.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 /* Narengi Pro (Persian-only cut, static weights 300–700) — Persian text; Latin runs fall through to the Latin faces */
 @font-face { font-family:'Narengi'; src:url('/fonts/narengi/NarengiNonEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
 @font-face { font-family:'Narengi'; src:url('/fonts/narengi/NarengiNonEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
@@ -876,24 +887,26 @@ html[lang=zh-Hans] :is(.kicker,.footer-group h3,.ft-group h3,.ft-label,.mol-keyf
 .form-field label .opt { white-space:nowrap; flex:none; }
 .search-input input { text-overflow:ellipsis; }
 
-/* ================= English and Turkish typography: Sora headings, Inter text and UI ================= */
+/* ================= English, Turkish and Russian typography: Sora headings (Manrope on Russian pages), Inter text and UI ================= */
 /* --display drives buttons, navigation, labels and figures site-wide, so on English pages it is Inter;
    headings are set to Sora explicitly. Other languages keep their own faces. */
-html:is([lang=en],[lang=tr]) { --display:'Inter', Arial, sans-serif; --sans:'Inter', Arial, sans-serif; --serif:'Sora', Arial, sans-serif; }
-html:is([lang=en],[lang=tr]) body { font-family:var(--sans); font-size:1.125rem; font-weight:400; line-height:1.65; letter-spacing:normal; font-synthesis:none; }
-@media(max-width:40rem) { html:is([lang=en],[lang=tr]) body { font-size:1.0625rem; } }
-html:is([lang=en],[lang=tr]) :is(h1,h2,h3,h4,h5,h6) { font-family:'Sora', Arial, sans-serif; font-weight:600; font-style:normal; text-transform:none; overflow-wrap:break-word; }
-html:is([lang=en],[lang=tr]) h1 { letter-spacing:-.025em; } html:is([lang=en],[lang=tr]) h2 { letter-spacing:-.015em; } html:is([lang=en],[lang=tr]) h3 { letter-spacing:-.01em; }
+html:is([lang=en],[lang=tr],[lang=ru]) { --display:'Inter', Arial, sans-serif; --sans:'Inter', Arial, sans-serif; --serif:'Sora', Arial, sans-serif; }
+html:is([lang=en],[lang=tr],[lang=ru]) body { font-family:var(--sans); font-size:1.125rem; font-weight:400; line-height:1.65; letter-spacing:normal; font-synthesis:none; }
+@media(max-width:40rem) { html:is([lang=en],[lang=tr],[lang=ru]) body { font-size:1.0625rem; } }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(h1,h2,h3,h4,h5,h6) { font-family:'Sora', Arial, sans-serif; font-weight:600; font-style:normal; text-transform:none; overflow-wrap:break-word; }
+html[lang=ru] { --serif:'Manrope', Arial, sans-serif; }
+html[lang=ru] :is(h1,h2,h3,h4,h5,h6) { font-family:'Manrope', Arial, sans-serif; font-weight:700; }
+html:is([lang=en],[lang=tr],[lang=ru]) h1 { letter-spacing:-.025em; } html:is([lang=en],[lang=tr],[lang=ru]) h2 { letter-spacing:-.015em; } html:is([lang=en],[lang=tr],[lang=ru]) h3 { letter-spacing:-.01em; }
 /* small uppercase group labels are interface labels, not headings */
-html:is([lang=en],[lang=tr]) :is(.ft-group h3,.dropdown-label) { font-family:var(--sans); font-weight:600; }
-html:is([lang=en],[lang=tr]) :is(strong,b) { font-weight:600; }
-html:is([lang=en],[lang=tr]) :is(.nav-link,.dropdown-panel strong) { font-weight:500; }
-html:is([lang=en],[lang=tr]) :is(button,.button,.table-request,.catalogue-pager button,.claims-filters button) { font-family:var(--sans); font-weight:600; }
-html:is([lang=en],[lang=tr]) label { font-weight:500; }
-html:is([lang=en],[lang=tr]) :is(input,textarea,select) { font-family:var(--sans); font-weight:400; }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(.ft-group h3,.dropdown-label) { font-family:var(--sans); font-weight:600; }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(strong,b) { font-weight:600; }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(.nav-link,.dropdown-panel strong) { font-weight:500; }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(button,.button,.table-request,.catalogue-pager button,.claims-filters button) { font-family:var(--sans); font-weight:600; }
+html:is([lang=en],[lang=tr],[lang=ru]) label { font-weight:500; }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(input,textarea,select) { font-family:var(--sans); font-weight:400; }
 /* figures, codes and columns of numbers: equal-width digits */
-html:is([lang=en],[lang=tr]) :is(.num,.table-code,.cat-count-badge,.catalogue-count,.mol-keyfacts dd,.mol-table dd,.portfolio-table code,.portfolio-forms dd,.spotlight-figure strong,.hero-meta strong,.catalogue-foot) { font-variant-numeric:tabular-nums; }
-html:is([lang=en],[lang=tr]) :is(.news-summary,.exc-top) { font-family:var(--sans); }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(.num,.table-code,.cat-count-badge,.catalogue-count,.mol-keyfacts dd,.mol-table dd,.portfolio-table code,.portfolio-forms dd,.spotlight-figure strong,.hero-meta strong,.catalogue-foot) { font-variant-numeric:tabular-nums; }
+html:is([lang=en],[lang=tr],[lang=ru]) :is(.news-summary,.exc-top) { font-family:var(--sans); }
 
 /* ================= Simplified Chinese: system CJK fonts (PingFang / YaHei / Noto CJK), serif accent for hero headings =================
    Scoped to .hanpars-zh-hans, which only the header, main and footer of /zh routes carry. Roles use weights 400/500/600 only.

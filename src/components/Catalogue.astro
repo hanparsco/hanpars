@@ -21,7 +21,7 @@ const lazy = entries.length > 800 && type !== 'exc';
 const shown = (lazy ? entries.slice(0, 50) : entries).map(e => ({ ...e, loc: catalogueName(lang, type, e.name), fn: type === 'exc' ? excipientFunction(lang, e.extra || '') : '' }));
 const base = lang === 'en' ? '' : `/${lang}`;
 const azKeys = type === 'exc' ? [] : [...azGroups(type).keys()];
-const azLabel = ({ en: 'Browse A–Z', fa: 'فهرست الفبایی', zh: 'A–Z 索引', tr: 'A–Z dizini' } as Record<string, string>)[lang];
+const azLabel = ({ en: 'Browse A–Z', fa: 'فهرست الفبایی', zh: 'A–Z 索引', tr: 'A–Z dizini', ru: 'Указатель A–Z' } as Record<string, string>)[lang];
 ---
 <div class="catalogue-panel" id={type==='exc'?'excipient-list':type==='api'?'api-list':undefined} style={type!=='fdf'?'scroll-margin-top:40px':undefined} data-catalogue data-page-size="25" data-i18n={i18n} data-src={lazy ? `/data/${type}${lang === 'en' ? '' : '-' + lang}.json` : undefined} data-loc-lang={htmlLang[lang]} data-base={base} data-type={type} data-total={entries.length}>
   <div class="catalogue-toolbar"><div><h2>{title}</h2><p class="catalogue-count"><span class="cat-count-badge" data-filter-count>{total}</span> {s.entries} <span data-count-suffix>{s.inList}</span></p></div><label class="search-input"><Icon name="search" size={18}/><input type="search" placeholder={search} aria-label={search} data-catalogue-search autocomplete="off"/></label></div>

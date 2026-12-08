@@ -1,16 +1,16 @@
-export type Lang = 'en' | 'fa' | 'zh' | 'tr';
-export const langs: Lang[] = ['en', 'fa', 'zh', 'tr'];
-/** Languages served under a path prefix (/fa, /zh, /tr). English has no prefix. */
-export const prefixed: Lang[] = ['fa', 'zh', 'tr'];
-export const langNames: Record<Lang, string> = { en: 'English', fa: 'فارسی', zh: '中文', tr: 'Türkçe' };
+export type Lang = 'en' | 'fa' | 'zh' | 'tr' | 'ru';
+export const langs: Lang[] = ['en', 'fa', 'zh', 'tr', 'ru'];
+/** Languages served under a path prefix (/fa, /zh, /tr, /ru). English has no prefix. */
+export const prefixed: Lang[] = ['fa', 'zh', 'tr', 'ru'];
+export const langNames: Record<Lang, string> = { en: 'English', fa: 'فارسی', zh: '中文', tr: 'Türkçe', ru: 'Русский' };
 /** BCP-47 tags: html lang, hreflang, og:locale, number and date formatting. */
-export const htmlLang: Record<Lang, string> = { en: 'en', fa: 'fa', zh: 'zh-Hans', tr: 'tr' };
-export const hreflangOf: Record<Lang, string> = { en: 'en', fa: 'fa-IR', zh: 'zh-Hans', tr: 'tr-TR' };
-export const ogLocale: Record<Lang, string> = { en: 'en_GB', fa: 'fa_IR', zh: 'zh_CN', tr: 'tr_TR' };
-export const numLocale = (lang: Lang) => ({ en: 'en-US', fa: 'fa-IR', zh: 'zh-CN', tr: 'tr-TR' })[lang];
-export const dateLocale = (lang: Lang) => ({ en: 'en-GB', fa: 'fa-IR', zh: 'zh-CN', tr: 'tr-TR' })[lang];
+export const htmlLang: Record<Lang, string> = { en: 'en', fa: 'fa', zh: 'zh-Hans', tr: 'tr', ru: 'ru' };
+export const hreflangOf: Record<Lang, string> = { en: 'en', fa: 'fa-IR', zh: 'zh-Hans', tr: 'tr-TR', ru: 'ru-RU' };
+export const ogLocale: Record<Lang, string> = { en: 'en_GB', fa: 'fa_IR', zh: 'zh_CN', tr: 'tr_TR', ru: 'ru_RU' };
+export const numLocale = (lang: Lang) => ({ en: 'en-US', fa: 'fa-IR', zh: 'zh-CN', tr: 'tr-TR', ru: 'ru-RU' })[lang];
+export const dateLocale = (lang: Lang) => ({ en: 'en-GB', fa: 'fa-IR', zh: 'zh-CN', tr: 'tr-TR', ru: 'ru-RU' })[lang];
 
-/** Language from a pathname: /fa/... → fa, /zh/... → zh, /tr/... → tr, else en. */
+/** Language from a pathname: /fa/... → fa, /zh/... → zh, /tr/... → tr, /ru/... → ru, else en. */
 const tidy = (p: string) => p.replace(/\.html$/, '').replace(/\/index$/, '');
 export function langFromPath(pathname: string): Lang {
   const p = tidy(pathname);
@@ -43,6 +43,7 @@ export function pick<T>(lang: Lang, map: Partial<Record<Lang, T>>, fallback?: T)
 
 import { zh } from './zh';
 import { tr } from './tr';
+import { ru } from './ru';
 
 const base = {
   en: {
@@ -481,5 +482,5 @@ const base = {
   },
 };
 export type UI = typeof base.en;
-export const ui: Record<Lang, UI> = { en: base.en, fa: base.fa as UI, zh, tr };
+export const ui: Record<Lang, UI> = { en: base.en, fa: base.fa as UI, zh, tr, ru };
 export const t = (lang: Lang): UI => ui[lang];

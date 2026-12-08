@@ -1,0 +1,1621 @@
+{
+ "raUi": {
+  "crumb": "Regulatory affairs",
+  "category": "Regulatory affairs",
+  "related": "Related regulatory services",
+  "back": "All regulatory affairs services",
+  "cta": "Discuss your project",
+  "ctaText": "Tell us the product, the target market and where the dossier stands. A regulatory specialist replies; technical data is exchanged under a confidentiality agreement.",
+  "faqTitle": "Common questions",
+  "record": "Team record",
+  "recordNote": "Figures are the cumulative professional record of our regulatory team members, including work done before they joined Hanpars.",
+  "servicesTitle": "Service pages",
+  "servicesLede": "Each core service has its own page with scope, deliverables, process and common questions.",
+  "more": "Read more"
+ },
+ "ra-service:ctd-dossier-impd": {
+  "nav": "CTD/eCTD dossiers and IMPD",
+  "metaTitle": "CTD and eCTD dossier preparation, IMPD writing | Hanpars",
+  "metaDesc": "CTD Modules 1–5 authoring and review, eCTD compilation and lifecycle sequences, and IMPD (quality, non-clinical, clinical) for clinical trial applications in the EU, UK and other markets.",
+  "title": "CTD and eCTD dossiers, IMPD",
+  "lead": "Authoring, review and compilation of registration dossiers in ICH CTD format, eCTD publishing, and Investigational Medicinal Product Dossiers for clinical trial applications.",
+  "introTitle": "A dossier written for the assessor who will read it",
+  "intro": [
+   "A marketing authorisation application succeeds or stalls on the dossier. We author and review CTD Modules 1 to 5 for small molecules, biologics and biosimilars, compile them as eCTD where the agency requires it, and keep the dossier consistent across the lifecycle: variations, renewals and new markets.",
+   "For products still in clinical development we prepare the Investigational Medicinal Product Dossier (IMPD) and the related quality and safety documentation for clinical trial applications, including under the EU Clinical Trials Regulation and in the UK.",
+   "Members of our regulatory team have authored and compiled more than 50 CTD dossiers and supported more than 200 marketing authorisations worldwide, including an EMA approval through the centralised procedure."
+  ],
+  "whatTitle": "What we prepare",
+  "what": [
+   {
+    "h": "Module 1: regional information",
+    "p": "Application forms, product information (SmPC, PIL, labelling), administrative documents and country-specific annexes for the target agency."
+   },
+   {
+    "h": "Module 2: summaries",
+    "p": "Quality overall summary, non-clinical and clinical overviews and summaries, written so that each claim points to its evidence in Modules 3 to 5."
+   },
+   {
+    "h": "Module 3: quality (CMC)",
+    "p": "Drug substance and drug product sections: manufacture, characterisation, control, reference standards, container closure and stability, aligned with ICH Q6, Q8–Q11 and the relevant pharmacopoeias."
+   },
+   {
+    "h": "Modules 4 and 5",
+    "p": "Compilation and review of non-clinical and clinical study reports, bioequivalence or comparability data, and literature-based justifications where they are acceptable."
+   },
+   {
+    "h": "eCTD publishing and lifecycle",
+    "p": "Baseline and lifecycle sequences, granularity and hyperlinking per ICH M8 and regional specifications, validation before submission."
+   },
+   {
+    "h": "IMPD and clinical trial documents",
+    "p": "Quality IMPD (drug substance, product, placebo and comparators), simplified IMPD where justified, investigator’s brochure support and responses to clinical trial questions."
+   }
+  ],
+  "extra": [
+   {
+    "h": "Ready-to-use document templates",
+    "p": "If your team writes the dossier itself, we can provide professional, ready-to-use templates for every document and module required for submission, structured to the ICH M4 headings and the target agency’s Module 1 requirements.",
+    "items": [
+     "Templates for CTD Modules 1 to 5, with section headings and guidance notes",
+     "Module 2 summary and overview templates linked to Modules 3 to 5",
+     "Templates for the IMPD, product information (SmPC, PIL, labelling) and responses to questions",
+     "Adapted to the target agency’s Module 1 and regional requirements"
+    ]
+   },
+   {
+    "h": "eCTD access and publishing only",
+    "p": "If you only need the eCTD step, we provide it as a separate service. We hold a licence for eCTD publishing software, so you do not need to buy or run your own.",
+    "items": [
+     "Compilation of your documents into baseline and lifecycle eCTD sequences",
+     "Technical validation against the agency’s eCTD specifications before submission",
+     "Lifecycle management of later sequences for variations and renewals",
+     "Your content stays as you wrote it; we handle the format and publishing"
+    ]
+   }
+  ],
+  "delivTitle": "What you receive",
+  "deliv": [
+   "A complete CTD or eCTD sequence ready for submission, or the modules you ask for",
+   "A dossier gap list with what is missing and who must provide it",
+   "An IMPD and supporting documents for the clinical trial application",
+   "Document templates and a lifecycle log for later variations"
+  ],
+  "stepsTitle": "How we work",
+  "steps": [
+   {
+    "h": "Scope and source documents",
+    "p": "We agree the product, markets and procedure, then collect the manufacturer’s source data under a confidentiality agreement."
+   },
+   {
+    "h": "Gap check",
+    "p": "Source documents are compared with what the target agency expects; missing data is listed before writing starts."
+   },
+   {
+    "h": "Authoring and review",
+    "p": "Modules are written, cross-checked against each other and reviewed from the assessor’s point of view."
+   },
+   {
+    "h": "Compilation and validation",
+    "p": "The dossier is compiled in CTD or eCTD format and validated against the agency’s technical requirements."
+   },
+   {
+    "h": "Submission support",
+    "p": "We support the submission and prepare responses to questions raised during assessment."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between CTD and eCTD?",
+    "a": "CTD is the content structure agreed under ICH M4: five modules with fixed headings. eCTD is the electronic format for submitting that content, with XML backbone, defined granularity and lifecycle operations. Many agencies, including the EMA and MHRA, require eCTD; others still accept CTD in paper or PDF form."
+   },
+   {
+    "q": "Can you work from an existing dossier for a new market?",
+    "a": "Yes. Most work is adapting an existing CTD to a new agency: replacing Module 1, updating Module 3 to the current process and specifications, and closing data gaps the new agency will ask about."
+   },
+   {
+    "q": "What is an IMPD and when is it needed?",
+    "a": "The Investigational Medicinal Product Dossier describes the quality, and where needed the non-clinical and clinical data, of a product used in a clinical trial. It is part of a clinical trial application in the EU and in several other jurisdictions."
+   },
+   {
+    "q": "Do you write all modules or only some?",
+    "a": "Either. We can author the full dossier or only the modules you need, such as Module 3 or the Module 2 summaries, and review modules written by your own team."
+   }
+  ]
+ },
+ "ra-service:dossier-review-deficiency-response": {
+  "nav": "Dossier review and deficiency responses",
+  "metaTitle": "Dossier gap analysis and deficiency letter responses | Hanpars",
+  "metaDesc": "Regulatory and quality gap analysis of CTD dossiers before filing, pre-assessment from the assessor’s perspective, and structured responses to agency questions and deficiency letters.",
+  "title": "Dossier review, gap analysis and deficiency responses",
+  "lead": "A review of your dossier as the agency will read it, before submission, and structured answers when the agency comes back with questions.",
+  "introTitle": "Find the questions before the agency asks them",
+  "intro": [
+   "Most delays in an assessment come from questions that could have been foreseen: data that is missing, inconsistent between modules or not justified against current guidelines. We review the dossier before filing, list each gap with its risk and the fix, and confirm the fix before the dossier goes in.",
+   "When a list of questions, a deficiency letter or a request for supplementary information arrives, we plan the responses with you, decide what needs new data and what needs a better justification, and write answers the assessor can close.",
+   "The review is done by people who have prepared dossiers for and met with agencies such as the EMA, MHRA, AGES, HPRA, the Russian Ministry of Health and TİTCK."
+  ],
+  "whatTitle": "What the service covers",
+  "what": [
+   {
+    "h": "Gap analysis before filing",
+    "p": "Module-by-module check against ICH guidelines, the target agency’s requirements and the current pharmacopoeias, with a ranked list of gaps."
+   },
+   {
+    "h": "Pre-assessment review",
+    "p": "A mock assessment written the way an assessor would, including the questions we expect and how strong the current answers are."
+   },
+   {
+    "h": "Consistency check",
+    "p": "Cross-checks between Module 1 product information, Module 2 summaries and the data in Modules 3 to 5."
+   },
+   {
+    "h": "Deficiency letter strategy",
+    "p": "Classification of each question, the evidence it needs, timelines for new data and the order of work."
+   },
+   {
+    "h": "Response writing",
+    "p": "Clear, referenced answers and updated dossier sections, ready to submit within the agency’s clock-stop."
+   }
+  ],
+  "delivTitle": "What you receive",
+  "deliv": [
+   "A gap analysis report with each finding, its risk and the recommended fix",
+   "A list of expected agency questions",
+   "A response plan and the written responses to an agency’s questions",
+   "Updated dossier sections where the answer requires them"
+  ],
+  "stepsTitle": "How we work",
+  "steps": [
+   {
+    "h": "Receive the dossier",
+    "p": "The dossier and the agency letter, if there is one, are shared under a confidentiality agreement."
+   },
+   {
+    "h": "Review",
+    "p": "Each module is reviewed against the agency’s requirements and against the other modules."
+   },
+   {
+    "h": "Report and plan",
+    "p": "Findings are ranked; we agree with you what to fix, what to justify and what new data to generate."
+   },
+   {
+    "h": "Fix and respond",
+    "p": "Sections are updated and responses written, then reviewed again before submission."
+   }
+  ],
+  "faq": [
+   {
+    "q": "When should a gap analysis be done?",
+    "a": "Ideally before the dossier is finalised for a new market, and always before a first submission to a stringent agency. It is also useful when a dossier written for one region is reused for another."
+   },
+   {
+    "q": "How long does a dossier review take?",
+    "a": "It depends on the dossier size and the modules in scope. A Module 3 review is typically shorter than a full five-module review; we confirm the timeline once we see the documents."
+   },
+   {
+    "q": "Can you help if we already received a deficiency letter?",
+    "a": "Yes. We review the letter and the dossier, plan the responses with you and write them so they can be submitted within the agency’s deadline."
+   },
+   {
+    "q": "Do you need the whole dossier?",
+    "a": "Only the parts in scope. For a quality review we need Module 3 and the related Module 2 summary; for a full pre-assessment, the complete dossier."
+   }
+  ]
+ },
+ "ra-service:gmp-inspection-readiness": {
+  "nav": "GMP inspection readiness",
+  "metaTitle": "GMP inspection readiness: EU-GMP, MHRA, PIC/S | Hanpars",
+  "metaDesc": "Preparation for GMP inspections by EU, UK and national authorities: mock inspections, document and data-integrity review, inspection-day support and CAPA responses to observations.",
+  "title": "GMP inspection readiness",
+  "lead": "Preparing manufacturing sites for GMP inspections by EU, UK and national authorities, and closing the observations afterwards.",
+  "introTitle": "An inspection is passed before the inspectors arrive",
+  "intro": [
+   "A GMP certificate from a recognised authority is often the condition for registration in a new market. We prepare sites for the inspection, support them while it happens and help close the observations so the certificate can be used across registrations.",
+   "Members of our team have hosted and closed GMP inspections by an EEA authority (EU-GMP), the MHRA (UK), ANVISA (Brazil), Minpromtorg (Russia) and TİTCK (Türkiye), among others; the resulting certificates were used in multiple registrations."
+  ],
+  "whatTitle": "What the service covers",
+  "what": [
+   {
+    "h": "Readiness assessment",
+    "p": "Review of the quality system, site master file, validation status and the documents inspectors usually request first."
+   },
+   {
+    "h": "Mock inspection",
+    "p": "A full or focused mock inspection run the way the authority runs it, with written observations graded by severity."
+   },
+   {
+    "h": "Data integrity and documentation",
+    "p": "Checks of batch records, deviations, change control, laboratory data and computerised systems against EU GMP and PIC/S expectations."
+   },
+   {
+    "h": "Inspection-day support",
+    "p": "Front-room and back-room organisation, document retrieval, and preparation of the people who will speak with the inspectors."
+   },
+   {
+    "h": "Observations and CAPA",
+    "p": "Root-cause analysis and corrective and preventive action plans, written as the response the authority expects and within its deadline."
+   }
+  ],
+  "delivTitle": "What you receive",
+  "deliv": [
+   "A readiness report with gaps ranked by inspection risk",
+   "A mock inspection report with graded observations",
+   "A remediation plan with owners and dates",
+   "Written responses and CAPA plans for the authority’s observations"
+  ],
+  "stepsTitle": "How we work",
+  "steps": [
+   {
+    "h": "Define the inspection",
+    "p": "Authority, scope, product types and date are confirmed; the documents inspectors will ask for are listed."
+   },
+   {
+    "h": "Assess",
+    "p": "Document review and, where possible, an on-site or remote mock inspection."
+   },
+   {
+    "h": "Remediate",
+    "p": "Gaps are closed in order of risk, with the site’s own teams."
+   },
+   {
+    "h": "Inspect and close",
+    "p": "Support during the inspection, then responses and CAPA until the observations are closed."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which inspections do you prepare sites for?",
+    "a": "EU-GMP inspections by EEA authorities, MHRA, PIC/S member authorities and national authorities in the markets where the product will be registered."
+   },
+   {
+    "q": "Do you work on site?",
+    "a": "Both on site and remotely. A remote document and data review is usually the first step; an on-site mock inspection follows when the inspection date is set, if required."
+   },
+   {
+    "q": "Can you help after an inspection with critical or major observations?",
+    "a": "Yes. We analyse the observations, write the responses and CAPA plans the authority expects and follow them until they are closed."
+   }
+  ]
+ },
+ "ra-service:development-strategy": {
+  "nav": "Development strategy and study plans",
+  "metaTitle": "Regulatory development strategy, CMC and study planning | Hanpars",
+  "metaDesc": "Regulatory strategy for biologics, biosimilars and small molecules: development and CMC planning, comparability and biosimilarity exercises, bioequivalence study plans and approval routes.",
+  "title": "Development strategy and study plans",
+  "lead": "Regulatory planning from early development: which studies an agency will expect, how CMC should develop, and which approval route fits the product.",
+  "introTitle": "Decide the studies with the approval in mind",
+  "intro": [
+   "The cheapest moment to fix a regulatory problem is before the study that causes it. We plan development with the target agencies in mind: what evidence they will expect, which studies can be waived or bridged, and how manufacturing should develop so the dossier holds together at filing.",
+   "The work covers biologics, biosimilars and small molecules, and follows the product from development through approval and later changes."
+  ],
+  "whatTitle": "What the service covers",
+  "what": [
+   {
+    "h": "Regulatory strategy and routes",
+    "p": "Choice of approval route and markets (for example centralised, decentralised or national procedures), sequencing of submissions and the evidence each route needs."
+   },
+   {
+    "h": "Biosimilarity and comparability",
+    "p": "Design and review of analytical and functional comparability exercises for biologics, and comparability protocols for process, site and scale changes."
+   },
+   {
+    "h": "Bioequivalence and pharmaceutical equivalence",
+    "p": "Study plans for generic small molecules: reference product choice, waivers where they apply, and alignment with the target agency’s guidance."
+   },
+   {
+    "h": "CMC development oversight",
+    "p": "From cell-bank characterisation or synthesis route selection through specifications and stability to process validation and technology transfer."
+   },
+   {
+    "h": "Agency interaction plan",
+    "p": "Which questions to take to scientific advice or pre-submission meetings, and when."
+   }
+  ],
+  "delivTitle": "What you receive",
+  "deliv": [
+   "A regulatory strategy document with routes, markets and timelines",
+   "Study plans or protocol reviews with the regulatory rationale",
+   "A CMC development roadmap tied to the future dossier",
+   "A list of questions for scientific advice, where useful"
+  ],
+  "stepsTitle": "How we work",
+  "steps": [
+   {
+    "h": "Product and target markets",
+    "p": "We start from the product, its development stage and the markets you want to reach."
+   },
+   {
+    "h": "Requirements map",
+    "p": "The evidence each target agency will expect is mapped against what exists and what is planned."
+   },
+   {
+    "h": "Strategy and plans",
+    "p": "Routes, studies and CMC steps are set out with their regulatory rationale."
+   },
+   {
+    "h": "Follow-through",
+    "p": "We review protocols and results as development progresses and adjust the plan."
+   }
+  ],
+  "faq": [
+   {
+    "q": "At what stage should regulatory strategy start?",
+    "a": "As early as possible: before pivotal studies are designed and before the manufacturing process is fixed. Changes later are possible but cost more data."
+   },
+   {
+    "q": "Do you design biosimilar programmes?",
+    "a": "We design and review the regulatory side of biosimilar programmes: the analytical and functional comparability exercise, the clinical data the agencies will expect and the comparability approach for later changes."
+   },
+   {
+    "q": "Can a bioequivalence study be waived?",
+    "a": "In some cases, for example under biowaiver rules for certain dosage forms and BCS classes, depending on the agency. We assess whether a waiver applies before a study is planned."
+   }
+  ]
+ },
+ "ra-service:regulatory-training": {
+  "nav": "Regulatory training",
+  "metaTitle": "Regulatory affairs training: CTD, eCTD, GMP, lifecycle | Hanpars",
+  "metaDesc": "Practical regulatory affairs training for pharmaceutical teams: CTD and eCTD, dossier writing, responding to agency questions, variations and lifecycle, GMP inspection readiness.",
+  "title": "Regulatory training",
+  "lead": "Practical training for regulatory, quality and development teams, built on real dossiers and agency interactions.",
+  "introTitle": "Training from people who file and defend dossiers",
+  "intro": [
+   "Regulatory work is learned on real cases. Our training uses anonymised examples from dossiers, agency questions and inspections handled by our team, and is adapted to the markets your company files in.",
+   "Sessions can be delivered online or on site, in English or Persian, for a whole department or a small team preparing a specific submission."
+  ],
+  "whatTitle": "Training topics",
+  "what": [
+   {
+    "h": "ICH guidelines",
+    "p": "The ICH Quality, Safety, Efficacy and Multidisciplinary guidelines (Q, S, E and M series) that dossiers and inspections are judged against, and how agencies apply them in practice."
+   },
+   {
+    "h": "CTD and eCTD in practice",
+    "p": "Structure, granularity and lifecycle; the most common technical and content errors and how to avoid them."
+   },
+   {
+    "h": "Writing Module 2 and Module 3",
+    "p": "How to write summaries and quality sections that an assessor can follow and accept."
+   },
+   {
+    "h": "Agency questions and deficiency letters",
+    "p": "Classifying questions, planning responses and writing answers that close the issue."
+   },
+   {
+    "h": "Variations and lifecycle",
+    "p": "Classifying changes, planning variation packages and keeping dossiers consistent across markets."
+   },
+   {
+    "h": "GMP inspection readiness",
+    "p": "What inspectors look for, data integrity, and how teams prepare and behave during an inspection."
+   }
+  ],
+  "delivTitle": "What you receive",
+  "deliv": [
+   "A programme tailored to your team’s level and target markets",
+   "Session materials and exercises based on anonymised real cases",
+   "A short assessment or workshop output per session, on request"
+  ],
+  "stepsTitle": "How we work",
+  "steps": [
+   {
+    "h": "Needs",
+    "p": "We agree the audience, topics, level and the markets your team works with."
+   },
+   {
+    "h": "Programme",
+    "p": "A programme and schedule are proposed, with examples chosen for your products."
+   },
+   {
+    "h": "Delivery",
+    "p": "Sessions online or on site, with exercises."
+   },
+   {
+    "h": "Follow-up",
+    "p": "Questions after the training and, if wanted, support on a live submission."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who is the training for?",
+    "a": "Regulatory affairs, quality assurance, CMC and development teams in pharmaceutical companies, from new team members to experienced staff preparing for a new market."
+   },
+   {
+    "q": "In which languages is training given?",
+    "a": "English or Persian."
+   },
+   {
+    "q": "Can training be built around our own product?",
+    "a": "Yes. Under a confidentiality agreement, workshops can use your own dossier as the working example."
+   }
+  ]
+ },
+ "ra-countries:raMarkets:iran": {
+  "name": "Drug registration in Iran",
+  "text": "For foreign manufacturers: registration of finished products and APIs with the Iran Food and Drug Administration, with Hanpars as your local company or as dossier support for your existing partner."
+ },
+ "ra-countries:raMarkets:eu": {
+  "name": "Drug registration in the EU",
+  "text": "Choosing the route, preparing the eCTD dossier and supporting the procedure with the EMA and national competent authorities."
+ },
+ "ra-countries:raMarkets:uk": {
+  "name": "Drug registration in the UK",
+  "text": "UK-wide marketing authorisation through the International Recognition Procedure or the national route, with dossier, submission and assessment support."
+ },
+ "ra-countries:raMarkets:turkiye": {
+  "name": "Drug registration in Türkiye",
+  "text": "Licensing of imported medicines with the Turkish Medicines and Medical Devices Agency, from the dossier and GMP certificate to price approval."
+ },
+ "ra-countries:raMarkets:russia-eaeu": {
+  "name": "Drug registration in Russia and the EAEU",
+  "text": "Registration under the common rules of the EAEU (Russia, Belarus, Kazakhstan, Armenia and Kyrgyzstan), with Russia or another member state as the reference state."
+ },
+ "ra-countries:raMarkets:gcc": {
+  "name": "Drug registration in the GCC",
+  "text": "Centralised registration through the Gulf Health Council, or national registration with the SFDA, the UAE and the other Gulf authorities."
+ },
+ "ra-countries:raRegHub": {
+  "nav": "Drug registration by country",
+  "metaTitle": "Drug registration by country and region: EU, UK, Iran, Türkiye, EAEU, GCC and more | Hanpars",
+  "metaDesc": "Drug and API registration worldwide: EU, UK, Iran, Türkiye, Russia/EAEU and the GCC, and also the US, China, Japan, Latin America, Africa and other markets. Dossiers, submissions and local partner support.",
+  "title": "Drug registration by country and region",
+  "lead": "We register medicines and APIs in any country or region: our main markets and many others.",
+  "detailTitle": "Main markets",
+  "detailLede": "Markets where we are asked most often for registration support.",
+  "otherTitle": "Other countries and regions",
+  "otherLede": "These are examples. We also prepare dossiers, manage submissions and help find local partners and agents in other markets, including:",
+  "regions": [
+   {
+    "h": "United States (FDA)",
+    "p": "NDA, ANDA and BLA strategy, DMF filings and eCTD submissions."
+   },
+   {
+    "h": "Canada and Switzerland",
+    "p": "Health Canada and Swissmedic applications, including reliance on existing approvals."
+   },
+   {
+    "h": "China (NMPA)",
+    "p": "Imported drug registration, API registration and the China Module 1."
+   },
+   {
+    "h": "Japan and South Korea",
+    "p": "PMDA and MFDS applications with local partner support."
+   },
+   {
+    "h": "Southeast Asia and Australia",
+    "p": "ASEAN ACTD submissions and TGA applications."
+   },
+   {
+    "h": "Latin America",
+    "p": "ANVISA (Brazil), COFEPRIS (Mexico), ANMAT (Argentina), INVIMA (Colombia) and other agencies."
+   },
+   {
+    "h": "Africa",
+    "p": "SAHPRA (South Africa), EDA (Egypt), NAFDAC (Nigeria) and other national and regional authorities."
+   },
+   {
+    "h": "Central and South Asia, Caucasus",
+    "p": "National registrations in Central Asia, the Caucasus and South Asia."
+   }
+  ],
+  "note": "Your market is not listed? Tell us the country and the product; the approach is the same: route, dossier, submission and, where needed, a local partner or agent."
+ },
+ "raFaq": {
+  "title": "Common questions",
+  "items": [
+   {
+    "q": "What regulatory services does Hanpars offer?",
+    "a": "Development strategy and study planning, CTD/eCTD dossier and IMPD writing, dossier review and responses to deficiency letters, GMP inspection readiness, post-approval variations and renewals, and regulatory training. Each core service has its own page."
+   },
+   {
+    "q": "In which countries can you register a medicine or API?",
+    "a": "In any country or region. We work most often with the EMA and EU member states, the MHRA, the Iran FDA, TİTCK, the EAEU and the Gulf authorities, and also with the FDA, NMPA, PMDA and agencies in Latin America and Africa. Where a local company or agent is required, we can help you find one."
+   },
+   {
+    "q": "Can you act as our local company in Iran?",
+    "a": "Yes. Hanpars is an IFDA-licensed importer and can be the applicant, licence holder and importer for a foreign manufacturer, or prepare the dossier only, working with your existing Iranian partner."
+   },
+   {
+    "q": "Can you work on our existing dossier, or only write new ones?",
+    "a": "Both. We review and update existing dossiers for new markets, answer deficiency letters on dossiers written by others, and write new modules or complete dossiers when needed."
+   },
+   {
+    "q": "How do you keep our technical data confidential?",
+    "a": "Technical data is exchanged only after a confidentiality agreement is signed, and access is limited to the people working on your project."
+   },
+   {
+    "q": "How do we start, and what do you need from us?",
+    "a": "Send us the product, the target market and where the dossier stands. A regulatory specialist replies with the likely route, the documents needed and an approximate timeline before any commitment."
+   }
+  ]
+ },
+ "cdmo": {
+  "kicker": "Contract development and manufacturing",
+  "introTitle": "One accountable coordinator from formulation to an approved product in Iran.",
+  "intro": [
+   "A finished dosage form reaches patients only when formulation, analytical methods, scale-up, stability, packaging, regulatory approval and supply all line up. Hanpars puts one project team in charge of that chain and works with qualified development and manufacturing partners in China, Türkiye, India, Europe and Iran.",
+   "We plan every project around the market it is meant for, so the batches, the stability programme and the dossier are built for IFDA review from the start rather than adapted afterwards."
+  ],
+  "routesTitle": "Three ways we work",
+  "routesLede": "Most projects start from one of three positions. The work behind both is the same: a clear brief, the right partner and a dossier built for Iran.",
+  "routes": [
+   {
+    "tag": "Foreign manufacturers",
+    "title": "Bring an existing product to Iran",
+    "text": "For manufacturers with an approved product who want registration and sales in Iran, through import or, where policy favours it, local manufacturing by an Iranian partner.",
+    "points": [
+     "Market and regulatory route assessment",
+     "Letter of authorisation, IFDA dossier and IRC",
+     "Technology transfer to an Iranian GMP plant when local production is the better route"
+    ]
+   },
+   {
+    "tag": "Iranian sponsors",
+    "title": "Develop or manufacture a product abroad",
+    "text": "For Iranian companies that need a formulation developed, a product manufactured under contract, or a second source qualified outside Iran.",
+    "points": [
+     "Selection and qualification of a CDMO partner",
+     "Development, validation and stability batches",
+     "Supply, documentation and import into Iran"
+    ]
+   },
+   {
+    "tag": "Multinational and large foreign companies",
+    "title": "Licensed manufacturing in Iran",
+    "text": "For originator and large generic companies whose products are better placed being manufactured under licence on the lines of an Iranian GMP plant: the licensor keeps the brand and the know-how, the Iranian plant manufactures, and Hanpars structures and runs the arrangement.",
+    "points": [
+     "Selection of an Iranian plant with the right line, capacity and inspection history",
+     "Licence, quality and supply agreements; technology transfer and validation",
+     "IFDA registration as a locally manufactured product under the licensor's name"
+    ]
+   }
+  ],
+  "servicesTitle": "What the project covers",
+  "services": [
+   {
+    "title": "Feasibility and regulatory route",
+    "text": "Reference product, patent and data position, IFDA requirements, pricing context and the most realistic path to approval."
+   },
+   {
+    "title": "Partner selection and qualification",
+    "text": "Shortlist of GMP sites with the right technology and capacity, document review and audit coordination before any commitment."
+   },
+   {
+    "title": "Formulation and analytical development",
+    "text": "Pre-formulation, formulation, method development and validation, comparative dissolution and bioequivalence planning."
+   },
+   {
+    "title": "Technology transfer and scale-up",
+    "text": "Transfer protocols, exhibit and process-validation batches, with change control and records kept to one standard."
+   },
+   {
+    "title": "Stability and dossier",
+    "text": "Stability studies for the intended climate and shelf life, and a CTD dossier assembled for IFDA review."
+   },
+   {
+    "title": "Registration, launch and lifecycle",
+    "text": "IFDA submission and IRC, launch supply, variations, renewals and pharmacovigilance after approval."
+   }
+  ],
+  "formsTitle": "Dosage forms",
+  "forms": [
+   {
+    "title": "Oral solids",
+    "text": "Immediate- and modified-release tablets, film-coated and orally disintegrating tablets, hard capsules."
+   },
+   {
+    "title": "Sterile injectables",
+    "text": "Ampoules, vials and lyophilised powders; prefilled syringes with suitable partners."
+   },
+   {
+    "title": "Liquids and semi-solids",
+    "text": "Oral solutions, suspensions and syrups; creams, ointments and gels."
+   }
+  ],
+  "stepsTitle": "How a project runs",
+  "stepsLede": "Every project passes through the same five gates. Each one ends with a written decision before money is committed to the next.",
+  "steps": [
+   {
+    "title": "Brief and confidentiality",
+    "text": "Product, strength, target market, volumes and timeline; NDA signed before technical data is shared."
+   },
+   {
+    "title": "Feasibility and route",
+    "text": "Regulatory route, partner shortlist, indicative timeline and the main risks, in writing."
+   },
+   {
+    "title": "Partner and plan",
+    "text": "Partner qualified, responsibilities and quality agreement set out, transfer and development plan agreed."
+   },
+   {
+    "title": "Batches and dossier",
+    "text": "Development, exhibit and validation batches; stability started; dossier compiled section by section."
+   },
+   {
+    "title": "Approval and supply",
+    "text": "IFDA submission, questions answered, IRC issued, launch supply and lifecycle management."
+   }
+  ],
+  "focusTitle": "Where our partners are",
+  "focusLede": "We work where the technology and the regulatory record are strongest for each product.",
+  "focus": [
+   {
+    "value": "China",
+    "label": "Hangzhou partner office, Zhenjiang wholesaler’s office",
+    "text": "Large-scale CDMO capacity and API integration; NMPA has been an ICH member since 2017."
+   },
+   {
+    "value": "Türkiye",
+    "label": "Istanbul partner office",
+    "text": "TİTCK has been a PIC/S participating authority since 2018; short land logistics to Iran."
+   },
+   {
+    "value": "Iran",
+    "label": "Tehran head office",
+    "text": "Local GMP manufacturers for technology transfer and production under licence."
+   }
+  ],
+  "licTitle": "Licensed manufacturing on Iranian lines",
+  "licLede": "Iran manufactures most of the medicines it uses, and policy consistently favours local production. For many foreign products the realistic long-term route is therefore not import but manufacture under licence by an Iranian GMP plant, with the foreign company remaining the owner of the brand, the formulation and the quality standard.",
+  "licWhy": [
+   {
+    "title": "Policy and pricing",
+    "text": "Locally manufactured products are treated more favourably in registration priority, pricing and insurance coverage than the same product imported."
+   },
+   {
+    "title": "Supply continuity",
+    "text": "Production inside the country shortens lead times and removes the product from import-licence and foreign-currency cycles."
+   },
+   {
+    "title": "Control for the licensor",
+    "text": "The licensor approves the site, the transferred process and every change; batch release follows its specifications and audit rights are written into the agreement."
+   },
+   {
+    "title": "A base of qualified plants",
+    "text": "Iran has a large base of GMP-licensed manufacturers covering oral solids, injectables, liquids and semi-solids, several with experience of manufacturing for international licensors."
+   }
+  ],
+  "licScope": [
+   {
+    "title": "Hanpars structures the arrangement",
+    "items": [
+     "Shortlist and qualification of Iranian plants against the licensor's audit standard",
+     "Term sheet, licence, quality and supply agreements between the licensor and the plant",
+     "Regulatory route with IFDA: local manufacture under licence, registration and IRC",
+     "Project management of technology transfer, validation and launch; lifecycle afterwards"
+    ]
+   },
+   {
+    "title": "The licensor and the plant deliver",
+    "items": [
+     "Licensor: formulation, specifications, methods, reference standards and training",
+     "Plant: transfer batches, process validation, stability, manufacturing and batch release",
+     "Both: change control and the quality agreement throughout the product life",
+     "API and key materials may come from the licensor or from sources it approves"
+    ]
+   }
+  ],
+  "licNote": "Hanpars is the coordinator and, where agreed, the licensee or commercial partner; manufacturing responsibility stays with the licensed Iranian plant under its own manufacturing licence.",
+  "rolesTitle": "Who does what",
+  "weDo": {
+   "title": "Hanpars",
+   "items": [
+    "Project management and a single point of contact",
+    "Partner search, qualification and audit coordination",
+    "Regulatory strategy, CTD dossier and IFDA submission",
+    "Import, launch supply and lifecycle management"
+   ]
+  },
+  "partnersDo": {
+   "title": "Manufacturing partners",
+   "items": [
+    "Development, manufacturing and quality control at their GMP sites",
+    "Batch release under their own manufacturing licence",
+    "Process validation and stability testing",
+    "Site inspections and GMP certificates"
+   ]
+  },
+  "limits": "Hanpars does not own a manufacturing plant, does not hold a GMP certificate for one and cannot guarantee a regulatory outcome. Responsibilities are written down in the quality and supply agreements before work starts.",
+  "briefTitle": "What to send for a first assessment",
+  "brief": [
+   "Product, strength and dosage form",
+   "Development stage and existing documentation",
+   "Target market and expected annual volume",
+   "Preferred timeline and any partner already in mind"
+  ],
+  "briefCta": "Discuss a project"
+ },
+ "cdmoFaq": {
+  "title": "FDF CDMO services: common questions",
+  "items": [
+   {
+    "q": "What FDF CDMO services does Hanpars offer?",
+    "a": "Hanpars coordinates contract development and manufacturing of finished dosage forms: feasibility and regulatory route, selection and qualification of a GMP partner, formulation and analytical development, technology transfer and scale-up, stability studies, a CTD dossier for IFDA review, registration (IRC), launch supply and lifecycle management."
+   },
+   {
+    "q": "Does Hanpars own a manufacturing plant?",
+    "a": "No. Development and manufacturing take place at the GMP sites of qualified partners in China, Türkiye, India, Europe and Iran, who release batches under their own manufacturing licences. Hanpars manages the project, the dossier and the registration, and responsibilities are written into the quality and supply agreements before work starts."
+   },
+   {
+    "q": "Which dosage forms can be developed or manufactured?",
+    "a": "Oral solids (immediate- and modified-release tablets, film-coated and orally disintegrating tablets, hard capsules), sterile injectables (ampoules, vials, lyophilised powders and, with suitable partners, prefilled syringes), and liquids and semi-solids (solutions, suspensions, syrups, creams, ointments and gels)."
+   },
+   {
+    "q": "Can a foreign product be manufactured under licence in Iran?",
+    "a": "Yes. For many foreign products the realistic long-term route is manufacture under licence by an Iranian GMP plant. The licensor keeps the brand, formulation and quality standard; the plant manufactures and releases batches; Hanpars selects the plant, structures the licence, quality and supply agreements, and runs technology transfer and IFDA registration."
+   },
+   {
+    "q": "What do you need for a first assessment?",
+    "a": "The product, strength and dosage form; development stage and existing documentation; target market and expected annual volume; preferred timeline and any partner already in mind. A confidentiality agreement is signed before technical data is shared."
+   }
+  ]
+ },
+ "partners": {
+  "kicker": "For foreign manufacturers",
+  "introTitle": "A licensed, accountable partner for your products in Iran.",
+  "intro": [
+   "Hanpars is the trading name of Haniya Parsan Darou Co., a pharmaceutical importer in Tehran licensed by the Iran Food and Drug Administration (IFDA). We hold the marketing authorisations for the hospital and specialty medicines we import, prepare the dossiers ourselves and manage pharmacovigilance after approval.",
+   "For a foreign manufacturer this means one counterpart in Iran who is legally responsible for the product, answers to the regulator in your name, and reports back to you in writing. The figures below are the ones we publish on this site and keep up to date."
+  ],
+  "statsTitle": "What we can show you",
+  "stats": [
+   {
+    "key": "registered",
+    "label": "medicines registered with IFDA under our licence"
+   },
+   {
+    "key": "available",
+    "label": "of them on the Iranian market today"
+   },
+   {
+    "key": "units",
+    "label": "units imported in 2026"
+   },
+   {
+    "key": "molecules",
+    "label": "molecules imported in 2026"
+   }
+  ],
+  "statsNote": "Portfolio snapshot and 2026 import activity, from our own records; the full lists are on the portfolio and import-activity pages.",
+  "whyTitle": "Why manufacturers work with us",
+  "why": [
+   {
+    "title": "We are the licence holder",
+    "text": "Import licence, product registrations and IRC codes are in our name. There is no intermediary between you, us and the regulator."
+   },
+   {
+    "title": "Regulatory work stays in-house",
+    "text": "Dossiers, submissions, variations, renewals and pharmacovigilance are done by our own regulatory team, which also files for third-party manufacturers."
+   },
+   {
+    "title": "Written responsibilities",
+    "text": "Every project starts with a confidentiality agreement and a written division of responsibilities; quality and supply agreements follow before the first shipment."
+   },
+   {
+    "title": "Nationwide distribution",
+    "text": "Hospital and pharmacy coverage through Iran’s main pharmaceutical distributors; cold chain for biologics."
+   },
+   {
+    "title": "A supplier to the national reserve",
+    "text": "Contracted supplier to the IFDA under the Strategic Medicine Reserve programme for several critical medicines."
+   },
+   {
+    "title": "A team that speaks your language",
+    "text": "Partner offices in Hangzhou and Istanbul, an exclusive wholesaler’s office in Zhenjiang, and staff who work in English, Turkish, Chinese and Persian."
+   }
+  ],
+  "stepsTitle": "How a product reaches Iran with us",
+  "stepsLede": "Six stages, each closed with a written decision before the next one starts.",
+  "steps": [
+   {
+    "title": "Confidential assessment",
+    "text": "NDA, then a written assessment: regulatory route, pricing context, competing products, realistic timeline."
+   },
+   {
+    "title": "Letter of authorisation",
+    "text": "You appoint Hanpars as your applicant and importer for Iran; the scope of the LoA is defined together."
+   },
+   {
+    "title": "Dossier and submission",
+    "text": "Your CTD, GMP certificate and CPP are adapted to IFDA requirements, with Persian labelling, and submitted in our name."
+   },
+   {
+    "title": "Registration and IRC",
+    "text": "We answer the regulator’s questions, arrange any samples or inspections, and obtain the IRC code and pricing approval."
+   },
+   {
+    "title": "Import and launch",
+    "text": "Import licence, foreign-currency allocation, shipment, customs and release; distribution through the main distributors."
+   },
+   {
+    "title": "Lifecycle",
+    "text": "Pharmacovigilance, variations, renewals, forecasts and reporting back to you."
+   }
+  ],
+  "askTitle": "What we ask from you",
+  "ask": [
+   "A letter of authorisation for Iran, with the agreed scope",
+   "The CTD dossier (modules 1–5) and a current GMP certificate",
+   "Certificate of pharmaceutical product (CPP) or equivalent free-sale evidence",
+   "Certificates of analysis, stability data and reference standards for testing",
+   "Samples and artwork for the Persian labelling",
+   "A named contact for regulatory and quality questions"
+  ],
+  "giveTitle": "What you can expect from us",
+  "give": [
+   "One accountable project manager and status reports at an agreed rhythm",
+   "Submissions and correspondence with IFDA in your name, shared with you",
+   "Pharmacovigilance reporting in line with IFDA requirements and your own procedures",
+   "Audit access to our premises, records and distributors",
+   "Forecasts and import plans agreed in advance",
+   "Clear written notice of what we cannot promise: timelines and regulatory outcomes"
+  ],
+  "officesTitle": "Where to find us",
+  "offices": [
+   {
+    "city": "Tehran",
+    "role": "Head office",
+    "text": "Licence holder, regulatory team, import operations."
+   },
+   {
+    "city": "Istanbul",
+    "role": "Partner office",
+    "text": "Turkish manufacturers and the land route to Iran."
+   },
+   {
+    "city": "Hangzhou",
+    "role": "Partner office",
+    "text": "Chinese manufacturers and CDMO partners."
+   },
+   {
+    "city": "Zhenjiang",
+    "role": "Exclusive wholesaler’s office",
+    "text": "Chinese sourcing and quality follow-up."
+   }
+  ],
+  "limits": "Hanpars does not own a manufacturing plant and cannot guarantee a regulatory outcome or a timeline; the regulator decides. We say so at the first meeting, and we put every responsibility in writing.",
+  "faqTitle": "Questions manufacturers ask us",
+  "faq": [
+   {
+    "q": "Who holds the registration in Iran?",
+    "a": "Hanpars, as the IFDA-licensed importer and applicant, under the authorisation you give us. The product remains yours; the scope and term of the authorisation are agreed in the LoA."
+   },
+   {
+    "q": "How long does registration take?",
+    "a": "It depends on the product category, the dossier and the regulator’s queue. We give a written, dated estimate after the assessment and update it as the file progresses; we do not quote fixed timelines in advance."
+   },
+   {
+    "q": "Can you audit us, and can we audit you?",
+    "a": "Yes, both. We review your GMP status and documentation before we commit; you are welcome to audit our premises, records and the distributors we use."
+   },
+   {
+    "q": "Do you also handle local manufacturing?",
+    "a": "Where local production is the better route, we coordinate licensed manufacturing on the lines of an Iranian GMP plant; see the contract development and manufacturing page."
+   }
+  ],
+  "cta": "Start a confidential assessment",
+  "ctaNote": "Send the product, its registration status and your target for Iran. We reply with the next step."
+ },
+ "regulatory:intro": "Regulatory affairs is present at every stage of a medicine's life. We shape the development plan and regulatory strategy before the first study, build the CMC, non-clinical and clinical evidence into the dossier, steer the application through authority review towards approval, and then keep the authorisation current through every variation, renewal and change.",
+ "regulatory:coverIntro": "End-to-end regulatory strategy for biologics, biosimilars and small molecules, from development through approval and beyond.",
+ "regulatory:services": [
+  {
+   "title": "Development & CMC strategy",
+   "items": [
+    "Regulatory design and review of comparative studies: analytical and functional biosimilarity exercises for biologics; pharmaceutical equivalence and bioequivalence programmes for small molecules",
+    "Regulatory oversight of CMC development, from cell-bank characterisation or drug-substance route selection, through specification setting and stability, to process validation and technology transfer",
+    "Comparability and change-control protocols for process, site and scale changes, for both biological and synthetic products"
+   ]
+  },
+  {
+   "title": "Dossier authoring & readiness",
+   "items": [
+    "CTD technical authoring and review, Modules 1–4; eCTD preparation",
+    "Regulatory and quality gap analysis prior to filing",
+    "Pre-assessment review of dossiers from the assessor's perspective"
+   ]
+  },
+  {
+   "title": "Agency interaction & intelligence",
+   "items": [
+    "Scientific advice and pre-submission meeting strategy, briefing documents and preparation (EMA, MHRA, national agencies)",
+    "Structured responses to agency questions and deficiency letters",
+    "Local requirement mapping and regional regulatory intelligence"
+   ]
+  },
+  {
+   "title": "Post-approval & lifecycle",
+   "items": [
+    "Variations, amendments and renewals across regions",
+    "Post-approval commitments and their follow-up with agencies",
+    "Regulatory assessment of post-approval process, site and supplier changes"
+   ]
+  },
+  {
+   "title": "GMP & quality compliance",
+   "kicker": "EU GMP · PIC/S · WHO GMP · ICH Q7–Q12",
+   "items": [
+    "GMP gap assessment of manufacturing and testing sites against EU GMP (including Annex 1 and Annex 2), PIC/S and WHO requirements",
+    "Inspection readiness: mock inspections, pre-approval inspection preparation and front-room / back-room coaching",
+    "Response to inspection findings: root-cause analysis, CAPA plans and follow-up evidence packages for the agency",
+    "Site Master File, GMP certificate and manufacturing-authorisation applications; QP declarations for imported products",
+    "Pharmaceutical quality system design and review: change control, deviations, OOS, complaints and product quality review",
+    "Data integrity assessment",
+    "Supplier and CMO qualification: audits, quality and technical agreements, and ongoing oversight",
+    "Alignment of GMP documentation with the dossier: validation, stability and batch records that say the same thing the CTD says"
+   ]
+  }
+ ],
+ "regulatory:fileIntro": "Select an authority to see the submission routes we handle there. Authorities are grouped the way the industry ranks them: WHO-Listed Authorities and long-standing ICH regulators first, then other ICH members and observers, regional procedures and national reliance routes.",
+ "regulatory:tiers#L#0": {
+  "num": "01",
+  "name": "Stringent regulatory authorities",
+  "sub": "WHO-Listed Authorities · established ICH regulators",
+  "authorities": [
+   {
+    "id": "ema",
+    "short": "EMA",
+    "name": "European Medicines Agency",
+    "region": "European Union · EEA",
+    "format": "eCTD",
+    "footnote": "All EU procedures, including EDQM CEP and ASMF for active substances.",
+    "procedures": [
+     {
+      "name": "Centralised Procedure (CP)",
+      "note": "Single application assessed by CHMP; mandatory for biotech-derived products and biosimilars. One authorisation valid in all EU/EEA states."
+     },
+     {
+      "name": "Decentralised Procedure (DCP)",
+      "note": "Simultaneous application in several member states with a Reference Member State; the usual route for generics."
+     },
+     {
+      "name": "Mutual Recognition Procedure (MRP)",
+      "note": "Extension of an existing national authorisation to further member states."
+     },
+     {
+      "name": "National procedure",
+      "note": "Single-country authorisation where the product is not intended for other EU markets."
+     },
+     {
+      "name": "Scientific advice & pre-submission",
+      "note": "CHMP/SAWP scientific advice, pre-submission meetings and eligibility requests before filing."
+     },
+     {
+      "name": "CEP and ASMF (EDQM)",
+      "note": "Certificate of Suitability or Active Substance Master File so the API can be referenced in any EU dossier."
+     }
+    ]
+   },
+   {
+    "id": "fda",
+    "short": "FDA",
+    "name": "U.S. Food and Drug Administration",
+    "region": "United States",
+    "format": "eCTD",
+    "footnote": "CDER and CBER routes; Type II DMFs for active substances.",
+    "procedures": [
+     {
+      "name": "NDA — 505(b)(1)",
+      "note": "Full new drug application with complete safety and efficacy data."
+     },
+     {
+      "name": "NDA — 505(b)(2)",
+      "note": "Relies in part on published data or a listed drug; the route for reformulations and new indications."
+     },
+     {
+      "name": "ANDA — 505(j)",
+      "note": "Abbreviated application for generics, demonstrating bioequivalence to the reference listed drug."
+     },
+     {
+      "name": "BLA — 351(a) and 351(k)",
+      "note": "Biologics License Application (the FDA's formal name); 351(k) is the biosimilar and interchangeable pathway."
+     },
+     {
+      "name": "Pre-IND / Type B–C meetings",
+      "note": "Formal meeting requests, briefing packages and written responses."
+     },
+     {
+      "name": "Drug Master File (Type II)",
+      "note": "Confidential API, intermediate or packaging information referenced by the applicant."
+     }
+    ]
+   },
+   {
+    "id": "mhra",
+    "short": "MHRA",
+    "name": "Medicines and Healthcare products Regulatory Agency",
+    "region": "United Kingdom",
+    "format": "eCTD",
+    "footnote": "Post-Brexit routes for Great Britain and Northern Ireland.",
+    "procedures": [
+     {
+      "name": "National marketing authorisation",
+      "note": "Full UK assessment under the 150-day national procedure."
+     },
+     {
+      "name": "International Recognition Procedure (IRP)",
+      "note": "Reliance on an approval from a Reference Regulator (EMA, FDA, Swissmedic, Health Canada, TGA and others); Route A or B."
+     },
+     {
+      "name": "Scientific advice",
+      "note": "MHRA scientific advice meetings and written advice before submission."
+     },
+     {
+      "name": "Variations and renewals",
+      "note": "Type IA/IB/II variations and renewals aligned to the EU framework."
+     }
+    ]
+   },
+   {
+    "id": "swissmedic",
+    "short": "Swissmedic",
+    "name": "Swiss Agency for Therapeutic Products",
+    "region": "Switzerland",
+    "format": "eCTD",
+    "footnote": "Standard, fast-track and foreign-approval-based procedures.",
+    "procedures": [
+     {
+      "name": "Standard authorisation",
+      "note": "Full assessment of a new active substance or a known active substance."
+     },
+     {
+      "name": "Procedure with prior foreign approval (Art. 13 TPA)",
+      "note": "Reduced assessment relying on an authorisation from a comparable foreign authority."
+     },
+     {
+      "name": "Fast-track and temporary authorisation",
+      "note": "Accelerated routes for medicines meeting an urgent medical need."
+     },
+     {
+      "name": "Pre-submission meeting",
+      "note": "Scientific and procedural advice before filing."
+     }
+    ]
+   },
+   {
+    "id": "pmda",
+    "short": "PMDA",
+    "name": "Pharmaceuticals and Medical Devices Agency",
+    "region": "Japan",
+    "format": "eCTD",
+    "footnote": "PMDA review, MHLW approval; Japanese-language Module 1 and 2.",
+    "procedures": [
+     {
+      "name": "New drug application (J-NDA)",
+      "note": "Full application including Japanese bridging or local clinical data where required."
+     },
+     {
+      "name": "Biosimilar application",
+      "note": "Comparability-based application under the Japanese biosimilar guideline."
+     },
+     {
+      "name": "Generic application",
+      "note": "Bioequivalence-based application with Japanese specification requirements."
+     },
+     {
+      "name": "PMDA consultation",
+      "note": "Formal clinical and quality consultations before submission."
+     }
+    ]
+   },
+   {
+    "id": "hc",
+    "short": "Health Canada",
+    "name": "Health Canada",
+    "region": "Canada",
+    "format": "eCTD",
+    "footnote": "Common Electronic Submissions Gateway; bilingual labelling.",
+    "procedures": [
+     {
+      "name": "New Drug Submission (NDS)",
+      "note": "Full submission for a new active substance or new indication."
+     },
+     {
+      "name": "Abbreviated New Drug Submission (ANDS)",
+      "note": "Generic submission demonstrating bioequivalence to the Canadian reference product."
+     },
+     {
+      "name": "Biosimilar NDS",
+      "note": "Comparability-based submission under the Canadian biosimilar guidance."
+     },
+     {
+      "name": "Drug Master File",
+      "note": "API and other master files referenced in the submission."
+     }
+    ]
+   },
+   {
+    "id": "tga",
+    "short": "TGA",
+    "name": "Therapeutic Goods Administration",
+    "region": "Australia",
+    "format": "eCTD",
+    "footnote": "Registration on the ARTG; comparable-overseas-regulator reliance.",
+    "procedures": [
+     {
+      "name": "Category 1 registration",
+      "note": "Full evaluation of a new prescription medicine."
+     },
+     {
+      "name": "COR-A / COR-B reliance pathways",
+      "note": "Abbreviated evaluation relying on an unredacted assessment report from a comparable overseas regulator."
+     },
+     {
+      "name": "Generic registration",
+      "note": "Bioequivalence-based application against the Australian reference product."
+     },
+     {
+      "name": "Pre-submission planning form",
+      "note": "Mandatory pre-submission step defining the dossier and timetable."
+     }
+    ]
+   }
+  ]
+ },
+ "regulatory:tiers#L#1": {
+  "num": "02",
+  "name": "ICH members and observers",
+  "sub": "WHO maturity level 3–4 national authorities",
+  "authorities": [
+   {
+    "id": "anvisa",
+    "short": "ANVISA",
+    "name": "Agência Nacional de Vigilância Sanitária",
+    "region": "Brazil",
+    "format": "CTD",
+    "footnote": "Portuguese-language dossier; GMP certification of all sites is a prerequisite.",
+    "procedures": [
+     {
+      "name": "New medicine registration",
+      "note": "Full registration of a new synthetic molecule or a new fixed-dose combination."
+     },
+     {
+      "name": "Generic and similar medicines",
+      "note": "Bioequivalence and pharmaceutical equivalence against the Brazilian comparator."
+     },
+     {
+      "name": "Biological products",
+      "note": "Comparability (biosimilar) or individual development pathway."
+     },
+     {
+      "name": "Optimised analysis (reliance)",
+      "note": "Reduced assessment for products approved by an Equivalent Foreign Regulatory Authority."
+     },
+     {
+      "name": "Post-registration changes",
+      "note": "Variations and renewals under the ANVISA change categories."
+     }
+    ]
+   },
+   {
+    "id": "nmpa",
+    "short": "NMPA",
+    "name": "National Medical Products Administration",
+    "region": "China",
+    "format": "eCTD",
+    "footnote": "Chinese-language dossier; CDE technical review.",
+    "procedures": [
+     {
+      "name": "Imported drug registration (Class 5)",
+      "note": "Registration of a product already approved abroad, with Chinese clinical data where required."
+     },
+     {
+      "name": "New drug application (Class 1–2)",
+      "note": "Innovative or improved new drugs under the 2020 Drug Registration Regulation."
+     },
+     {
+      "name": "Biosimilar application",
+      "note": "Comparability-based application under NMPA biosimilar guidance."
+     },
+     {
+      "name": "API / excipient / packaging platform filing",
+      "note": "DMF-type registration on the CDE platform, linked to the drug application."
+     },
+     {
+      "name": "Pre-submission communication",
+      "note": "CDE consultation meetings before filing."
+     }
+    ]
+   },
+   {
+    "id": "titck",
+    "short": "TİTCK",
+    "name": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+    "region": "Türkiye",
+    "format": "eCTD",
+    "footnote": "EU-aligned framework; on-site GMP inspection before authorisation.",
+    "procedures": [
+     {
+      "name": "Marketing authorisation application",
+      "note": "National application in CTD/eCTD format under the EU-aligned regulation."
+     },
+     {
+      "name": "Biosimilar application",
+      "note": "Comparability-based application under the Turkish biosimilar guideline."
+     },
+     {
+      "name": "GMP certificate application",
+      "note": "Inspection of foreign manufacturing sites as a prerequisite to authorisation."
+     },
+     {
+      "name": "Variations and renewals",
+      "note": "Type IA/IB/II variations mirroring the EU classification."
+     }
+    ]
+   },
+   {
+    "id": "sfda",
+    "short": "SFDA",
+    "name": "Saudi Food and Drug Authority",
+    "region": "Saudi Arabia",
+    "format": "eCTD",
+    "footnote": "National route alongside the GCC centralised procedure.",
+    "procedures": [
+     {
+      "name": "New drug registration",
+      "note": "Full national application for a new active substance."
+     },
+     {
+      "name": "Generic and biosimilar registration",
+      "note": "Bioequivalence or comparability-based applications."
+     },
+     {
+      "name": "Verification and abridged pathways",
+      "note": "Reduced review for products approved by a reference authority."
+     },
+     {
+      "name": "Site registration and GMP",
+      "note": "Registration of the manufacturing site and GMP clearance before filing."
+     }
+    ]
+   },
+   {
+    "id": "cofepris",
+    "short": "COFEPRIS",
+    "name": "Comisión Federal para la Protección contra Riesgos Sanitarios",
+    "region": "Mexico",
+    "format": "CTD",
+    "footnote": "Spanish-language dossier; equivalence agreements with reference regulators.",
+    "procedures": [
+     {
+      "name": "New molecule registration",
+      "note": "Full registration after the New Molecule Committee opinion."
+     },
+     {
+      "name": "Generic registration",
+      "note": "Bioequivalence-based registration against the Mexican reference product."
+     },
+     {
+      "name": "Biotechnological and biocomparable products",
+      "note": "Comparability-based application for biosimilars."
+     },
+     {
+      "name": "Equivalence-agreement reliance",
+      "note": "Expedited review for products approved by FDA, EMA, Health Canada, Swissmedic, TGA and others."
+     }
+    ]
+   },
+   {
+    "id": "eda",
+    "short": "EDA",
+    "name": "Egyptian Drug Authority",
+    "region": "Egypt",
+    "format": "CTD",
+    "footnote": "WHO maturity level 3 authority.",
+    "procedures": [
+     {
+      "name": "Marketing authorisation",
+      "note": "National registration in CTD format."
+     },
+     {
+      "name": "Biosimilar registration",
+      "note": "Comparability-based application under EDA biosimilar guidelines."
+     },
+     {
+      "name": "Reliance pathway",
+      "note": "Abridged review for products approved by a stringent authority."
+     },
+     {
+      "name": "Variations and re-registration",
+      "note": "Post-approval changes and periodic re-registration."
+     }
+    ]
+   },
+   {
+    "id": "sahpra",
+    "short": "SAHPRA",
+    "name": "South African Health Products Regulatory Authority",
+    "region": "South Africa",
+    "format": "eCTD",
+    "footnote": "Reliance and collaborative review routes.",
+    "procedures": [
+     {
+      "name": "New registration application",
+      "note": "Full national assessment in eCTD format."
+     },
+     {
+      "name": "Reliance (abridged) review",
+      "note": "Reduced assessment for products approved by a recognised regulatory authority."
+     },
+     {
+      "name": "Biosimilar application",
+      "note": "Comparability-based application under SAHPRA biosimilar guidance."
+     },
+     {
+      "name": "Amendments and renewals",
+      "note": "Post-registration changes and periodic renewals."
+     }
+    ]
+   }
+  ]
+ },
+ "regulatory:tiers#L#2": {
+  "num": "03",
+  "name": "Regional harmonised procedures",
+  "sub": "One dossier, several member states",
+  "authorities": [
+   {
+    "id": "gcc",
+    "short": "GCC centralised",
+    "name": "GCC Centralised Registration",
+    "region": "Saudi Arabia · UAE · Kuwait · Qatar · Oman · Bahrain",
+    "format": "eCTD",
+    "footnote": "GCC-DR centralised procedure with national filings alongside.",
+    "procedures": [
+     {
+      "name": "Centralised registration (GCC-DR)",
+      "note": "Single application assessed for all member states, followed by national pricing and listing."
+     },
+     {
+      "name": "National registration",
+      "note": "Direct filings with each national authority where the centralised route is not used."
+     },
+     {
+      "name": "Site registration and GMP",
+      "note": "Registration of manufacturing sites, including GCC GMP inspections."
+     },
+     {
+      "name": "CPP and legalisation",
+      "note": "Certificates of Pharmaceutical Product and document legalisation requirements."
+     }
+    ]
+   },
+   {
+    "id": "eaeu",
+    "short": "EAEU unified",
+    "name": "EAEU Unified Registration",
+    "region": "Russia · Kazakhstan · Belarus · Armenia · Kyrgyzstan",
+    "format": "eCTD",
+    "footnote": "Common rules of the Eurasian Economic Union.",
+    "procedures": [
+     {
+      "name": "Mutual recognition procedure",
+      "note": "Assessment by a Reference State, recognised by the chosen Recognition States."
+     },
+     {
+      "name": "Decentralised procedure",
+      "note": "Simultaneous assessment by several member states."
+     },
+     {
+      "name": "Bringing national registrations into line",
+      "note": "Transition of legacy national dossiers to the Union format."
+     },
+     {
+      "name": "GMP inspection (EAEU)",
+      "note": "Union GMP certificate as a prerequisite for registration."
+     }
+    ]
+   }
+  ]
+ },
+ "regulatory:tiers#L#3": {
+  "num": "04",
+  "name": "National authorities with reliance pathways",
+  "sub": "Build on a reference approval",
+  "authorities": [
+   {
+    "id": "latam",
+    "short": "LATAM",
+    "name": "Latin America — national authorities",
+    "region": "INVIMA · ANMAT · DIGEMID · ISP",
+    "format": "CTD",
+    "footnote": "Spanish-language dossiers; CPP and GMP certification required.",
+    "procedures": [
+     {
+      "name": "National registration",
+      "note": "Full application with each national authority."
+     },
+     {
+      "name": "Reliance and abridged review",
+      "note": "Reduced assessment relying on a stringent-authority approval and public assessment report."
+     },
+     {
+      "name": "Renewals and variations",
+      "note": "Country-specific post-approval change categories."
+     }
+    ]
+   },
+   {
+    "id": "mena",
+    "short": "MENA",
+    "name": "Middle East and North Africa — national authorities",
+    "region": "IFDA (Iran) · Iraq · Jordan · Lebanon",
+    "format": "CTD",
+    "footnote": "Including Iran’s IRC registration and emergency-import routes.",
+    "procedures": [
+     {
+      "name": "IFDA registration (IRC)",
+      "note": "Iranian registration via the IRC, including import licensing and pricing."
+     },
+     {
+      "name": "Emergency and unlicensed import",
+      "note": "Case-by-case import authorisation for urgently needed medicines."
+     },
+     {
+      "name": "National registration",
+      "note": "Direct filings with Iraqi, Jordanian and Lebanese authorities."
+     },
+     {
+      "name": "Variations and renewals",
+      "note": "Post-approval changes under each national framework."
+     }
+    ]
+   },
+   {
+    "id": "cis",
+    "short": "CIS",
+    "name": "CIS — national authorities outside the EAEU",
+    "region": "Uzbekistan · Azerbaijan · Georgia",
+    "format": "CTD",
+    "footnote": "Russian-language dossiers and local reference requirements.",
+    "procedures": [
+     {
+      "name": "National registration",
+      "note": "Full application under each national regulation."
+     },
+     {
+      "name": "Accelerated registration",
+      "note": "Reduced review for products approved by a stringent authority."
+     },
+     {
+      "name": "Re-registration",
+      "note": "Periodic renewal of national authorisations."
+     }
+    ]
+   },
+   {
+    "id": "africa",
+    "short": "Africa",
+    "name": "Africa — national and collaborative routes",
+    "region": "NAFDAC · PPB · FDA Ghana · TMDA",
+    "format": "CTD",
+    "footnote": "National and collaborative (ZaZiBoNa, AMA) assessment routes.",
+    "procedures": [
+     {
+      "name": "National registration",
+      "note": "Full application with each national authority."
+     },
+     {
+      "name": "Collaborative and joint assessment",
+      "note": "Work-sharing procedures such as ZaZiBoNa and African Medicines Agency initiatives."
+     },
+     {
+      "name": "Reliance on WHO prequalification or SRA approval",
+      "note": "Abridged review for prequalified or stringent-authority-approved products."
+     }
+    ]
+   }
+  ]
+ },
+ "regulatory:intelligence": {
+  "intro": "A dossier is only as good as the guidance it was written against. We track what the agencies change, and we use AI tools, under qualified human review, to turn that information into faster, more consistent regulatory work.",
+  "groups": [
+   {
+    "title": "Regulatory intelligence",
+    "items": [
+     "Continuous monitoring of EMA, FDA, MHRA, WHO, PMDA, TGA and ICH guideline publications, concept papers and public consultations, with a focus on biologics, biosimilars and GMP",
+     "Impact assessment of each change on your pipeline and marketed products, with a recommended action and deadline",
+     "Country requirement mapping and regulatory landscape reports for market-entry decisions",
+     "Precedent analysis: EPARs, assessment reports, approval histories and public agency correspondence on comparable products",
+     "Periodic intelligence briefings tailored to your portfolio and target regions"
+    ]
+   },
+   {
+    "title": "AI in regulatory work",
+    "items": [
+     "AI-assisted screening of dossiers against current guidelines and agency expectations before filing: a faster first pass that our assessors then verify",
+     "Automated consistency checks across CTD modules: specifications, batch data, stability claims and cross-references",
+     "Structured first drafts of responses to agency questions, built from your source data and finalised by a regulatory professional",
+     "Advice on using AI in GxP-regulated work: validation expectations, data-integrity safeguards and documentation in line with emerging EMA and FDA guidance",
+     "Regulatory data standardisation: IDMP/SPOR-ready product data and eCTD-compliant publishing"
+    ]
+   }
+  ],
+  "principleTitle": "Human accountability, always.",
+  "principle": "AI accelerates review and drafting. It never decides. Every regulatory decision and every page that reaches an agency is owned, reviewed and signed off by a qualified regulatory professional."
+ },
+ "regulatory:ctaTitle": "Tell us the product and the market",
+ "regulatory:ctaText": "We will come back with the pathway, the document list and an indicative timeline, before any commitment.",
+ "faq": [
+  {
+   "q": "What does Haniya Parsan Darou import?",
+   "a": "Haniya Parsan Darou supplies and imports hospital and specialty finished medicines, active pharmaceutical ingredients (APIs), pharmaceutical excipients, and raw materials for pharmaceutical and food supplements for the Iranian market."
+  },
+  {
+   "q": "What is urgent (emergency) medicine import, and what is Hanpars' role?",
+   "a": "Urgent import is the supply of medicines that are imported with the approval of the Iran Food and Drug Administration (IFDA) to relieve a shortage or meet an immediate treatment need. Haniya Parsan Darou holds an IFDA import licence and handles the sourcing, registration and nationwide distribution of these medicines through established pharmaceutical distributors."
+  },
+  {
+   "q": "Does Haniya Parsan Darou register medicines with the IFDA?",
+   "a": "Yes. The company's regulatory team prepares the dossier, obtains the IRC code, and handles pharmacovigilance, variations and licence renewals, both for its own imported products and for foreign manufacturers."
+  },
+  {
+   "q": "Where are the active pharmaceutical ingredients (APIs) sourced from?",
+   "a": "Active ingredients and excipients are sourced from manufacturers with recognised GMP certification in China, India, Türkiye and Europe, together with the required documentation such as the CoA, DMF or CEP."
+  },
+  {
+   "q": "How do I send a purchase or quotation request for medicines or raw materials?",
+   "a": "Send the product or active-ingredient name, the grade or strength, the quantity and the destination market through the website's contact form. For regulatory matters, email RA [at] hanpars.com."
+  }
+ ],
+ "articles:categories": {
+  "Regulatory Guides": "Regulatory Guides"
+ },
+ "article:ich-m4q-r2-what-changes-from-m4q-r1": {
+  "title": "ICH M4Q(R2): how the new quality part of the CTD differs from M4Q(R1)",
+  "excerpt": "The revision of ICH M4Q is the first major change to the quality part of the CTD since 2002. A side-by-side view of M4Q(R1) and the M4Q(R2) draft: the role of Module 2.3, the new structure of Module 3, lifecycle management and what to prepare now.",
+  "content": "\n<p>The quality part of the Common Technical Document, defined in ICH M4Q, has barely changed since M4Q(R1) was finalised in 2002. Its revision, M4Q(R2), reached Step 2 in May 2025 and went out for consultation in the ICH regions; the final guideline (Step 4) is planned for 2027, after which each region will set its own implementation date. The draft changes both the role of the summary and the organisation of the data.</p>\n<h4>The core idea</h4>\n<p>In M4Q(R1), Module 3 holds the information and Module 2.3, the Quality Overall Summary, repeats it in shorter form, section by section. In the M4Q(R2) draft the relationship is reversed: Module 2.3 becomes the place where the key quality information, the control strategy and its justification are presented and assessed, and Module 3 holds the supporting data.</p>\n<figure class=\"art-fig\"><div class=\"art-cols\"><div class=\"art-col\"><p class=\"art-col-h\">M4Q(R1): Module 2.3, Quality Overall Summary</p><ul><li>2.3.S Drug substance (S.1–S.7)</li><li>2.3.P Drug product (P.1–P.8)</li><li>2.3.A Appendices</li><li>2.3.R Regional information</li></ul></div><div class=\"art-col art-col-new\"><p class=\"art-col-h\">M4Q(R2) draft: Module 2.3</p><ul><li>2.3.1 General information</li><li>2.3.2 Overall development and overall control strategy</li><li>2.3.3 Core quality information</li><li>2.3.4 Development summary and justifications</li><li>2.3.5 Product lifecycle management</li><li>2.3.6 Product quality benefit-risk (optional)</li></ul></div></div><figcaption>Figure 1. Module 2.3: from a summary that mirrors Module 3 to the main presentation of the quality case.</figcaption></figure>\n<h4>Module 3: from a fixed list to a modular structure</h4>\n<p>M4Q(R1) uses one fixed list of headings for the drug substance (3.2.S.1–S.7) and one for the drug product (3.2.P.1–P.8), with appendices for facilities, adventitious agents and novel excipients. Products that do not fit, such as drug-device combinations or multiple intermediates, are placed wherever they fit best. The draft R2 gives every material its own place and the same order inside it.</p>\n<figure class=\"art-fig\"><div class=\"art-cols\"><div class=\"art-col\"><p class=\"art-col-h\">M4Q(R1): Module 3.2</p><ul><li>3.2.S Drug substance: general information, manufacture, characterisation, control, reference standards, container closure, stability</li><li>3.2.P Drug product: description, pharmaceutical development, manufacture, excipients, control, reference standards, container closure, stability</li><li>3.2.A Appendices</li><li>3.2.R Regional information</li></ul></div><div class=\"art-col art-col-new\"><p class=\"art-col-h\">M4Q(R2) draft: Module 3</p><ul><li>One block per material: drug substance, intermediates, excipients, drug product, device constituents</li><li>The same order in every block: description → manufacture → control → storage</li><li>Development data and justifications linked to the summary in 2.3.4</li><li>Regional information in an addendum</li></ul></div></div><figcaption>Figure 2. Module 3: the same pattern repeated for every material instead of two fixed lists.</figcaption></figure>\n<h4>Side by side</h4>\n<div class=\"table-wrap\"><table><thead><tr><th></th><th>M4Q(R1) (2002)</th><th>M4Q(R2) draft (2025)</th></tr></thead><tbody><tr><td>Role of Module 2.3</td><td>Summary of Module 3, about 40 pages</td><td>Main presentation of the quality case; basis of the assessment</td></tr><tr><td>Control strategy</td><td>Spread across S.2, S.4, P.2, P.3 and P.5</td><td>Presented as a whole in 2.3.2</td></tr><tr><td>Development knowledge</td><td>Mainly P.2 (pharmaceutical development)</td><td>Development summary and justifications for substance and product (2.3.4)</td></tr><tr><td>Lifecycle</td><td>Not addressed in the structure</td><td>Own section (2.3.5) using ICH Q12 tools such as established conditions and post-approval change management protocols</td></tr><tr><td>Benefit-risk</td><td>No place for it</td><td>Optional product quality benefit-risk section (2.3.6)</td></tr><tr><td>Module 3 organisation</td><td>Two fixed lists (S and P) plus appendices</td><td>One block per material with a repeated order</td></tr><tr><td>Complex products</td><td>Fitted into existing headings</td><td>Intermediates, excipients and device constituents have their own place</td></tr><tr><td>Regional information</td><td>3.2.R</td><td>Addendum</td></tr><tr><td>Link to other ICH guidelines</td><td>Written before ICH Q8–Q12</td><td>Built on ICH Q8–Q12 concepts</td></tr></tbody></table></div>\n<h4>What this means for sponsors and manufacturers</h4>\n<ul>\n<li><strong>Module 2.3 can no longer be written at the end.</strong> The control strategy and its justification have to be clear during development, because they will be presented as the core of the dossier.</li>\n<li><strong>Development knowledge becomes submission content.</strong> Risk assessments, design space and the reasoning behind specifications should be kept in a form that can go into 2.3.2 and 2.3.4.</li>\n<li><strong>Lifecycle is planned at filing.</strong> Deciding which elements are established conditions, and how they may change, becomes part of the first submission.</li>\n<li><strong>Existing dossiers are not converted yet.</strong> Regions have not published implementation rules; plan new applications first and follow the Step 4 text, as details may still change from the draft.</li>\n</ul>\n<p>Hanpars prepares and reviews CTD quality dossiers and helps teams plan the move to the new structure. See <a href=\"/regulatory-affairs/ctd-dossier-impd\">CTD/eCTD dossiers and IMPD</a>.</p>\n"
+ },
+ "article:how-to-answer-a-deficiency-letter-from-a-regulatory-agency": {
+  "title": "How to answer a deficiency letter: the questions agencies ask most and how to close them",
+  "excerpt": "A list of questions or a deficiency letter is a normal part of assessment. How to sort the questions, decide what needs new data, and write answers that an assessor can close in one round.",
+  "content": "\n<p>Almost no marketing authorisation application is approved without questions. The EMA sends lists of questions at defined points of the procedure, the FDA issues information requests and complete response letters, and national authorities send deficiency letters. The quality of the answers, not the number of questions, decides whether the application moves on or goes into another round.</p>\n<h4>The questions agencies ask most</h4>\n<ul>\n<li><strong>Specifications</strong>: limits not justified by batch data, missing tests, or limits wider than the pharmacopoeia or the reference product.</li>\n<li><strong>Impurities</strong>: unqualified impurities, missing nitrosamine risk assessment, residual solvents and elemental impurities (ICH Q3C, Q3D).</li>\n<li><strong>Stability</strong>: too few batches or months of data, the wrong climatic zone, or a shelf life longer than the data supports.</li>\n<li><strong>Manufacturing process</strong>: incomplete process description, missing process validation or critical process parameters without justification.</li>\n<li><strong>Bioequivalence</strong>: choice of reference product, statistical analysis, or a biowaiver that does not meet the criteria.</li>\n<li><strong>Consistency</strong>: data that differ between Module 2 and Module 3, or between the dossier and the GMP documents.</li>\n<li><strong>Product information</strong>: wording of the SmPC or leaflet that does not match the data or the reference product.</li>\n</ul>\n<p>Hanpars reviews dossiers before submission and prepares responses to agency questions. See <a href=\"/regulatory-affairs/dossier-review-deficiency-response\">dossier review and deficiency responses</a>.</p>\n"
+ },
+ "article:preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist": {
+  "title": "Preparing for an EU-GMP or PIC/S inspection: a mock-inspection checklist",
+  "excerpt": "A GMP certificate from a recognised authority is often a condition for registration in a new market. What inspectors look at first, how to run a mock inspection, and the findings that come up most often.",
+  "content": "\n<p>For a manufacturer outside Europe, an EU-GMP inspection or an inspection by a PIC/S member authority is often the step that decides whether a product can be registered in a new market. The inspection itself lasts a few days; the preparation decides the result.</p>\n<h4>What inspectors look at first</h4>\n<ul>\n<li>The Site Master File and the list of products and processes in scope.</li>\n<li>The pharmaceutical quality system: change control, deviations, CAPA, complaints, recalls and product quality reviews.</li>\n<li>Validation status: process, cleaning, analytical methods, equipment and computerised systems.</li>\n<li>Data integrity in the laboratory: audit trails, access rights, raw data and how out-of-specification results are handled.</li>\n<li>Contamination control, especially for sterile products under the revised EU GMP Annex 1.</li>\n<li>Supplier qualification for APIs and critical materials.</li>\n</ul>\n<h4>Running a mock inspection</h4>\n<ol>\n<li><strong>Define the scope</strong> as the real inspection will: authority, products, dosage forms and the date.</li>\n<li><strong>Use an independent team</strong> that did not write the procedures, and follow the authority's own inspection approach.</li>\n<li><strong>Test the front room and back room</strong>: how fast documents are found, who answers which questions, and how requests are tracked.</li>\n<li><strong>Walk the process</strong> from receipt of materials to release, and trace a few batches through records, deviations and changes.</li>\n<li><strong>Write graded findings</strong> (critical, major, other) as the inspector would, with a corrective action plan, owner and date for each.</li>\n</ol>\n<h4>Findings that come up most often</h4>\n<ul>\n<li>Deviations closed without a convincing root cause, and CAPA that do not prevent recurrence.</li>\n<li>Audit trails not reviewed, or shared user accounts on laboratory systems.</li>\n<li>Gaps between the registered process in the dossier and what is done on the floor.</li>\n</ul>\n<h4>After the inspection</h4>\n<p>Answer each finding within the authority's deadline with a root-cause analysis, corrective and preventive actions and evidence of completion. A well-closed inspection gives a certificate that can be used in several registrations.</p>\n<p>Members of our team have hosted EU-GMP, MHRA, ANVISA, Minpromtorg and TİTCK inspections. See <a href=\"/regulatory-affairs/gmp-inspection-readiness\">GMP inspection readiness</a>.</p>\n"
+ },
+ "article:drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye": {
+  "title": "Drug registration routes compared: EU, UK, EAEU, GCC and Türkiye",
+  "excerpt": "Who can apply, which procedures exist and how long assessment takes in five markets that are often planned together: the EU, the United Kingdom, the Eurasian Economic Union, the Gulf states and Türkiye.",
+  "content": "\n<p>Manufacturers that plan several markets often reuse one dossier, but the routes, the local requirements and the timelines differ. This is an overview of five markets that are often planned together. Timelines are the authorities' assessment targets and do not include the time the applicant needs to answer questions.</p>\n<h4>European Union</h4>\n<ul>\n<li><strong>Routes</strong>: centralised procedure at the EMA (one authorisation for all member states, mandatory for biotechnology products and some new active substances), decentralised and mutual recognition procedures, and national procedures.</li>\n<li><strong>Applicant</strong>: the marketing authorisation holder must be established in the EU/EEA, with a QPPV and EU batch release.</li>\n<li><strong>Timeline</strong>: 210 days of assessment for the centralised and decentralised procedures, plus clock stops.</li>\n</ul>\n<h4>United Kingdom</h4>\n<ul>\n<li><strong>Routes</strong>: the International Recognition Procedure, which relies on an approval by a reference regulator (Recognition A in 60 days, Recognition B in 110 days), and the 150-day national assessment.</li>\n<li><strong>Applicant</strong>: established in the UK or the EU/EEA. New licences cover the whole of the UK.</li>\n</ul>\n<h4>Eurasian Economic Union</h4>\n<ul>\n<li><strong>Routes</strong>: registration under the common EAEU rules with a reference state, which assesses the dossier, and concerned states, which recognise its report (mutual recognition or decentralised).</li>\n<li><strong>Applicant</strong>: an authorised representative registered in the filing state. Product information in Russian.</li>\n<li><strong>GMP</strong>: an EAEU GMP inspection, which under current rules can follow within three years of registration.</li>\n</ul>\n<h4>Gulf states</h4>\n<ul>\n<li><strong>Routes</strong>: the GCC centralised procedure of the Gulf Health Council, followed by national certificates and prices, or national registration in each country.</li>\n<li><strong>Applicant</strong>: a local agent; in Saudi Arabia also a Saudi-based pharmacovigilance person.</li>\n<li><strong>Reliance</strong>: the SFDA has verification and abridged reviews for eligible products approved by the FDA or EMA.</li>\n</ul>\n<h4>Türkiye</h4>\n<ul>\n<li><strong>Applicant</strong>: a licence holder resident in Türkiye.</li>\n<li><strong>Timeline</strong>: a 210-day licensing period, with processes starting in February, May, August and November.</li>\n<li><strong>GMP</strong>: a TİTCK GMP certificate for foreign sites, based on inspection or reliance; price approval and reimbursement are separate steps.</li>\n</ul>\n<h4>Planning several markets</h4>\n<p>Start with the market whose approval helps the others, usually the EU or the UK because of reliance routes elsewhere. Write Module 3 once, to the strictest expectations, and plan the GMP inspections early: they are often the longest step.</p>\n<p>See <a href=\"/regulatory-affairs/drug-registration\">drug registration by country</a> for the markets we support, including where a local partner or agent is needed.</p>\n"
+ },
+ "article:biosimilar-comparability-what-agencies-expect-in-the-dossier": {
+  "title": "Biosimilar comparability: what agencies expect in the dossier",
+  "excerpt": "A biosimilar is approved on the strength of its comparability to the reference product. What the analytical package must show, how much clinical data is still expected, and where dossiers are usually challenged.",
+  "content": "\n<p>A biosimilar does not have to repeat the full development of the reference product. It has to show that it is highly similar in quality, with no clinically meaningful differences in safety and efficacy. The evidence for that is built step by step, and the analytical comparison carries most of the weight.</p>\n<h4>The stepwise approach</h4>\n<ol>\n<li><strong>Analytical similarity</strong>: structure, physicochemical properties and biological activity compared with several batches of the reference product.</li>\n<li><strong>Non-clinical data</strong>: mainly in-vitro functional assays; animal studies are now rarely expected.</li>\n<li><strong>Clinical data</strong>: pharmacokinetic and, where needed, pharmacodynamic comparison. Agencies increasingly accept that a comparative efficacy trial may not be needed when the analytical and PK data are strong.</li>\n</ol>\n<h4>What the analytical package must show</h4>\n<ul>\n<li>Primary structure and higher-order structure.</li>\n<li>Glycosylation, charge variants, size variants and other product-related substances and impurities.</li>\n<li>Biological activity through assays that reflect the mechanism of action, including Fc-related functions for antibodies.</li>\n<li>Enough reference product batches, over time, to set meaningful similarity ranges.</li>\n<li>A justification for every difference found, showing that it has no clinical impact.</li>\n</ul>\n<p>Hanpars designs and reviews the regulatory side of biosimilar programmes. See <a href=\"/regulatory-affairs/development-strategy\">development strategy and study plans</a>.</p>\n"
+ },
+ "article:impd-vs-ctd-quality-requirements-side-by-side": {
+  "title": "IMPD vs CTD: quality requirements side by side",
+  "excerpt": "The quality part of an IMPD for a clinical trial and Module 3 of a marketing authorisation dossier follow the same headings but ask for different depth. A side-by-side view of what each one requires.",
+  "content": "\n<p>The Investigational Medicinal Product Dossier (IMPD) supports a clinical trial application; Module 3 of the CTD supports a marketing authorisation. In the EU the IMPD is submitted through CTIS under the Clinical Trials Regulation (EU) No 536/2014. Both use the same drug substance (S) and drug product (P) headings, but the expected depth differs, and it grows with the phase of development.</p>\n<div class=\"table-wrap\"><table class=\"art-vs\"><thead><tr><th></th><th>IMPD (quality)</th><th>CTD Module 3</th></tr></thead><tbody><tr><td>Purpose</td><td>Authorisation of a clinical trial</td><td>Authorisation to place the product on the market</td></tr><tr><td>Legal basis (EU)</td><td>Regulation (EU) No 536/2014, submitted through CTIS</td><td>Directive 2001/83/EC and Regulation (EC) No 726/2004</td></tr><tr><td>Structure</td><td>S and P sections following CTD headings; full or simplified IMPD</td><td>Full Module 3 plus Module 2.3 summary</td></tr><tr><td>Manufacturing process</td><td>Outline of the process and controls</td><td>Full description with critical steps and in-process controls</td></tr><tr><td>Process validation</td><td>Not required, except validation of sterilisation and aseptic processes</td><td>Required for the commercial process (or a validation scheme where allowed)</td></tr><tr><td>Pharmaceutical development</td><td>Brief justification of formulation and process</td><td>Full development section (P.2) justifying the product and the control strategy</td></tr><tr><td>Characterisation</td><td>Structure and key impurities, growing with the phase</td><td>Complete characterisation and impurity profile</td></tr><tr><td>Specifications</td><td>Provisional, phase-appropriate limits, tightened during development</td><td>Final limits justified by batch data and pharmacopoeia</td></tr><tr><td>Analytical methods</td><td>Suitable for use; full validation not required in early phases</td><td>Fully validated according to ICH Q2</td></tr><tr><td>Batch data</td><td>Batches used in non-clinical and clinical studies</td><td>Representative batches, including commercial scale</td></tr><tr><td>Stability</td><td>Data covering the planned duration of use; shelf-life extension under a stability protocol</td><td>Formal ICH Q1 studies supporting retest period and shelf life</td></tr><tr><td>Placebo and comparators</td><td>Composition, and data for modified or blinded comparators</td><td>Not applicable</td></tr><tr><td>GMP evidence</td><td>Manufacturing or import authorisation; QP declaration for products made outside the EU</td><td>GMP certificates for all sites; QP batch release in the EU</td></tr><tr><td>Changes</td><td>Substantial modifications submitted through CTIS</td><td>Variations under the variations framework</td></tr><tr><td>Simplified option</td><td>Simplified IMPD when the product is already authorised or described earlier</td><td>Abridged applications (for example generics) still need full Module 3</td></tr></tbody></table></div>\n<p>The safety-related elements, such as impurities, sterility and, for biologics, viral safety, are expected in full from the first trial. Most other elements can be phase-appropriate and grow toward the Module 3 standard as development moves to pivotal trials and the marketing authorisation application.</p>\n<p>Hanpars prepares quality IMPDs and CTD Module 3 dossiers. See <a href=\"/regulatory-affairs/ctd-dossier-impd\">CTD/eCTD dossiers and IMPD</a>.</p>\n"
+ },
+ "watch": {
+  "20261214-ema-dqf-adr-reports-closing": {
+   "title": "EMA draft Data Quality Framework chapter on ADR reports: comments close 14 December",
+   "summary": "Opened on 19 October, the draft chapter sets data-quality expectations for collecting, managing and submitting adverse drug reaction reports for all medicines, biologics included."
+  },
+  "20261211-fda-rare-disease-framework-closing": {
+   "title": "FDA Fit-for-Purpose Rare Disease Framework: comments close 11 December",
+   "summary": "Docket FDA-2026-N-12214, opened alongside the October FDA and Reagan-Udall public meeting, seeks input on a framework for developing and reviewing therapies for rare diseases."
+  },
+  "20261211-anvisa-sandbox-cp-closing": {
+   "title": "ANVISA consultation CP 1.427/2026 on a regulatory sandbox rule closes 11 December",
+   "summary": "The draft RDC sets out governance, participant selection, temporary authorisation, monitoring and exit rules for experimental regulatory environments in Brazil."
+  },
+  "20261204-nmpa-cde-cgt-pioneer-plan-final": {
+   "title": "CDE finalises 'Pioneer Plan' support programme for cell and gene therapies",
+   "summary": "A five-year pilot admits up to 15 CGT products a year — novel products for serious unmet needs or major process changes to marketed ones — with Type I meetings at key milestones and support at filing and post-approval."
+  },
+  "20261203-ec-eu-pharma-package-official-journal": {
+   "title": "EU pharma package published in the Official Journal: Regulation 2026/2648 and Directive 2026/2649",
+   "summary": "The new Regulation replaces 726/2004 and the orphan and paediatric rules, and the new Directive replaces 2001/83/EC. Both enter into force around 23 December 2026, with general application roughly 24 months later."
+  },
+  "20261202-fda-ich-e6r3-annex2-final": {
+   "title": "FDA finalises ICH E6(R3) Annex 2 on decentralised, pragmatic and RWD trials",
+   "summary": "Annex 2 joins the E6(R3) principles and Annex 1 finalised in 2025, adding GCP considerations for trials with decentralised or pragmatic elements and for those that use real-world data."
+  }
+ }
+}

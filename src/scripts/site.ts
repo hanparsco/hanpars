@@ -119,7 +119,7 @@ async function loadCatalogueRows(catalogue: HTMLElement): Promise<CatRow[]> {
   } catch {
     const st = catalogue.querySelector('[data-catalogue-status]');
     const lg = document.documentElement.lang.slice(0, 2);
-    if (st) st.textContent = ({ fa: 'فهرست کامل بارگیری نشد؛ همهٔ موارد در فهرست الفبایی پایین صفحه هست.', zh: '完整列表未能加载；全部条目见下方 A–Z 索引。', tr: 'Tam liste yüklenemedi; tüm kayıtlar aşağıdaki A–Z dizininde.' } as Record<string, string>)[lg] || 'The full list could not be loaded; every entry is in the A–Z index below.';
+    if (st) st.textContent = ({ fa: 'فهرست کامل بارگیری نشد؛ همهٔ موارد در فهرست الفبایی پایین صفحه هست.', zh: '完整列表未能加载；全部条目见下方 A–Z 索引。', tr: 'Tam liste yüklenemedi; tüm kayıtlar aşağıdaki A–Z dizininde.', ru: 'Не удалось загрузить полный перечень; все позиции есть в указателе A–Z ниже.' } as Record<string, string>)[lg] || 'The full list could not be loaded; every entry is in the A–Z index below.';
     return fallback();
   }
 }
@@ -156,7 +156,7 @@ async function initCatalogue(catalogue: HTMLElement) {
   const prev = catalogue.querySelector<HTMLButtonElement>('[data-catalogue-prev]');
   const next = catalogue.querySelector<HTMLButtonElement>('[data-catalogue-next]');
   const pager = catalogue.querySelector<HTMLElement>('[data-catalogue-pager]');
-  const locale = document.documentElement.lang === 'tr' ? 'tr-TR' : 'en-US';
+  const locale = document.documentElement.lang === 'tr' ? 'tr-TR' : document.documentElement.lang === 'ru' ? 'ru-RU' : 'en-US';
   function render() {
     const start = page * pageSize;
     const end = Math.min(start + pageSize, matching.length);
@@ -325,7 +325,7 @@ if (form) {
     }
     // Sent within 4 s of opening the page (often autofill): keep everything and ask the visitor to send again — never a false "sent".
     if (Date.now() - formStart < 4000) {
-      const wait = ({ fa: 'لطفاً اطلاعات را یک بار دیگر بررسی کنید و چند ثانیهٔ دیگر دوباره روی «ارسال درخواست» بزنید.', zh: '请再核对一下信息，几秒钟后再次点击发送。', tr: 'Lütfen bilgileri bir kez daha kontrol edip birkaç saniye sonra yeniden gönderin.' } as Record<string, string>)[document.documentElement.lang.slice(0, 2)] || 'Please check your details once more and press send again in a few seconds.';
+      const wait = ({ fa: 'لطفاً اطلاعات را یک بار دیگر بررسی کنید و چند ثانیهٔ دیگر دوباره روی «ارسال درخواست» بزنید.', zh: '请再核对一下信息，几秒钟后再次点击发送。', tr: 'Lütfen bilgileri bir kez daha kontrol edip birkaç saniye sonra yeniden gönderin.', ru: 'Пожалуйста, ещё раз проверьте данные и через несколько секунд снова нажмите «Отправить».' } as Record<string, string>)[document.documentElement.lang.slice(0, 2)] || 'Please check your details once more and press send again in a few seconds.';
       if (status) status.textContent = wait;
       return;
     }
