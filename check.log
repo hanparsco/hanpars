@@ -1,8 +1,8 @@
 $ astro check
-12:53:44 [content] Syncing content
-12:53:44 [content] Synced content
-12:53:44 [types] Generated 110ms
-12:53:44 [check] Getting diagnostics for Astro files in /home/runner/work/hanpars/hanpars...
+15:06:19 [content] Syncing content
+15:06:19 [content] Synced content
+15:06:19 [types] Generated 92ms
+15:06:19 [check] Getting diagnostics for Astro files in /home/runner/work/hanpars/hanpars...
 [96mscripts/seo-audit.mjs[0m:[93m39[0m:[93m57[0m - [93mwarning[0m[90m ts(6133): [0m't' is declared but its value is never read.
 
 [7m39[0m     issue('duplicate descriptions', [...descs].filter(([t, l]) => l.length > 1).map(([t, l]) => `${l.length}× ${t.slice(0, 80)} :: ${l.slice(0, 3).join(', ')}`)),
@@ -17,41 +17,24 @@ $ astro check
 [7m11[0m const fmt = (n: number) => n.toLocaleString(numLocale(lang));
 [7m  [0m [93m      ~~~[0m
 
-[96msrc/components/Footer.astro[0m:[93m42[0m:[93m10[0m - [91merror[0m[90m ts(2367): [0mThis comparison appears to be unintentional because the types '"en" | "zh" | "tr"' and '"fa"' have no overlap.
+[96msrc/components/HeroSlides.astro[0m:[93m13[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'N' is declared but its value is never read.
 
-[7m42[0m         {lang !== 'fa' && <div class="ft-card"><span class="ft-ico"><Icon name="clock" size={18} /></span><span><small>{s.contact.hours}</small><strong>{s.contact.hoursText}</strong></span></div>}
-[7m  [0m [91m         ~~~~~~~~~~~~~[0m
-[96msrc/components/Footer.astro[0m:[93m41[0m:[93m10[0m - [91merror[0m[90m ts(2367): [0mThis comparison appears to be unintentional because the types '"en" | "zh" | "tr"' and '"fa"' have no overlap.
-
-[7m41[0m         {lang !== 'fa' && <div class="ft-card"><span class="ft-ico"><Icon name="pin" size={18} /></span><span><small>{f.office}</small><strong>{s.footer.address}</strong></span></div>}
-[7m  [0m [91m         ~~~~~~~~~~~~~[0m
-[96msrc/components/Footer.astro[0m:[93m38[0m:[93m10[0m - [91merror[0m[90m ts(2367): [0mThis comparison appears to be unintentional because the types '"en" | "zh" | "tr"' and '"fa"' have no overlap.
-
-[7m38[0m         {lang !== 'fa' && <a class="ft-card" href="tel:+982188883325"><span class="ft-ico"><Icon name="phone" size={18} /></span><span><small>{f.phone}</small><strong dir="ltr" data-fa-digits>+98 21 8888 3325</strong></span></a>}
-[7m  [0m [91m         ~~~~~~~~~~~~~[0m
-[96msrc/components/Footer.astro[0m:[93m34[0m:[93m10[0m - [91merror[0m[90m ts(2367): [0mThis comparison appears to be unintentional because the types '"en" | "zh" | "tr"' and '"fa"' have no overlap.
-
-[7m34[0m         {lang !== 'fa' && <a class="button button-light ft-cta" href={L('/contact-us-1')}>{f.enquire}<Icon name="arrow" size={18} class="ft-arrow" /></a>}
-[7m  [0m [91m         ~~~~~~~~~~~~~[0m
-
-[96msrc/components/HeroSlides.astro[0m:[93m12[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'N' is declared but its value is never read.
-
-[7m12[0m const N = ALTS.length;
+[7m13[0m const N = ALTS.length;
 [7m  [0m [93m      ~[0m
 
-[96msrc/components/Home.astro[0m:[93m115[0m:[93m75[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+[96msrc/components/Home.astro[0m:[93m119[0m:[93m75[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
 
-[7m115[0m     {todayNews.length > 0 && <div class="news-grid">{todayNews.map((item, i) => <NewsCard item={item} eager={false} fa={lang === 'fa'}/>)}</div>}
+[7m119[0m     {todayNews.length > 0 && <div class="news-grid">{todayNews.map((item, i) => <NewsCard item={item} eager={false} fa={lang === 'fa'}/>)}</div>}
 [7m   [0m [93m                                                                          ~[0m
 
-[96msrc/components/Imports2026.astro[0m:[93m76[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'grads' is declared but its value is never read.
+[96msrc/components/Imports2026.astro[0m:[93m87[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'grads' is declared but its value is never read.
 
-[7m76[0m const grads = Object.entries(COL).map(([k, c]) => ({ id: `imp-g-${k}`, hi: mix(c, '#ffffff', .62), mid: c, lo: mix(c, '#000000', .38) }));
+[7m87[0m const grads = Object.entries(COL).map(([k, c]) => ({ id: `imp-g-${k}`, hi: mix(c, '#ffffff', .62), mid: c, lo: mix(c, '#000000', .38) }));
 [7m  [0m [93m      ~~~~~[0m
 
-[96msrc/components/MoleculePage.astro[0m:[93m19[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'title' is declared but its value is never read.
+[96msrc/components/MoleculePage.astro[0m:[93m20[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'title' is declared but its value is never read.
 
-[7m19[0m const title = mol.name.replace(/\bHCl\b/g, 'HCl');
+[7m20[0m const title = mol.name.replace(/\bHCl\b/g, 'HCl');
 [7m  [0m [93m      ~~~~~[0m
 
 [96msrc/components/NewsPage.astro[0m:[93m18[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'fmt' is declared but its value is never read.
@@ -59,18 +42,23 @@ $ astro check
 [7m18[0m const fmt = (d: string) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString(dateLocale(lang), { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' }) : '';
 [7m  [0m [93m      ~~~[0m
 
-[96msrc/components/ProductPage.astro[0m:[93m40[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'routeLabel' is declared but its value is never read.
+[96msrc/components/ProductPage.astro[0m:[93m41[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'routeLabel' is declared but its value is never read.
 
-[7m40[0m const routeLabel = p.route ? prettyName(p.route) : '';
+[7m41[0m const routeLabel = p.route ? prettyName(p.route) : '';
 [7m  [0m [93m      ~~~~~~~~~~[0m
+
+[96msrc/components/RegulatoryPage.astro[0m:[93m135[0m:[93m222[0m - [91merror[0m[90m ts(2532): [0mObject is possibly 'undefined'.
+
+[7m135[0m   <ul class="ra-svc-links" aria-label={raUi[wl].servicesTitle}>{raServices.map(sv => <li><a href={L(`/regulatory-affairs/${sv.slug}`)}><span class="ra-ico" aria-hidden="true"><Icon name={sv.icon} size={20}/></span><span>{sv.t[wl].nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li>)}</ul>
+[7m   [0m [91m                                                                                                                                                                                                                             ~~~~~~~~[0m
 
 [96msrc/components/WeChatDialog.astro[0m:[93m4[0m:[93m20[0m - [93mwarning[0m[90m ts(6133): [0m'wechatLink' is declared but its value is never read.
 
 [7m4[0m import { wechatId, wechatLink } from '../data/site';
 [7m [0m [93m                   ~~~~~~~~~~[0m
-[96msrc/components/WeChatDialog.astro[0m:[93m34[0m:[93m11[0m - [93mwarning[0m[90m ts(6133): [0m'mobile' is declared but its value is never read.
+[96msrc/components/WeChatDialog.astro[0m:[93m35[0m:[93m11[0m - [93mwarning[0m[90m ts(6133): [0m'mobile' is declared but its value is never read.
 
-[7m34[0m     const mobile = /Android|iPhone|iPad|HarmonyOS/i.test(navigator.userAgent);
+[7m35[0m     const mobile = /Android|iPhone|iPad|HarmonyOS/i.test(navigator.userAgent);
 [7m  [0m [93m          ~~~~~~[0m
 
 [96msrc/data/fdf-parse.ts[0m:[93m54[0m:[93m57[0m - [93mwarning[0m[90m ts(6133): [0m'm' is declared but its value is never read.
@@ -78,17 +66,22 @@ $ astro check
 [7m54[0m   return s.toLowerCase().replace(/(^|[\s(/])([a-z])/g, (m, a, b) => a + b.toUpperCase())
 [7m  [0m [93m                                                        ~[0m
 
-[96msrc/data/seo-schema.ts[0m:[93m127[0m:[93m54[0m - [93mwarning[0m[90m ts(6133): [0m'entry' is declared but its value is never read.
+[96msrc/data/ra-countries.ts[0m:[93m319[0m:[93m2[0m - [91merror[0m[90m ts(1005): [0m',' expected.
 
-[7m127[0m function localizedDuplicate(lang: Lang, key: string, entry: { name: string; code: string }): boolean {
+[7m319[0m  ru: (ruSite as Record<string, any>)['ra-countries:raRegHub'],   // Russian (8 Dec 2026): from site.ru.json
+[7m   [0m [91m ~~[0m
+
+[96msrc/data/seo-schema.ts[0m:[93m139[0m:[93m54[0m - [93mwarning[0m[90m ts(6133): [0m'entry' is declared but its value is never read.
+
+[7m139[0m function localizedDuplicate(lang: Lang, key: string, entry: { name: string; code: string }): boolean {
 [7m   [0m [93m                                                     ~~~~~[0m
-[96msrc/data/seo-schema.ts[0m:[93m77[0m:[93m29[0m - [93mwarning[0m[90m ts(6133): [0m'slug' is declared but its value is never read.
+[96msrc/data/seo-schema.ts[0m:[93m83[0m:[93m29[0m - [93mwarning[0m[90m ts(6133): [0m'slug' is declared but its value is never read.
 
-[7m77[0m export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) {
+[7m83[0m export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) {
 [7m  [0m [93m                            ~~~~[0m
 
-Result (102 files): 
-- 4 errors
+Result (131 files): 
+- 2 errors
 - 0 warnings
 - 14 hints
 
