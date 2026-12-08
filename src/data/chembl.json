@@ -15,7 +15,8 @@
     "en": "Diagnostic agent",
     "fa": "مادهٔ تشخیصی (حاجب)",
     "zh": "诊断用药（造影）",
-    "tr": "Tanı ajanı (kontrast)"
+    "tr": "Tanı ajanı (kontrast)",
+    "ru": "Диагностическое средство"
    }
   ],
   "formula": "C35H44I6N6O15",
@@ -38,7 +39,8 @@
     "en": "Diagnostic agent",
     "fa": "مادهٔ تشخیصی (حاجب)",
     "zh": "诊断用药（造影）",
-    "tr": "Tanı ajanı (kontrast)"
+    "tr": "Tanı ajanı (kontrast)",
+    "ru": "Диагностическое средство"
    }
   ],
   "formula": "C19H26I3N3O9",
@@ -61,7 +63,8 @@
     "en": "Diagnostic agent",
     "fa": "مادهٔ تشخیصی (حاجب)",
     "zh": "诊断用药（造影）",
-    "tr": "Tanı ajanı (kontrast)"
+    "tr": "Tanı ajanı (kontrast)",
+    "ru": "Диагностическое средство"
    }
   ],
   "formula": "C11H9I3N2O4",
@@ -84,7 +87,8 @@
     "en": "Calcitonin receptor agonist",
     "fa": "آگونیست گیرندهٔ کلسی‌تونین",
     "zh": "降钙素受体激动剂",
-    "tr": "Kalsitonin reseptörü agonisti"
+    "tr": "Kalsitonin reseptörü agonisti",
+    "ru": "Агонист кальцитониновых рецепторов"
    }
   ],
   "formula": "C145H240N44O48S2",
@@ -111,19 +115,22 @@
     "en": "Androgen Receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ آندروژن",
     "zh": "雄激素受体拮抗剂",
-    "tr": "Androjen reseptörü antagonisti"
+    "tr": "Androjen reseptörü antagonisti",
+    "ru": "Антагонист андрогеновых рецепторов"
    },
    {
     "en": "Glucocorticoid receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ گلوکوکورتیکوئید",
     "zh": "糖皮质激素受体拮抗剂",
-    "tr": "Glukokortikoid reseptörü antagonisti"
+    "tr": "Glukokortikoid reseptörü antagonisti",
+    "ru": "Антагонист глюкокортикоидных рецепторов"
    },
    {
     "en": "Progesterone receptor agonist",
     "fa": "آگونیست گیرندهٔ پروژسترون",
     "zh": "孕激素受体激动剂",
-    "tr": "Progesteron reseptörü agonisti"
+    "tr": "Progesteron reseptörü agonisti",
+    "ru": "Агонист прогестероновых рецепторов"
    }
   ],
   "formula": null,
@@ -146,7 +153,8 @@
     "en": "Estrogen receptor alpha agonist",
     "fa": "آگونیست گیرندهٔ استروژن آلفا",
     "zh": "雌激素受体 α 激动剂",
-    "tr": "Östrojen reseptörü alfa agonisti"
+    "tr": "Östrojen reseptörü alfa agonisti",
+    "ru": "Агонист эстрогеновых рецепторов альфа"
    }
   ],
   "formula": "C23H32O3",
@@ -169,7 +177,8 @@
     "en": "Cytochrome P450 19A1 inhibitor",
     "fa": "مهارکنندهٔ آروماتاز (CYP19A1)",
     "zh": "芳香化酶 (CYP19A1) 抑制剂",
-    "tr": "Aromataz (CYP19A1) inhibitörü"
+    "tr": "Aromataz (CYP19A1) inhibitörü",
+    "ru": "Ингибитор цитохрома P450 19A1"
    }
   ],
   "formula": "C20H24O2",
@@ -192,7 +201,8 @@
     "en": "Glucocorticoid receptor agonist",
     "fa": "آگونیست گیرندهٔ گلوکوکورتیکوئید",
     "zh": "糖皮质激素受体激动剂",
-    "tr": "Glukokortikoid reseptörü agonisti"
+    "tr": "Glukokortikoid reseptörü agonisti",
+    "ru": "Агонист глюкокортикоидных рецепторов"
    }
   ],
   "formula": "C21H30O5",
@@ -215,13 +225,15 @@
     "en": "Histamine H3 receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ هیستامین H3",
     "zh": "组胺 H3 受体拮抗剂",
-    "tr": "Histamin H3 reseptörü antagonisti"
+    "tr": "Histamin H3 reseptörü antagonisti",
+    "ru": "Антагонист H3-гистаминовых рецепторов"
    },
    {
     "en": "Histamine H1 receptor agonist",
     "fa": "آگونیست گیرندهٔ هیستامین H1",
     "zh": "组胺 H1 受体激动剂",
-    "tr": "Histamin H1 reseptörü agonisti"
+    "tr": "Histamin H1 reseptörü agonisti",
+    "ru": "Агонист H1-гистаминовых рецепторов"
    }
   ],
   "formula": "C8H12N2",
@@ -244,7 +256,8 @@
     "en": "Sodium channel alpha subunit blocker",
     "fa": "مسدودکنندهٔ کانال سدیمی",
     "zh": "钠通道 α 亚基阻滞剂",
-    "tr": "Sodyum kanalı alfa alt birimi blokörü"
+    "tr": "Sodyum kanalı alfa alt birimi blokörü",
+    "ru": "Блокатор α-субъединицы натриевых каналов"
    }
   ],
   "formula": "C15H12N2O",
@@ -267,7 +280,8 @@
     "en": "Serotonin transporter inhibitor",
     "fa": "مهارکنندهٔ ناقل سروتونین (SERT)",
     "zh": "5-羟色胺转运体抑制剂",
-    "tr": "Serotonin taşıyıcısı (SERT) inhibitörü"
+    "tr": "Serotonin taşıyıcısı (SERT) inhibitörü",
+    "ru": "Ингибитор обратного захвата серотонина"
    }
   ],
   "formula": "C19H23ClN2",
@@ -290,7 +304,8 @@
     "en": "GABA-A receptor; anion channel positive allosteric modulator",
     "fa": "تعدیل‌کنندهٔ آلوستریک مثبت گیرندهٔ GABA-A",
     "zh": "GABA-A 受体正向变构调节剂",
-    "tr": "GABA-A reseptörü pozitif allosterik modülatörü"
+    "tr": "GABA-A reseptörü pozitif allosterik modülatörü",
+    "ru": "Положительный аллостерический модулятор анионного канала ГАМК_А-рецепторов"
    }
   ],
   "formula": "C15H10ClN3O3",
@@ -313,13 +328,15 @@
     "en": "Serotonin 2a (5-HT2a) receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ سروتونین 5-HT2A",
     "zh": "5-HT2A 受体拮抗剂",
-    "tr": "Serotonin 5-HT2A reseptörü antagonisti"
+    "tr": "Serotonin 5-HT2A reseptörü antagonisti",
+    "ru": "Антагонист серотониновых 5-НТ2А-рецепторов"
    },
    {
     "en": "Dopamine D2 receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ دوپامین D2",
     "zh": "多巴胺 D2 受体拮抗剂",
-    "tr": "Dopamin D2 reseptörü antagonisti"
+    "tr": "Dopamin D2 reseptörü antagonisti",
+    "ru": "Антагонист дофаминовых D2-рецепторов"
    }
   ],
   "formula": "C18H19ClN4",
@@ -342,7 +359,8 @@
     "en": "Serotonin transporter inhibitor",
     "fa": "مهارکنندهٔ ناقل سروتونین (SERT)",
     "zh": "5-羟色胺转运体抑制剂",
-    "tr": "Serotonin taşıyıcısı (SERT) inhibitörü"
+    "tr": "Serotonin taşıyıcısı (SERT) inhibitörü",
+    "ru": "Ингибитор обратного захвата серотонина"
    }
   ],
   "formula": "C20H21FN2O",
@@ -365,19 +383,22 @@
     "en": "Serotonin 2a (5-HT2a) receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ سروتونین 5-HT2A",
     "zh": "5-HT2A 受体拮抗剂",
-    "tr": "Serotonin 5-HT2A reseptörü antagonisti"
+    "tr": "Serotonin 5-HT2A reseptörü antagonisti",
+    "ru": "Антагонист серотониновых 5-НТ2А-рецепторов"
    },
    {
     "en": "Serotonin 2c (5-HT2c) receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ سروتونین 5-HT2C",
     "zh": "5-HT2C 受体拮抗剂",
-    "tr": "Serotonin 5-HT2C reseptörü antagonisti"
+    "tr": "Serotonin 5-HT2C reseptörü antagonisti",
+    "ru": "Антагонист серотониновых 5-НТ2С-рецепторов"
    },
    {
     "en": "D2-like dopamine receptor antagonist",
     "fa": "آنتاگونیست گیرنده‌های دوپامین شبه D2",
     "zh": "D2 样多巴胺受体拮抗剂",
-    "tr": "D2 benzeri dopamin reseptörü antagonisti"
+    "tr": "D2 benzeri dopamin reseptörü antagonisti",
+    "ru": "Антагонист D2-подобных дофаминовых рецепторов"
    }
   ],
   "formula": "C17H20N4S",
@@ -400,7 +421,8 @@
     "en": "Dopamine D2 receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ دوپامین D2",
     "zh": "多巴胺 D2 受体拮抗剂",
-    "tr": "Dopamin D2 reseptörü antagonisti"
+    "tr": "Dopamin D2 reseptörü antagonisti",
+    "ru": "Антагонист дофаминовых D2-рецепторов"
    }
   ],
   "formula": "C21H26ClN3OS",
@@ -423,7 +445,8 @@
     "en": "Voltage-gated calcium channel modulator",
     "fa": "تعدیل‌کنندهٔ کانال کلسیمی وابسته به ولتاژ (α2δ)",
     "zh": "电压门控钙通道调节剂",
-    "tr": "Voltaj kapılı kalsiyum kanalı modülatörü"
+    "tr": "Voltaj kapılı kalsiyum kanalı modülatörü",
+    "ru": "Модулятор потенциалзависимых кальциевых каналов"
    }
   ],
   "formula": "C8H17NO2",
@@ -446,19 +469,22 @@
     "en": "Serotonin 2a (5-HT2a) receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ سروتونین 5-HT2A",
     "zh": "5-HT2A 受体拮抗剂",
-    "tr": "Serotonin 5-HT2A reseptörü antagonisti"
+    "tr": "Serotonin 5-HT2A reseptörü antagonisti",
+    "ru": "Антагонист серотониновых 5-НТ2А-рецепторов"
    },
    {
     "en": "Serotonin 2c (5-HT2c) receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ سروتونین 5-HT2C",
     "zh": "5-HT2C 受体拮抗剂",
-    "tr": "Serotonin 5-HT2C reseptörü antagonisti"
+    "tr": "Serotonin 5-HT2C reseptörü antagonisti",
+    "ru": "Антагонист серотониновых 5-НТ2С-рецепторов"
    },
    {
     "en": "Dopamine D2 receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ دوپامین D2",
     "zh": "多巴胺 D2 受体拮抗剂",
-    "tr": "Dopamin D2 reseptörü antagonisti"
+    "tr": "Dopamin D2 reseptörü antagonisti",
+    "ru": "Антагонист дофаминовых D2-рецепторов"
    }
   ],
   "formula": "C21H25N3O2S",
@@ -481,7 +507,8 @@
     "en": "Serotonin transporter inhibitor",
     "fa": "مهارکنندهٔ ناقل سروتونین (SERT)",
     "zh": "5-羟色胺转运体抑制剂",
-    "tr": "Serotonin taşıyıcısı (SERT) inhibitörü"
+    "tr": "Serotonin taşıyıcısı (SERT) inhibitörü",
+    "ru": "Ингибитор обратного захвата серотонина"
    }
   ],
   "formula": "C17H17Cl2N",
@@ -504,19 +531,22 @@
     "en": "Carbonic anhydrase II inhibitor",
     "fa": "مهارکنندهٔ کربنیک انیدراز II",
     "zh": "碳酸酐酶 II 抑制剂",
-    "tr": "Karbonik anhidraz II inhibitörü"
+    "tr": "Karbonik anhidraz II inhibitörü",
+    "ru": "Ингибитор карбоангидразы II"
    },
    {
     "en": "Carbonic anhydrase IV inhibitor",
     "fa": "مهارکنندهٔ کربنیک انیدراز IV",
     "zh": "碳酸酐酶 IV 抑制剂",
-    "tr": "Karbonik anhidraz IV inhibitörü"
+    "tr": "Karbonik anhidraz IV inhibitörü",
+    "ru": "Ингибитор карбоангидразы IV"
    },
    {
     "en": "Glutamate receptor ionotropic AMPA antagonist",
     "fa": "آنتاگونیست گیرندهٔ گلوتامات AMPA",
     "zh": "AMPA 型谷氨酸受体拮抗剂",
-    "tr": "AMPA glutamat reseptörü antagonisti"
+    "tr": "AMPA glutamat reseptörü antagonisti",
+    "ru": "Антагонист ионотропных АМРА-рецепторов глутамата"
    }
   ],
   "formula": "C12H21NO8S",
@@ -539,7 +569,8 @@
     "en": "Muscarinic acetylcholine receptor M1 antagonist",
     "fa": "آنتاگونیست گیرندهٔ موسکارینی M1",
     "zh": "毒蕈碱型乙酰胆碱 M1 受体拮抗剂",
-    "tr": "Muskarinik M1 reseptörü antagonisti"
+    "tr": "Muskarinik M1 reseptörü antagonisti",
+    "ru": "Антагонист мускариновых M1-рецепторов"
    }
   ],
   "formula": "C20H31NO",
@@ -562,7 +593,8 @@
     "en": "Purinergic receptor P2Y12 antagonist",
     "fa": "آنتاگونیست گیرندهٔ پورینرژیک P2Y12",
     "zh": "嘌呤能 P2Y12 受体拮抗剂",
-    "tr": "Pürinerjik P2Y12 reseptörü antagonisti"
+    "tr": "Pürinerjik P2Y12 reseptörü antagonisti",
+    "ru": "Антагонист P2Y12-рецепторов"
    }
   ],
   "formula": "C16H16ClNO2S",
@@ -585,7 +617,8 @@
     "en": "Sodium-(potassium)-chloride cotransporter 2 inhibitor",
     "fa": "مهارکنندهٔ هم‌انتقال‌دهندهٔ سدیم-پتاسیم-کلرید (NKCC2)",
     "zh": "钠-钾-氯共转运体 2 (NKCC2) 抑制剂",
-    "tr": "Sodyum-potasyum-klorür kotransporteri 2 (NKCC2) inhibitörü"
+    "tr": "Sodyum-potasyum-klorür kotransporteri 2 (NKCC2) inhibitörü",
+    "ru": "Ингибитор натрий-калий-хлоридного котранспортера 2"
    }
   ],
   "formula": "C12H11ClN2O5S",
@@ -608,19 +641,22 @@
     "en": "Beta-1 adrenergic receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ بتا-۱ آدرنرژیک",
     "zh": "β1 肾上腺素能受体拮抗剂",
-    "tr": "Beta-1 adrenerjik reseptör antagonisti"
+    "tr": "Beta-1 adrenerjik reseptör antagonisti",
+    "ru": "Антагонист β1-адренорецепторов"
    },
    {
     "en": "HERG blocker",
     "fa": "مسدودکنندهٔ کانال پتاسیمی hERG",
     "zh": "hERG 钾通道阻滞剂",
-    "tr": "hERG potasyum kanalı blokörü"
+    "tr": "hERG potasyum kanalı blokörü",
+    "ru": "Блокатор hERG-каналов"
    },
    {
     "en": "Beta-2 adrenergic receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ بتا-۲ آدرنرژیک",
     "zh": "β2 肾上腺素能受体拮抗剂",
-    "tr": "Beta-2 adrenerjik reseptör antagonisti"
+    "tr": "Beta-2 adrenerjik reseptör antagonisti",
+    "ru": "Антагонист β2-адренорецепторов"
    }
   ],
   "formula": "C12H20N2O3S",
@@ -643,7 +679,8 @@
     "en": "Bacterial penicillin-binding protein inhibitor",
     "fa": "مهارکنندهٔ پروتئین‌های متصل‌شونده به پنی‌سیلین در باکتری",
     "zh": "细菌青霉素结合蛋白抑制剂",
-    "tr": "Bakteriyel penisilin bağlayıcı protein inhibitörü"
+    "tr": "Bakteriyel penisilin bağlayıcı protein inhibitörü",
+    "ru": "Ингибитор пенициллинсвязывающих белков бактерий"
    }
   ],
   "formula": "C16H19N3O4S",
@@ -670,13 +707,15 @@
     "en": "Bacterial penicillin-binding protein inhibitor",
     "fa": "مهارکنندهٔ پروتئین‌های متصل‌شونده به پنی‌سیلین در باکتری",
     "zh": "细菌青霉素结合蛋白抑制剂",
-    "tr": "Bakteriyel penisilin bağlayıcı protein inhibitörü"
+    "tr": "Bakteriyel penisilin bağlayıcı protein inhibitörü",
+    "ru": "Ингибитор пенициллинсвязывающих белков бактерий"
    },
    {
     "en": "Bacterial beta-lactamase TEM inhibitor",
     "fa": "مهارکنندهٔ بتالاکتاماز باکتریایی (TEM)",
     "zh": "细菌 β-内酰胺酶 (TEM) 抑制剂",
-    "tr": "Bakteriyel beta-laktamaz (TEM) inhibitörü"
+    "tr": "Bakteriyel beta-laktamaz (TEM) inhibitörü",
+    "ru": "Ингибитор бактериальной β-лактамазы TEM"
    }
   ],
   "formula": null,
@@ -699,7 +738,8 @@
     "en": "Bacterial penicillin-binding protein inhibitor",
     "fa": "مهارکنندهٔ پروتئین‌های متصل‌شونده به پنی‌سیلین در باکتری",
     "zh": "细菌青霉素结合蛋白抑制剂",
-    "tr": "Bakteriyel penisilin bağlayıcı protein inhibitörü"
+    "tr": "Bakteriyel penisilin bağlayıcı protein inhibitörü",
+    "ru": "Ингибитор пенициллинсвязывающих белков бактерий"
    }
   ],
   "formula": "C20H22N4O10S",
@@ -722,13 +762,15 @@
     "en": "Ferriprotoporphyrin IX inhibitor",
     "fa": "مهارکنندهٔ سم‌زدایی هِم در انگل",
     "zh": "高铁原卟啉 IX 抑制剂",
-    "tr": "Ferriprotoporfirin IX inhibitörü"
+    "tr": "Ferriprotoporfirin IX inhibitörü",
+    "ru": "Ингибитор феррипротопорфирина IX"
    },
    {
     "en": "Ferriprotoporphyrin IX binding agent",
     "fa": "متصل‌شونده به هِم (فری‌پروتوپورفیرین IX)",
     "zh": "高铁原卟啉 IX 结合剂",
-    "tr": "Ferriprotoporfirin IX bağlayıcı"
+    "tr": "Ferriprotoporfirin IX bağlayıcı",
+    "ru": "Средство, связывающее феррипротопорфирин IX"
    }
   ],
   "formula": "C18H26ClN3",
@@ -751,19 +793,22 @@
     "en": "Ferriprotoporphyrin IX inhibitor",
     "fa": "مهارکنندهٔ سم‌زدایی هِم در انگل",
     "zh": "高铁原卟啉 IX 抑制剂",
-    "tr": "Ferriprotoporfirin IX inhibitörü"
+    "tr": "Ferriprotoporfirin IX inhibitörü",
+    "ru": "Ингибитор феррипротопорфирина IX"
    },
    {
     "en": "Toll-like receptor 7 antagonist",
     "fa": "آنتاگونیست گیرندهٔ شبه‌تول ۷ (TLR7)",
     "zh": "Toll 样受体 7 拮抗剂",
-    "tr": "Toll benzeri reseptör 7 antagonisti"
+    "tr": "Toll benzeri reseptör 7 antagonisti",
+    "ru": "Антагонист Toll-подобного рецептора 7"
    },
    {
     "en": "Toll-like receptor 9 antagonist",
     "fa": "آنتاگونیست گیرندهٔ شبه‌تول ۹ (TLR9)",
     "zh": "Toll 样受体 9 拮抗剂",
-    "tr": "Toll benzeri reseptör 9 antagonisti"
+    "tr": "Toll benzeri reseptör 9 antagonisti",
+    "ru": "Антагонист Toll-подобного рецептора 9"
    }
   ],
   "formula": "C18H26ClN3O",
@@ -786,7 +831,8 @@
     "en": "Enoyl-[acyl-carrier-protein] reductase inhibitor",
     "fa": "مهارکنندهٔ آنزیم InhA در سنتز دیوارهٔ مایکوباکتری",
     "zh": "烯酰-ACP 还原酶 (InhA) 抑制剂",
-    "tr": "Enoil-ACP redüktaz (InhA) inhibitörü"
+    "tr": "Enoil-ACP redüktaz (InhA) inhibitörü",
+    "ru": "Ингибитор еноил-[ацил-переносящего белка] редуктазы"
    }
   ],
   "formula": "C6H7N3O",
@@ -809,7 +855,8 @@
     "en": "Bacterial DNA-directed RNA polymerase inhibitor",
     "fa": "مهارکنندهٔ RNA پلیمراز باکتریایی",
     "zh": "细菌 DNA 依赖性 RNA 聚合酶抑制剂",
-    "tr": "Bakteriyel DNA bağımlı RNA polimeraz inhibitörü"
+    "tr": "Bakteriyel DNA bağımlı RNA polimeraz inhibitörü",
+    "ru": "Ингибитор ДНК-зависимой РНК-полимеразы бактерий"
    }
   ],
   "formula": "C43H58N4O12",
@@ -832,7 +879,8 @@
     "en": "Peptidoglycan inhibitor",
     "fa": "مهارکنندهٔ سنتز پپتیدوگلیکان دیوارهٔ باکتری",
     "zh": "肽聚糖合成抑制剂",
-    "tr": "Peptidoglikan sentezi inhibitörü"
+    "tr": "Peptidoglikan sentezi inhibitörü",
+    "ru": "Ингибитор синтеза пептидогликана"
    }
   ],
   "formula": "C66H75Cl2N9O24",
@@ -855,19 +903,22 @@
     "en": "Phosphodiesterase 4 inhibitor",
     "fa": "مهارکنندهٔ فسفودی‌استراز ۴",
     "zh": "磷酸二酯酶 4 抑制剂",
-    "tr": "Fosfodiesteraz 4 inhibitörü"
+    "tr": "Fosfodiesteraz 4 inhibitörü",
+    "ru": "Ингибитор фосфодиэстеразы 4"
    },
    {
     "en": "Phosphodiesterase 3 inhibitor",
     "fa": "مهارکنندهٔ فسفودی‌استراز ۳",
     "zh": "磷酸二酯酶 3 抑制剂",
-    "tr": "Fosfodiesteraz 3 inhibitörü"
+    "tr": "Fosfodiesteraz 3 inhibitörü",
+    "ru": "Ингибитор фосфодиэстеразы 3"
    },
    {
     "en": "Adenosine receptor antagonist",
     "fa": "آنتاگونیست گیرندهٔ آدنوزین",
     "zh": "腺苷受体拮抗剂",
-    "tr": "Adenozin reseptörü antagonisti"
+    "tr": "Adenozin reseptörü antagonisti",
+    "ru": "Антагонист аденозиновых рецепторов"
    }
   ],
   "formula": "C7H8N4O2",
@@ -890,19 +941,22 @@
     "en": "Muscarinic acetylcholine receptor M3 antagonist",
     "fa": "آنتاگونیست گیرندهٔ موسکارینی M3",
     "zh": "毒蕈碱型乙酰胆碱 M3 受体拮抗剂",
-    "tr": "Muskarinik M3 reseptörü antagonisti"
+    "tr": "Muskarinik M3 reseptörü antagonisti",
+    "ru": "Антагонист М3-мускариновых холинорецепторов"
    },
    {
     "en": "Muscarinic acetylcholine receptor M1 antagonist",
     "fa": "آنتاگونیست گیرندهٔ موسکارینی M1",
     "zh": "毒蕈碱型乙酰胆碱 M1 受体拮抗剂",
-    "tr": "Muskarinik M1 reseptörü antagonisti"
+    "tr": "Muskarinik M1 reseptörü antagonisti",
+    "ru": "Антагонист мускариновых M1-рецепторов"
    },
    {
     "en": "Muscarinic acetylcholine receptor M2 antagonist",
     "fa": "آنتاگونیست گیرندهٔ موسکارینی M2",
     "zh": "毒蕈碱型乙酰胆碱 M2 受体拮抗剂",
-    "tr": "Muskarinik M2 reseptörü antagonisti"
+    "tr": "Muskarinik M2 reseptörü antagonisti",
+    "ru": "Антагонист М2-мускариновых холинорецепторов"
    }
   ],
   "formula": "C17H23NO3",
@@ -925,7 +979,8 @@
     "en": "Adrenergic receptor agonist",
     "fa": "آگونیست گیرنده‌های آدرنرژیک",
     "zh": "肾上腺素能受体激动剂",
-    "tr": "Adrenerjik reseptör agonisti"
+    "tr": "Adrenerjik reseptör agonisti",
+    "ru": "Агонист адренорецепторов"
    }
   ],
   "formula": "C9H13NO3",
@@ -948,7 +1003,8 @@
     "en": "GABA-A receptor; anion channel positive modulator",
     "fa": "تعدیل‌کنندهٔ مثبت گیرندهٔ GABA-A",
     "zh": "GABA-A 受体正向调节剂",
-    "tr": "GABA-A reseptörü pozitif modülatörü"
+    "tr": "GABA-A reseptörü pozitif modülatörü",
+    "ru": "Положительный модулятор анионного канала ГАМК_А-рецепторов"
    }
   ],
   "formula": "C14H16N2O2",
@@ -971,7 +1027,8 @@
     "en": "Antithrombin-III activator",
     "fa": "فعال‌کنندهٔ آنتی‌ترومبین III",
     "zh": "抗凝血酶 III 激活剂",
-    "tr": "Antitrombin III aktivatörü"
+    "tr": "Antitrombin III aktivatörü",
+    "ru": "Активатор антитромбина III"
    }
   ],
   "formula": null,
@@ -1014,13 +1071,15 @@
     "en": "Sodium channel alpha subunit blocker",
     "fa": "مسدودکنندهٔ کانال سدیمی",
     "zh": "钠通道 α 亚基阻滞剂",
-    "tr": "Sodyum kanalı alfa alt birimi blokörü"
+    "tr": "Sodyum kanalı alfa alt birimi blokörü",
+    "ru": "Блокатор α-субъединицы натриевых каналов"
    },
    {
     "en": "Cell membrane inhibitor",
     "fa": "مختل‌کنندهٔ غشای سلولی",
     "zh": "细胞膜破坏剂",
-    "tr": "Hücre zarı inhibitörü"
+    "tr": "Hücre zarı inhibitörü",
+    "ru": "Ингибитор клеточной мембраны"
    }
   ],
   "formula": null,
@@ -1043,7 +1102,8 @@
     "en": "Opioid receptors; mu/kappa/delta antagonist",
     "fa": "آنتاگونیست گیرنده‌های اپیوئیدی (مو، کاپا، دلتا)",
     "zh": "阿片受体 (μ/κ/δ) 拮抗剂",
-    "tr": "Opioid reseptörleri (mü/kappa/delta) antagonisti"
+    "tr": "Opioid reseptörleri (mü/kappa/delta) antagonisti",
+    "ru": "Антагонист μ-, κ- и δ-опиоидных рецепторов"
    }
   ],
   "formula": "C19H21NO4",
@@ -1066,7 +1126,8 @@
     "en": "Beta-2 adrenergic receptor agonist",
     "fa": "آگونیست گیرندهٔ بتا-۲ آدرنرژیک",
     "zh": "β2 肾上腺素能受体激动剂",
-    "tr": "Beta-2 adrenerjik reseptör agonisti"
+    "tr": "Beta-2 adrenerjik reseptör agonisti",
+    "ru": "Агонист β2-адренорецепторов"
    }
   ],
   "formula": "C13H21NO3",
@@ -1105,7 +1166,8 @@
     "en": "TNF-alpha inhibitor",
     "fa": "مهارکنندهٔ TNF-آلفا",
     "zh": "TNF-α 抑制剂",
-    "tr": "TNF-alfa inhibitörü"
+    "tr": "TNF-alfa inhibitörü",
+    "ru": "Ингибитор ФНО-α"
    }
   ],
   "formula": null,
@@ -1128,7 +1190,8 @@
     "en": "Prostanoid EP3 receptor agonist",
     "fa": "آگونیست گیرندهٔ پروستانوئید EP3",
     "zh": "前列腺素 EP3 受体激动剂",
-    "tr": "Prostanoid EP3 reseptörü agonisti"
+    "tr": "Prostanoid EP3 reseptörü agonisti",
+    "ru": "Агонист EP3-рецепторов простаноидов"
    }
   ],
   "formula": "C22H38O5",
@@ -1151,7 +1214,8 @@
     "en": "Bile acid receptor FXR agonist",
     "fa": "آگونیست گیرندهٔ اسید صفراوی (FXR)",
     "zh": "胆汁酸受体 FXR 激动剂",
-    "tr": "Safra asidi reseptörü (FXR) agonisti"
+    "tr": "Safra asidi reseptörü (FXR) agonisti",
+    "ru": "Агонист рецептора желчных кислот FXR"
    }
   ],
   "formula": "C24H40O4",
@@ -1174,7 +1238,8 @@
     "en": "Farnesyl diphosphate synthase inhibitor",
     "fa": "مهارکنندهٔ فارنزیل دی‌فسفات سنتاز",
     "zh": "法尼基焦磷酸合酶抑制剂",
-    "tr": "Farnesil difosfat sentaz inhibitörü"
+    "tr": "Farnesil difosfat sentaz inhibitörü",
+    "ru": "Ингибитор фарнезилдифосфатсинтазы"
    }
   ],
   "formula": "C4H13NO7P2",
