@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "items": [
     {
       "id": "20261214-ema-dqf-adr-reports-closing",
@@ -45,24 +45,24 @@
       }
     },
     {
-      "id": "20261211-anvisa-sandbox-cp-closing",
-      "date": "2026-12-11",
-      "agency": "ANVISA",
-      "tag": "closing",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio",
+      "id": "20261208-mhra-external-control-arms-rwd-final",
+      "date": "2026-12-08",
+      "agency": "MHRA",
+      "tag": "final",
+      "url": "https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
       "title": {
-        "en": "ANVISA consultation CP 1.427/2026 on a regulatory sandbox rule closes 11 December",
-        "fa": "مهلت نظرخواهی ANVISA دربارهٔ مقررات سندباکس تنظیم‌گری (CP 1.427/2026) در 11 دسامبر به پایان می‌رسد",
-        "zh": "ANVISA 监管沙盒法规草案（CP 1.427/2026）征求意见 12 月 11 日截止",
-        "tr": "ANVISA’nın düzenleyici sandbox yönetmeliği taslağına (CP 1.427/2026) görüşler 11 Aralık’ta kapanıyor",
-        "ru": "Консультация ANVISA CP 1.427/2026 по проекту нормативного акта о регуляторной «песочнице» завершается 11 декабря"
+        "en": "MHRA finalises guideline on external control arms built from real-world data",
+        "fa": "MHRA رهنمود استفاده از بازوهای کنترل خارجی مبتنی بر داده‌های دنیای واقعی را نهایی کرد",
+        "zh": "MHRA 发布基于真实世界数据的外部对照组最终指南",
+        "tr": "MHRA, gerçek dünya verisine dayalı harici kontrol kollarına ilişkin kılavuzu nihaileştirdi",
+        "ru": "MHRA утвердило руководство по внешним контрольным группам на основе данных реальной клинической практики"
       },
       "summary": {
-        "en": "The draft RDC sets out governance, participant selection, temporary authorisation, monitoring and exit rules for experimental regulatory environments in Brazil.",
-        "fa": "پیش‌نویس این RDC چارچوب حاکمیتی، شیوهٔ انتخاب مشارکت‌کنندگان، مجوز موقت، پایش و قواعد خروج از محیط‌های آزمایشی تنظیم‌گری در برزیل را مشخص می‌کند.",
-        "zh": "该 RDC 草案规定了巴西实验性监管环境的治理架构、参与者遴选、临时许可、监测及退出规则。",
-        "tr": "RDC taslağı, Brezilya’daki deneysel düzenleyici ortamlar için yönetişim, katılımcı seçimi, geçici izin, izleme ve çıkış kurallarını belirliyor.",
-        "ru": "Проект резолюции RDC устанавливает правила управления, отбора участников, временного разрешения, мониторинга и выхода для экспериментальных регуляторных сред в Бразилии."
+        "en": "The final text still favours randomised designs, accepting RWD external controls mainly where randomisation is unethical or infeasible, and asks for pre-specified protocols, justified data sources and bias analyses.",
+        "fa": "متن نهایی همچنان طراحی تصادفی‌سازی‌شده را ترجیح می‌دهد و بازوی کنترل خارجی مبتنی بر RWD را عمدتاً در مواردی می‌پذیرد که تصادفی‌سازی غیراخلاقی یا ناممکن باشد؛ پروتکل از پیش تعیین‌شده، توجیه منابع داده و تحلیل سوگیری نیز الزامی است.",
+        "zh": "最终文本仍优先采用随机化设计，主要在随机化不符合伦理或不可行时接受基于真实世界数据的外部对照，并要求预先制定方案、论证数据来源及开展偏倚分析。",
+        "tr": "Nihai metin randomize tasarımları öncelemeye devam ediyor; RWD tabanlı harici kontrolleri esas olarak randomizasyonun etik dışı veya uygulanamaz olduğu durumlarda kabul ediyor ve önceden belirlenmiş protokol, gerekçeli veri kaynakları ile yanlılık analizleri istiyor.",
+        "ru": "Окончательный текст по-прежнему отдаёт предпочтение рандомизированным дизайнам и допускает внешний контроль на основе RWD в основном там, где рандомизация неэтична или невозможна; требуются заранее заданный протокол, обоснование источников данных и анализ систематических ошибок."
       }
     },
     {
