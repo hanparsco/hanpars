@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:54:14Z",
+ "updated": "2026-12-09T05:04:06Z",
  "global": [
   {
    "title": "Pharmaceutical Executive Daily: FDA Approves Oral Arayhu for ADHD",
@@ -11,21 +11,21 @@
    "kind": "news"
   },
   {
-   "title": "US FDA clears Dr. Reddy’s denosumab biosimilars",
-   "url": "https://www.pharmaceutical-technology.com/news/us-fda-dr-reddys-denosumab/",
+   "title": "UK regulators issue warning on brain tumour link to synthetic hormone therapies",
+   "url": "https://www.pharmaceutical-technology.com/news/mhra-guidance-hormone-therapy-brain-cancer-link/",
    "source": "Pharmaceutical Technology",
-   "date": "2026-12-07",
-   "summary": "Dr. Reddy’s Laboratories has secured approval from the US FDA for two denosumab biosimilars, Fidoncy and Sybdensi.",
-   "image": "/news/g-c67319850b.jpg",
+   "date": "2026-12-08",
+   "summary": "Though studies have outlined an increased risk of meningiomas with certain hormone therapies, the MHRA notes this risk remains low.",
+   "image": "/news/g-1e4d3f2718.jpg",
    "kind": "news"
   },
   {
-   "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
-   "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+   "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
+   "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
    "source": "Endpoints News",
-   "date": "2026-12-07",
-   "summary": "Fabric announced last week that it had acquired fellow virtual care company PlushCare. The deal, which closed at the end of July, marks Fabric’s sixth acquisition, and its largest to date by price, Fabric CEO ...",
-   "image": "/news/g-f053f24e2a.jpg",
+   "date": "2026-12-08",
+   "summary": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ...",
+   "image": "/news/g-6cc078baa9.jpg",
    "kind": "news"
   }
  ],
@@ -40,21 +40,21 @@
    "kind": "news"
   },
   {
+   "title": "Innovent's CDMO Altruist Biologics Signs Long-Term Commercial Manufacturing Deal With Global Pharma Company",
+   "url": "https://www.biopharminternational.com/view/innovent-s-cdmo-altruist-biologics-signs-long-term-commercial-manufacturing-deal-with-global-pharma-company",
+   "source": "BioPharm International",
+   "date": "2026-12-08",
+   "summary": "Innovent's CDMO Altruist Biologics Signs Long-Term Commercial Manufacturing Deal With Global Pharma Company BioPharm International",
+   "image": "/news/c-32f35837b1.jpg",
+   "kind": "news"
+  },
+  {
    "title": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL",
    "url": "https://www.kosmo.com.my/2026/12/04/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/",
    "source": "Kosmo Online",
    "date": "2026-12-04",
    "summary": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL Kosmo Online",
    "image": "/news/c-c01cbb1444.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "The global weight-loss drug market is entering a supercycle, with Chinese companies having secured a leading position in production capacity.",
-   "url": "https://news.futunn.com/en/post/1006603876/the-global-weight-loss-drug-market-is-entering-a-supercycle",
-   "source": "富途牛牛",
-   "date": "2026-12-06",
-   "summary": "The global weight-loss drug market is entering a supercycle, with Chinese companies having secured a leading position in production capacity. 富途牛牛",
-   "image": "",
    "kind": "news"
   }
  ]

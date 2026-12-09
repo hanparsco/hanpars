@@ -1,32 +1,32 @@
+  ! Fierce Pharma: HTTP Error 403: Forbidden
+  ! Google News: HTTP Error 429: Too Many Requests
+  ! Fierce Pharma: HTTP Error 403: Forbidden
 global feeds
-  Fierce Pharma: 25 items
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 37 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 48 items
+  Google News: 50 items
 china feeds
-  Fierce Pharma: 25 items
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 37 items
+  Google News: 31 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 48 items
-  Google News: 52 items
-  Google News: 1 items
-  Google News: 20 items
-  Google News: 36 items
+  Google News: 50 items
+  Google News: 53 items
+  Google News: 2 items
+  Google News: 26 items
+  Google News: 19 items
 global
   - Pharmaceutical Executive | Pharmaceutical Executive Daily: FDA Approves Oral Arayhu for ADHD | img
-  - Pharmaceutical Technology | US FDA clears Dr. Reddy’s denosumab biosimilars | img
-  - Endpoints News | Telehealth startup Fabric’s latest acquisition pushes it into new terr | img
+  - Pharmaceutical Technology | UK regulators issue warning on brain tumour link to synthetic hormone  | img
+  - Endpoints News | Lilly's psychedelic cheek film clears Phase 2 with bigger study set fo | img
 china
   - BigGo Finance | Japan's Only Domestic Active Pharmaceutical Ingredient Plant for Antib | img
+  - BioPharm International | Innovent's CDMO Altruist Biologics Signs Long-Term Commercial Manufact | img
   - Kosmo Online | Everest Medicines Announces China NMPA Acceptance of the Biologics Lic | img
-  - 富途牛牛 | The global weight-loss drug market is entering a supercycle, with Chin | no image
