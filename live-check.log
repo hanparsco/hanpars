@@ -34,15 +34,15 @@
   200 https://hanpars.com/sitemap-ru-api.xml: 1502 URLs
   total 27090 URLs, 27090 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 891 alternates
+  checked 200 pages and 886 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
-  regulatory watch as of 2026-12-08: 6 items
+  regulatory watch as of 2026-12-09: 6 items
   news updated 2026-12-08T06:54:14Z
   ok  200 [watch] https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf
   ok  200 [watch] https://www.federalregister.gov/documents/2026/10/16/2026-21142/fit-for-purpose-rare-disease-framework-initiative-public-meeting-request-for-information-and
-  ok  200 [watch] https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-proposta-de-regulamentacao-do-sandbox-regulatorio
+  ok  200 [watch] https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d
   blocked 202 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
