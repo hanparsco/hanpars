@@ -6,6 +6,7 @@ import molecules from '../data/molecules.json';
 import { molDescL } from '../data/locale-info';
 import { langFromPath, localePath, t, htmlLang, dir } from '../i18n';
 import { locName } from '../data/locale';
+import { productsForMolecule } from '../data/api-products';
 interface Props { slug: string }
 const { slug } = Astro.props;
 const lang = langFromPath(Astro.url.pathname);
@@ -26,10 +27,13 @@ const mw = mol.mw ? Number(mol.mw).toLocaleString('en-US', { maximumFractionDigi
 const stem = slug.split('-')[0];
 const related = Object.entries(all).filter(([k, v]) => k !== slug && k.split('-')[0] === stem && v.cid).slice(0, 8);
 const enquiry = L(`/contact-us-1?type=sourcing&product=${encodeURIComponent(mol.name)}`);
+const products = productsForMolecule(slug).slice(0, 30);
+
 const num = (v: number | null | undefined, d = 1) => (v === null || v === undefined) ? '—' : Number(v).toLocaleString('en-US', { maximumFractionDigits: d });
 const locTitle0 = lang === 'en' ? '' : (locName(lang, displayName) || locName(lang, mol.name) || '');
 const locTitle = (lang === 'tr' || lang === 'ru') && locTitle0 ? locTitle0.charAt(0).toLocaleUpperCase(lang) + locTitle0.slice(1) : locTitle0;
 const nmL = (lang !== 'en' && locTitle) ? locTitle : displayName;
+const productsH = ({ en: `Finished medicines containing ${displayName}`, fa: `فرآورده‌های دارویی حاوی ${nmL}`, zh: `含${nmL}的制剂`, tr: `${nmL} içeren bitmiş ürünler`, ru: `Готовые лекарственные препараты, содержащие ${nmL}` } as Record<string, string>)[lang];
 const supplyH = ({ en: `${displayName} API manufacturers and suppliers`, fa: `تأمین مادهٔ مؤثرهٔ ${nmL}: تولیدکنندگان و تأمین‌کنندگان`, zh: `${nmL}原料药生产厂家与供应商`, tr: `${nmL} etkin madde üreticileri ve tedarikçileri`, ru: `${nmL}: производители и поставщики субстанции` } as Record<string, string>)[lang];
 const supplyP = ({
   en: `Hanpars sources ${displayName} API from GMP manufacturers in China, India, Türkiye and Europe for pharmaceutical companies in Iran. Each offer comes with the supplier's documentation (DMF or CEP where available, GMP certificate and certificate of analysis), and we handle import and the IFDA paperwork. Send the grade, quantity and specification you need. Manufacturers of ${displayName} who want to supply Iran are also welcome to contact us.`,
@@ -100,6 +104,11 @@ const seoNote = ({
 {related.length > 0 && <section class="section section-paper section-tight"><div class="container">
   <div class="section-head"><h2>{m.related}</h2></div>
   <ul class="link-list" lang="en" dir="ltr">{related.map(([k, v]) => <li><a href={L(`/api/${k}`)}>{/[a-z]/.test(v.name) ? v.name : pretty(v.name)}<small>{v.cas}</small></a></li>)}</ul>
+</div></section>}
+
+{products.length > 0 && <section class="section section-tight"><div class="container">
+  <div class="section-head"><h2>{productsH}</h2></div>
+  <ul class="link-list" lang="en" dir="ltr">{products.map(x => <li><a href={L(`/fdf/${x.slug}`)}>{x.label}</a></li>)}</ul>
 </div></section>}
 
 <section class="section-tight"><div class="container"><p class="reference-note">{m.note}</p></div></section>
