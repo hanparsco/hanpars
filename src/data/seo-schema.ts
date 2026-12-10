@@ -73,7 +73,7 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
     : lang === 'fa'
     // what the searcher asks first ("… برای چیست"): the uses, then form and strength; the drug code stays on the page
     ? clip(ind
-        ? `موارد مصرف ${nameFa || name}${nameFa ? ' (' + name + ')' : ''} ${fForm}${faStrength(strength) ? ' ' + faStrength(strength) : ''}: ${ind}`
+        ? `موارد مصرف ${nameFa || name}${nameFa ? ' (' + name + ')' : ''} ${fForm}${faStrength(strength) ? ' ' + faStrength(strength) : ''}${(dupe.pack || (strength && !faStrength(strength))) && p.pack ? '، ' + p.pack : ''}${dupe.code || (strength && !faStrength(strength)) ? '، کد ' + entry.code : ''}: ${ind}`
         : `${nameFa ? nameFa + ' (' + name + ')' : name}، ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? '، ' + strength : ''}${p.pack ? '، ' + p.pack : ''}، کد ${entry.code}. تأمین و واردات توسط هانیا پرسان دارو.`, 158)
     : clip(`${name} ${prettyName(p.form)}${strength ? ' ' + strength : ''}${p.pack ? ', ' + p.pack : ''} (Iran drug code ${entry.code}): sourcing, import and supply in Iran by Hanpars. ${ind ? 'Indications: ' + ind : ''}`, 158);
   const nl = nameFa || name;
