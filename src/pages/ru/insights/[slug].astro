@@ -2,6 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import Article from '../../../components/ArticlePage.astro';
 import articles from '../../../data/articles.json';
+import { articleSchema } from '../../../data/article-schema';
 import { articleSummary } from '../../../data/text';
 import { artTx, artFull, fullLangs } from '../../../data/articles-i18n';
 export function getStaticPaths() {
@@ -12,4 +13,4 @@ const tx = artTx('ru', article.slug);
 const full = artFull('ru', article.slug);   // a full ru body → an indexable page of its own; otherwise noindex, canonical to English
 const skip = ['en', 'fa', 'zh', 'tr', 'ru'].filter(l => !fullLangs(article.slug).includes(l));
 ---
-<Layout title={`${tx?.title || article.title} | Hanpars`} description={(tx?.excerpt || articleSummary(article)).slice(0,155)} noindex={!full} canonicalPath={full ? undefined : `/insights/${article.slug}`} skipLangs={full ? skip as any : []}><Article article={article}/></Layout>
+<Layout title={`${tx?.title || article.title} | Hanpars`} description={(tx?.excerpt || articleSummary(article)).slice(0,155)} schema={full ? [articleSchema(article, 'ru', tx?.title || article.title, (tx?.excerpt || articleSummary(article)).slice(0,155))] : []} noindex={!full} canonicalPath={full ? undefined : `/insights/${article.slug}`} skipLangs={full ? skip as any : []}><Article article={article}/></Layout>

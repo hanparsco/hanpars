@@ -134,8 +134,8 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
 export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDesc: string; title: string; lead: string; detailTitle: string; detailLede: string; otherTitle: string; otherLede: string; regions: { h: string; p: string }[]; note: string }> = {
  "en": {
   "nav": "Drug registration by country",
-  "metaTitle": "Drug registration by country and region: EU, UK, Iran, Türkiye, EAEU, GCC and more | Hanpars",
-  "metaDesc": "Drug and API registration worldwide: EU, UK, Iran, Türkiye, Russia/EAEU and the GCC, and also the US, China, Japan, Latin America, Africa and other markets. Dossiers, submissions and local partner support.",
+  "metaTitle": "Drug registration by country: EU, UK, Iran, Türkiye, EAEU, GCC",
+  "metaDesc": "Drug and API registration in the EU, UK, Iran, Türkiye, Russia/EAEU, the GCC, the US, China, Japan, Latin America and Africa: dossiers, submissions, local partners.",
   "title": "Drug registration by country and region",
   "lead": "We register medicines and APIs in any country or region: our main markets and many others.",
   "detailTitle": "Main markets",
@@ -180,8 +180,8 @@ export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDes
  },
  "fa": {
   "nav": "ثبت دارو در کشورهای مختلف",
-  "metaTitle": "ثبت دارو در کشورها و مناطق مختلف: اروپا، بریتانیا، ایران، ترکیه، اوراسیا، خلیج فارس و… | هانیا پرسان دارو",
-  "metaDesc": "ثبت دارو و مادهٔ اولیه در کشورهای مختلف: اتحادیهٔ اروپا، بریتانیا، ایران، ترکیه، روسیه و اوراسیا، کشورهای خلیج فارس و همچنین آمریکا، چین، ژاپن، آمریکای لاتین، آفریقا و بازارهای دیگر.",
+  "metaTitle": "ثبت دارو در اروپا، ایران، ترکیه، اوراسیا و خلیج فارس",
+  "metaDesc": "ثبت دارو و مادهٔ اولیه در اتحادیهٔ اروپا، بریتانیا، ایران، ترکیه، روسیه و اوراسیا، کشورهای خلیج فارس، آمریکا، چین، ژاپن، آمریکای لاتین و آفریقا.",
   "title": "ثبت دارو در کشورها و مناطق مختلف",
   "lead": "ثبت دارو و مادهٔ اولیه را در هر کشور یا منطقه‌ای انجام می‌دهیم؛ هم در بازارهای اصلی و هم در بسیاری از کشورهای دیگر.",
   "detailTitle": "بازارهای اصلی",
@@ -272,8 +272,8 @@ export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDes
  },
  "tr": {
   "nav": "Ülkelere göre ilaç ruhsatı",
-  "metaTitle": "Ülke ve bölgelere göre ilaç ruhsatı: AB, Birleşik Krallık, İran, Türkiye, AEB, Körfez ve diğerleri | Hanpars",
-  "metaDesc": "Dünya genelinde ilaç ve etkin madde ruhsatı: AB, Birleşik Krallık, İran, Türkiye, Rusya/AEB ve Körfez ülkeleri ile ABD, Çin, Japonya, Latin Amerika, Afrika ve diğer pazarlar. Dosya, başvuru ve yerel ortak desteği.",
+  "metaTitle": "Ülkelere göre ilaç ruhsatı: AB, İran, Türkiye, AEB, Körfez",
+  "metaDesc": "AB, Birleşik Krallık, İran, Türkiye, Rusya/AEB, Körfez, ABD, Çin, Japonya, Latin Amerika ve Afrika’da ilaç ve etkin madde ruhsatı: dosya, başvuru, yerel ortak.",
   "title": "Ülke ve bölgelere göre ilaç ruhsatı",
   "lead": "İlaç ve etkin maddeleri her ülke veya bölgede ruhsatlandırıyoruz: ana pazarlarımızda ve birçok başka pazarda.",
   "detailTitle": "Ana pazarlar",
