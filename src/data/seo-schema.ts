@@ -8,6 +8,27 @@ export const faName = (en: string) => locName('fa', en).trim();
 // cut at the last space or Chinese punctuation before n (Chinese text has no spaces, so a space-only cut lost most of it)
 const clip = (s: string, n: number) => { const t = s.replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const head = t.slice(0, n); const cut = Math.max(head.lastIndexOf(' '), ...['，', '。', '；', '、', '：'].map(ch => head.lastIndexOf(ch))); return (cut > n * .6 ? t.slice(0, cut) : head).replace(/[，、：；,\s]+$/, '') + '…'; };
 
+
+// Persian product titles (10 Dec 2026): Persian searchers ask what a medicine is for («… برای چیست», «موارد مصرف …»),
+// so the title names the medicine, its form and strength, then the uses; a code is added only where needed to stay unique.
+const FA_INTENT = ': موارد مصرف، دوز و هشدارها';
+const faStrength = (st: string) => st.length <= 18 ? st : '';
+let _faBase: Map<string, number> | null = null;
+function faBaseOf(e: { name: string }) {
+  const q = parseFdf(e.name); const n = prettyName(q.ingredient); const nf = locName('fa', n).trim() || n;
+  const ff = formL.fa(q.form, q.route) || prettyName(q.form).split(',')[0];
+  const st = faStrength(q.strength.replace(/\bug\b/g, 'µg'));
+  return `${nf} ${ff}${st ? ' ' + st : ''}`.replace(/\s+/g, ' ').trim();
+}
+function faTitle(entry: { name: string; code: string }, nl: string, form: string, strength: string, pack: string, hasInfo: boolean) {
+  if (!_faBase) { _faBase = new Map(); for (const e of fdfAll as { name: string; code: string }[]) { const k = faBaseOf(e); _faBase.set(k, (_faBase.get(k) || 0) + 1); } }
+  const base0 = faBaseOf(entry);
+  const unique = (_faBase.get(base0) || 0) <= 1;
+  const base = unique ? base0 : `${base0}${pack} کد ${entry.code}`.replace(/\s+/g, ' ').trim();
+  const c = [hasInfo ? `${base}${FA_INTENT} | هانیا پرسان دارو` : '', hasInfo ? `${base}${FA_INTENT}` : '', hasInfo ? `${base}: موارد مصرف و دوز` : '', `${base} | هانیا پرسان دارو`, base].filter(Boolean);
+  return c.find(x => x.length <= 65) || c[c.length - 1];
+}
+
 export function productSeo(entry: { name: string; code: string }, lang: Lang, info: Record<string, any>, infoFa: Record<string, any>) {
   const p = parseFdf(entry.name);
   const name = prettyName(p.ingredient);
@@ -39,7 +60,7 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
     : lang === 'tr'
     ? pick([`${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''} | İran tedarikçisi | Hanpars`, `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''} | Hanpars`, `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''}`])
     : lang === 'fa'
-    ? pick([nameFa ? `${nameFa} (${name}) ${fFormShort}${strength ? ' ' + strength : ''}${extraFa}${codeFa} | هانیا پرسان دارو` : '', `${core} | تأمین و واردات | هانیا پرسان دارو`, `${core} | هانیا پرسان دارو`, `${core} | تأمین و واردات`, core].filter(Boolean))
+    ? faTitle(entry, nameFa || name, fFormShort, strength, extraFa, !!(key || edAll[edKey]?.fa))
     : pick([`${coreEn} | Supplier in Iran | Hanpars`, `${coreEn} | Hanpars`, coreEn]);
   const ind0 = lang === 'en' ? (en?.indications || '') : (fa?.indications || en?.indications || '');
   const ind = ind0.replace(/^\s*(موارد مصرف|适应症(?:[与和及]用法(?:用量)?)?|Endikasyonlar(?: ve kullanım)?|Показания(?: к применению)?|Indications(?: and usage)?)\s*[:：]\s*/i, '');
@@ -50,7 +71,10 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
     : lang === 'tr'
     ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}, kod ${entry.code}, ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? ', ' + strength : ''}${p.pack ? ', ' + p.pack : ''}. ${ind ? 'Endikasyonlar: ' + ind + ' ' : ''}İran’da tedarik ve ithalat: Hanpars.`, 158)
     : lang === 'fa'
-    ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}، کد ${entry.code}، ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? '، ' + strength : ''}${p.pack ? '، ' + p.pack : ''}. ${ind ? 'موارد مصرف: ' + ind + ' ' : ''}تأمین و واردات توسط هانیا پرسان دارو.`, 158)
+    // what the searcher asks first ("… برای چیست"): the uses, then form and strength; the drug code stays on the page
+    ? clip(ind
+        ? `موارد مصرف ${nameFa || name}${nameFa ? ' (' + name + ')' : ''} ${fForm}${faStrength(strength) ? ' ' + faStrength(strength) : ''}${(dupe.pack || (strength && !faStrength(strength))) && p.pack ? '، ' + p.pack : ''}${dupe.code || (strength && !faStrength(strength)) ? '، کد ' + entry.code : ''}: ${ind}`
+        : `${nameFa ? nameFa + ' (' + name + ')' : name}، ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? '، ' + strength : ''}${p.pack ? '، ' + p.pack : ''}، کد ${entry.code}. تأمین و واردات توسط هانیا پرسان دارو.`, 158)
     : clip(`${name} ${prettyName(p.form)}${strength ? ' ' + strength : ''}${p.pack ? ', ' + p.pack : ''} (Iran drug code ${entry.code}): sourcing, import and supply in Iran by Hanpars. ${ind ? 'Indications: ' + ind : ''}`, 158);
   const nl = nameFa || name;
   const keywords = lang === 'zh'

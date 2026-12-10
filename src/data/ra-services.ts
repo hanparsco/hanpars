@@ -29,7 +29,7 @@ export const raServices: RaService[] = [
       en: {
         nav: 'CTD/eCTD dossiers and IMPD',
         metaTitle: 'CTD and eCTD dossier preparation, IMPD writing | Hanpars',
-        metaDesc: 'CTD Modules 1–5 authoring and review, eCTD compilation and lifecycle sequences, and IMPD (quality, non-clinical, clinical) for clinical trial applications in the EU, UK and other markets.',
+        metaDesc: 'CTD Modules 1–5 authoring and review, eCTD compilation and lifecycle sequences, and IMPD writing for clinical trial applications in the EU, UK and beyond.',
         title: 'CTD and eCTD dossiers, IMPD',
         lead: 'Authoring, review and compilation of registration dossiers in ICH CTD format, eCTD publishing, and Investigational Medicinal Product Dossiers for clinical trial applications.',
         introTitle: 'A dossier written for the assessor who will read it',
@@ -146,7 +146,7 @@ export const raServices: RaService[] = [
       tr: {
         nav: 'CTD/eCTD dosyaları ve IMPD',
         metaTitle: 'CTD ve eCTD dosya hazırlama, IMPD yazımı | Hanpars',
-        metaDesc: 'CTD Modül 1–5 yazımı ve incelemesi, eCTD derleme ve yaşam döngüsü dizileri; AB, Birleşik Krallık ve diğer pazarlarda klinik araştırma başvuruları için IMPD (kalite, klinik dışı, klinik).',
+        metaDesc: 'CTD Modül 1–5 yazımı ve incelemesi, eCTD derleme ve yaşam döngüsü dizileri; AB, Birleşik Krallık ve diğer pazarlarda klinik araştırmalar için IMPD.',
         title: 'CTD ve eCTD dosyaları, IMPD',
         lead: 'ICH CTD formatında ruhsat dosyalarının yazımı, incelemesi ve derlenmesi, eCTD yayımlama ve klinik araştırma başvuruları için Araştırma Ürünü Dosyası (IMPD).',
         introTitle: 'Yazımdan başvuruya ruhsat dosyası',
@@ -190,7 +190,7 @@ export const raServices: RaService[] = [
       en: {
         nav: 'Dossier review and deficiency responses',
         metaTitle: 'Dossier gap analysis and deficiency letter responses | Hanpars',
-        metaDesc: 'Regulatory and quality gap analysis of CTD dossiers before filing, pre-assessment from the assessor’s perspective, and structured responses to agency questions and deficiency letters.',
+        metaDesc: 'Gap analysis of CTD dossiers before filing, pre-assessment from the assessor’s side, and structured answers to agency questions and deficiency letters.',
         title: 'Dossier review, gap analysis and deficiency responses',
         lead: 'A review of your dossier as the agency will read it, before submission, and structured answers when the agency comes back with questions.',
         introTitle: 'Find the questions before the agency asks them',
@@ -297,8 +297,8 @@ export const raServices: RaService[] = [
       },
       tr: {
         nav: 'Dosya incelemesi ve eksiklik yanıtları',
-        metaTitle: 'Ruhsat dosyası eksiklik analizi ve eksiklik yazısı yanıtları | Hanpars',
-        metaDesc: 'CTD dosyalarının başvuru öncesi düzenleyici ve kalite eksiklik analizi, değerlendirici gözüyle ön değerlendirme ve otorite sorularına ve eksiklik yazılarına yapılandırılmış yanıtlar.',
+        metaTitle: 'Ruhsat dosyası eksiklik analizi ve otorite yanıtları | Hanpars',
+        metaDesc: 'CTD dosyalarının başvuru öncesi eksiklik analizi, değerlendirici gözüyle ön inceleme ve otorite sorularına ve eksiklik yazılarına yapılandırılmış yanıtlar.',
         title: 'Dosya incelemesi, eksiklik analizi ve eksiklik yanıtları',
         lead: 'Dosyanızın başvuru öncesinde otoritenin okuyacağı şekilde incelenmesi ve otorite soru sorduğunda yapılandırılmış yanıtlar.',
         introTitle: 'Başvuru öncesi dosya incelemesi ve eksiklik yanıtları',
@@ -339,7 +339,7 @@ export const raServices: RaService[] = [
       en: {
         nav: 'GMP inspection readiness',
         metaTitle: 'GMP inspection readiness: EU-GMP, MHRA, PIC/S | Hanpars',
-        metaDesc: 'Preparation for GMP inspections by EU, UK and national authorities: mock inspections, document and data-integrity review, inspection-day support and CAPA responses to observations.',
+        metaDesc: 'Getting ready for EU, UK and national GMP inspections: mock inspections, document and data-integrity review, inspection-day support and CAPA responses.',
         title: 'GMP inspection readiness',
         lead: 'Preparing manufacturing sites for GMP inspections by EU, UK and national authorities, and closing the observations afterwards.',
         introTitle: 'An inspection is passed before the inspectors arrive',
@@ -441,7 +441,7 @@ export const raServices: RaService[] = [
       tr: {
         nav: 'GMP denetim hazırlığı',
         metaTitle: 'GMP denetim hazırlığı: AB-GMP, MHRA, PIC/S | Hanpars',
-        metaDesc: 'AB, Birleşik Krallık ve ulusal otoritelerin GMP denetimlerine hazırlık: deneme denetimleri, belge ve veri bütünlüğü incelemesi, denetim günü desteği ve bulgulara CAPA yanıtları.',
+        metaDesc: 'AB, Birleşik Krallık ve ulusal GMP denetimlerine hazırlık: deneme denetimleri, belge ve veri bütünlüğü incelemesi, denetim günü desteği ve CAPA yanıtları.',
         title: 'GMP denetim hazırlığı',
         lead: 'Üretim tesislerinin AB, Birleşik Krallık ve ulusal otoritelerin GMP denetimlerine hazırlanması ve denetim sonrası bulguların kapatılması.',
         introTitle: 'Tesis hazırlığı, denetim desteği ve bulguların kapatılması',
@@ -480,7 +480,7 @@ export const raServices: RaService[] = [
       en: {
         nav: 'Development strategy and study plans',
         metaTitle: 'Regulatory development strategy, CMC and study planning | Hanpars',
-        metaDesc: 'Regulatory strategy for biologics, biosimilars and small molecules: development and CMC planning, comparability and biosimilarity exercises, bioequivalence study plans and approval routes.',
+        metaDesc: 'Regulatory strategy for biologics, biosimilars and small molecules: CMC planning, comparability and biosimilarity, bioequivalence study plans and approval routes.',
         title: 'Development strategy and study plans',
         lead: 'Regulatory planning from early development: which studies an agency will expect, how CMC should develop, and which approval route fits the product.',
         introTitle: 'Decide the studies with the approval in mind',
@@ -513,7 +513,7 @@ export const raServices: RaService[] = [
       },
       fa: {
         nav: 'راهبرد توسعه و طرح مطالعات',
-        metaTitle: 'راهبرد رگولاتوری توسعهٔ دارو، CMC و طراحی مطالعات | هانیا پرسان دارو',
+        metaTitle: 'راهبرد رگولاتوری توسعهٔ دارو، CMC و طراحی مطالعات',
         metaDesc: 'راهبرد رگولاتوری برای بیولوژیک‌ها، بیوسیمیلارها و مولکول‌های کوچک: برنامه‌ریزی توسعه و CMC، مطالعات مقایسه‌پذیری و بیوسیمیلاریتی، طرح مطالعات هم‌ارزی زیستی و مسیرهای ثبت.',
         title: 'راهبرد توسعه و طرح مطالعات',
         lead: 'برنامه‌ریزی رگولاتوری از ابتدای توسعه: مرجع چه مطالعاتی انتظار دارد، CMC چگونه پیش برود و کدام مسیر ثبت مناسب فرآورده است.',
@@ -581,8 +581,8 @@ export const raServices: RaService[] = [
       },
       tr: {
         nav: 'Geliştirme stratejisi ve çalışma planları',
-        metaTitle: 'Ruhsatlandırma odaklı geliştirme stratejisi, CMC ve çalışma planlaması | Hanpars',
-        metaDesc: 'Biyolojik ürünler, biyobenzerler ve küçük moleküller için ruhsatlandırma stratejisi: geliştirme ve CMC planlaması, karşılaştırılabilirlik ve biyobenzerlik çalışmaları, biyoeşdeğerlik planları ve onay yolları.',
+        metaTitle: 'Ruhsat odaklı geliştirme stratejisi ve CMC planlaması | Hanpars',
+        metaDesc: 'Biyolojik ürünler, biyobenzerler ve küçük moleküller için ruhsat stratejisi: CMC planlaması, karşılaştırılabilirlik, biyoeşdeğerlik planları ve onay yolları.',
         title: 'Geliştirme stratejisi ve çalışma planları',
         lead: 'Erken geliştirmeden itibaren ruhsatlandırma planlaması: otoritenin hangi çalışmaları bekleyeceği, CMC’nin nasıl ilerleyeceği ve ürüne hangi onay yolunun uyduğu.',
         introTitle: 'Ruhsat gerekliliklerine göre çalışma planlaması',
@@ -621,7 +621,7 @@ export const raServices: RaService[] = [
       en: {
         nav: 'Regulatory training',
         metaTitle: 'Regulatory affairs training: CTD, eCTD, GMP, lifecycle | Hanpars',
-        metaDesc: 'Practical regulatory affairs training for pharmaceutical teams: CTD and eCTD, dossier writing, responding to agency questions, variations and lifecycle, GMP inspection readiness.',
+        metaDesc: 'Practical regulatory training for pharma teams: CTD and eCTD, dossier writing, answering agency questions, variations and lifecycle, GMP inspection readiness.',
         title: 'Regulatory training',
         lead: 'Practical training for regulatory, quality and development teams, built on real dossiers and agency interactions.',
         introTitle: 'Training from people who file and defend dossiers',
@@ -655,7 +655,7 @@ export const raServices: RaService[] = [
       },
       fa: {
         nav: 'آموزش رگولاتوری',
-        metaTitle: 'آموزش امور رگولاتوری: CTD، eCTD، GMP و چرخهٔ عمر | هانیا پرسان دارو',
+        metaTitle: 'آموزش امور رگولاتوری: CTD، eCTD، GMP و چرخهٔ عمر دارو',
         metaDesc: 'آموزش کاربردی امور رگولاتوری برای تیم‌های دارویی: CTD و eCTD، نگارش پرونده، پاسخ به پرسش‌های مرجع، تغییرات و چرخهٔ عمر و آمادگی بازرسی GMP.',
         title: 'آموزش رگولاتوری',
         lead: 'آموزش کاربردی برای تیم‌های رگولاتوری، کیفیت و توسعه، بر پایهٔ پرونده‌ها و تعامل‌های واقعی با مراجع.',

@@ -17,6 +17,9 @@ const defaults = {
 };
 const { title = defaults[lang].title, description = defaults[lang].description, noindex = false, brand = 'default', schema = [], breadcrumbs = [], canonicalPath, ogType = 'website', image, onlyLang, skipLangs = [], keywords } = Astro.props;
 const site = Astro.site ?? new URL('https://hanpars.com');
+// a title longer than search results show loses the brand suffix first (the brand is in the URL and the site name)
+const BRAND_SUFFIX = /\s*\|\s*(Hanpars Insights|Hanpars|مقالات هانیا پرسان دارو|هانیا پرسان دارو|汉帕斯)\s*$/;
+const shownTitle = title.length > 65 && BRAND_SUFFIX.test(title) ? title.replace(BRAND_SUFFIX, '') : title;
 const socialImage = new URL(image || '/brand/hanpars-logo-transparent.png', site).href;
 const cleanPathEarly = (p: string) => (p.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '') || '/');
 const basePath = stripLang(Astro.url.pathname);
@@ -61,14 +64,14 @@ if(t)location.replace('/'+t+location.search+location.hash)}catch(e){}})();`} />}
     <meta name="theme-color" content="#141414" />
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={shownTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:locale" content={ogLocale[lang]} />
     {langs.filter(l => l !== lang).map(l => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
     <meta property="og:image" content={socialImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
+    <meta name="twitter:title" content={shownTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage} />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -90,7 +93,7 @@ if(t)location.replace('/'+t+location.search+location.hash)}catch(e){}})();`} />}
     {verification.so360 && <meta name="360-site-verification" content={verification.so360} />}
     {verification.sogou && <meta name="sogou_site_verification" content={verification.sogou} />}
     {rtl && <link rel="preload" href="/fonts/narengi/NarengiNonEn-Regular.woff2" as="font" type="font/woff2" crossorigin />}
-    <title>{title}</title>
+    <title>{shownTitle}</title>
   </head>
   <body>
     <a class="skip-link" href="#main-content">{t(lang).skip}</a>
