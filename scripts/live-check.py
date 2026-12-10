@@ -75,7 +75,8 @@ for pre in ('', '/fa', '/zh', '/tr', '/ru'):
         for u in (BASE + pre + q + '/', BASE + pre + q + '/index.html'):
             try:
                 st, loc, body = req(u); h = body.decode('utf-8', 'replace')
-                ok = st == 200 and 'http-equiv="refresh"' in h and 'noindex' in h and f'href="{BASE}{pre}{q}"' in h
+                # Since 11 Dec 2026 (Cloudflare hosting) these are a permanent redirect instead of a meta-refresh stub
+                ok = (st == 301 and loc in (f'{BASE}{pre}{q}', f'{pre}{q}')) or (st == 200 and 'http-equiv="refresh"' in h and 'noindex' in h and f'href="{BASE}{pre}{q}"' in h)
                 if not ok: problems.append(f'compat {u}: {st}')
             except Exception as e: problems.append(f'compat {u}: {e}')
     try:
