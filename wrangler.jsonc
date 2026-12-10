@@ -1,0 +1,19 @@
+// hanpars.com on Cloudflare (11 Dec 2026). GitHub Pages could not publish behind Cloudflare's proxy (its domain check
+// stalled every deploy), so the built site is served from this Worker's static assets instead.
+// Built and deployed by Cloudflare Workers Builds on every push to main: `pnpm build`, then `wrangler deploy`.
+{
+  "name": "hanpars-site",
+  "main": "cf/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // /page serves page.html and /page/ redirects to /page (what the redirect stubs did on GitHub Pages)
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "observability": { "enabled": true }
+}

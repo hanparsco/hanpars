@@ -1,0 +1,8 @@
+# Files the Cloudflare Worker does not serve (11 Dec 2026).
+# The trailing-slash redirect stubs (x/index.html next to x.html) are replaced by html_handling "drop-trailing-slash".
+**/index.html
+!/index.html
+!/insights/index.html
+!/*/insights/index.html
+CNAME
+.assetsignore
