@@ -39,18 +39,18 @@
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-10: 6 items
-  news updated 2026-12-09T05:04:06Z
+  news updated 2026-12-10T09:01:55Z
   ok  200 [watch] https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf
-  ok  200 [watch] https://www.federalregister.gov/documents/2026/10/16/2026-21142/fit-for-purpose-rare-disease-framework-initiative-public-meeting-request-for-information-and
+  ok  200 [watch] https://unblock.federalregister.gov
   ok  200 [watch] https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions
   ok  200 [watch] https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/scientific-guidelines/biological-guidelines/questions-answers-biological-medicinal-products
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d
   blocked 202 [watch] https://eur-lex.europa.eu/eli/dir/2026/2649/oj
-  ok  200 [news] https://www.pharmexec.com/view/daily-fda-approves-oral-arayhu-adhd
-  ok  200 [news] https://www.pharmaceutical-technology.com/news/mhra-guidance-hormone-therapy-brain-cancer-link/
+  ok  200 [news] https://www.pharmexec.com/view/-daily-roche-acquires-progentos-therapeutics
   ok  200 [news] https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/
+  ok  200 [news] https://pharmaphorum.com/oncology/haematology-treatment-becoming-finite-system-ready-reward-it
   ok  200 [news] https://finance.biggo.com/news/ec70aa7d-57b5-41ee-aa6f-d4a257f25ca6
   ok  200 [news] https://www.biopharminternational.com/view/innovent-s-cdmo-altruist-biologics-signs-long-term-commercial-manufacturing-deal-with-global-pharma-company
-  ok  200 [news] https://www.kosmo.com.my/2026/12/04/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/
+  blocked 403 [news] https://www.bioworld.com/articles/735849-china-nmpa-clears-cspcs-syh-2099-for-clinic
   ok  200 [webmail] https://secureserver.titan.email/mail/
 == result: OK
