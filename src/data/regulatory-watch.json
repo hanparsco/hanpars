@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "items": [
     {
       "id": "20261214-ema-dqf-adr-reports-closing",
@@ -66,6 +66,27 @@
       }
     },
     {
+      "id": "20261207-ema-bwp-qa-neoantigen",
+      "date": "2026-12-07",
+      "agency": "EMA · BWP",
+      "tag": "final",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/scientific-guidelines/biological-guidelines/questions-answers-biological-medicinal-products",
+      "title": {
+        "en": "EMA adds Q&As on individualised neoantigen therapies to its biologics quality Q&A",
+        "fa": "EMA پرسش و پاسخ‌هایی دربارهٔ درمان‌های نئوآنتی‌ژن شخصی‌سازی‌شده به مجموعهٔ کیفیت فرآورده‌های بیولوژیک افزود",
+        "zh": "EMA 在生物制品质量问答中新增个体化新抗原疗法相关问答",
+        "tr": "EMA, biyolojik ürün kalite S&C’sine kişiye özel neoantijen tedavilerine ilişkin yanıtlar ekledi",
+        "ru": "EMA дополнило вопросы и ответы по качеству биологических препаратов разделом об индивидуализированной неоантигенной терапии"
+      },
+      "summary": {
+        "en": "Three new answers cover sample-to-product traceability and mix-up controls, risk-based oversight of sequencing and bioinformatics steps outside GMP, and the validation data expected in Module 3.",
+        "fa": "سه پاسخ تازه به ردیابی نمونه تا فرآوردهٔ نهایی و کنترل جابه‌جایی، نظارت مبتنی بر ریسک بر مراحل توالی‌یابی و بیوانفورماتیک خارج از چارچوب GMP، و داده‌های اعتبارسنجی مورد انتظار در ماژول 3 می‌پردازد.",
+        "zh": "三条新问答涉及从样本到产品的可追溯性与防混淆控制、对 GMP 范围外测序和生物信息学环节的基于风险的监督，以及模块 3 中应提交的验证数据。",
+        "tr": "Üç yeni yanıt; numuneden ürüne izlenebilirlik ve karışma önleme kontrollerini, GMP dışındaki dizileme ve biyoinformatik adımlarının risk temelli gözetimini ve Modül 3’te beklenen validasyon verilerini ele alıyor.",
+        "ru": "Три новых ответа касаются прослеживаемости от образца до препарата и защиты от перепутывания, риск-ориентированного контроля этапов секвенирования и биоинформатики вне GMP, а также данных валидации, ожидаемых в Модуле 3."
+      }
+    },
+    {
       "id": "20261204-nmpa-cde-cgt-pioneer-plan-final",
       "date": "2026-12-04",
       "agency": "NMPA · CDE",
@@ -105,27 +126,6 @@
         "zh": "新条例取代第 726/2004 号条例及孤儿药、儿科药相关规定，新指令取代 2001/83/EC。两者约于 2026 年 12 月 23 日生效，约 24 个月后全面适用。",
         "tr": "Yeni Tüzük 726/2004 ile yetim ve pediatrik ilaç kurallarının, yeni Direktif ise 2001/83/EC’nin yerini alıyor. Her ikisi yaklaşık 23 Aralık 2026’da yürürlüğe giriyor; genel uygulama yaklaşık 24 ay sonra başlayacak.",
         "ru": "Новый Регламент заменяет Регламент 726/2004, а также правила в отношении орфанных и педиатрических препаратов; новая Директива заменяет Директиву 2001/83/EC. Оба акта вступают в силу ориентировочно 23 декабря 2026 года, а их повсеместное применение начнётся примерно через 24 месяца."
-      }
-    },
-    {
-      "id": "20261202-fda-ich-e6r3-annex2-final",
-      "date": "2026-12-02",
-      "agency": "FDA",
-      "tag": "final",
-      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2",
-      "title": {
-        "en": "FDA finalises ICH E6(R3) Annex 2 on decentralised, pragmatic and RWD trials",
-        "fa": "FDA پیوست 2 رهنمود ICH E6(R3) دربارهٔ کارآزمایی‌های غیرمتمرکز، عمل‌گرا و مبتنی بر RWD را نهایی کرد",
-        "zh": "FDA 发布 ICH E6(R3) 附件 2 最终指南：去中心化、实用性及真实世界数据试验",
-        "tr": "FDA, merkezi olmayan, pragmatik ve RWD kullanan çalışmalara ilişkin ICH E6(R3) Ek 2’yi nihaileştirdi",
-        "ru": "FDA утвердил Приложение 2 к ICH E6(R3) о децентрализованных, прагматичных исследованиях и исследованиях с данными реальной клинической практики"
-      },
-      "summary": {
-        "en": "Annex 2 joins the E6(R3) principles and Annex 1 finalised in 2025, adding GCP considerations for trials with decentralised or pragmatic elements and for those that use real-world data.",
-        "fa": "پیوست 2 در کنار اصول E6(R3) و پیوست 1 که در سال 2025 نهایی شدند قرار می‌گیرد و ملاحظات GCP را برای کارآزمایی‌های دارای اجزای غیرمتمرکز یا عمل‌گرا و کارآزمایی‌های متکی بر داده‌های دنیای واقعی تبیین می‌کند.",
-        "zh": "附件 2 与 2025 年定稿的 E6(R3) 原则及附件 1 共同构成完整框架，补充了含去中心化或实用性要素以及使用真实世界数据的试验的 GCP 考量。",
-        "tr": "Ek 2, 2025’te nihaileşen E6(R3) ilkeleri ve Ek 1’e ekleniyor; merkezi olmayan veya pragmatik unsurlar içeren ve gerçek dünya verisi kullanan çalışmalar için İKU değerlendirmeleri sunuyor.",
-        "ru": "Приложение 2 дополняет принципы E6(R3) и Приложение 1, утверждённые в 2025 году, вводя положения надлежащей клинической практики (GCP) для исследований с децентрализованными или прагматичными элементами, а также для исследований, использующих данные реальной клинической практики."
       }
     }
   ]
