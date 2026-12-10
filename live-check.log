@@ -12,8 +12,8 @@
   ok  200 https://hanpars.com/robots.txt
   ok  200 https://hanpars.com/sitemap.xml
   ok  404 https://hanpars.com/this-page-does-not-exist
-  info 307 https://hanpars.com/fdf/ -> /fdf
-  info 307 https://hanpars.com/fa/ -> /fa
+  info 301 https://hanpars.com/fdf/ -> https://hanpars.com/fdf
+  info 301 https://hanpars.com/fa/ -> https://hanpars.com/fa
   info 307 https://hanpars.com/fdf.html -> /fdf
   info 200 https://hanpars.com/home
 == sitemaps
@@ -53,44 +53,4 @@
   ok  200 [news] https://www.biopharminternational.com/view/innovent-s-cdmo-altruist-biologics-signs-long-term-commercial-manufacturing-deal-with-global-pharma-company
   blocked 403 [news] https://www.bioworld.com/articles/735849-china-nmpa-clears-cspcs-syh-2099-for-clinic
   ok  200 [webmail] https://secureserver.titan.email/mail/
-== result: 40 problem(s)
-  - compat https://hanpars.com/api/: 307
-  - compat https://hanpars.com/api/index.html: 307
-  - compat https://hanpars.com/fdf-cdmo/: 307
-  - compat https://hanpars.com/fdf-cdmo/index.html: 307
-  - compat https://hanpars.com/api/a-z/a/: 307
-  - compat https://hanpars.com/api/a-z/a/index.html: 307
-  - compat https://hanpars.com/fdf/a-z/a/: 307
-  - compat https://hanpars.com/fdf/a-z/a/index.html: 307
-  - compat https://hanpars.com/fa/api/: 307
-  - compat https://hanpars.com/fa/api/index.html: 307
-  - compat https://hanpars.com/fa/fdf-cdmo/: 307
-  - compat https://hanpars.com/fa/fdf-cdmo/index.html: 307
-  - compat https://hanpars.com/fa/api/a-z/a/: 307
-  - compat https://hanpars.com/fa/api/a-z/a/index.html: 307
-  - compat https://hanpars.com/fa/fdf/a-z/a/: 307
-  - compat https://hanpars.com/fa/fdf/a-z/a/index.html: 307
-  - compat https://hanpars.com/zh/api/: 307
-  - compat https://hanpars.com/zh/api/index.html: 307
-  - compat https://hanpars.com/zh/fdf-cdmo/: 307
-  - compat https://hanpars.com/zh/fdf-cdmo/index.html: 307
-  - compat https://hanpars.com/zh/api/a-z/a/: 307
-  - compat https://hanpars.com/zh/api/a-z/a/index.html: 307
-  - compat https://hanpars.com/zh/fdf/a-z/a/: 307
-  - compat https://hanpars.com/zh/fdf/a-z/a/index.html: 307
-  - compat https://hanpars.com/tr/api/: 307
-  - compat https://hanpars.com/tr/api/index.html: 307
-  - compat https://hanpars.com/tr/fdf-cdmo/: 307
-  - compat https://hanpars.com/tr/fdf-cdmo/index.html: 307
-  - compat https://hanpars.com/tr/api/a-z/a/: 307
-  - compat https://hanpars.com/tr/api/a-z/a/index.html: 307
-  - compat https://hanpars.com/tr/fdf/a-z/a/: 307
-  - compat https://hanpars.com/tr/fdf/a-z/a/index.html: 307
-  - compat https://hanpars.com/ru/api/: 307
-  - compat https://hanpars.com/ru/api/index.html: 307
-  - compat https://hanpars.com/ru/fdf-cdmo/: 307
-  - compat https://hanpars.com/ru/fdf-cdmo/index.html: 307
-  - compat https://hanpars.com/ru/api/a-z/a/: 307
-  - compat https://hanpars.com/ru/api/a-z/a/index.html: 307
-  - compat https://hanpars.com/ru/fdf/a-z/a/: 307
-  - compat https://hanpars.com/ru/fdf/a-z/a/index.html: 307
+== result: OK
