@@ -1,22 +1,13 @@
 {
- "updated": "2026-12-09T05:04:06Z",
+ "updated": "2026-12-10T09:01:55Z",
  "global": [
   {
-   "title": "Pharmaceutical Executive Daily: FDA Approves Oral Arayhu for ADHD",
-   "url": "https://www.pharmexec.com/view/daily-fda-approves-oral-arayhu-adhd",
+   "title": "Pharmaceutical Executive Daily: Roche Acquires Progentos Therapeutics",
+   "url": "https://www.pharmexec.com/view/-daily-roche-acquires-progentos-therapeutics",
    "source": "Pharmaceutical Executive",
-   "date": "2026-12-07",
-   "summary": "FDA approves Arayhu, a new oral ADHD treatment from Rosemont Pharmaceuticals and Hyloris Pharmaceuticals, Halozyme signs a global Enhanze licensing deal with AbbVie, and Mark Mikhael makes the case for opening the compounded peptide market to 503B.",
-   "image": "/news/g-cbe29aba6e.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "UK regulators issue warning on brain tumour link to synthetic hormone therapies",
-   "url": "https://www.pharmaceutical-technology.com/news/mhra-guidance-hormone-therapy-brain-cancer-link/",
-   "source": "Pharmaceutical Technology",
-   "date": "2026-12-08",
-   "summary": "Though studies have outlined an increased risk of meningiomas with certain hormone therapies, the MHRA notes this risk remains low.",
-   "image": "/news/g-1e4d3f2718.jpg",
+   "date": "2026-12-09",
+   "summary": "Roche acquires Progentos Therapeutics in a deal worth up to $1.45 billion for its multiple sclerosis remyelination candidate, Nurix regains full rights to its STAT6 programs as Sanofi exits their collaboration, and Christian Schuler argues U.S. MFN pricing policy is reshaping glo…",
+   "image": "/news/g-1b0ec90c00.jpg",
    "kind": "news"
   },
   {
@@ -26,6 +17,15 @@
    "date": "2026-12-08",
    "summary": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ...",
    "image": "/news/g-6cc078baa9.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "In haematology, treatment is becoming finite. Is the system ready to reward it?",
+   "url": "https://pharmaphorum.com/oncology/haematology-treatment-becoming-finite-system-ready-reward-it",
+   "source": "Pharmaphorum",
+   "date": "2026-12-09",
+   "summary": "In haematology, treatment is becoming finite. Is the system ready to reward it? Nicole.Raleigh Wed, 09/12/2026 - 10:00 Nicole.Raleigh Wed, 09/12/2026 - 10:00",
+   "image": "/news/g-86740b7654.jpg",
    "kind": "news"
   }
  ],
@@ -49,12 +49,12 @@
    "kind": "news"
   },
   {
-   "title": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL",
-   "url": "https://www.kosmo.com.my/2026/12/04/everest-medicines-announces-china-nmpa-acceptance-of-the-biologics-license-application-for-autoinjector-version-of-lerochol/",
-   "source": "Kosmo Online",
-   "date": "2026-12-04",
-   "summary": "Everest Medicines Announces China NMPA Acceptance of the Biologics License Application for Autoinjector Version of LEROCHOL Kosmo Online",
-   "image": "/news/c-c01cbb1444.jpg",
+   "title": "China NMPA clears CSPC’s SYH-2099 for clinic",
+   "url": "https://www.bioworld.com/articles/735849-china-nmpa-clears-cspcs-syh-2099-for-clinic",
+   "source": "BioWorld News",
+   "date": "2026-12-09",
+   "summary": "China NMPA clears CSPC’s SYH-2099 for clinic BioWorld News",
+   "image": "",
    "kind": "news"
   }
  ]
