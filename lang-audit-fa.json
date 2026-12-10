@@ -2,6 +2,33 @@
  "lang": "fa",
  "pages": 5567,
  "issues": {
+  "title not in target language": {
+   "count": 22,
+   "sample": [
+    "/fa/insights/2030-vision-the-future-of-china-s-api-industry :: 2030 Vision: The Future of China&#39;s API Industry",
+    "/fa/insights/beyond-generics-china-s-strategic-pivot-to-high-value-api-production :: Beyond Generics: China&#39;s Strategic Pivot to High-Value API Production",
+    "/fa/insights/biological-revolution-china-s-emerging-leadership-in-biologic-apis :: Biological Revolution: China&#39;s Emerging Leadership in Biologic APIs",
+    "/fa/insights/capital-influx-major-investments-reshaping-china-s-api-manufacturing-capabilities :: Capital Influx: Major Investments Reshaping China&#39;s API Manufacturing Capabilities",
+    "/fa/insights/china-as-an-innovator-in-finished-dosage-formulations-from-generics-to-cutting-edge-therapies :: China as an Innovator in Finished Dosage Formulations: From Generics to Cutting-Edge Therapies",
+    "/fa/insights/china-s-api-market-in-2025-a-15-97-billion-industry-poised-for-growth :: China&#39;s API Market in 2025: A $15.97 Billion Industry Poised for Growth",
+    "/fa/insights/chinese-finished-dosage-formulations-going-global-export-growth-and-international-impact :: Chinese Finished Dosage Formulations Going Global: Export Growth and International Impact",
+    "/fa/insights/cooperation-competition-china-s-api-industry-on-the-world-stage :: Cooperation &amp; Competition: China&#39;s API Industry on the World Stage",
+    "/fa/insights/digital-transformation-how-ai-is-revolutionizing-api-development-in-china :: Digital Transformation: How AI Is Revolutionising API Development in China",
+    "/fa/insights/disease-demographics-how-china-s-health-challenges-drive-api-innovation :: Disease Demographics: How China&#39;s Health Challenges Drive API Innovation",
+    "/fa/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for :: Exporting APIs to Iran: what Iranian manufacturers ask their suppliers for",
+    "/fa/insights/global-impact-of-chinese-api-exports-and-supply-chain-dynamics :: Global Impact of Chinese API Exports and Supply Chain Dynamics",
+    "/fa/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers :: How to register a medicine in Iran: a practical guide for foreign manufacturers",
+    "/fa/insights/key-trends-in-china-s-api-market-for-2025-2026 :: Key Trends in China&#39;s API Market for 2025–2026",
+    "/fa/insights/key-trends-shaping-china-s-finished-dosage-formulation-market-in-2025-2026 :: Key Trends Shaping China&#39;s Finished Dosage Formulation Market in 2025–2026",
+    "/fa/insights/leading-api-manufacturers-in-china-profiles-and-innovations :: Leading API Manufacturers in China: Profiles and Innovations",
+    "/fa/insights/regulatory-changes-impacting-china-s-api-sector :: Regulatory Changes Impacting China&#39;s API Sector",
+    "/fa/insights/regulatory-evolution-how-china-s-new-api-policies-are-reshaping-the-global-pharmaceutical-landscape :: Regulatory Evolution: How China&#39;s New API Policies Are Reshaping the Global Pharmaceutical Landscape",
+    "/fa/insights/sustainability-initiatives-in-chinese-api-production :: Sustainability Initiatives in Chinese API Production",
+    "/fa/insights/sustainable-synthesis-green-chemistry-initiatives-in-china-s-api-industry :: Sustainable Synthesis: Green Chemistry Initiatives in China&#39;s API Industry",
+    "/fa/insights/the-1-92-billion-opportunity-how-china-s-api-manufacturers-are-capitalizing-on-patent-expirations :: The Patent-Cliff Opportunity: How China&#39;s API Manufacturers Are Capitalising on Patent Expirations",
+    "/fa/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: The Dragon&#39;s Grip: How China Dominates Global Pharmaceutical Supply Chains"
+   ]
+  },
   "description not in target language": {
    "count": 22,
    "sample": [
