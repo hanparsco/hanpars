@@ -9,7 +9,7 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 2416,
+   "count": 2351,
    "sample": [
     "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
     "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
@@ -77,8 +77,9 @@
   },
   {
    "name": "description < 70 chars",
-   "count": 24,
+   "count": 25,
    "sample": [
+    "/fa/fdf/dienogest-50401 موارد مصرف دینوژست (Dienogest) قرص 2 mg: درمان آندومتریوز",
     "/fa/fdf/methyldopa-832 موارد مصرف متیل‌دوپا (Methyldopa) قرص 250 mg: فشار خون بالا.",
     "/zh/about-us 关于汉帕斯（汉尼亚帕尔桑药业有限公司）：德黑兰的持牌药品进口企业，为伊朗采购、进口并注册原料药、药用辅料和制剂。",
     "/zh/api 检索汉帕斯收录 1,582 种物质的原料药参考品种目录，并按质量标准和目标市场提交询盘。",
@@ -92,8 +93,7 @@
     "/zh/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye 在经常一起规划的五个市场中，谁可以申请、有哪些程序、审评需要多长时间。",
     "/zh/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for 伊朗制剂产业规模大，原料药大部分依赖进口。买方下单前查看哪些内容、哪些文件决定成交，以及进口如何进行。",
     "/zh/insights/how-to-answer-a-deficiency-letter-from-a-regulatory-agency 收到问题清单或缺陷信是审评的正常环节。如何对问题分类、判断哪些需要新数据，并撰写审评员能一次关闭的答复。",
-    "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side 临床试验 IMPD 的质量部分与上市许可资料的模块 3 采用相同标题，但所要求的深度不同。两者要求的并列对照。",
-    "/zh/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist 权威机构颁发的 GMP 证书往往是进入新市场注册的前提。检查员最先关注什么、如何开展模拟检查，以及最常见的缺陷项。"
+    "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side 临床试验 IMPD 的质量部分与上市许可资料的模块 3 采用相同标题，但所要求的深度不同。两者要求的并列对照。"
    ]
   },
   {
@@ -103,9 +103,12 @@
   },
   {
    "name": "duplicate descriptions",
-   "count": 35,
+   "count": 38,
    "sample": [
-    "2× واکسن توکسوئید دیفتری / توکسوئید کزاز / سیاه‌سرفه / هموفیلوس آنفلوانزای نوع b /  :: /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-21561, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-52461",
+    "2× موارد مصرف واکسن دیفتری / هموفیلوس آنفلوانزای نوع b / سیاه‌سرفه / فلج اطفال / کز :: /fa/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-t-53418, /fa/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-t-53419",
+    "3× موارد مصرف واکسن توکسوئید دیفتری / توکسوئید کزاز / سیاه‌سرفه / هموفیلوس آنفلوانز :: /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-19428, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-21561, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-52461",
+    "2× موارد مصرف واکسن جذب‌شده توکسوئید دیفتری / توکسوئید کزاز (Td) (بزرگسالان) (Dipht :: /fa/fdf/diphtheria-toxoid-tetanus-toxoids-adsorbed-vaccine-td-adult-17874, /fa/fdf/diphtheria-toxoid-tetanus-toxoids-adsorbed-vaccine-td-adult-53309",
+    "2× موارد مصرف سلول‌های استرومایی مزانشیمی آلوژنیک مشتق از بافت بند ناف انسانی (Huma :: /fa/fdf/human-allogenic-umbilical-cord-tissue-derived-mesenchymal-st-53517, /fa/fdf/human-allogenic-umbilical-cord-tissue-derived-mesenchymal-st-53663",
     "3× Amino Acid 10% (2) Injection, Solution 5 mg/8.9 mg/5.74 mg/3.12 mg/4.4 mg/4.7 mg :: /fdf/amino-acid-10-2-14115, /fdf/amino-acid-10-2-52272, /fdf/amino-acid-10-2-52340",
     "2× Amino Acid 10% (3) Injection, Solution 5.8 mg/12 mg/16.925 mg/2 mg/3.5 mg/8.2 mg :: /fdf/amino-acid-10-3-52896, /fdf/amino-acid-10-3-52897",
     "2× Amino Acid 10% Paediatric (1) Injection, Solution 8 mg/13 mg/8.51 mg/3.12 mg/3.7 :: /fdf/amino-acid-10-paediatric-1-53310, /fdf/amino-acid-10-paediatric-1-56",
@@ -116,10 +119,7 @@
     "3× Amino Acid / Lipid / Glucose (1-2) Injection, Emulsion 2.26 mg/3.01 mg/2.73 mg/1 :: /fdf/amino-acid-lipid-glucose-1-2-19614, /fdf/amino-acid-lipid-glucose-1-2-51054, /fdf/amino-acid-lipid-glucose-1-2-51055",
     "2× Amino Acid / Lipid / Glucose (2-1) Injection, Emulsion 32 g/8 g/8.24 g/5.58 g/1. :: /fdf/amino-acid-lipid-glucose-2-1-50179, /fdf/amino-acid-lipid-glucose-2-1-50360",
     "3× Amino Acid / Lipid / Glucose (2-2) Injection, Emulsion 3.28 mg/4.38 mg/3.98 mg/2 :: /fdf/amino-acid-lipid-glucose-2-2-51064, /fdf/amino-acid-lipid-glucose-2-2-51065, /fdf/amino-acid-lipid-glucose-2-2-51066",
-    "2× Amino Acid / Lipid / Glucose (3-1) Injection, Emulsion 24 g/6 g/3.66 g/2.48 g/0. :: /fdf/amino-acid-lipid-glucose-3-1-50366, /fdf/amino-acid-lipid-glucose-3-1-50367",
-    "3× Amino Acid / Lipid / Glucose (3-2) Injection, Emulsion 1.87 mg/2.5 mg/2.27 mg/1. :: /fdf/amino-acid-lipid-glucose-3-2-51061, /fdf/amino-acid-lipid-glucose-3-2-51062, /fdf/amino-acid-lipid-glucose-3-2-51063",
-    "3× Total Parentral Nutrition Injection, Emulsion 5 mg/7.4 mg/9.3 mg/4.3 mg/4.4 mg/6 :: /fdf/total-parentral-nutrition-53022, /fdf/total-parentral-nutrition-53023, /fdf/total-parentral-nutrition-53024",
-    "6× Вакцина для профилактики COVID-19, инактивированная, цельновирионная, полученная :: /ru/fdf/covid-19-vaccine-whole-virion-inactivated-vero-cell-derived-52800, /ru/fdf/covid-19-vaccine-whole-virion-inactivated-vero-cell-derived-52803, /ru/fdf/covid-19-vaccine-whole-virion-inactivated-vero-cell-derived-52823"
+    "2× Amino Acid / Lipid / Glucose (3-1) Injection, Emulsion 24 g/6 g/3.66 g/2.48 g/0. :: /fdf/amino-acid-lipid-glucose-3-1-50366, /fdf/amino-acid-lipid-glucose-3-1-50367"
    ]
   },
   {
@@ -226,5 +226,5 @@
    "sample": []
   }
  ],
- "sha": "6224ab40b2849893c95119b080224d5579b0252e"
+ "sha": "c9a2b4a997d77739eac692e799a91a91419c387e"
 }
