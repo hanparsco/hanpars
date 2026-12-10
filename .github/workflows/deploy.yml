@@ -117,9 +117,6 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
-        with:
-          # 27,000 pages in five languages: GitHub's file sync can take longer than the 10-minute default (10 Dec 2026)
-          timeout: 1800000
       - name: Report Pages domain status (informational)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
