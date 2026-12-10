@@ -1,17 +1,17 @@
 $ astro build
-13:41:12 [content] Syncing content
-13:41:12 [content] Synced content
-13:41:12 [types] Generated 42ms
-13:41:12 [build] output: "static"
-13:41:12 [build] mode: "static"
-13:41:12 [build] directory: /home/runner/work/hanpars/hanpars/dist/
-13:41:12 [build] Collecting build info...
-13:41:12 [build] ✓ Completed in 78ms.
-13:41:12 [build] Building static entrypoints...
-13:41:14 [ERROR] [vite] [31m✗[39m Build failed in 1.34s
-Expected ")" but found "`<string, string>)[lang]</string,>`"
+16:26:34 [content] Syncing content
+16:26:34 [content] Synced content
+16:26:34 [types] Generated 55ms
+16:26:34 [build] output: "static"
+16:26:34 [build] mode: "static"
+16:26:34 [build] directory: /home/runner/work/hanpars/hanpars/dist/
+16:26:34 [build] Collecting build info...
+16:26:34 [build] ✓ Completed in 85ms.
+16:26:34 [build] Building static entrypoints...
+16:26:36 [ERROR] [vite] [31m✗[39m Build failed in 2.35s
+Expected ")" but found "`<string, string>)[lang]</string,>\n  <ul class=\"link-list\" lang=\"en\" dir=\"ltr\">${"
   Location:
-    /home/runner/work/hanpars/hanpars/src/components/ContactPage.astro:59:6763
+    /home/runner/work/hanpars/hanpars/src/components/MoleculePage.astro:81:5608
   Stack trace:
     at failureErrorWithLog (/home/runner/work/hanpars/hanpars/node_modules/.pnpm/esbuild@0.25.12/node_modules/esbuild/lib/main.js:1467:15)
     at responseCallbacks.<computed> (/home/runner/work/hanpars/hanpars/node_modules/.pnpm/esbuild@0.25.12/node_modules/esbuild/lib/main.js:603:9)
