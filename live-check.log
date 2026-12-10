@@ -49,7 +49,7 @@
   ok  200 [news] https://www.pharmexec.com/view/-daily-roche-acquires-progentos-therapeutics
   ok  200 [news] https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/
   ok  200 [news] https://pharmaphorum.com/oncology/haematology-treatment-becoming-finite-system-ready-reward-it
-  blocked 429 [news] https://finance.biggo.com/news/ec70aa7d-57b5-41ee-aa6f-d4a257f25ca6
+  ok  200 [news] https://finance.biggo.com/news/ec70aa7d-57b5-41ee-aa6f-d4a257f25ca6
   ok  200 [news] https://www.biopharminternational.com/view/innovent-s-cdmo-altruist-biologics-signs-long-term-commercial-manufacturing-deal-with-global-pharma-company
   blocked 403 [news] https://www.bioworld.com/articles/735849-china-nmpa-clears-cspcs-syh-2099-for-clinic
   ok  200 [webmail] https://secureserver.titan.email/mail/
