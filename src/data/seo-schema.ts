@@ -11,6 +11,8 @@ const clip = (s: string, n: number) => { const t = s.replace(/\s+/g, ' ').trim()
 
 // Persian product titles (10 Dec 2026): Persian searchers ask what a medicine is for («… برای چیست», «موارد مصرف …»),
 // so the title names the medicine, its form and strength, then the uses; a code is added only where needed to stay unique.
+// staged release (GitHub Pages cannot publish all 3,882 Persian pages in one deploy): even codes first
+const FA_STAGE = (e: { code: string }) => Number(e.code) % 2 === 0;
 const FA_INTENT = ': موارد مصرف، دوز و هشدارها';
 const faStrength = (st: string) => st.length <= 18 ? st : '';
 let _faBase: Map<string, number> | null = null;
@@ -59,8 +61,10 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
     ? pick([`${nameFa || name}, ${fFormShort}${sz}${extraFa}${dupe.code ? ', код ' + entry.code : ''} | Поставки в Иран | Hanpars`, `${nameFa || name}, ${fFormShort}${sz}${extraFa}${dupe.code ? ', код ' + entry.code : ''} | Hanpars`, `${nameFa || name}, ${fFormShort}${sz}${extraFa}${dupe.code ? ', код ' + entry.code : ''}`])
     : lang === 'tr'
     ? pick([`${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''} | İran tedarikçisi | Hanpars`, `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''} | Hanpars`, `${nameFa || name} ${fFormShort}${sz}${extraFa}${dupe.code ? ' kod ' + entry.code : ''}`])
-    : lang === 'fa'
+    : lang === 'fa' && FA_STAGE(entry)
     ? faTitle(entry, nameFa || name, fFormShort, strength, extraFa, !!(key || edAll[edKey]?.fa))
+    : lang === 'fa'
+    ? pick([nameFa ? `${nameFa} (${name}) ${fFormShort}${strength ? ' ' + strength : ''}${extraFa}${codeFa} | هانیا پرسان دارو` : '', `${core} | تأمین و واردات | هانیا پرسان دارو`, `${core} | هانیا پرسان دارو`, `${core} | تأمین و واردات`, core].filter(Boolean))
     : pick([`${coreEn} | Supplier in Iran | Hanpars`, `${coreEn} | Hanpars`, coreEn]);
   const ind0 = lang === 'en' ? (en?.indications || '') : (fa?.indications || en?.indications || '');
   const ind = ind0.replace(/^\s*(موارد مصرف|适应症(?:[与和及]用法(?:用量)?)?|Endikasyonlar(?: ve kullanım)?|Показания(?: к применению)?|Indications(?: and usage)?)\s*[:：]\s*/i, '');
@@ -70,6 +74,8 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
     ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}, код ${entry.code}, ${fForm}${strength ? ', ' + strength : ''}${p.pack ? ', ' + p.pack : ''}. ${ind ? 'Показания: ' + ind + ' ' : ''}Поставки и импорт в Иран: Hanpars.`, 158)
     : lang === 'tr'
     ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}, kod ${entry.code}, ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? ', ' + strength : ''}${p.pack ? ', ' + p.pack : ''}. ${ind ? 'Endikasyonlar: ' + ind + ' ' : ''}İran’da tedarik ve ithalat: Hanpars.`, 158)
+    : lang === 'fa' && !FA_STAGE(entry)
+    ? clip(`${nameFa ? nameFa + ' (' + name + ')' : name}، کد ${entry.code}، ${fForm}${fRoute ? ' ' + fRoute : ''}${strength ? '، ' + strength : ''}${p.pack ? '، ' + p.pack : ''}. ${ind ? 'موارد مصرف: ' + ind + ' ' : ''}تأمین و واردات توسط هانیا پرسان دارو.`, 158)
     : lang === 'fa'
     // what the searcher asks first ("… برای چیست"): the uses, then form and strength; the drug code stays on the page
     ? clip(ind
