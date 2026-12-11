@@ -15,6 +15,7 @@ export default {
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SEC)) if (!out.headers.has(k)) out.headers.set(k, v);
     if (url.pathname === '/build-id.txt') out.headers.set('cache-control', 'no-store');
+    if (url.pathname === '/sw.js') out.headers.set('cache-control', 'no-cache');
     return out;
   },
 };

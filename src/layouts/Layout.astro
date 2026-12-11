@@ -102,5 +102,6 @@ if(t)location.replace('/'+t+location.search+location.hash)}catch(e){}})();`} />}
     <Footer brand={brand} />
     <WeChatDialog />
     <script>import '../scripts/site';</script>
+    <script is:inline set:html={`if('serviceWorker' in navigator&&location.hostname==='hanpars.com'){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}`} />
   </body>
 </html>
