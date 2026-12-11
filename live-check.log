@@ -39,19 +39,19 @@
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-11: 6 items
-  news updated 2026-12-11T10:37:39Z
+  news updated 2026-12-11T21:26:39Z
   ok  200 [watch] https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf
   ok  200 [watch] https://www.pmda.go.jp/files/000283855.pdf
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf
   WARN ERR TimeoutError [watch] https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/international-council-harmonisation/consultations-notices.html
   ok  200 [watch] https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions
+  ok  200 [news] https://www.pharmtech.com/view/manufacturing-impacts-of-fda-myeloma-and-generic-crinone-approvals
   ok  200 [news] https://www.pharmexec.com/view/daily-bristol-myers-squibb-acquires-halia-therapeutics--1-8-billion
   ok  200 [news] https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/
-  ok  200 [news] https://eu.36kr.com/en/p/4107275449489281
   ok  200 [news] https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07
   ok  200 [news] https://scanx.trade/stock-market-news/companies/ciprocopan-wins-china-approval-for-pnh-treatment/46357717
-  ok  200 [news] https://www.biopharminternational.com/view/innovent-s-cdmo-altruist-biologics-signs-long-term-commercial-manufacturing-deal-with-global-pharma-company
+  blocked 403 [news] https://tradersunion.com/news/geopolitics-trade/show/4654861-china-pharmaceutical-supply-chain-dominance/
   ok  200 [webmail] https://secureserver.titan.email/mail/
   1 external link warning(s)
 == result: OK
