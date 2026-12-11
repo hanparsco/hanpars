@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "items": [
     {
       "id": "20261214-ema-dqf-adr-reports-closing",
@@ -24,24 +24,87 @@
       }
     },
     {
-      "id": "20261211-fda-rare-disease-framework-closing",
+      "id": "20261211-pmda-oncology-japanese-tolerability-ec",
       "date": "2026-12-11",
-      "agency": "FDA",
-      "tag": "closing",
-      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21142/fit-for-purpose-rare-disease-framework-initiative-public-meeting-request-for-information-and",
+      "agency": "PMDA",
+      "tag": "final",
+      "url": "https://www.pmda.go.jp/files/000283855.pdf",
       "title": {
-        "en": "FDA Fit-for-Purpose Rare Disease Framework: comments close 11 December",
-        "fa": "چارچوب «متناسب با هدف» FDA برای بیماری‌های نادر: مهلت ارسال نظر تا 11 دسامبر",
-        "zh": "FDA“适用性”罕见病框架倡议：意见征集 12 月 11 日截止",
-        "tr": "FDA’nın Amaca Uygun Nadir Hastalık Çerçevesi: görüşler 11 Aralık’ta kapanıyor",
-        "ru": "Рамочный документ FDA для терапии редких заболеваний (Fit-for-Purpose Rare Disease Framework): приём комментариев завершается 11 декабря"
+        "en": "PMDA sets out when Japanese tolerability data are needed for oncology drugs developed abroad",
+        "fa": "PMDA شرایط لزوم داده‌های تحمل‌پذیری در بیماران ژاپنی را برای داروهای ضدسرطان توسعه‌یافته در خارج روشن کرد",
+        "zh": "PMDA 明确境外先行开发抗肿瘤药在日本患者中耐受性确认的要求",
+        "tr": "PMDA, yurt dışında geliştirilen onkoloji ilaçlarında Japon hastalarda tolerabilite verisinin ne zaman gerektiğini açıkladı",
+        "ru": "PMDA разъяснило, когда для онкопрепаратов, разработанных за рубежом, нужны данные о переносимости у японских пациентов"
       },
       "summary": {
-        "en": "Docket FDA-2026-N-12214, opened alongside the October FDA and Reagan-Udall public meeting, seeks input on a framework for developing and reviewing therapies for rare diseases.",
-        "fa": "پروندهٔ FDA-2026-N-12214 که همزمان با نشست عمومی ماه اکتبر FDA و بنیاد Reagan-Udall گشوده شد، دیدگاه‌ها را دربارهٔ چارچوبی برای توسعه و ارزیابی درمان‌های بیماری‌های نادر گردآوری می‌کند.",
-        "zh": "案卷 FDA-2026-N-12214 随 10 月 FDA 与 Reagan-Udall 基金会公开会议同步开放，就罕见病疗法开发与审评框架征求意见。",
-        "tr": "Ekim ayındaki FDA ve Reagan-Udall kamu toplantısıyla birlikte açılan FDA-2026-N-12214 sayılı dosya, nadir hastalık tedavilerinin geliştirilmesi ve değerlendirilmesine yönelik bir çerçeve için görüş topluyor.",
-        "ru": "Докет FDA-2026-N-12214, открытый одновременно с проведённым в октябре публичным совещанием FDA и фонда Reagan-Udall, предусматривает сбор мнений о рамочном подходе к разработке и экспертизе терапии редких заболеваний."
+        "en": "An early-consideration paper expects a Japanese tolerability check with predefined DLT criteria, but allows it to be skipped when existing data predict acceptable tolerability, or Japan to join the pivotal trial directly in very small populations.",
+        "fa": "این سند «ملاحظات اولیه» به‌طور معمول بررسی تحمل‌پذیری در بیماران ژاپنی با معیارهای DLT از پیش تعیین‌شده را انتظار دارد، اما اگر داده‌های موجود تحمل‌پذیری قابل‌قبول را نشان دهند می‌توان از آن صرف‌نظر کرد و در جمعیت‌های بسیار کوچک، ژاپن می‌تواند مستقیماً به کارآزمایی تأییدی بپیوندد.",
+        "zh": "该早期考量文件一般要求按预设 DLT 标准在日本患者中确认耐受性；若现有数据可预测耐受性良好则可免除，在人群极小且需求迫切时日本可直接加入确证性试验。",
+        "tr": "Erken değerlendirme belgesi, önceden tanımlı DLT kriterleriyle Japon hastalarda tolerabilite kontrolü bekliyor; mevcut veriler kabul edilebilir tolerabiliteyi öngörüyorsa bu atlanabiliyor, çok küçük popülasyonlarda ise Japonya doğrudan pivotal çalışmaya katılabiliyor.",
+        "ru": "Документ «ранних соображений» в целом ожидает проверки переносимости у японских пациентов с заранее заданными критериями DLT, но её можно опустить, если имеющиеся данные предсказывают приемлемую переносимость, а при очень малых популяциях Япония может сразу войти в подтверждающее исследование."
+      }
+    },
+    {
+      "id": "20261210-fda-teclistamab-2l-mm",
+      "date": "2026-12-10",
+      "agency": "FDA · OCE",
+      "tag": "approval",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+      "title": {
+        "en": "FDA approves teclistamab (Tecvayli) for myeloma after one prior line of therapy",
+        "fa": "FDA داروی teclistamab (Tecvayli) را برای مولتیپل میلوما پس از یک خط درمان قبلی تأیید کرد",
+        "zh": "FDA 批准 teclistamab（Tecvayli）用于经一线治疗后的多发性骨髓瘤",
+        "tr": "FDA, teclistamab’ı (Tecvayli) bir önceki tedavi basamağı sonrası multipl miyelomda onayladı",
+        "ru": "FDA одобрило teclistamab (Tecvayli) при множественной миеломе после одной линии терапии"
+      },
+      "summary": {
+        "en": "Backed by MajesTEC-9 survival data, the BCMA×CD3 bispecific is now approved as monotherapy after one prior line including an IMiD and an anti-CD38, reviewed under Project Orbis with TGA and Health Canada.",
+        "fa": "بر پایهٔ داده‌های بقای مطالعهٔ MajesTEC-9، این آنتی‌بادی دوویژه‌ای BCMA×CD3 اکنون به‌صورت تک‌درمانی پس از یک خط درمان قبلی شامل IMiD و ضد CD38 تأیید شده است؛ بررسی در چارچوب Project Orbis همراه با TGA و Health Canada انجام شد.",
+        "zh": "基于 MajesTEC-9 生存数据，该 BCMA×CD3 双特异性抗体获批单药用于既往接受过一线（含 IMiD 和抗 CD38）治疗的患者，并经 Project Orbis 与 TGA、Health Canada 协同审评。",
+        "tr": "MajesTEC-9 sağkalım verilerine dayanan BCMA×CD3 bispesifik antikor, IMiD ve anti-CD38 içeren bir önceki basamaktan sonra monoterapi olarak onaylandı; değerlendirme TGA ve Health Canada ile Project Orbis kapsamında yapıldı.",
+        "ru": "На основании данных о выживаемости MajesTEC-9 биспецифическое антитело BCMA×CD3 одобрено в монотерапии после одной линии, включавшей IMiD и анти-CD38; оценка шла в рамках Project Orbis с TGA и Health Canada."
+      }
+    },
+    {
+      "id": "20261210-ema-nams-3rs-guideline-rev1-draft",
+      "date": "2026-12-10",
+      "agency": "EMA · CHMP",
+      "tag": "draft",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf",
+      "title": {
+        "en": "EMA draft Rev. 1 of its guideline on regulatory acceptance of NAMs and 3Rs testing",
+        "fa": "پیش‌نویس ویرایش 1 رهنمود EMA دربارهٔ پذیرش قانونی NAMs و آزمون‌های مبتنی بر اصول 3Rs",
+        "zh": "EMA 发布新方法学（NAMs）与 3Rs 检测监管认可指南修订 1 草案",
+        "tr": "EMA, NAM’lerin ve 3R testlerinin düzenleyici kabulüne ilişkin kılavuzun Rev. 1 taslağını yayımladı",
+        "ru": "EMA опубликовало проект Rev. 1 руководства о регуляторном признании NAMs и подходов 3R"
+      },
+      "summary": {
+        "en": "The revision defines what regulatory acceptance of new approach methodologies means, the routes to it and validity criteria, covering non-clinical studies and batch-release testing relevant to biologics; comments until 31 March 2027.",
+        "fa": "این ویرایش مفهوم پذیرش قانونی روش‌های نوین (NAMs)، مسیرهای دستیابی به آن و معیارهای اعتبار را تعریف می‌کند و هم مطالعات غیربالینی و هم آزمون‌های آزادسازی بچ مرتبط با فرآورده‌های بیولوژیک را در بر می‌گیرد؛ مهلت ارسال نظر تا 31 مارس 2027.",
+        "zh": "修订稿界定了新方法学获得监管认可的含义、途径及有效性标准，涵盖非临床研究及与生物制品相关的放行检验；意见征集至 2027 年 3 月 31 日。",
+        "tr": "Revizyon, yeni yaklaşım metodolojilerinin düzenleyici kabulünün ne anlama geldiğini, kabul yollarını ve geçerlilik kriterlerini tanımlıyor; klinik dışı çalışmaları ve biyolojiklerle ilgili seri serbest bırakma testlerini kapsıyor. Görüşler 31 Mart 2027’ye kadar.",
+        "ru": "Редакция определяет, что означает регуляторное признание новых методологий, пути к нему и критерии валидности, охватывая доклинические исследования и выпускающий контроль серий биопрепаратов; комментарии до 31 марта 2027 г."
+      }
+    },
+    {
+      "id": "20261209-hc-ich-s13-q3c-r10-consultations",
+      "date": "2026-12-09",
+      "agency": "Health Canada",
+      "tag": "draft",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/international-council-harmonisation/consultations-notices.html",
+      "title": {
+        "en": "Health Canada consults on ICH S13 (oligonucleotide safety) and ICH Q3C(R10) drafts",
+        "fa": "Health Canada پیش‌نویس‌های ICH S13 (ایمنی الیگونوکلئوتیدها) و ICH Q3C(R10) را به نظرخواهی گذاشت",
+        "zh": "Health Canada 就 ICH S13（寡核苷酸安全性）和 ICH Q3C(R10) 草案征求意见",
+        "tr": "Health Canada, ICH S13 (oligonükleotid güvenliliği) ve ICH Q3C(R10) taslaklarını görüşe açtı",
+        "ru": "Health Canada начало консультации по проектам ICH S13 (безопасность олигонуклеотидов) и ICH Q3C(R10)"
+      },
+      "summary": {
+        "en": "The new guideline on nonclinical safety of oligonucleotides and the residual-solvents revision are open for comment via Health Canada's ICH mailbox, using the ICH template, until 9 March 2027.",
+        "fa": "رهنمود جدید ایمنی غیربالینی الیگونوکلئوتیدها و ویرایش تازهٔ رهنمود حلال‌های باقی‌مانده تا 9 مارس 2027 برای نظرخواهی باز است؛ نظرات باید با قالب ICH به صندوق ICH در Health Canada ارسال شود.",
+        "zh": "寡核苷酸非临床安全性新指南及残留溶剂修订稿开放征求意见，须使用 ICH 模板发送至 Health Canada 的 ICH 邮箱，截止 2027 年 3 月 9 日。",
+        "tr": "Oligonükleotidlerin klinik dışı güvenliliğine ilişkin yeni kılavuz ile kalıntı çözücüler revizyonu, ICH şablonu kullanılarak Health Canada’nın ICH posta kutusu üzerinden 9 Mart 2027’ye kadar görüşe açık.",
+        "ru": "Новое руководство по доклинической безопасности олигонуклеотидов и пересмотр по остаточным растворителям открыты для комментариев через почтовый ящик ICH Health Canada по шаблону ICH до 9 марта 2027 г."
       }
     },
     {
@@ -63,69 +126,6 @@
         "zh": "最终文本仍优先采用随机化设计，主要在随机化不符合伦理或不可行时接受基于真实世界数据的外部对照，并要求预先制定方案、论证数据来源及开展偏倚分析。",
         "tr": "Nihai metin randomize tasarımları öncelemeye devam ediyor; RWD tabanlı harici kontrolleri esas olarak randomizasyonun etik dışı veya uygulanamaz olduğu durumlarda kabul ediyor ve önceden belirlenmiş protokol, gerekçeli veri kaynakları ile yanlılık analizleri istiyor.",
         "ru": "Окончательный текст по-прежнему отдаёт предпочтение рандомизированным дизайнам и допускает внешний контроль на основе RWD в основном там, где рандомизация неэтична или невозможна; требуются заранее заданный протокол, обоснование источников данных и анализ систематических ошибок."
-      }
-    },
-    {
-      "id": "20261207-ema-bwp-qa-neoantigen",
-      "date": "2026-12-07",
-      "agency": "EMA · BWP",
-      "tag": "final",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/scientific-guidelines/biological-guidelines/questions-answers-biological-medicinal-products",
-      "title": {
-        "en": "EMA adds Q&As on individualised neoantigen therapies to its biologics quality Q&A",
-        "fa": "EMA پرسش و پاسخ‌هایی دربارهٔ درمان‌های نئوآنتی‌ژن شخصی‌سازی‌شده به مجموعهٔ کیفیت فرآورده‌های بیولوژیک افزود",
-        "zh": "EMA 在生物制品质量问答中新增个体化新抗原疗法相关问答",
-        "tr": "EMA, biyolojik ürün kalite S&C’sine kişiye özel neoantijen tedavilerine ilişkin yanıtlar ekledi",
-        "ru": "EMA дополнило вопросы и ответы по качеству биологических препаратов разделом об индивидуализированной неоантигенной терапии"
-      },
-      "summary": {
-        "en": "Three new answers cover sample-to-product traceability and mix-up controls, risk-based oversight of sequencing and bioinformatics steps outside GMP, and the validation data expected in Module 3.",
-        "fa": "سه پاسخ تازه به ردیابی نمونه تا فرآوردهٔ نهایی و کنترل جابه‌جایی، نظارت مبتنی بر ریسک بر مراحل توالی‌یابی و بیوانفورماتیک خارج از چارچوب GMP، و داده‌های اعتبارسنجی مورد انتظار در ماژول 3 می‌پردازد.",
-        "zh": "三条新问答涉及从样本到产品的可追溯性与防混淆控制、对 GMP 范围外测序和生物信息学环节的基于风险的监督，以及模块 3 中应提交的验证数据。",
-        "tr": "Üç yeni yanıt; numuneden ürüne izlenebilirlik ve karışma önleme kontrollerini, GMP dışındaki dizileme ve biyoinformatik adımlarının risk temelli gözetimini ve Modül 3’te beklenen validasyon verilerini ele alıyor.",
-        "ru": "Три новых ответа касаются прослеживаемости от образца до препарата и защиты от перепутывания, риск-ориентированного контроля этапов секвенирования и биоинформатики вне GMP, а также данных валидации, ожидаемых в Модуле 3."
-      }
-    },
-    {
-      "id": "20261204-nmpa-cde-cgt-pioneer-plan-final",
-      "date": "2026-12-04",
-      "agency": "NMPA · CDE",
-      "tag": "final",
-      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d",
-      "title": {
-        "en": "CDE finalises 'Pioneer Plan' support programme for cell and gene therapies",
-        "fa": "CDE برنامهٔ حمایتی «پیشگام» برای درمان‌های سلولی و ژنی را نهایی کرد",
-        "zh": "CDE 正式发布细胞和基因治疗产品“先锋计划”支持方案",
-        "tr": "CDE, hücre ve gen tedavileri için ‘Öncü Plan’ destek programını nihaileştirdi",
-        "ru": "CDE утвердил программу поддержки клеточной и генной терапии «Pioneer Plan»"
-      },
-      "summary": {
-        "en": "A five-year pilot admits up to 15 CGT products a year — novel products for serious unmet needs or major process changes to marketed ones — with Type I meetings at key milestones and support at filing and post-approval.",
-        "fa": "این طرح آزمایشی پنج‌ساله سالانه تا 15 فرآوردهٔ CGT را می‌پذیرد، شامل فرآورده‌های نوآورانه برای نیازهای درمانی برآورده‌نشده یا تغییرات عمدهٔ فرایند در فرآورده‌های موجود در بازار، و جلسات Type I در مراحل کلیدی و پشتیبانی در ثبت و پس از تأیید فراهم می‌کند.",
-        "zh": "为期五年的试点每年最多纳入 15 个细胞和基因治疗产品（针对严重未满足需求的创新产品或已上市产品的重大工艺变更），在关键节点提供 I 类沟通会议，并在申报受理及上市后变更阶段给予支持。",
-        "tr": "Beş yıllık pilot, yılda en fazla 15 HGT ürününü (karşılanmamış ciddi ihtiyaçlara yönelik yenilikçi ürünler veya pazardaki ürünlerde büyük süreç değişiklikleri) kabul ediyor; kilit aşamalarda Tip I toplantılar ile başvuru ve onay sonrası destek sunuyor.",
-        "ru": "Пятилетняя пилотная программа предусматривает включение до 15 препаратов CGT в год — это новые препараты, отвечающие серьёзным неудовлетворённым медицинским потребностям, либо зарегистрированные препараты с существенными изменениями технологического процесса, — а также совещания типа I на ключевых этапах и поддержку при подаче регистрационного досье и после одобрения."
-      }
-    },
-    {
-      "id": "20261203-ec-eu-pharma-package-official-journal",
-      "date": "2026-12-03",
-      "agency": "EU · Official Journal",
-      "tag": "final",
-      "url": "https://eur-lex.europa.eu/eli/dir/2026/2649/oj",
-      "title": {
-        "en": "EU pharma package published in the Official Journal: Regulation 2026/2648 and Directive 2026/2649",
-        "fa": "بستهٔ جدید قوانین دارویی اتحادیهٔ اروپا در روزنامهٔ رسمی منتشر شد: مقررات 2026/2648 و دستورالعمل 2026/2649",
-        "zh": "欧盟药品立法一揽子方案在《官方公报》发布：条例 2026/2648 与指令 2026/2649",
-        "tr": "AB ilaç paketi Resmî Gazete’de yayımlandı: 2026/2648 sayılı Tüzük ve 2026/2649 sayılı Direktif",
-        "ru": "Фармацевтический пакет ЕС опубликован в Официальном журнале: Регламент 2026/2648 и Директива 2026/2649"
-      },
-      "summary": {
-        "en": "The new Regulation replaces 726/2004 and the orphan and paediatric rules, and the new Directive replaces 2001/83/EC. Both enter into force around 23 December 2026, with general application roughly 24 months later.",
-        "fa": "مقررات تازه جایگزین مقررات 726/2004 و قواعد داروهای یتیم و کودکان می‌شود و دستورالعمل جدید جای 2001/83/EC را می‌گیرد. هر دو حدود 23 دسامبر 2026 لازم‌الاجرا می‌شوند و اعمال عمومی آن‌ها نزدیک به 24 ماه بعد آغاز خواهد شد.",
-        "zh": "新条例取代第 726/2004 号条例及孤儿药、儿科药相关规定，新指令取代 2001/83/EC。两者约于 2026 年 12 月 23 日生效，约 24 个月后全面适用。",
-        "tr": "Yeni Tüzük 726/2004 ile yetim ve pediatrik ilaç kurallarının, yeni Direktif ise 2001/83/EC’nin yerini alıyor. Her ikisi yaklaşık 23 Aralık 2026’da yürürlüğe giriyor; genel uygulama yaklaşık 24 ay sonra başlayacak.",
-        "ru": "Новый Регламент заменяет Регламент 726/2004, а также правила в отношении орфанных и педиатрических препаратов; новая Директива заменяет Директиву 2001/83/EC. Оба акта вступают в силу ориентировочно 23 декабря 2026 года, а их повсеместное применение начнётся примерно через 24 месяца."
       }
     }
   ]
