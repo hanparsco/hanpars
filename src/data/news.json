@@ -1,42 +1,51 @@
 {
- "updated": "2026-12-10T09:01:55Z",
+ "updated": "2026-12-11T10:37:39Z",
  "global": [
   {
-   "title": "Pharmaceutical Executive Daily: Roche Acquires Progentos Therapeutics",
-   "url": "https://www.pharmexec.com/view/-daily-roche-acquires-progentos-therapeutics",
+   "title": "Pharmaceutical Executive Daily: . Bristol Myers Squibb Acquires Halia Therapeutics for $1.8 billion",
+   "url": "https://www.pharmexec.com/view/daily-bristol-myers-squibb-acquires-halia-therapeutics--1-8-billion",
    "source": "Pharmaceutical Executive",
-   "date": "2026-12-09",
-   "summary": "Roche acquires Progentos Therapeutics in a deal worth up to $1.45 billion for its multiple sclerosis remyelination candidate, Nurix regains full rights to its STAT6 programs as Sanofi exits their collaboration, and Christian Schuler argues U.S. MFN pricing policy is reshaping glo…",
-   "image": "/news/g-1b0ec90c00.jpg",
+   "date": "2026-12-10",
+   "summary": "Bill Roth examines how Medicare's coverage authority is converging with Maximum Fair Price to reshape pharma's launch and pricing playbook, Bristol Myers Squibb acquires Halia Therapeutics while Bausch Health makes an unsolicited bid for Vanda Pharmaceuticals, and Sobi partners w…",
+   "image": "/news/g-8828aeff43.jpg",
    "kind": "news"
   },
   {
-   "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-   "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+   "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+   "url": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
    "source": "Endpoints News",
-   "date": "2026-12-08",
-   "summary": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ...",
-   "image": "/news/g-6cc078baa9.jpg",
+   "date": "2026-12-10",
+   "summary": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties. Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments. They knew Salzman worked ...",
+   "image": "/news/g-e9c97a4a52.jpg",
    "kind": "news"
   },
   {
-   "title": "In haematology, treatment is becoming finite. Is the system ready to reward it?",
-   "url": "https://pharmaphorum.com/oncology/haematology-treatment-becoming-finite-system-ready-reward-it",
-   "source": "Pharmaphorum",
-   "date": "2026-12-09",
-   "summary": "In haematology, treatment is becoming finite. Is the system ready to reward it? Nicole.Raleigh Wed, 09/12/2026 - 10:00 Nicole.Raleigh Wed, 09/12/2026 - 10:00",
-   "image": "/news/g-86740b7654.jpg",
+   "title": "Critical Laboratory Monkey Shortage: Can Virtual Monkeys Solve the Global Research Supply Crisis?",
+   "url": "https://eu.36kr.com/en/p/4107275449489281",
+   "source": "eu.36kr.com",
+   "date": "2026-12-11",
+   "summary": "Critical Laboratory Monkey Shortage: Can Virtual Monkeys Solve the Global Research Supply Crisis? eu.36kr.com",
+   "image": "/news/g-b94766de16.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Japan's Only Domestic Active Pharmaceutical Ingredient Plant for Antibiotics Completed in Toyama, Supply to Begin in 2028 to Reduce Reliance on China",
-   "url": "https://finance.biggo.com/news/ec70aa7d-57b5-41ee-aa6f-d4a257f25ca6",
+   "title": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval",
+   "url": "https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07",
    "source": "BigGo Finance",
-   "date": "2026-12-07",
-   "summary": "Japan's Only Domestic Active Pharmaceutical Ingredient Plant for Antibiotics Completed in Toyama, Supply to Begin in 2028 to Reduce Reliance on China BigGo Finance",
-   "image": "/news/c-b765132805.jpg",
+   "date": "2026-12-11",
+   "summary": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval BigGo Finance",
+   "image": "/news/c-798929f736.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatment",
+   "url": "https://scanx.trade/stock-market-news/companies/ciprocopan-wins-china-approval-for-pnh-treatment/46357717",
+   "source": "scanx.trade",
+   "date": "2026-12-10",
+   "summary": "Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatment scanx.trade",
+   "image": "",
    "kind": "news"
   },
   {
@@ -46,15 +55,6 @@
    "date": "2026-12-08",
    "summary": "Innovent's CDMO Altruist Biologics Signs Long-Term Commercial Manufacturing Deal With Global Pharma Company BioPharm International",
    "image": "/news/c-32f35837b1.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "China NMPA clears CSPC’s SYH-2099 for clinic",
-   "url": "https://www.bioworld.com/articles/735849-china-nmpa-clears-cspcs-syh-2099-for-clinic",
-   "source": "BioWorld News",
-   "date": "2026-12-09",
-   "summary": "China NMPA clears CSPC’s SYH-2099 for clinic BioWorld News",
-   "image": "",
    "kind": "news"
   }
  ]

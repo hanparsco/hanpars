@@ -1,32 +1,33 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! Google News: HTTP Error 429: Too Many Requests
-  ! Google News: HTTP Error 429: Too Many Requests
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! Google News: HTTP Error 429: Too Many Requests
+  ! image https://news-images.dhan.co/ciprocopan-wins-china-approval-for-pnh-treatment.jpg: HTTP Error 403: Forbidden
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
+  Google News: 28 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
+  Google News: 43 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 40 items
+  Google News: 28 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 47 items
-  Google News: 54 items
+  Google News: 43 items
+  Google News: 55 items
   Google News: 2 items
-  Google News: 24 items
+  Google News: 47 items
+  Google News: 31 items
 global
-  - Pharmaceutical Executive | Pharmaceutical Executive Daily: Roche Acquires Progentos Therapeutics | img
-  - Endpoints News | Lilly's psychedelic cheek film clears Phase 2 with bigger study set fo | img
-  - Pharmaphorum | In haematology, treatment is becoming finite. Is the system ready to r | img
+  - Pharmaceutical Executive | Pharmaceutical Executive Daily: . Bristol Myers Squibb Acquires Halia  | img
+  - Endpoints News | For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a | img
+  - eu.36kr.com | Critical Laboratory Monkey Shortage: Can Virtual Monkeys Solve the Glo | img
 china
-  - BigGo Finance | Japan's Only Domestic Active Pharmaceutical Ingredient Plant for Antib | img
+  - BigGo Finance | Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API a | img
+  - scanx.trade | Nuvectis Pharma's ciprocopan wins China NMPA approval for PNH treatmen | no image
   - BioPharm International | Innovent's CDMO Altruist Biologics Signs Long-Term Commercial Manufact | img
-  - BioWorld News | China NMPA clears CSPC’s SYH-2099 for clinic | no image
