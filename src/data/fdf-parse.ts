@@ -95,3 +95,20 @@ export function labelUsable(key: string, info: { routes?: string[]; missing?: bo
   if (!info || info.missing || !labelFits(info.routes, p.route)) return false;
   return !(EXCL[key] || []).includes(`${p.form}|${p.route}`);
 }
+
+/** Oral solid vs oral liquid. A label found for an ingredient can be written for one form only (abacavir: the 20 mg/mL oral
+ *  solution); its dosing and storage text then contradicts a tablet page, and the other way round. Those two sections are
+ *  left out when the label speaks only of the other kind; indications, mechanism and warnings still apply to the ingredient. */
+const SOLID_FORM = /TABLET|CAPSULE|LOZENGE|WAFER|GRANULE|PELLET|CHEWABLE|ORODISPERSIBLE|EFFERVESCENT/;
+const LIQUID_FORM = /SOLUTION|SYRUP|SUSPENSION|ELIXIR|DROPS|LIQUID|EMULSION|CONCENTRATE|POWDER/;
+export function labelFormFits(info: { forms?: string[]; dosage?: string; storage?: string; indications?: string } | undefined, p: { form: string; route: string }): boolean {
+  if (!info || (p.route || '').toUpperCase().trim() !== 'ORAL') return true;
+  const f = (p.form || '').toUpperCase();
+  const prod = SOLID_FORM.test(f) ? 'solid' : LIQUID_FORM.test(f) ? 'liquid' : '';
+  if (!prod) return true;
+  const fs = (info.forms || []).join(' ').toUpperCase();
+  const txt = [info.dosage, info.storage, info.indications].filter(Boolean).join(' ').toLowerCase();
+  const solid = /TABLET|CAPSULE/.test(fs) || /\btablets?\b|\bcapsules?\b/.test(txt);
+  const liquid = /SOLUTION|SUSPENSION|SYRUP|ELIXIR/.test(fs) || /oral solution|oral suspension|\bsyrup\b|\belixir\b|mg\/ml|mg per ml/.test(txt);
+  return prod === 'solid' ? !(liquid && !solid) : !(solid && !liquid);
+}

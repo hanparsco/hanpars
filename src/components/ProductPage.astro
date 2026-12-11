@@ -9,7 +9,7 @@ import { infoL } from '../data/locale-info';
 import editorial from '../data/fdf-editorial.json';
 import molecules from '../data/molecules.json';
 import portfolio from '../data/portfolio.json';
-import { parseFdf, fdfSlug, infoKey, prettyName, slugify, sameIngredientIndex, labelUsable } from '../data/fdf-parse';
+import { parseFdf, fdfSlug, infoKey, prettyName, slugify, sameIngredientIndex, labelUsable, labelFormFits } from '../data/fdf-parse';
 import { langFromPath, localePath, t, htmlLang, dir } from '../i18n';
 import { locName, catalogueName, formL, ROUTE_L } from '../data/locale';
 interface Props { entry: { name: string; code: string } }
@@ -34,7 +34,10 @@ const main = mainPart?.info as any;
 type InfoFa = { moa?:string; indications?:string; dosage?:string; contraindications?:string; warnings?:string; boxed?:string; pregnancy?:string; storage?:string; pharmClass?:string };
 const fa: InfoFa = lang !== 'en' && mainPart ? (isEditorial ? (ed![lang] || {}) : ((infoL[lang] as Record<string, InfoFa>)[mainPart.key] || {})) : {};
 const T = (k: keyof InfoFa, en?: string) => fa[k] ? { text: fa[k] as string, fa: true } : { text: en || '', fa: false };
-const sec = { moa: T('moa', main?.moa), indications: T('indications', main?.indications), dosage: T('dosage', main?.dosage), contraindications: T('contraindications', main?.contraindications), warnings: T('warnings', main?.warnings), boxed: T('boxed', main?.boxed), pregnancy: T('pregnancy', main?.pregnancy), storage: T('storage', main?.storage) };
+// an FDA label written for another oral form (solution vs tablet) keeps its ingredient sections, not its dosing or storage
+const formFits = isEditorial || labelFormFits(main, p);
+const none = { text: '', fa: false };
+const sec = { moa: T('moa', main?.moa), indications: T('indications', main?.indications), dosage: formFits ? T('dosage', main?.dosage) : none, contraindications: T('contraindications', main?.contraindications), warnings: T('warnings', main?.warnings), boxed: T('boxed', main?.boxed), pregnancy: T('pregnancy', main?.pregnancy), storage: formFits ? T('storage', main?.storage) : none };
 const L1 = (x: { fa: boolean }) => x.fa ? { lang: htmlLang[lang], dir: dir(lang) } : { lang: 'en', dir: 'ltr' };
 const title = prettyName(p.ingredient);
 const formLabel = prettyName(p.form);
