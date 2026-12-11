@@ -12,8 +12,10 @@ for (const f of files) {
   const h = await readFile(f, 'utf8');
   if (/http-equiv="refresh"/.test(h)) continue;
   const g = (re) => (re.exec(h) || [])[1] || '';
+  // titles and descriptions are measured as Google shows them: &amp; is one character, not five
+  const txt = (v) => v.replace(/&(amp|lt|gt|quot|#39|apos);/g, (_, e) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", apos: "'" })[e]).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
   const p = {
-    path: rel || '/', lang: g(/<html lang="([^"]+)"/), title: g(/<title>([^<]*)<\/title>/), desc: g(/<meta name="description" content="([^"]*)"/),
+    path: rel || '/', lang: g(/<html lang="([^"]+)"/), title: txt(g(/<title>([^<]*)<\/title>/)), desc: txt(g(/<meta name="description" content="([^"]*)"/)),
     canonical: g(/<link rel="canonical" href="([^"]+)"/), robots: g(/<meta name="robots" content="([^"]+)"/),
     h1: (h.match(/<h1[\s>]/g) || []).length, imgs: (h.match(/<img\b[^>]*>/g) || []).length,
     imgNoAlt: (h.match(/<img\b(?![^>]*\balt=)[^>]*>/g) || []).length,
