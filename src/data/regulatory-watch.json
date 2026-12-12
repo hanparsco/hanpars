@@ -1,7 +1,28 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "items": [
+    {
+      "id": "20261216-mfds-advanced-biopharma-rule-closing",
+      "date": "2026-12-16",
+      "agency": "MFDS",
+      "tag": "closing",
+      "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44316",
+      "title": {
+        "en": "MFDS consultation on advanced biopharmaceutical fee changes closes 16 December",
+        "fa": "مهلت نظرخواهی MFDS دربارهٔ اصلاح تعرفه‌های فرآورده‌های زیستی پیشرفته 16 دسامبر پایان می‌یابد",
+        "zh": "MFDS 先进生物药品收费修订意见征集 12 月 16 日截止",
+        "tr": "MFDS’nin ileri biyofarmasötik ücret değişikliği istişaresi 16 Aralık’ta kapanıyor",
+        "ru": "Консультация MFDS по изменению сборов для передовых биофармацевтических препаратов завершается 16 декабря"
+      },
+      "summary": {
+        "en": "Notice 2026-533 would raise and restructure application fees for advanced biopharmaceuticals other than new drugs (Annex 4); comments go through Korea's lawmaking portal or the Biopharmaceutical Policy Division.",
+        "fa": "طبق اطلاعیهٔ 2026-533، تعرفهٔ درخواست‌ها برای فرآورده‌های زیستی پیشرفته به‌جز داروهای جدید (پیوست 4) افزایش یافته و ساختار آن بازتنظیم می‌شود؛ نظرات از طریق درگاه قانون‌گذاری کره یا ادارهٔ سیاست‌گذاری فرآورده‌های زیستی پذیرفته می‌شود.",
+        "zh": "第 2026-533 号公告拟上调并调整新药以外先进生物药品的申请收费（附表 4）；意见可通过韩国立法门户网站或生物药品政策科提交。",
+        "tr": "2026-533 sayılı duyuru, yeni ilaçlar dışındaki ileri biyofarmasötiklerin başvuru ücretlerini artırıp yeniden düzenliyor (Ek 4); görüşler Kore mevzuat portalı veya Biyofarmasötik Politika Birimi aracılığıyla iletiliyor.",
+        "ru": "Уведомление 2026-533 предусматривает повышение и пересмотр сборов за заявки на передовые биофармацевтические препараты, кроме новых лекарств (приложение 4); комментарии принимаются через законодательный портал Кореи или Отдел биофармацевтической политики."
+      }
+    },
     {
       "id": "20261214-ema-dqf-adr-reports-closing",
       "date": "2026-12-14",
@@ -24,66 +45,66 @@
       }
     },
     {
-      "id": "20261211-pmda-oncology-japanese-tolerability-ec",
+      "id": "20261211-ec-critical-medicines-act-adopted",
       "date": "2026-12-11",
-      "agency": "PMDA",
+      "agency": "EU Council",
       "tag": "final",
-      "url": "https://www.pmda.go.jp/files/000283855.pdf",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
       "title": {
-        "en": "PMDA sets out when Japanese tolerability data are needed for oncology drugs developed abroad",
-        "fa": "PMDA شرایط لزوم داده‌های تحمل‌پذیری در بیماران ژاپنی را برای داروهای ضدسرطان توسعه‌یافته در خارج روشن کرد",
-        "zh": "PMDA 明确境外先行开发抗肿瘤药在日本患者中耐受性确认的要求",
-        "tr": "PMDA, yurt dışında geliştirilen onkoloji ilaçlarında Japon hastalarda tolerabilite verisinin ne zaman gerektiğini açıkladı",
-        "ru": "PMDA разъяснило, когда для онкопрепаратов, разработанных за рубежом, нужны данные о переносимости у японских пациентов"
+        "en": "EU Council gives final approval to the Critical Medicines Act",
+        "fa": "شورای اتحادیهٔ اروپا قانون داروهای حیاتی (Critical Medicines Act) را به‌طور نهایی تصویب کرد",
+        "zh": "欧盟理事会最终通过《关键药品法案》（Critical Medicines Act）",
+        "tr": "AB Konseyi Kritik İlaçlar Yasası’na (Critical Medicines Act) nihai onay verdi",
+        "ru": "Совет ЕС окончательно утвердил Закон о критически важных лекарствах (Critical Medicines Act)"
       },
       "summary": {
-        "en": "An early-consideration paper expects a Japanese tolerability check with predefined DLT criteria, but allows it to be skipped when existing data predict acceptable tolerability, or Japan to join the pivotal trial directly in very small populations.",
-        "fa": "این سند «ملاحظات اولیه» به‌طور معمول بررسی تحمل‌پذیری در بیماران ژاپنی با معیارهای DLT از پیش تعیین‌شده را انتظار دارد، اما اگر داده‌های موجود تحمل‌پذیری قابل‌قبول را نشان دهند می‌توان از آن صرف‌نظر کرد و در جمعیت‌های بسیار کوچک، ژاپن می‌تواند مستقیماً به کارآزمایی تأییدی بپیوندد.",
-        "zh": "该早期考量文件一般要求按预设 DLT 标准在日本患者中确认耐受性；若现有数据可预测耐受性良好则可免除，在人群极小且需求迫切时日本可直接加入确证性试验。",
-        "tr": "Erken değerlendirme belgesi, önceden tanımlı DLT kriterleriyle Japon hastalarda tolerabilite kontrolü bekliyor; mevcut veriler kabul edilebilir tolerabiliteyi öngörüyorsa bu atlanabiliyor, çok küçük popülasyonlarda ise Japonya doğrudan pivotal çalışmaya katılabiliyor.",
-        "ru": "Документ «ранних соображений» в целом ожидает проверки переносимости у японских пациентов с заранее заданными критериями DLT, но её можно опустить, если имеющиеся данные предсказывают приемлемую переносимость, а при очень малых популяциях Япония может сразу войти в подтверждающее исследование."
+        "en": "The regulation targets supply security through diversified supply chains, joint and collaborative procurement and support for EU manufacturing of critical medicines and APIs; it enters into force after publication in the Official Journal.",
+        "fa": "این مقررات با تنوع‌بخشی به زنجیرهٔ تأمین، خرید مشترک و هماهنگ، و حمایت از تولید داروهای حیاتی و مواد مؤثرهٔ دارویی در اتحادیهٔ اروپا، امنیت تأمین را هدف گرفته است و پس از انتشار در روزنامهٔ رسمی اتحادیه لازم‌الاجرا می‌شود.",
+        "zh": "该法规通过供应链多元化、联合及协作采购以及支持欧盟本土生产关键药品和原料药来保障供应安全，将在《欧盟官方公报》发布后生效。",
+        "tr": "Düzenleme; tedarik zincirlerinin çeşitlendirilmesi, ortak ve iş birliğine dayalı alımlar ile kritik ilaç ve etkin maddelerin AB’de üretiminin desteklenmesi yoluyla arz güvenliğini hedefliyor; Resmî Gazete’de yayımlanmasının ardından yürürlüğe girecek.",
+        "ru": "Регламент направлен на надёжность поставок за счёт диверсификации цепочек снабжения, совместных закупок и поддержки производства критически важных лекарств и АФИ в ЕС; он вступит в силу после публикации в Официальном журнале."
       }
     },
     {
-      "id": "20261210-fda-teclistamab-2l-mm",
-      "date": "2026-12-10",
-      "agency": "FDA · OCE",
-      "tag": "approval",
-      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+      "id": "20261211-edqm-cep-reliance-new-site",
+      "date": "2026-12-11",
+      "agency": "EDQM",
+      "tag": "final",
+      "url": "https://www.edqm.eu/en/-/the-edqm-expands-scope-for-reliance-based-assessment",
       "title": {
-        "en": "FDA approves teclistamab (Tecvayli) for myeloma after one prior line of therapy",
-        "fa": "FDA داروی teclistamab (Tecvayli) را برای مولتیپل میلوما پس از یک خط درمان قبلی تأیید کرد",
-        "zh": "FDA 批准 teclistamab（Tecvayli）用于经一线治疗后的多发性骨髓瘤",
-        "tr": "FDA, teclistamab’ı (Tecvayli) bir önceki tedavi basamağı sonrası multipl miyelomda onayladı",
-        "ru": "FDA одобрило teclistamab (Tecvayli) при множественной миеломе после одной линии терапии"
+        "en": "EDQM opens reliance-based CEP assessment to adding an unrelated new site",
+        "fa": "EDQM ارزیابی مبتنی بر اتکا (reliance) را به درخواست‌های افزودن سایت تولید مستقل جدید به CEP گسترش داد",
+        "zh": "EDQM 将基于依赖的 CEP 评估扩展至新增无关联生产场地的申请",
+        "tr": "EDQM, güvene dayalı CEP değerlendirmesini ilişkisiz yeni üretim yeri eklenmesine genişletti",
+        "ru": "EDQM распространило оценку CEP на основе reliance на добавление независимой новой производственной площадки"
       },
       "summary": {
-        "en": "Backed by MajesTEC-9 survival data, the BCMA×CD3 bispecific is now approved as monotherapy after one prior line including an IMiD and an anti-CD38, reviewed under Project Orbis with TGA and Health Canada.",
-        "fa": "بر پایهٔ داده‌های بقای مطالعهٔ MajesTEC-9، این آنتی‌بادی دوویژه‌ای BCMA×CD3 اکنون به‌صورت تک‌درمانی پس از یک خط درمان قبلی شامل IMiD و ضد CD38 تأیید شده است؛ بررسی در چارچوب Project Orbis همراه با TGA و Health Canada انجام شد.",
-        "zh": "基于 MajesTEC-9 生存数据，该 BCMA×CD3 双特异性抗体获批单药用于既往接受过一线（含 IMiD 和抗 CD38）治疗的患者，并经 Project Orbis 与 TGA、Health Canada 协同审评。",
-        "tr": "MajesTEC-9 sağkalım verilerine dayanan BCMA×CD3 bispesifik antikor, IMiD ve anti-CD38 içeren bir önceki basamaktan sonra monoterapi olarak onaylandı; değerlendirme TGA ve Health Canada ile Project Orbis kapsamında yapıldı.",
-        "ru": "На основании данных о выживаемости MajesTEC-9 биспецифическое антитело BCMA×CD3 одобрено в монотерапии после одной линии, включавшей IMiD и анти-CD38; оценка шла в рамках Project Orbis с TGA и Health Canada."
+        "en": "A CEP holder adding an outside final-substance manufacturer can now use the faster reliance route, at the standard fee, if process, controls and impurity profile match the existing CEP and technology transfer and agreements are complete.",
+        "fa": "دارندهٔ CEP که سازندهٔ مستقل دیگری را برای مادهٔ نهایی اضافه می‌کند، اکنون می‌تواند با همان تعرفهٔ معمول از مسیر سریع‌تر اتکا استفاده کند؛ به شرط آنکه فرایند، کنترل‌ها و پروفایل ناخالصی با CEP فعلی یکسان باشد و انتقال فناوری و قراردادها کامل شده باشد.",
+        "zh": "CEP 持有人新增外部原料药成品生产商时，若工艺、控制及杂质谱与现有 CEP 一致且技术转移和协议均已完成，即可按标准收费采用更快的依赖评估路径。",
+        "tr": "Dış bir nihai madde üreticisi ekleyen CEP sahibi; proses, kontroller ve safsızlık profili mevcut CEP ile aynıysa ve teknoloji transferi ile anlaşmalar tamamlanmışsa, standart ücretle daha hızlı güvene dayalı yolu kullanabiliyor.",
+        "ru": "Держатель CEP, добавляющий стороннего производителя конечной субстанции, теперь может использовать ускоренный путь reliance по стандартному тарифу, если процесс, контроль и профиль примесей совпадают с действующим CEP, а трансфер технологии и соглашения завершены."
       }
     },
     {
-      "id": "20261210-ema-nams-3rs-guideline-rev1-draft",
-      "date": "2026-12-10",
+      "id": "20261211-ema-bevqolva-bevacizumab-biosimilar",
+      "date": "2026-12-11",
       "agency": "EMA · CHMP",
-      "tag": "draft",
-      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf",
+      "tag": "approval",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
       "title": {
-        "en": "EMA draft Rev. 1 of its guideline on regulatory acceptance of NAMs and 3Rs testing",
-        "fa": "پیش‌نویس ویرایش 1 رهنمود EMA دربارهٔ پذیرش قانونی NAMs و آزمون‌های مبتنی بر اصول 3Rs",
-        "zh": "EMA 发布新方法学（NAMs）与 3Rs 检测监管认可指南修订 1 草案",
-        "tr": "EMA, NAM’lerin ve 3R testlerinin düzenleyici kabulüne ilişkin kılavuzun Rev. 1 taslağını yayımladı",
-        "ru": "EMA опубликовало проект Rev. 1 руководства о регуляторном признании NAMs и подходов 3R"
+        "en": "CHMP backs CuraTeQ's bevacizumab biosimilar Bevqolva",
+        "fa": "نظر مثبت CHMP برای Bevqolva، بیوسیمیلار bevacizumab شرکت CuraTeQ",
+        "zh": "CHMP 对 CuraTeQ 的 bevacizumab 生物类似药 Bevqolva 给出积极意见",
+        "tr": "CHMP, CuraTeQ’nun bevacizumab biyobenzeri Bevqolva için olumlu görüş verdi",
+        "ru": "CHMP рекомендовал биоаналог bevacizumab Bevqolva компании CuraTeQ"
       },
       "summary": {
-        "en": "The revision defines what regulatory acceptance of new approach methodologies means, the routes to it and validity criteria, covering non-clinical studies and batch-release testing relevant to biologics; comments until 31 March 2027.",
-        "fa": "این ویرایش مفهوم پذیرش قانونی روش‌های نوین (NAMs)، مسیرهای دستیابی به آن و معیارهای اعتبار را تعریف می‌کند و هم مطالعات غیربالینی و هم آزمون‌های آزادسازی بچ مرتبط با فرآورده‌های بیولوژیک را در بر می‌گیرد؛ مهلت ارسال نظر تا 31 مارس 2027.",
-        "zh": "修订稿界定了新方法学获得监管认可的含义、途径及有效性标准，涵盖非临床研究及与生物制品相关的放行检验；意见征集至 2027 年 3 月 31 日。",
-        "tr": "Revizyon, yeni yaklaşım metodolojilerinin düzenleyici kabulünün ne anlama geldiğini, kabul yollarını ve geçerlilik kriterlerini tanımlıyor; klinik dışı çalışmaları ve biyolojiklerle ilgili seri serbest bırakma testlerini kapsıyor. Görüşler 31 Mart 2027’ye kadar.",
-        "ru": "Редакция определяет, что означает регуляторное признание новых методологий, пути к нему и критерии валидности, охватывая доклинические исследования и выпускающий контроль серий биопрепаратов; комментарии до 31 марта 2027 г."
+        "en": "The only biosimilar among December's new-medicine opinions covers the reference product's advanced and metastatic cancer indications; the developer belongs to India's Aurobindo group, and the EPAR is still to come.",
+        "fa": "این تنها بیوسیمیلار در میان نظرات دسامبر برای داروهای جدید است و اندیکاسیون‌های سرطان پیشرفته و متاستاتیک فرآوردهٔ مرجع را پوشش می‌دهد؛ شرکت سازنده از گروه هندی Aurobindo است و EPAR آن هنوز منتشر نشده است.",
+        "zh": "这是 12 月新药意见中唯一的生物类似药，覆盖参照药在晚期和转移性癌症中的适应症；研发方隶属印度 Aurobindo 集团，EPAR 尚未发布。",
+        "tr": "Aralık ayındaki yeni ilaç görüşleri arasındaki tek biyobenzer, referans ürünün ileri evre ve metastatik kanser endikasyonlarını kapsıyor; geliştirici Hindistan’ın Aurobindo grubuna ait, EPAR henüz yayımlanmadı.",
+        "ru": "Единственный биоаналог среди декабрьских заключений по новым препаратам охватывает показания референтного препарата при распространённом и метастатическом раке; разработчик входит в индийскую группу Aurobindo, EPAR пока не опубликован."
       }
     },
     {
@@ -105,27 +126,6 @@
         "zh": "寡核苷酸非临床安全性新指南及残留溶剂修订稿开放征求意见，须使用 ICH 模板发送至 Health Canada 的 ICH 邮箱，截止 2027 年 3 月 9 日。",
         "tr": "Oligonükleotidlerin klinik dışı güvenliliğine ilişkin yeni kılavuz ile kalıntı çözücüler revizyonu, ICH şablonu kullanılarak Health Canada’nın ICH posta kutusu üzerinden 9 Mart 2027’ye kadar görüşe açık.",
         "ru": "Новое руководство по доклинической безопасности олигонуклеотидов и пересмотр по остаточным растворителям открыты для комментариев через почтовый ящик ICH Health Canada по шаблону ICH до 9 марта 2027 г."
-      }
-    },
-    {
-      "id": "20261208-mhra-external-control-arms-rwd-final",
-      "date": "2026-12-08",
-      "agency": "MHRA",
-      "tag": "final",
-      "url": "https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
-      "title": {
-        "en": "MHRA finalises guideline on external control arms built from real-world data",
-        "fa": "MHRA رهنمود استفاده از بازوهای کنترل خارجی مبتنی بر داده‌های دنیای واقعی را نهایی کرد",
-        "zh": "MHRA 发布基于真实世界数据的外部对照组最终指南",
-        "tr": "MHRA, gerçek dünya verisine dayalı harici kontrol kollarına ilişkin kılavuzu nihaileştirdi",
-        "ru": "MHRA утвердило руководство по внешним контрольным группам на основе данных реальной клинической практики"
-      },
-      "summary": {
-        "en": "The final text still favours randomised designs, accepting RWD external controls mainly where randomisation is unethical or infeasible, and asks for pre-specified protocols, justified data sources and bias analyses.",
-        "fa": "متن نهایی همچنان طراحی تصادفی‌سازی‌شده را ترجیح می‌دهد و بازوی کنترل خارجی مبتنی بر RWD را عمدتاً در مواردی می‌پذیرد که تصادفی‌سازی غیراخلاقی یا ناممکن باشد؛ پروتکل از پیش تعیین‌شده، توجیه منابع داده و تحلیل سوگیری نیز الزامی است.",
-        "zh": "最终文本仍优先采用随机化设计，主要在随机化不符合伦理或不可行时接受基于真实世界数据的外部对照，并要求预先制定方案、论证数据来源及开展偏倚分析。",
-        "tr": "Nihai metin randomize tasarımları öncelemeye devam ediyor; RWD tabanlı harici kontrolleri esas olarak randomizasyonun etik dışı veya uygulanamaz olduğu durumlarda kabul ediyor ve önceden belirlenmiş protokol, gerekçeli veri kaynakları ile yanlılık analizleri istiyor.",
-        "ru": "Окончательный текст по-прежнему отдаёт предпочтение рандомизированным дизайнам и допускает внешний контроль на основе RWD в основном там, где рандомизация неэтична или невозможна; требуются заранее заданный протокол, обоснование источников данных и анализ систематических ошибок."
       }
     }
   ]
