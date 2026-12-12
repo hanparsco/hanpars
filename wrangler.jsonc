@@ -5,7 +5,7 @@
   "name": "hanpars-site",
   "main": "cf/worker.js",
   "compatibility_date": "2026-11-01",
-  "workers_dev": true,
+  "workers_dev": false,   // (11 Dec 2026) no second address on workers.dev: the site lives only at hanpars.com
   "preview_urls": false,
   "routes": [
     { "pattern": "hanpars.com/*", "zone_name": "hanpars.com" },
