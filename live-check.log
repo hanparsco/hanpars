@@ -49,7 +49,7 @@
   ok  200 [news] https://www.pharmtech.com/view/manufacturing-impacts-of-fda-myeloma-and-generic-crinone-approvals
   ok  200 [news] https://www.pharmexec.com/view/daily-bristol-myers-squibb-acquires-halia-therapeutics--1-8-billion
   ok  200 [news] https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/
-  ok  200 [news] https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07
+  blocked 429 [news] https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07
   ok  200 [news] https://scanx.trade/stock-market-news/companies/ciprocopan-wins-china-approval-for-pnh-treatment/46357717
   blocked 403 [news] https://tradersunion.com/news/geopolitics-trade/show/4654861-china-pharmaceutical-supply-chain-dominance/
   ok  200 [webmail] https://secureserver.titan.email/mail/
