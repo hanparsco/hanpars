@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "items": [
     {
       "id": "20261216-mfds-advanced-biopharma-rule-closing",
@@ -87,45 +87,45 @@
       }
     },
     {
-      "id": "20261211-ema-bevqolva-bevacizumab-biosimilar",
+      "id": "20261211-ema-ich-q1-step5",
       "date": "2026-12-11",
       "agency": "EMA · CHMP",
-      "tag": "approval",
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+      "tag": "final",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf",
       "title": {
-        "en": "CHMP backs CuraTeQ's bevacizumab biosimilar Bevqolva",
-        "fa": "نظر مثبت CHMP برای Bevqolva، بیوسیمیلار bevacizumab شرکت CuraTeQ",
-        "zh": "CHMP 对 CuraTeQ 的 bevacizumab 生物类似药 Bevqolva 给出积极意见",
-        "tr": "CHMP, CuraTeQ’nun bevacizumab biyobenzeri Bevqolva için olumlu görüş verdi",
-        "ru": "CHMP рекомендовал биоаналог bevacizumab Bevqolva компании CuraTeQ"
+        "en": "EMA publishes final consolidated ICH Q1 stability guideline, replacing Q1A–Q1F and Q5C",
+        "fa": "EMA نسخهٔ نهایی و یکپارچهٔ رهنمود پایداری ICH Q1 را منتشر کرد؛ جایگزین Q1A تا Q1F و Q5C",
+        "zh": "EMA 发布最终版整合 ICH Q1 稳定性指导原则，取代 Q1A–Q1F 及 Q5C",
+        "tr": "EMA, Q1A–Q1F ve Q5C’nin yerini alan birleşik ICH Q1 stabilite kılavuzunun nihai metnini yayımladı",
+        "ru": "EMA опубликовало окончательное сводное руководство ICH Q1 по стабильности взамен Q1A–Q1F и Q5C"
       },
       "summary": {
-        "en": "The only biosimilar among December's new-medicine opinions covers the reference product's advanced and metastatic cancer indications; the developer belongs to India's Aurobindo group, and the EPAR is still to come.",
-        "fa": "این تنها بیوسیمیلار در میان نظرات دسامبر برای داروهای جدید است و اندیکاسیون‌های سرطان پیشرفته و متاستاتیک فرآوردهٔ مرجع را پوشش می‌دهد؛ شرکت سازنده از گروه هندی Aurobindo است و EPAR آن هنوز منتشر نشده است.",
-        "zh": "这是 12 月新药意见中唯一的生物类似药，覆盖参照药在晚期和转移性癌症中的适应症；研发方隶属印度 Aurobindo 集团，EPAR 尚未发布。",
-        "tr": "Aralık ayındaki yeni ilaç görüşleri arasındaki tek biyobenzer, referans ürünün ileri evre ve metastatik kanser endikasyonlarını kapsıyor; geliştirici Hindistan’ın Aurobindo grubuna ait, EPAR henüz yayımlanmadı.",
-        "ru": "Единственный биоаналог среди декабрьских заключений по новым препаратам охватывает показания референтного препарата при распространённом и метастатическом раке; разработчик входит в индийскую группу Aurobindo, EPAR пока не опубликован."
+        "en": "Adopted by CHMP on 10 December and applying from 10 June 2027, the single guideline covers chemical and biological substances and products, including vaccines, biosimilars and ATMPs, plus in-use stability and lifecycle changes.",
+        "fa": "این رهنمود واحد که CHMP در 10 دسامبر تصویب کرد و از 10 ژوئن 2027 اجرا می‌شود، مواد و فرآورده‌های شیمیایی و بیولوژیک، از جمله واکسن‌ها، بیوسیمیلارها و ATMPها را در بر می‌گیرد و پایداری حین مصرف و تغییرات چرخهٔ عمر را نیز پوشش می‌دهد.",
+        "zh": "该指导原则由 CHMP 于 12 月 10 日通过，自 2027 年 6 月 10 日起实施，统一涵盖化学及生物原料药和制剂（含疫苗、生物类似药和 ATMP），并包括使用中稳定性及生命周期变更内容。",
+        "tr": "CHMP tarafından 10 Aralık’ta kabul edilen ve 10 Haziran 2027’den itibaren uygulanacak tek kılavuz; aşılar, biyobenzerler ve ATMP’ler dahil kimyasal ve biyolojik madde ve ürünleri, kullanım sırası stabilite ve yaşam döngüsü değişikliklerini kapsıyor.",
+        "ru": "Единое руководство, принятое CHMP 10 декабря и применяемое с 10 июня 2027 г., охватывает химические и биологические субстанции и препараты, включая вакцины, биоаналоги и ВТЛП, а также стабильность при использовании и изменения жизненного цикла."
       }
     },
     {
-      "id": "20261209-hc-ich-s13-q3c-r10-consultations",
-      "date": "2026-12-09",
-      "agency": "Health Canada",
-      "tag": "draft",
-      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/international-council-harmonisation/consultations-notices.html",
+      "id": "20261211-who-ecbs-82-trs1071",
+      "date": "2026-12-11",
+      "agency": "WHO",
+      "tag": "final",
+      "url": "https://www.who.int/publications/i/item/9789240127371",
       "title": {
-        "en": "Health Canada consults on ICH S13 (oligonucleotide safety) and ICH Q3C(R10) drafts",
-        "fa": "Health Canada پیش‌نویس‌های ICH S13 (ایمنی الیگونوکلئوتیدها) و ICH Q3C(R10) را به نظرخواهی گذاشت",
-        "zh": "Health Canada 就 ICH S13（寡核苷酸安全性）和 ICH Q3C(R10) 草案征求意见",
-        "tr": "Health Canada, ICH S13 (oligonükleotid güvenliliği) ve ICH Q3C(R10) taslaklarını görüşe açtı",
-        "ru": "Health Canada начало консультации по проектам ICH S13 (безопасность олигонуклеотидов) и ICH Q3C(R10)"
+        "en": "WHO publishes ECBS report TRS 1071 with revised rules for biological reference standards",
+        "fa": "WHO گزارش ECBS (TRS 1071) را با توصیه‌های بازنگری‌شده برای استانداردهای مرجع بیولوژیک منتشر کرد",
+        "zh": "WHO 发布 ECBS 第 82 次报告（TRS 1071），修订生物参考标准品建议",
+        "tr": "WHO, biyolojik referans standartlarına ilişkin revize önerileri içeren ECBS raporu TRS 1071’i yayımladı",
+        "ru": "ВОЗ опубликовала доклад ECBS (TRS 1071) с пересмотренными рекомендациями по биологическим стандартным образцам"
       },
       "summary": {
-        "en": "The new guideline on nonclinical safety of oligonucleotides and the residual-solvents revision are open for comment via Health Canada's ICH mailbox, using the ICH template, until 9 March 2027.",
-        "fa": "رهنمود جدید ایمنی غیربالینی الیگونوکلئوتیدها و ویرایش تازهٔ رهنمود حلال‌های باقی‌مانده تا 9 مارس 2027 برای نظرخواهی باز است؛ نظرات باید با قالب ICH به صندوق ICH در Health Canada ارسال شود.",
-        "zh": "寡核苷酸非临床安全性新指南及残留溶剂修订稿开放征求意见，须使用 ICH 模板发送至 Health Canada 的 ICH 邮箱，截止 2027 年 3 月 9 日。",
-        "tr": "Oligonükleotidlerin klinik dışı güvenliliğine ilişkin yeni kılavuz ile kalıntı çözücüler revizyonu, ICH şablonu kullanılarak Health Canada’nın ICH posta kutusu üzerinden 9 Mart 2027’ye kadar görüşe açık.",
-        "ru": "Новое руководство по доклинической безопасности олигонуклеотидов и пересмотр по остаточным растворителям открыты для комментариев через почтовый ящик ICH Health Canada по шаблону ICH до 9 марта 2027 г."
+        "en": "The report updates the 2004 recommendations on preparing and establishing international biological reference standards and lists standards established, replaced or discontinued for vaccines, biotherapeutics, blood products and CGT.",
+        "fa": "این گزارش توصیه‌های سال 2004 دربارهٔ تهیه و تعیین استانداردهای مرجع بیولوژیک بین‌المللی را به‌روز می‌کند و فهرست استانداردهای تعیین‌شده، جایگزین‌شده یا کنارگذاشته‌شده برای واکسن‌ها، داروهای زیستی، فرآورده‌های خونی و درمان‌های سلولی و ژنی را ارائه می‌دهد.",
+        "zh": "报告更新了 2004 年关于国际生物参考标准品制备与建立的建议，并列出疫苗、生物治疗药物、血液制品及细胞和基因治疗领域新建立、替换或停用的标准品。",
+        "tr": "Rapor, uluslararası biyolojik referans standartlarının hazırlanması ve belirlenmesine ilişkin 2004 önerilerini güncelliyor; aşılar, bioterapötikler, kan ürünleri ve hücre-gen tedavileri için oluşturulan, değiştirilen veya kaldırılan standartları listeliyor.",
+        "ru": "Доклад обновляет рекомендации 2004 г. по подготовке и утверждению международных биологических стандартных образцов и перечисляет утверждённые, заменённые или отменённые стандарты для вакцин, биотерапевтических средств, препаратов крови и клеточной и генной терапии."
       }
     }
   ]
