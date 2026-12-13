@@ -119,12 +119,14 @@
   "source": "scene: Hanpars V3 (3).jpg"
  },
  "Cefuroxime (as axetil)": {
-  "slug": "cefuroxime",
-  "source": "PB-123"
+  "slug": "cefuroxime-s",
+  "source": "scene: owner 2026-12-13 (Cefunux)",
+  "brand": "Cefunux"
  },
  "Estradiol valerate": {
-  "slug": "estradiol-valerate",
-  "source": "PB-124"
+  "slug": "estradiol-valerate-s",
+  "source": "scene: owner 2026-12-13 (Estrahan 1 mg)",
+  "brand": "Estrahan"
  },
  "Sertraline (as hydrochloride)|Asentrix": {
   "slug": "sertraline-s",
@@ -145,5 +147,15 @@
   "slug": "clopidogrel-generic",
   "source": "PB-036",
   "brand": "Clopidogrel (Noumed)"
+ },
+ "Topiramate|25 mg": {
+  "slug": "topiramate-25-s",
+  "source": "scene: owner 2026-12-13 (Topimol 25 mg, Neutec)",
+  "brand": "Topimol"
+ },
+ "Topiramate|50 mg": {
+  "slug": "topiramate-50-s",
+  "source": "scene: owner 2026-12-13 (Topimol 50 mg, Neutec)",
+  "brand": "Topimol"
  }
 }

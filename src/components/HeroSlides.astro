@@ -1,5 +1,5 @@
 ---
-/** Homepage hero carousel: twelve single-product slides, cross-fading every 5 s, soft faded edges. */
+/** Homepage hero carousel: four single-product slides (owner, 13 Dec 2026), cross-fading every 5 s, soft faded edges. */
 import { langFromPath } from '../i18n';
 const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr' | 'ru';
 const t = ({
@@ -9,7 +9,7 @@ const t = ({
   tr: { label: 'Ürünlerden örnekler', go: 'Slaydı göster', alts: [] as string[] },
   ru: { label: 'Примеры продукции', go: 'Показать слайд', alts: [] as string[] },
 } as const)[lang];
-const ALTS = ['Asentrix (sertraline) tablets', 'CalFolin (calcium folinate) for injection', 'Iodixanol injection', 'Calcitonin (salmon) injection', 'Ampicillin and sulbactam for injection', 'Exemestane tablets', 'Planor (clopidogrel) tablets', 'Olanova (olanzapine) tablets', 'Selectra 100 mg (sertraline) tablets', 'Daiana (cyproterone acetate and ethinylestradiol) tablets', 'Alendrohan (alendronate sodium) tablets', 'Hexarin (heparin sodium) injection'];
+const ALTS = ['Topimol 50 mg (topiramate) film-coated tablets', 'Cefunux (cefuroxime axetil) 500 mg tablets', 'Estrahan (estradiol valerate) 1 mg tablets', 'Topimol 25 mg (topiramate) film-coated tablets'];
 const N = ALTS.length;
 ---
 <div class="hero-slides" data-hero-slides role="region" aria-roledescription="carousel" aria-label={t.label}>
