@@ -1,9 +1,9 @@
 {
  "lang": "ru",
- "pages": 5569,
+ "pages": 5568,
  "issues": {
   "title not in target language": {
-   "count": 23,
+   "count": 22,
    "sample": [
     "/ru/insights/2030-vision-the-future-of-china-s-api-industry :: 2030 Vision: The Future of China&#39;s API Industry | Hanpars",
     "/ru/insights/beyond-generics-china-s-strategic-pivot-to-high-value-api-production :: Beyond Generics: China&#39;s Strategic Pivot to High-Value API Production",
@@ -26,12 +26,11 @@
     "/ru/insights/sustainability-initiatives-in-chinese-api-production :: Sustainability Initiatives in Chinese API Production | Hanpars",
     "/ru/insights/sustainable-synthesis-green-chemistry-initiatives-in-china-s-api-industry :: Sustainable Synthesis: Green Chemistry Initiatives in China&#39;s API Industry",
     "/ru/insights/the-1-92-billion-opportunity-how-china-s-api-manufacturers-are-capitalizing-on-patent-expirations :: The Patent-Cliff Opportunity: How China&#39;s API Manufacturers Are Capitalising on Patent Expirations",
-    "/ru/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: The Dragon&#39;s Grip: How China Dominates Global Pharmaceutical Supply Chains",
-    "/ru/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region :: WHO-Listed Authorities and maturity levels: 58 medicines regulators in one interactive chart"
+    "/ru/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: The Dragon&#39;s Grip: How China Dominates Global Pharmaceutical Supply Chains"
    ]
   },
   "description not in target language": {
-   "count": 23,
+   "count": 22,
    "sample": [
     "/ru/insights/2030-vision-the-future-of-china-s-api-industry :: As we look toward 2030, China's Active Pharmaceutical Ingredient (API) industry stands at an inflect",
     "/ru/insights/beyond-generics-china-s-strategic-pivot-to-high-value-api-production :: The landscape of China's Active Pharmaceutical Ingredient (API) industry is undergoing a profound tr",
@@ -54,12 +53,11 @@
     "/ru/insights/sustainability-initiatives-in-chinese-api-production :: Chinese API makers adopt green chemistry and waste reduction amid environmental pressures...",
     "/ru/insights/sustainable-synthesis-green-chemistry-initiatives-in-china-s-api-industry :: China's Active Pharmaceutical Ingredient (API) industry is undergoing a significant transformation t",
     "/ru/insights/the-1-92-billion-opportunity-how-china-s-api-manufacturers-are-capitalizing-on-patent-expirations :: The pharmaceutical industry is approaching a significant patent cliff, with blockbuster drugs worth ",
-    "/ru/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: China's dominance in global pharmaceutical supply chains has reached unprecedented levels, creating ",
-    "/ru/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region :: Which regulators has WHO designated as WHO-Listed Authorities, and which have reached maturity level"
+    "/ru/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: China's dominance in global pharmaceutical supply chains has reached unprecedented levels, creating "
    ]
   },
   "link leaves the language": {
-   "count": 13,
+   "count": 12,
    "sample": [
     "/ru/insights/biosimilar-comparability-what-agencies-expect-in-the-dossier -> /regulatory-affairs/development-strategy",
     "/ru/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye -> /regulatory-affairs/drug-registration",
@@ -72,8 +70,7 @@
     "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /regulatory-affairs",
     "/ru/insights/ich-m4q-r2-what-changes-from-m4q-r1 -> /regulatory-affairs/ctd-dossier-impd",
     "/ru/insights/impd-vs-ctd-quality-requirements-side-by-side -> /regulatory-affairs/ctd-dossier-impd",
-    "/ru/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist -> /regulatory-affairs/gmp-inspection-readiness",
-    "/ru/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region -> /regulatory-affairs"
+    "/ru/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist -> /regulatory-affairs/gmp-inspection-readiness"
    ]
   },
   "hreflang set incomplete": {

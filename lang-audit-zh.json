@@ -1,6 +1,6 @@
 {
  "lang": "zh",
- "pages": 5570,
+ "pages": 5569,
  "issues": {
   "hreflang set incomplete": {
    "count": 4,
@@ -9,24 +9,6 @@
     "/zh/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for (3)",
     "/zh/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers (3)",
     "/zh/partners (5)"
-   ]
-  },
-  "title not in target language": {
-   "count": 1,
-   "sample": [
-    "/zh/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region :: WHO-Listed Authorities and maturity levels: 58 medicines regulators in one interactive chart"
-   ]
-  },
-  "description not in target language": {
-   "count": 1,
-   "sample": [
-    "/zh/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region :: Which regulators has WHO designated as WHO-Listed Authorities, and which have reached maturity level"
-   ]
-  },
-  "link leaves the language": {
-   "count": 1,
-   "sample": [
-    "/zh/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region -> /regulatory-affairs"
    ]
   }
  },
