@@ -1,9 +1,9 @@
 {
  "lang": "tr",
- "pages": 5568,
+ "pages": 5569,
  "issues": {
   "description not in target language": {
-   "count": 118,
+   "count": 119,
    "sample": [
     "/tr/api/a-z/a :: Etkin maddeler, harf A",
     "/tr/api/a-z/b :: Etkin maddeler, harf B",
@@ -48,7 +48,7 @@
    ]
   },
   "title not in target language": {
-   "count": 23,
+   "count": 24,
    "sample": [
     "/tr/api :: Etkin maddeler (API) | Hanpars",
     "/tr/insights/2030-vision-the-future-of-china-s-api-industry :: 2030 Vision: The Future of China&#39;s API Industry | Hanpars",
@@ -72,18 +72,20 @@
     "/tr/insights/sustainability-initiatives-in-chinese-api-production :: Sustainability Initiatives in Chinese API Production | Hanpars",
     "/tr/insights/sustainable-synthesis-green-chemistry-initiatives-in-china-s-api-industry :: Sustainable Synthesis: Green Chemistry Initiatives in China&#39;s API Industry",
     "/tr/insights/the-1-92-billion-opportunity-how-china-s-api-manufacturers-are-capitalizing-on-patent-expirations :: The Patent-Cliff Opportunity: How China&#39;s API Manufacturers Are Capitalising on Patent Expirations",
-    "/tr/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: The Dragon&#39;s Grip: How China Dominates Global Pharmaceutical Supply Chains"
+    "/tr/insights/the-dragon-s-grip-how-china-dominates-global-pharmaceutical-supply-chains :: The Dragon&#39;s Grip: How China Dominates Global Pharmaceutical Supply Chains",
+    "/tr/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region :: WHO-Listed Authorities and maturity levels: 58 medicines regulators in one interactive chart"
    ]
   },
   "link leaves the language": {
-   "count": 6,
+   "count": 7,
    "sample": [
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for -> /api",
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for -> /china-to-iran",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /fdf-cdmo",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /china-to-iran",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /partners",
-    "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /regulatory-affairs"
+    "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /regulatory-affairs",
+    "/tr/insights/who-listed-authorities-and-maturity-levels-58-regulators-by-region -> /regulatory-affairs"
    ]
   },
   "hreflang set incomplete": {
@@ -96,8 +98,8 @@
  "englishLines": {
   "distinct": 5235,
   "top": [
-   "11137× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
-   "5568× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
+   "11139× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
+   "5569× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
    "1584× API referans yelpazesi :: /tr/api/abacavir-sulfate, /tr/api/abaloparatide, /tr/api/abemaciclib",
    "47× enjeksiyonluk liyofilize toz :: /tr/fdf/azacitidine-53632, /tr/fdf/azacitidine-9486, /tr/fdf/azacitidine-9486",
    "27× Seyreltici / dolgu maddesi :: /tr/excipient, /tr/excipient, /tr/excipient",
