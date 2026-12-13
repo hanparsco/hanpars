@@ -39,19 +39,18 @@
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-13: 6 items
-  news updated 2026-12-11T21:26:39Z
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44316
+  news updated 2026-12-13T08:53:23Z
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44316
   ok  200 [watch] https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf
   blocked 403 [watch] https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/
   blocked 403 [watch] https://www.edqm.eu/en/-/the-edqm-expands-scope-for-reliance-based-assessment
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf
   ok  200 [watch] https://www.who.int/publications/i/item/9789240127371
   ok  200 [news] https://www.pharmtech.com/view/manufacturing-impacts-of-fda-myeloma-and-generic-crinone-approvals
+  ok  200 [news] https://wisevoter.com/world/2026/12/13/astrazeneca-nears-rhythm-pharmaceuticals-deal
   ok  200 [news] https://www.pharmexec.com/view/daily-bristol-myers-squibb-acquires-halia-therapeutics--1-8-billion
-  ok  200 [news] https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/
   ok  200 [news] https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07
-  ok  200 [news] https://scanx.trade/stock-market-news/companies/ciprocopan-wins-china-approval-for-pnh-treatment/46357717
-  blocked 403 [news] https://tradersunion.com/news/geopolitics-trade/show/4654861-china-pharmaceutical-supply-chain-dominance/
+  ok  200 [news] https://www.ntd.com/ntdplus/xi-confirms-g20-trip-as-trump-extends-tariff-pause-expert-9000-us-medicines-dependent-on-china_1190718.html
+  ok  200 [news] https://www.chinadaily.com.cn/a/202612/12/WS6b1ca37ee4b03ebf851a1c37.html
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  1 external link warning(s)
 == result: OK
