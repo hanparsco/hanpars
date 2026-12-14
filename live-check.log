@@ -51,7 +51,6 @@
   ok  200 [news] https://www.pharmexec.com/view/daily-bristol-myers-squibb-acquires-halia-therapeutics--1-8-billion
   ok  200 [news] https://www.ntd.com/ntdplus/xi-confirms-g20-trip-as-trump-extends-tariff-pause-expert-9000-us-medicines-dependent-on-china_1190718.html
   ok  200 [news] https://www.chinadaily.com.cn/a/202612/12/WS6b1ca37ee4b03ebf851a1c37.html
-  WARN ERR TimeoutError [news] https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07
+  ok  200 [news] https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  1 external link warning(s)
 == result: OK
