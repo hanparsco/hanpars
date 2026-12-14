@@ -1,51 +1,42 @@
 {
- "updated": "2026-12-14T09:10:32Z",
+ "updated": "2026-12-14T21:40:24Z",
  "global": [
   {
-   "title": "Canada pact offers device makers little tariff relief, regulatory gaps remain",
-   "url": "https://medicalbuyer.co.in/canada-pact-offers-device-makers-little-tariff-relief-regulatory-gaps-remain/",
-   "source": "Medical Buyer",
-   "date": "2026-12-14",
-   "summary": "Canada pact offers device makers little tariff relief, regulatory gaps remain Medical Buyer",
-   "image": "/news/g-e230469b1c.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "BRITISH drugmaker AstraZeneca is closing in on a roughly $10-billion deal to buy obesity drugmaker Rhythm Pharmaceuticals, the Financial Times (FT) reported on Sunday.",
-   "url": "https://www.linkedin.com/posts/the-manila-times_british-drugmaker-astrazeneca-is-closing-activity-7537931074245419009-L8ME",
-   "source": "LinkedIn",
-   "date": "2026-12-13",
-   "summary": "BRITISH drugmaker AstraZeneca is closing in on a roughly $10-billion deal to buy obesity drugmaker Rhythm Pharmaceuticals, the Financial Times (FT) reported on Sunday. LinkedIn",
-   "image": "/news/g-b6c3aeec7c.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Pharmaceutical Executive Daily: . Bristol Myers Squibb Acquires Halia Therapeutics for $1.8 billion",
-   "url": "https://www.pharmexec.com/view/daily-bristol-myers-squibb-acquires-halia-therapeutics--1-8-billion",
+   "title": "AstraZeneca in Talks to Acquire Rhythm for $10 Billion: Report",
+   "url": "https://www.pharmexec.com/view/astrazeneca-talks-acquire-rhythm-10-billion-report",
    "source": "Pharmaceutical Executive",
-   "date": "2026-12-10",
-   "summary": "Bill Roth examines how Medicare's coverage authority is converging with Maximum Fair Price to reshape pharma's launch and pricing playbook, Bristol Myers Squibb acquires Halia Therapeutics while Bausch Health makes an unsolicited bid for Vanda Pharmaceuticals, and Sobi partners w…",
-   "image": "/news/g-8828aeff43.jpg",
+   "date": "2026-12-14",
+   "summary": "AstraZeneca is reportedly nearing a roughly $10 billion deal to acquire Rhythm Pharmaceuticals.",
+   "image": "/news/g-934ccf4177.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "FDA Approves Rare Disease Drugs as Pharma Bets on $1.9 Trillion Market",
+   "url": "https://www.chosun.com/english/industry-en/2026/12/15/CK57KW5F7RHGLBAOMHGUJYGGX4/",
+   "source": "조선일보",
+   "date": "2026-12-14",
+   "summary": "FDA Approves Rare Disease Drugs as Pharma Bets on $1.9 Trillion Market 조선일보",
+   "image": "/news/g-e46c1a4128.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+   "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
+   "source": "Endpoints News",
+   "date": "2026-12-14",
+   "summary": "NEW ORLEANS — Relay Therapeutics said Monday it has reached an agreement with the FDA on an expedited path to approval for its rare disease drug zovegalisib, allowing it to convert an ongoing mid-stage trial into ...",
+   "image": "/news/g-046d61cefb.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China",
-   "url": "https://www.ntd.com/ntdplus/xi-confirms-g20-trip-as-trump-extends-tariff-pause-expert-9000-us-medicines-dependent-on-china_1190718.html",
-   "source": "NTD News",
-   "date": "2026-12-12",
-   "summary": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China NTD News",
-   "image": "/news/c-7479051ffa.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Bayer to invest 500 million euros in Beijing to expand drug plant",
-   "url": "https://www.chinadaily.com.cn/a/202612/12/WS6b1ca37ee4b03ebf851a1c37.html",
-   "source": "China Daily",
-   "date": "2026-12-12",
-   "summary": "Bayer to invest 500 million euros in Beijing to expand drug plant China Daily",
-   "image": "/news/c-7279b807e4.jpg",
+   "title": "Classys' Volnewmer Receives Class III Medical Device Approval from China's NMPA",
+   "url": "https://en.fnnews.com/news/202612141450287429",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-14",
+   "summary": "Classys' Volnewmer Receives Class III Medical Device Approval from China's NMPA 파이낸셜뉴스",
+   "image": "/news/c-2928b90381.jpg",
    "kind": "news"
   },
   {
@@ -55,6 +46,15 @@
    "date": "2026-12-11",
    "summary": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval BigGo Finance",
    "image": "/news/c-798929f736.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China",
+   "url": "https://www.ntd.com/ntdplus/xi-confirms-g20-trip-as-trump-extends-tariff-pause-expert-9000-us-medicines-dependent-on-china_1190718.html",
+   "source": "NTD News",
+   "date": "2026-12-12",
+   "summary": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China NTD News",
+   "image": "/news/c-7479051ffa.jpg",
    "kind": "news"
   }
  ]
