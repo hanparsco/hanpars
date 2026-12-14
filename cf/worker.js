@@ -11,6 +11,9 @@ export default {
       const to = p.replace(/\/index\.html$/, '').replace(/\/+$/, '') || '/';
       if (to !== p) { url.pathname = to; return Response.redirect(url.toString(), 301); }
     }
+    // Country registration guides were folded into one overview page on 24 Nov 2026; their old addresses move there for good.
+    const reg = /^(\/(?:fa|tr|zh|ru))?\/regulatory-affairs\/drug-registration\/(?:iran|iraq|eu|uk|gcc|turkiye|russia-eaeu)$/.exec(url.pathname);
+    if (reg) { url.pathname = (reg[1] || '') + '/regulatory-affairs/drug-registration'; url.search = ''; return Response.redirect(url.toString(), 301); }
     const res = await env.ASSETS.fetch(request);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SEC)) if (!out.headers.has(k)) out.headers.set(k, v);
