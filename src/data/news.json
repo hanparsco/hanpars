@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-13T08:53:23Z",
+ "updated": "2026-12-14T09:10:32Z",
  "global": [
   {
-   "title": "Manufacturing Impacts of FDA Myeloma and Generic Crinone Approvals",
-   "url": "https://www.pharmtech.com/view/manufacturing-impacts-of-fda-myeloma-and-generic-crinone-approvals",
-   "source": "PharmTech.com",
-   "date": "2026-12-11",
-   "summary": "Manufacturing Impacts of FDA Myeloma and Generic Crinone Approvals PharmTech.com",
-   "image": "/news/g-7608588797.jpg",
+   "title": "Canada pact offers device makers little tariff relief, regulatory gaps remain",
+   "url": "https://medicalbuyer.co.in/canada-pact-offers-device-makers-little-tariff-relief-regulatory-gaps-remain/",
+   "source": "Medical Buyer",
+   "date": "2026-12-14",
+   "summary": "Canada pact offers device makers little tariff relief, regulatory gaps remain Medical Buyer",
+   "image": "/news/g-e230469b1c.jpg",
    "kind": "news"
   },
   {
-   "title": "AstraZeneca Nears Nearly $10 Billion Deal to Acquire Rhythm Pharmaceuticals, Financial Times Reports",
-   "url": "https://wisevoter.com/world/2026/12/13/astrazeneca-nears-rhythm-pharmaceuticals-deal",
-   "source": "Wisevoter",
+   "title": "BRITISH drugmaker AstraZeneca is closing in on a roughly $10-billion deal to buy obesity drugmaker Rhythm Pharmaceuticals, the Financial Times (FT) reported on Sunday.",
+   "url": "https://www.linkedin.com/posts/the-manila-times_british-drugmaker-astrazeneca-is-closing-activity-7537931074245419009-L8ME",
+   "source": "LinkedIn",
    "date": "2026-12-13",
-   "summary": "AstraZeneca Nears Nearly $10 Billion Deal to Acquire Rhythm Pharmaceuticals, Financial Times Reports Wisevoter",
-   "image": "/news/g-298bb10c89.jpg",
+   "summary": "BRITISH drugmaker AstraZeneca is closing in on a roughly $10-billion deal to buy obesity drugmaker Rhythm Pharmaceuticals, the Financial Times (FT) reported on Sunday. LinkedIn",
+   "image": "/news/g-b6c3aeec7c.jpg",
    "kind": "news"
   },
   {
@@ -30,15 +30,6 @@
   }
  ],
  "china": [
-  {
-   "title": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval",
-   "url": "https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07",
-   "source": "BigGo Finance",
-   "date": "2026-12-11",
-   "summary": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval BigGo Finance",
-   "image": "/news/c-798929f736.jpg",
-   "kind": "news"
-  },
   {
    "title": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China",
    "url": "https://www.ntd.com/ntdplus/xi-confirms-g20-trip-as-trump-extends-tariff-pause-expert-9000-us-medicines-dependent-on-china_1190718.html",
@@ -55,6 +46,15 @@
    "date": "2026-12-12",
    "summary": "Bayer to invest 500 million euros in Beijing to expand drug plant China Daily",
    "image": "/news/c-7279b807e4.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval",
+   "url": "https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07",
+   "source": "BigGo Finance",
+   "date": "2026-12-11",
+   "summary": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval BigGo Finance",
+   "image": "/news/c-798929f736.jpg",
    "kind": "news"
   }
  ]
