@@ -34,7 +34,7 @@
   200 https://hanpars.com/sitemap-ru-api.xml: 1502 URLs
   total 27090 URLs, 27090 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 896 alternates
+  checked 200 pages and 900 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
