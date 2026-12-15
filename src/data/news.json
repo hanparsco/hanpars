@@ -1,35 +1,53 @@
 {
- "updated": "2026-12-14T21:40:24Z",
+ "updated": "2026-12-15T21:40:52Z",
  "global": [
   {
-   "title": "AstraZeneca in Talks to Acquire Rhythm for $10 Billion: Report",
-   "url": "https://www.pharmexec.com/view/astrazeneca-talks-acquire-rhythm-10-billion-report",
+   "title": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
+   "url": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
+   "source": "Endpoints News",
+   "date": "2026-12-15",
+   "summary": "The obesity therapy whose disappointing Phase 3 results were responsible for wiping roughly $100 billion off Novo’s market cap will soon get an approval decision from the FDA. The verdict for CagriSema is expected to ...",
+   "image": "/news/g-e29db6b521.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Pharmaceutical Executive Daily: Sobi Appoints Tolga Tanguler as CEO",
+   "url": "https://www.pharmexec.com/view/daily-sobi-appoints-tolga-tanguler-ceo",
    "source": "Pharmaceutical Executive",
    "date": "2026-12-14",
-   "summary": "AstraZeneca is reportedly nearing a roughly $10 billion deal to acquire Rhythm Pharmaceuticals.",
-   "image": "/news/g-934ccf4177.jpg",
+   "summary": "Sobi names Tolga Tanguler its next CEO, AstraZeneca reportedly nears a roughly $10 billion deal to acquire Rhythm Pharmaceuticals, and InFlaRx's Niels Riedemann explains the company's pivot to prioritize izicopan in ANCA-associated vasculitis and renal disease.",
+   "image": "/news/g-f3cbb25de0.jpg",
    "kind": "news"
   },
   {
-   "title": "FDA Approves Rare Disease Drugs as Pharma Bets on $1.9 Trillion Market",
-   "url": "https://www.chosun.com/english/industry-en/2026/12/15/CK57KW5F7RHGLBAOMHGUJYGGX4/",
-   "source": "조선일보",
-   "date": "2026-12-14",
-   "summary": "FDA Approves Rare Disease Drugs as Pharma Bets on $1.9 Trillion Market 조선일보",
-   "image": "/news/g-e46c1a4128.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
-   "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
-   "source": "Endpoints News",
-   "date": "2026-12-14",
-   "summary": "NEW ORLEANS — Relay Therapeutics said Monday it has reached an agreement with the FDA on an expedited path to approval for its rare disease drug zovegalisib, allowing it to convert an ongoing mid-stage trial into ...",
-   "image": "/news/g-046d61cefb.jpg",
+   "title": "LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin Testing Following EMA Approval",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA56SHX2:0-leo-pharma-and-charles-river-mark-milestone-for-recombinant-endotoxin-testing-following-ema-approval/",
+   "source": "TradingView",
+   "date": "2026-12-15",
+   "summary": "LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin Testing Following EMA Approval TradingView",
+   "image": "/news/g-dbe6683370.jpg",
    "kind": "news"
   }
  ],
  "china": [
+  {
+   "title": "Beyond production incentives: Breaking the API dependence on China",
+   "url": "https://pharma.economictimes.indiatimes.com/amp/news/pharma-industry/beyond-production-incentives-breaking-the-api-dependence-on-china/136757783",
+   "source": "pharma.economictimes.indiatimes.com",
+   "date": "2026-12-15",
+   "summary": "Beyond production incentives: Breaking the API dependence on China pharma.economictimes.indiatimes.com",
+   "image": "/news/c-29f5f3ef17.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer",
+   "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/mabwell-receives-nmpa-approval-for-phase-ii-trial-of-nectin-4-adc-9mw2821-in-combination-with-other-anti-tumor-drugs-and-concurrent-chemoradiotherapy-for-cervical-cancer/2490139",
+   "source": "The Manila Times",
+   "date": "2026-12-15",
+   "summary": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer The Manila Times",
+   "image": "/news/c-604fb82d2e.jpg",
+   "kind": "news"
+  },
   {
    "title": "Classys' Volnewmer Receives Class III Medical Device Approval from China's NMPA",
    "url": "https://en.fnnews.com/news/202612141450287429",
@@ -37,24 +55,6 @@
    "date": "2026-12-14",
    "summary": "Classys' Volnewmer Receives Class III Medical Device Approval from China's NMPA 파이낸셜뉴스",
    "image": "/news/c-2928b90381.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval",
-   "url": "https://finance.biggo.com/news/5144bb76-49c8-4e1e-987a-298c9bea1e07",
-   "source": "BigGo Finance",
-   "date": "2026-12-11",
-   "summary": "Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API as Ornithine Hydrochloride Wins China Marketing Approval BigGo Finance",
-   "image": "/news/c-798929f736.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China",
-   "url": "https://www.ntd.com/ntdplus/xi-confirms-g20-trip-as-trump-extends-tariff-pause-expert-9000-us-medicines-dependent-on-china_1190718.html",
-   "source": "NTD News",
-   "date": "2026-12-12",
-   "summary": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China NTD News",
-   "image": "/news/c-7479051ffa.jpg",
    "kind": "news"
   }
  ]

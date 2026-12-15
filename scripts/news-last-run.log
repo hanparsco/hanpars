@@ -1,32 +1,32 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
+  ! Google News: HTTP Error 429: Too Many Requests
   ! Fierce Pharma: HTTP Error 403: Forbidden
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 36 items
+  Google News: 42 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 49 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 36 items
+  Google News: 42 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 49 items
-  Google News: 55 items
+  Google News: 57 items
+  Google News: 56 items
   Google News: 1 items
-  Google News: 39 items
-  Google News: 39 items
+  Google News: 49 items
+  Google News: 52 items
 global
-  - Pharmaceutical Executive | AstraZeneca in Talks to Acquire Rhythm for $10 Billion: Report | img
-  - 조선일보 | FDA Approves Rare Disease Drugs as Pharma Bets on $1.9 Trillion Market | img
-  - Endpoints News | #ASH26: Relay touts plan for accelerated approval of vascular anomalie | img
+  - Endpoints News | 'Wegovy Plus'? Novo may lean into branding for CagriSema launch | img
+  - Pharmaceutical Executive | Pharmaceutical Executive Daily: Sobi Appoints Tolga Tanguler as CEO | img
+  - TradingView | LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin  | img
 china
+  - pharma.economictimes.indiatimes.com | Beyond production incentives: Breaking the API dependence on China | img
+  - The Manila Times | Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2 | img
   - 파이낸셜뉴스 | Classys' Volnewmer Receives Class III Medical Device Approval from Chi | img
-  - BigGo Finance | Tianjin Pharmaceutical Da Ren Tang Group Adds Another Amino Acid API a | img
-  - NTD News | Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US M | img
