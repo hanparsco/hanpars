@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "items": [
     {
       "id": "20261216-mfds-advanced-biopharma-rule-closing",
@@ -24,24 +24,66 @@
       }
     },
     {
-      "id": "20261214-ema-dqf-adr-reports-closing",
+      "id": "20261214-who-pq-semaglutide-first-btp",
       "date": "2026-12-14",
-      "agency": "EMA",
-      "tag": "closing",
-      "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf",
+      "agency": "WHO · PQ",
+      "tag": "approval",
+      "url": "https://extranet.who.int/prequal/news/first-semaglutide-biotherapeutic-products-indicated-management-diabetes-prequalified",
       "title": {
-        "en": "EMA draft Data Quality Framework chapter on ADR reports: comments close 14 December",
-        "fa": "پیش‌نویس فصل گزارش‌های عوارض ناخواستهٔ دارویی در چارچوب کیفیت داده EMA: مهلت نظر تا 14 دسامبر",
-        "zh": "EMA 药品不良反应报告数据质量框架章节草案：意见征集 12 月 14 日截止",
-        "tr": "EMA Veri Kalitesi Çerçevesi’nin advers ilaç reaksiyonu raporları bölümü taslağı: görüşler 14 Aralık’ta kapanıyor",
-        "ru": "Проект главы о сообщениях о нежелательных лекарственных реакциях в Рамочном документе EMA по качеству данных (Data Quality Framework): приём комментариев завершается 14 декабря"
+        "en": "WHO prequalifies its first semaglutide products via the abridged biotherapeutic route",
+        "fa": "WHO نخستین فرآورده‌های semaglutide را از مسیر خلاصهٔ پیش‌صلاحیت داروهای زیستی تأیید کرد",
+        "zh": "WHO 通过简化生物治疗产品路径首次预认证 semaglutide 产品",
+        "tr": "WHO, ilk semaglutide ürünlerini kısaltılmış biyoterapötik yoluyla ön yeterlilik listesine aldı",
+        "ru": "ВОЗ впервые преквалифицировала препараты semaglutide по сокращённой процедуре для биотерапевтических средств"
       },
       "summary": {
-        "en": "Opened on 19 October, the draft chapter sets data-quality expectations for collecting, managing and submitting adverse drug reaction reports for all medicines, biologics included.",
-        "fa": "این پیش‌نویس که از 19 اکتبر به نظرخواهی گذاشته شده، الزامات کیفیت داده را برای گردآوری، مدیریت و ارسال گزارش‌های عوارض ناخواستهٔ دارویی در همهٔ فرآورده‌ها، از جمله فرآورده‌های بیولوژیک، تعیین می‌کند.",
-        "zh": "该章节草案于 10 月 19 日开始征求意见，针对包括生物制品在内的所有药品，规定了不良反应报告收集、管理和提交的数据质量要求。",
-        "tr": "19 Ekim’de görüşe açılan taslak bölüm, biyolojik ürünler dahil tüm ilaçlar için advers ilaç reaksiyonu raporlarının toplanması, yönetilmesi ve sunulmasına ilişkin veri kalitesi beklentilerini belirliyor.",
-        "ru": "Открытый 19 октября проект главы устанавливает требования к качеству данных при сборе, обработке и представлении сообщений о нежелательных лекарственных реакциях по всем лекарственным препаратам, включая биологические."
+        "en": "Seven semaglutide pre-filled syringe and pen presentations (0.25–2 mg) were prequalified by relying on EMA authorisations plus transport validation and an RMP addendum – the first GLP-1 in WHO's biotherapeutic stream.",
+        "fa": "هفت شکل عرضهٔ semaglutide در سرنگ و قلم ازپیش‌پرشده (0.25 تا 2 میلی‌گرم) با اتکا به مجوزهای EMA، به‌همراه اعتبارسنجی حمل و پیوست برنامهٔ مدیریت خطر (RMP)، پیش‌صلاحیت گرفتند؛ این نخستین GLP-1 در مسیر داروهای زیستی WHO است.",
+        "zh": "七种 semaglutide 预充式注射器和注射笔规格（0.25–2 mg）依托 EMA 上市许可，并补充运输验证和 RMP 附录后获得预认证，是 WHO 生物治疗产品通道中的首个 GLP-1。",
+        "tr": "Yedi semaglutide kullanıma hazır şırınga ve kalem sunumu (0,25–2 mg), EMA ruhsatlarına dayanılarak, taşıma validasyonu ve RMP ekiyle ön yeterlilik aldı; WHO biyoterapötik akışındaki ilk GLP-1 oldu.",
+        "ru": "Семь форм semaglutide в предзаполненных шприцах и шприц-ручках (0,25–2 мг) преквалифицированы с опорой на регистрации EMA, валидацию транспортировки и дополнение к RMP — первый GLP-1 в биотерапевтическом направлении ВОЗ."
+      }
+    },
+    {
+      "id": "20261214-anvisa-frehemgo-pegfil-tyruko",
+      "date": "2026-12-14",
+      "agency": "ANVISA",
+      "tag": "approval",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-hemofilia-a",
+      "title": {
+        "en": "ANVISA registers pegfilgrastim and natalizumab biosimilars and bispecific denecimig",
+        "fa": "ANVISA بیوسیمیلارهای pegfilgrastim و natalizumab و آنتی‌بادی دوویژه‌ای denecimig را ثبت کرد",
+        "zh": "ANVISA 批准 pegfilgrastim 和 natalizumab 生物类似药及双特异性抗体 denecimig",
+        "tr": "ANVISA, pegfilgrastim ve natalizumab biyobenzerleri ile bispesifik denecimig’i ruhsatlandırdı",
+        "ru": "ANVISA зарегистрировало биоаналоги pegfilgrastim и natalizumab, а также биспецифическое антитело denecimig"
+      },
+      "summary": {
+        "en": "Pegfil (reference Neulastim) and Tyruko (reference Tysabri, relapsing MS) join Brazil's biosimilar list; Frehemgo is a new subcutaneous FIXa/FX bispecific for haemophilia A prophylaxis, with or without inhibitors.",
+        "fa": "Pegfil (با مرجع Neulastim) و Tyruko (با مرجع Tysabri برای MS عودکننده) به فهرست بیوسیمیلارهای برزیل افزوده شدند؛ Frehemgo نیز آنتی‌بادی دوویژهٔ FIXa/FX زیرجلدی جدیدی برای پیشگیری در هموفیلی A، با یا بدون مهارکننده، است.",
+        "zh": "Pegfil（参照药 Neulastim）和 Tyruko（参照药 Tysabri，用于复发型多发性硬化）获批为生物类似药；Frehemgo 为新型皮下 FIXa/FX 双特异性抗体，用于伴或不伴抑制物的 A 型血友病预防治疗。",
+        "tr": "Pegfil (referans Neulastim) ve Tyruko (referans Tysabri, relapslı MS) Brezilya’da biyobenzer olarak onaylandı; Frehemgo, inhibitörlü veya inhibitörsüz hemofili A profilaksisi için yeni bir subkutan FIXa/FX bispesifik antikor.",
+        "ru": "Pegfil (референт Neulastim) и Tyruko (референт Tysabri, рецидивирующий РС) одобрены в Бразилии как биоаналоги; Frehemgo — новое подкожное биспецифическое антитело FIXa/FX для профилактики гемофилии A с ингибиторами или без них."
+      }
+    },
+    {
+      "id": "20261214-fda-fy26-unannounced-foreign-inspections",
+      "date": "2026-12-14",
+      "agency": "FDA",
+      "tag": "gmp",
+      "url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
+      "title": {
+        "en": "FDA: 76% of FY2026 surveillance inspections in China and India were unannounced",
+        "fa": "FDA: 76 درصد بازرسی‌های نظارتی سال مالی 2026 در چین و هند بدون اطلاع قبلی انجام شد",
+        "zh": "FDA：2026 财年在中国和印度的监督检查中 76% 为不预先通知检查",
+        "tr": "FDA: 2026 mali yılında Çin ve Hindistan’daki denetimlerin %76’sı habersiz yapıldı",
+        "ru": "FDA: 76% надзорных инспекций 2026 финансового года в Китае и Индии прошли без предупреждения"
+      },
+      "summary": {
+        "en": "FDA's FY2026 review makes unannounced foreign inspections the default (up from 31%), cites 267 drug warning letters and describes a 'green list' import alert against GLP-1 APIs from unverified sources.",
+        "fa": "گزارش سال مالی 2026 FDA بازرسی بدون اطلاع قبلی از سایت‌های خارجی را به رویهٔ پیش‌فرض تبدیل کرده (از 31 درصد پیشین)، از 267 اخطارنامهٔ دارویی خبر می‌دهد و هشدار وارداتی «فهرست سبز» را برای جلوگیری از ورود مادهٔ مؤثرهٔ GLP-1 از منابع تأییدنشده شرح می‌دهد.",
+        "zh": "FDA 2026 财年回顾将不预先通知的境外检查作为默认做法（此前占 31%），提及 267 封药品警告信，并介绍针对未经核实来源 GLP-1 原料药的“绿名单”进口警示。",
+        "tr": "FDA’nın 2026 mali yılı değerlendirmesi habersiz yurt dışı denetimleri varsayılan hâle getiriyor (önceki oran %31), 267 ilaç uyarı mektubuna değiniyor ve doğrulanmamış kaynaklı GLP-1 etkin maddelerine karşı ‘yeşil liste’ ithalat uyarısını anlatıyor.",
+        "ru": "В обзоре FDA за 2026 ФГ внезапные зарубежные инспекции названы нормой (ранее 31%), упомянуты 267 предупредительных писем и описан импортный алерт «зелёный список» против АФИ GLP-1 из непроверенных источников."
       }
     },
     {
@@ -66,27 +108,6 @@
       }
     },
     {
-      "id": "20261211-edqm-cep-reliance-new-site",
-      "date": "2026-12-11",
-      "agency": "EDQM",
-      "tag": "final",
-      "url": "https://www.edqm.eu/en/-/the-edqm-expands-scope-for-reliance-based-assessment",
-      "title": {
-        "en": "EDQM opens reliance-based CEP assessment to adding an unrelated new site",
-        "fa": "EDQM ارزیابی مبتنی بر اتکا (reliance) را به درخواست‌های افزودن سایت تولید مستقل جدید به CEP گسترش داد",
-        "zh": "EDQM 将基于依赖的 CEP 评估扩展至新增无关联生产场地的申请",
-        "tr": "EDQM, güvene dayalı CEP değerlendirmesini ilişkisiz yeni üretim yeri eklenmesine genişletti",
-        "ru": "EDQM распространило оценку CEP на основе reliance на добавление независимой новой производственной площадки"
-      },
-      "summary": {
-        "en": "A CEP holder adding an outside final-substance manufacturer can now use the faster reliance route, at the standard fee, if process, controls and impurity profile match the existing CEP and technology transfer and agreements are complete.",
-        "fa": "دارندهٔ CEP که سازندهٔ مستقل دیگری را برای مادهٔ نهایی اضافه می‌کند، اکنون می‌تواند با همان تعرفهٔ معمول از مسیر سریع‌تر اتکا استفاده کند؛ به شرط آنکه فرایند، کنترل‌ها و پروفایل ناخالصی با CEP فعلی یکسان باشد و انتقال فناوری و قراردادها کامل شده باشد.",
-        "zh": "CEP 持有人新增外部原料药成品生产商时，若工艺、控制及杂质谱与现有 CEP 一致且技术转移和协议均已完成，即可按标准收费采用更快的依赖评估路径。",
-        "tr": "Dış bir nihai madde üreticisi ekleyen CEP sahibi; proses, kontroller ve safsızlık profili mevcut CEP ile aynıysa ve teknoloji transferi ile anlaşmalar tamamlanmışsa, standart ücretle daha hızlı güvene dayalı yolu kullanabiliyor.",
-        "ru": "Держатель CEP, добавляющий стороннего производителя конечной субстанции, теперь может использовать ускоренный путь reliance по стандартному тарифу, если процесс, контроль и профиль примесей совпадают с действующим CEP, а трансфер технологии и соглашения завершены."
-      }
-    },
-    {
       "id": "20261211-ema-ich-q1-step5",
       "date": "2026-12-11",
       "agency": "EMA · CHMP",
@@ -105,27 +126,6 @@
         "zh": "该指导原则由 CHMP 于 12 月 10 日通过，自 2027 年 6 月 10 日起实施，统一涵盖化学及生物原料药和制剂（含疫苗、生物类似药和 ATMP），并包括使用中稳定性及生命周期变更内容。",
         "tr": "CHMP tarafından 10 Aralık’ta kabul edilen ve 10 Haziran 2027’den itibaren uygulanacak tek kılavuz; aşılar, biyobenzerler ve ATMP’ler dahil kimyasal ve biyolojik madde ve ürünleri, kullanım sırası stabilite ve yaşam döngüsü değişikliklerini kapsıyor.",
         "ru": "Единое руководство, принятое CHMP 10 декабря и применяемое с 10 июня 2027 г., охватывает химические и биологические субстанции и препараты, включая вакцины, биоаналоги и ВТЛП, а также стабильность при использовании и изменения жизненного цикла."
-      }
-    },
-    {
-      "id": "20261211-who-ecbs-82-trs1071",
-      "date": "2026-12-11",
-      "agency": "WHO",
-      "tag": "final",
-      "url": "https://www.who.int/publications/i/item/9789240127371",
-      "title": {
-        "en": "WHO publishes ECBS report TRS 1071 with revised rules for biological reference standards",
-        "fa": "WHO گزارش ECBS (TRS 1071) را با توصیه‌های بازنگری‌شده برای استانداردهای مرجع بیولوژیک منتشر کرد",
-        "zh": "WHO 发布 ECBS 第 82 次报告（TRS 1071），修订生物参考标准品建议",
-        "tr": "WHO, biyolojik referans standartlarına ilişkin revize önerileri içeren ECBS raporu TRS 1071’i yayımladı",
-        "ru": "ВОЗ опубликовала доклад ECBS (TRS 1071) с пересмотренными рекомендациями по биологическим стандартным образцам"
-      },
-      "summary": {
-        "en": "The report updates the 2004 recommendations on preparing and establishing international biological reference standards and lists standards established, replaced or discontinued for vaccines, biotherapeutics, blood products and CGT.",
-        "fa": "این گزارش توصیه‌های سال 2004 دربارهٔ تهیه و تعیین استانداردهای مرجع بیولوژیک بین‌المللی را به‌روز می‌کند و فهرست استانداردهای تعیین‌شده، جایگزین‌شده یا کنارگذاشته‌شده برای واکسن‌ها، داروهای زیستی، فرآورده‌های خونی و درمان‌های سلولی و ژنی را ارائه می‌دهد.",
-        "zh": "报告更新了 2004 年关于国际生物参考标准品制备与建立的建议，并列出疫苗、生物治疗药物、血液制品及细胞和基因治疗领域新建立、替换或停用的标准品。",
-        "tr": "Rapor, uluslararası biyolojik referans standartlarının hazırlanması ve belirlenmesine ilişkin 2004 önerilerini güncelliyor; aşılar, bioterapötikler, kan ürünleri ve hücre-gen tedavileri için oluşturulan, değiştirilen veya kaldırılan standartları listeliyor.",
-        "ru": "Доклад обновляет рекомендации 2004 г. по подготовке и утверждению международных биологических стандартных образцов и перечисляет утверждённые, заменённые или отменённые стандарты для вакцин, биотерапевтических средств, препаратов крови и клеточной и генной терапии."
       }
     }
   ]
