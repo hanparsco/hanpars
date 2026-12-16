@@ -20,7 +20,7 @@ export const portfolioZh = {
     'area-9': { title: '骨骼与代谢', kicker: '骨质疏松', description: '每周一次的双膦酸盐治疗。' },
   } as Record<string, { title: string; kicker: string; description: string }>,
   forms: {
-    'Powder for injection': '注射用无菌粉末', 'Capsule': '胶囊', 'Metered-dose inhaler': '定量吸入气雾剂', 'Gel': '凝胶剂', 'Tablet': '片剂', 'Solution for injection': '注射液', 'Extended-release Tablet': '缓释片',
+    'Powder for injection': '注射用无菌粉末', 'Capsule': '胶囊', 'Metered-dose inhaler': '定量吸入气雾剂', 'Gel': '凝胶剂', 'Tablet': '片剂', 'Sublingual tablet': '舌下片', 'Solution for injection': '注射液', 'Extended-release Tablet': '缓释片',
   } as Record<string, string>,
   origins: { 'India': '印度', 'China': '中国', 'Türkiye': '土耳其', 'Origin on request': '产地可应要求提供' } as Record<string, string>,
   manufacturer: {

@@ -157,5 +157,15 @@
   "slug": "topiramate-50-s",
   "source": "scene: owner 2026-12-13 (Topimol 50 mg, Neutec)",
   "brand": "Topimol"
+ },
+ "Hyoscine-N-butylbromide": {
+  "slug": "hyoscine-butylbromide-s",
+  "source": "scene: owner 2026-12-16 (Butopan 10 mg, GlobalPharma)",
+  "brand": "Butopan"
+ },
+ "Desmopressin (as acetate)": {
+  "slug": "desmopressin-s",
+  "source": "scene: owner 2026-12-16 (Pridesmo 120 mcg, Farmatek)",
+  "brand": "Pridesmo"
  }
 }

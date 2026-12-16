@@ -557,5 +557,16 @@
   "parentFormula": "C4H13NO7P2",
   "parentMw": 249.1,
   "cas": "121268-17-5"
+ },
+ "Desmopressin (as acetate)": {
+  "kind": "salt",
+  "dosed": "Desmopressin acetate",
+  "chembl": "CHEMBL1200556",
+  "parent": "CHEMBL1429",
+  "formula": "C48H68N14O14S2",
+  "mw": 1129.29,
+  "parentFormula": "C46H64N14O12S2",
+  "parentMw": 1069.24,
+  "note": "Synthetic vasopressin analogue (peptide); dosed as the acetate salt."
  }
 }

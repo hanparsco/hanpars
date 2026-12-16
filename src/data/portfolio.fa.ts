@@ -20,7 +20,7 @@ export const portfolioFa = {
     'area-9': { title: 'استخوان و متابولیسم', kicker: 'پوکی استخوان', description: 'بیس‌فسفونات با مصرف هفتگی برای درمان پوکی استخوان.' },
   } as Record<string, { title: string; kicker: string; description: string }>,
   forms: {
-    'Powder for injection': 'پودر برای تهیهٔ محلول تزریقی', 'Capsule': 'کپسول', 'Metered-dose inhaler': 'اسپری استنشاقی (MDI)', 'Gel': 'ژل', 'Tablet': 'قرص', 'Solution for injection': 'محلول تزریقی', 'Extended-release Tablet': 'قرص پیوسته‌رهش',
+    'Powder for injection': 'پودر برای تهیهٔ محلول تزریقی', 'Capsule': 'کپسول', 'Metered-dose inhaler': 'اسپری استنشاقی (MDI)', 'Gel': 'ژل', 'Tablet': 'قرص', 'Sublingual tablet': 'قرص زیرزبانی', 'Solution for injection': 'محلول تزریقی', 'Extended-release Tablet': 'قرص پیوسته‌رهش',
   } as Record<string, string>,
   origins: { 'India': 'هند', 'China': 'چین', 'Türkiye': 'ترکیه', 'Origin on request': 'اعلام مبدأ در صورت درخواست' } as Record<string, string>,
   manufacturer: {

@@ -1245,5 +1245,29 @@
   "formula": "C4H13NO7P2",
   "mw": 249.1,
   "qed": 0.33
+ },
+ "Desmopressin (as acetate)": {
+  "ids": [
+   [
+    "CHEMBL1429",
+    "Desmopressin"
+   ]
+  ],
+  "year": 1978,
+  "type": "Protein",
+  "bbw": true,
+  "prodrug": false,
+  "mech": [
+   {
+    "en": "Vasopressin receptor agonist",
+    "fa": "آگونیست گیرندهٔ وازوپرسین",
+    "zh": "加压素受体激动剂",
+    "tr": "Vazopresin reseptörü agonisti",
+    "ru": "Агонист рецепторов вазопрессина"
+   }
+  ],
+  "formula": "C46H64N14O12S2",
+  "mw": 1069.24,
+  "qed": null
  }
 }

@@ -20,7 +20,7 @@ export const portfolioRu = {
     'area-9': { title: 'Костная ткань и обмен веществ', kicker: 'Остеопороз', description: 'Бисфосфонаты для приёма раз в неделю.' },
   } as Record<string, { title: string; kicker: string; description: string }>,
   forms: {
-    'Powder for injection': 'Порошок для приготовления раствора для инъекций', 'Capsule': 'Капсулы', 'Metered-dose inhaler': 'Аэрозоль для ингаляций дозированный', 'Gel': 'Гель', 'Tablet': 'Таблетки', 'Solution for injection': 'Раствор для инъекций', 'Extended-release Tablet': 'Таблетки с пролонгированным высвобождением',
+    'Powder for injection': 'Порошок для приготовления раствора для инъекций', 'Capsule': 'Капсулы', 'Metered-dose inhaler': 'Аэрозоль для ингаляций дозированный', 'Gel': 'Гель', 'Tablet': 'Таблетки', 'Sublingual tablet': 'Подъязычные таблетки', 'Solution for injection': 'Раствор для инъекций', 'Extended-release Tablet': 'Таблетки с пролонгированным высвобождением',
   } as Record<string, string>,
   origins: { 'India': 'Индия', 'China': 'Китай', 'Türkiye': 'Турция', 'Origin on request': 'По запросу' } as Record<string, string>,
   manufacturer: {

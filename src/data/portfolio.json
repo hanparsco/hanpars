@@ -4,9 +4,9 @@
   "description": "Hospital and specialty medicines registered with the Iran Food and Drug Administration (IFDA) and imported by HANPARS from GMP-certified manufacturers in Türkiye, China and India. Listed by therapeutic area with WHO ATC codes, dosage forms and strengths.",
   "snapshot": "October 2026",
   "counts": {
-    "total": 46,
+    "total": 47,
     "available": 30,
-    "launching": 16,
+    "launching": 17,
     "areas": 9
   },
   "trust": [
@@ -150,6 +150,27 @@
           ],
           "status": "available",
           "statusLabel": "Available in Iran"
+        },
+        {
+          "name": "Desmopressin (as acetate)",
+          "atc": "H01BA02",
+          "formIcons": [
+            {
+              "id": "tablet",
+              "label": "Tablet"
+            }
+          ],
+          "forms": [
+            {
+              "form": "Sublingual tablet",
+              "strength": "120 mcg"
+            }
+          ],
+          "origins": [
+            "Origin on request"
+          ],
+          "status": "registered",
+          "statusLabel": "Launching"
         },
         {
           "name": "Estradiol valerate",

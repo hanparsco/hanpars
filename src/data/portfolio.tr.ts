@@ -20,7 +20,7 @@ export const portfolioTr = {
     'area-9': { title: 'Kemik ve metabolizma', kicker: 'Osteoporoz', description: 'Haftalık bisfosfonat tedavisi.' },
   } as Record<string, { title: string; kicker: string; description: string }>,
   forms: {
-    'Powder for injection': 'Enjeksiyonluk çözelti için toz', 'Capsule': 'Kapsül', 'Metered-dose inhaler': 'Ölçülü dozlu inhaler', 'Gel': 'Jel', 'Tablet': 'Tablet', 'Solution for injection': 'Enjeksiyonluk çözelti', 'Extended-release Tablet': 'Uzatılmış salımlı tablet',
+    'Powder for injection': 'Enjeksiyonluk çözelti için toz', 'Capsule': 'Kapsül', 'Metered-dose inhaler': 'Ölçülü dozlu inhaler', 'Gel': 'Jel', 'Tablet': 'Tablet', 'Sublingual tablet': 'Dilaltı tablet', 'Solution for injection': 'Enjeksiyonluk çözelti', 'Extended-release Tablet': 'Uzatılmış salımlı tablet',
   } as Record<string, string>,
   origins: { 'India': 'Hindistan', 'China': 'Çin', 'Türkiye': 'Türkiye', 'Origin on request': 'Talep üzerine' } as Record<string, string>,
   manufacturer: {
