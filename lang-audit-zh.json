@@ -13,7 +13,7 @@
   }
  },
  "englishLines": {
-  "distinct": 4354,
+  "distinct": 4355,
   "top": [
    "6× ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg :: /zh/fdf/a-z/a, /zh/fdf/a-z/a, /zh/fdf/a-z/a",
    "6× FACTOR VIII / VON WILLEBRAND FACTOR INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERA :: /zh/fdf/a-z/f, /zh/fdf/a-z/f, /zh/fdf/a-z/f",
@@ -110,6 +110,7 @@
    "2× 320 mg/mL 50 mL :: /zh/fdf, /zh/fdf",
    "2× 300 mg/mL 50 mL :: /zh/fdf, /zh/fdf",
    "2× 350 mg/mL 100 mL :: /zh/fdf, /zh/fdf",
+   "2× Desmopressin (as acetate) :: /zh/fdf, /zh/fdf",
    "2× Hydrocortisone (as sodium succinate) :: /zh/fdf, /zh/fdf",
    "2× Escitalopram (as oxalate) :: /zh/fdf, /zh/fdf",
    "2× Quetiapine (as fumarate) :: /zh/fdf, /zh/fdf",
@@ -263,8 +264,7 @@
    "1× Calcium sulfate anhydrous :: /zh/excipient",
    "1× Calcium sulfate dihydrate :: /zh/excipient",
    "1× Caprylic/capric triglyceride/lecithin/alcohol :: /zh/excipient",
-   "1× Caprylic/capric/succinic triglyceride :: /zh/excipient",
-   "1× Carbomer copolymer type A (allyl pentaerythritol crosslinked) :: /zh/excipient"
+   "1× Caprylic/capric/succinic triglyceride :: /zh/excipient"
   ]
  }
 }

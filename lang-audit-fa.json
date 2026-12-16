@@ -69,7 +69,7 @@
   }
  },
  "englishLines": {
-  "distinct": 4372,
+  "distinct": 4373,
   "top": [
    "6× ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg :: /fa/fdf/a-z/a, /fa/fdf/a-z/a, /fa/fdf/a-z/a",
    "6× FACTOR VIII / VON WILLEBRAND FACTOR INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERA :: /fa/fdf/a-z/f, /fa/fdf/a-z/f, /fa/fdf/a-z/f",
@@ -165,6 +165,7 @@
    "2× 320 mg/mL 50 mL :: /fa/fdf, /fa/fdf",
    "2× 300 mg/mL 50 mL :: /fa/fdf, /fa/fdf",
    "2× 350 mg/mL 100 mL :: /fa/fdf, /fa/fdf",
+   "2× Desmopressin (as acetate) :: /fa/fdf, /fa/fdf",
    "2× Hydrocortisone (as sodium succinate) :: /fa/fdf, /fa/fdf",
    "2× Escitalopram (as oxalate) :: /fa/fdf, /fa/fdf",
    "2× Quetiapine (as fumarate) :: /fa/fdf, /fa/fdf",
@@ -319,8 +320,7 @@
    "1× Caprylic/capric triglyceride/lecithin/alcohol :: /fa/excipient",
    "1× Caprylic/capric/succinic triglyceride :: /fa/excipient",
    "1× Carbomer copolymer type A (allyl pentaerythritol crosslinked) :: /fa/excipient",
-   "1× Carbomer copolymer type B (allyl pentaerythritol crosslinked) :: /fa/excipient",
-   "1× Carbomer copolymer type C (allyl pentaerythritol crosslinked) :: /fa/excipient"
+   "1× Carbomer copolymer type B (allyl pentaerythritol crosslinked) :: /fa/excipient"
   ]
  }
 }

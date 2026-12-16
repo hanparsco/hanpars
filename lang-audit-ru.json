@@ -81,7 +81,7 @@
   }
  },
  "englishLines": {
-  "distinct": 4366,
+  "distinct": 4367,
   "top": [
    "6× ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg :: /ru/fdf/a-z/a, /ru/fdf/a-z/a, /ru/fdf/a-z/a",
    "6× FACTOR VIII / VON WILLEBRAND FACTOR INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERA :: /ru/fdf/a-z/f, /ru/fdf/a-z/f, /ru/fdf/a-z/f",
@@ -182,6 +182,7 @@
    "2× 320 mg/mL 50 mL :: /ru/fdf, /ru/fdf",
    "2× 300 mg/mL 50 mL :: /ru/fdf, /ru/fdf",
    "2× 350 mg/mL 100 mL :: /ru/fdf, /ru/fdf",
+   "2× Desmopressin (as acetate) :: /ru/fdf, /ru/fdf",
    "2× Hydrocortisone (as sodium succinate) :: /ru/fdf, /ru/fdf",
    "2× Escitalopram (as oxalate) :: /ru/fdf, /ru/fdf",
    "2× Quetiapine (as fumarate) :: /ru/fdf, /ru/fdf",
@@ -331,8 +332,7 @@
    "1× Calcium phosphate, dibasic dihydrate :: /ru/excipient",
    "1× Calcium phosphate, dibasic monohydrate :: /ru/excipient",
    "1× Calcium phosphate, monobasic, anhydrous :: /ru/excipient",
-   "1× Calcium phosphate, tribasic :: /ru/excipient",
-   "1× Calcium sulfate anhydrous :: /ru/excipient"
+   "1× Calcium phosphate, tribasic :: /ru/excipient"
   ]
  }
 }
