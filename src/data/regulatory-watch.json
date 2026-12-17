@@ -1,26 +1,26 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "items": [
     {
-      "id": "20261216-mfds-advanced-biopharma-rule-closing",
+      "id": "20261216-pmda-ich-e2d-r1-japan",
       "date": "2026-12-16",
-      "agency": "MFDS",
-      "tag": "closing",
-      "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44316",
+      "agency": "PMDA · MHLW",
+      "tag": "final",
+      "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0024.html",
       "title": {
-        "en": "MFDS consultation on advanced biopharmaceutical fee changes closes 16 December",
-        "fa": "مهلت نظرخواهی MFDS دربارهٔ اصلاح تعرفه‌های فرآورده‌های زیستی پیشرفته 16 دسامبر پایان می‌یابد",
-        "zh": "MFDS 先进生物药品收费修订意见征集 12 月 16 日截止",
-        "tr": "MFDS’nin ileri biyofarmasötik ücret değişikliği istişaresi 16 Aralık’ta kapanıyor",
-        "ru": "Консультация MFDS по изменению сборов для передовых биофармацевтических препаратов завершается 16 декабря"
+        "en": "Japan implements ICH E2D(R1) on post-approval individual case safety reports",
+        "fa": "ژاپن رهنمود ICH E2D(R1) دربارهٔ گزارش‌های موردی ایمنی پس از تأیید را اجرایی کرد",
+        "zh": "日本实施 ICH E2D(R1) 上市后个例安全性报告指导原则",
+        "tr": "Japonya, ruhsat sonrası bireysel olgu güvenlilik raporlarına ilişkin ICH E2D(R1)’i uygulamaya aldı",
+        "ru": "Япония вводит ICH E2D(R1) по пострегистрационным индивидуальным сообщениям о безопасности"
       },
       "summary": {
-        "en": "Notice 2026-533 would raise and restructure application fees for advanced biopharmaceuticals other than new drugs (Annex 4); comments go through Korea's lawmaking portal or the Biopharmaceutical Policy Division.",
-        "fa": "طبق اطلاعیهٔ 2026-533، تعرفهٔ درخواست‌ها برای فرآورده‌های زیستی پیشرفته به‌جز داروهای جدید (پیوست 4) افزایش یافته و ساختار آن بازتنظیم می‌شود؛ نظرات از طریق درگاه قانون‌گذاری کره یا ادارهٔ سیاست‌گذاری فرآورده‌های زیستی پذیرفته می‌شود.",
-        "zh": "第 2026-533 号公告拟上调并调整新药以外先进生物药品的申请收费（附表 4）；意见可通过韩国立法门户网站或生物药品政策科提交。",
-        "tr": "2026-533 sayılı duyuru, yeni ilaçlar dışındaki ileri biyofarmasötiklerin başvuru ücretlerini artırıp yeniden düzenliyor (Ek 4); görüşler Kore mevzuat portalı veya Biyofarmasötik Politika Birimi aracılığıyla iletiliyor.",
-        "ru": "Уведомление 2026-533 предусматривает повышение и пересмотр сборов за заявки на передовые биофармацевтические препараты, кроме новых лекарств (приложение 4); комментарии принимаются через законодательный портал Кореи или Отдел биофармацевтической политики."
+        "en": "An MHLW notification of 11 December adopts E2D(R1), adding rules for solicited reports from patient-support and market-research programmes and for screening digital platforms; it replaces the 2005 notice.",
+        "fa": "ابلاغیهٔ 11 دسامبر MHLW رهنمود E2D(R1) را جایگزین ابلاغیهٔ سال 2005 می‌کند و قواعدی برای گزارش‌های حاصل از برنامه‌های حمایت از بیمار و پژوهش بازار و نیز پایش بسترهای دیجیتال در نظر می‌گیرد.",
+        "zh": "MHLW 12 月 11 日发布通知采纳 E2D(R1)，新增患者支持和市场调研项目中主动收集报告以及数字平台筛查的规则，并取代 2005 年通知。",
+        "tr": "MHLW’nin 11 Aralık tarihli bildirimi E2D(R1)’i benimsiyor; hasta destek ve pazar araştırması programlarından gelen talep edilmiş raporlar ile dijital platform taramasına kurallar ekliyor ve 2005 tarihli bildirimin yerini alıyor.",
+        "ru": "Уведомление MHLW от 11 декабря вводит E2D(R1): добавлены правила для запрошенных сообщений из программ поддержки пациентов и маркетинговых исследований и для мониторинга цифровых платформ; документ заменяет уведомление 2005 года."
       }
     },
     {
