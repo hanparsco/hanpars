@@ -1,22 +1,13 @@
 {
- "updated": "2026-12-17T01:36:43Z",
+ "updated": "2026-12-17T23:53:08Z",
  "global": [
   {
-   "title": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
-   "url": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
+   "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+   "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
    "source": "Endpoints News",
-   "date": "2026-12-15",
-   "summary": "The obesity therapy whose disappointing Phase 3 results were responsible for wiping roughly $100 billion off Novo’s market cap will soon get an approval decision from the FDA. The verdict for CagriSema is expected to ...",
-   "image": "/news/g-e29db6b521.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Generics, API to remain tariff exempted under Indo-US trade pact",
-   "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/generics-api-to-remain-tariff-exempted-under-indo-us-trade-pact/136760827",
-   "source": "ETPharma",
-   "date": "2026-12-15",
-   "summary": "Generics, API to remain tariff exempted under Indo-US trade pact ETPharma",
-   "image": "/news/g-b1ba0f1dba.jpg",
+   "date": "2026-12-17",
+   "summary": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ...",
+   "image": "/news/g-26eba86a4e.jpg",
    "kind": "news"
   },
   {
@@ -27,16 +18,25 @@
    "summary": "Record approvals and billions in market share gains in 2026 are colliding with warnings that the pricing model behind them may not survive its own success.",
    "image": "/news/g-2d33c8ce4e.jpg",
    "kind": "news"
+  },
+  {
+   "title": "New FDA commissioner Brenner could spell vaccine politicisation return",
+   "url": "https://www.pharmaceutical-technology.com/news/fda-commissioner-sara-brenner-vaccine-politicisation-return/",
+   "source": "Pharmaceutical Technology",
+   "date": "2026-12-17",
+   "summary": "MAHA ally Brenner has held several roles across the White House the FDA and the HHS, and was previously involved in delaying the approval of Novavax’s Covid-19 vaccine.",
+   "image": "/news/g-bd52caba3f.jpg",
+   "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Edigene's Trispecific T-Cell Engager EDP004 Wins China NMPA Approval for Relapsed/Refractory Multiple Myeloma Clinical Trial",
-   "url": "https://finance.biggo.com/news/e2323a95-6bb1-4a81-bf73-a35c0acb0e20",
-   "source": "BigGo Finance",
-   "date": "2026-12-16",
-   "summary": "Edigene's Trispecific T-Cell Engager EDP004 Wins China NMPA Approval for Relapsed/Refractory Multiple Myeloma Clinical Trial BigGo Finance",
-   "image": "/news/c-ad33c9c210.jpg",
+   "title": "Gyre's CONPRAY Approved by NMPA for CHB-Associated Liver Fibrosis in China",
+   "url": "https://www.briefs.co/news/gyre-s-conpray-approved-by-nmpa-for-chb-associated-liver-fib/",
+   "source": "Briefs Finance",
+   "date": "2026-12-17",
+   "summary": "Gyre's CONPRAY Approved by NMPA for CHB-Associated Liver Fibrosis in China Briefs Finance",
+   "image": "/news/c-d0fce7cb6f.jpg",
    "kind": "news"
   },
   {
