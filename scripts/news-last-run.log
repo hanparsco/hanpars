@@ -1,32 +1,32 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! Google News: HTTP Error 429: Too Many Requests
   ! Fierce Pharma: HTTP Error 403: Forbidden
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 42 items
+  Google News: 41 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
+  Google News: 58 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 42 items
+  Google News: 41 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 57 items
+  Google News: 58 items
   Google News: 56 items
-  Google News: 1 items
+  Google News: 2 items
   Google News: 49 items
-  Google News: 52 items
+  Google News: 57 items
 global
   - Endpoints News | 'Wegovy Plus'? Novo may lean into branding for CagriSema launch | img
-  - Pharmaceutical Executive | Pharmaceutical Executive Daily: Sobi Appoints Tolga Tanguler as CEO | img
-  - TradingView | LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin  | img
+  - ETPharma | Generics, API to remain tariff exempted under Indo-US trade pact | img
+  - Pharmaceutical Executive | Biosimilars: Turning Point or Ceiling? | img
 china
-  - pharma.economictimes.indiatimes.com | Beyond production incentives: Breaking the API dependence on China | img
+  - BigGo Finance | Edigene's Trispecific T-Cell Engager EDP004 Wins China NMPA Approval f | img
+  - ETPharma | Beyond production incentives: Breaking the API dependence on China | img
   - The Manila Times | Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2 | img
-  - 파이낸셜뉴스 | Classys' Volnewmer Receives Class III Medical Device Approval from Chi | img

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:40:52Z",
+ "updated": "2026-12-17T01:36:43Z",
  "global": [
   {
    "title": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
@@ -11,31 +11,40 @@
    "kind": "news"
   },
   {
-   "title": "Pharmaceutical Executive Daily: Sobi Appoints Tolga Tanguler as CEO",
-   "url": "https://www.pharmexec.com/view/daily-sobi-appoints-tolga-tanguler-ceo",
-   "source": "Pharmaceutical Executive",
-   "date": "2026-12-14",
-   "summary": "Sobi names Tolga Tanguler its next CEO, AstraZeneca reportedly nears a roughly $10 billion deal to acquire Rhythm Pharmaceuticals, and InFlaRx's Niels Riedemann explains the company's pivot to prioritize izicopan in ANCA-associated vasculitis and renal disease.",
-   "image": "/news/g-f3cbb25de0.jpg",
+   "title": "Generics, API to remain tariff exempted under Indo-US trade pact",
+   "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/generics-api-to-remain-tariff-exempted-under-indo-us-trade-pact/136760827",
+   "source": "ETPharma",
+   "date": "2026-12-15",
+   "summary": "Generics, API to remain tariff exempted under Indo-US trade pact ETPharma",
+   "image": "/news/g-b1ba0f1dba.jpg",
    "kind": "news"
   },
   {
-   "title": "LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin Testing Following EMA Approval",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA56SHX2:0-leo-pharma-and-charles-river-mark-milestone-for-recombinant-endotoxin-testing-following-ema-approval/",
-   "source": "TradingView",
-   "date": "2026-12-15",
-   "summary": "LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin Testing Following EMA Approval TradingView",
-   "image": "/news/g-dbe6683370.jpg",
+   "title": "Biosimilars: Turning Point or Ceiling?",
+   "url": "https://www.pharmexec.com/view/biosimilars-turning-point-or-ceiling-",
+   "source": "Pharmaceutical Executive",
+   "date": "2026-12-16",
+   "summary": "Record approvals and billions in market share gains in 2026 are colliding with warnings that the pricing model behind them may not survive its own success.",
+   "image": "/news/g-2d33c8ce4e.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
+   "title": "Edigene's Trispecific T-Cell Engager EDP004 Wins China NMPA Approval for Relapsed/Refractory Multiple Myeloma Clinical Trial",
+   "url": "https://finance.biggo.com/news/e2323a95-6bb1-4a81-bf73-a35c0acb0e20",
+   "source": "BigGo Finance",
+   "date": "2026-12-16",
+   "summary": "Edigene's Trispecific T-Cell Engager EDP004 Wins China NMPA Approval for Relapsed/Refractory Multiple Myeloma Clinical Trial BigGo Finance",
+   "image": "/news/c-ad33c9c210.jpg",
+   "kind": "news"
+  },
+  {
    "title": "Beyond production incentives: Breaking the API dependence on China",
    "url": "https://pharma.economictimes.indiatimes.com/amp/news/pharma-industry/beyond-production-incentives-breaking-the-api-dependence-on-china/136757783",
-   "source": "pharma.economictimes.indiatimes.com",
+   "source": "ETPharma",
    "date": "2026-12-15",
-   "summary": "Beyond production incentives: Breaking the API dependence on China pharma.economictimes.indiatimes.com",
+   "summary": "Beyond production incentives: Breaking the API dependence on China ETPharma",
    "image": "/news/c-29f5f3ef17.jpg",
    "kind": "news"
   },
@@ -46,15 +55,6 @@
    "date": "2026-12-15",
    "summary": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer The Manila Times",
    "image": "/news/c-604fb82d2e.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Classys' Volnewmer Receives Class III Medical Device Approval from China's NMPA",
-   "url": "https://en.fnnews.com/news/202612141450287429",
-   "source": "파이낸셜뉴스",
-   "date": "2026-12-14",
-   "summary": "Classys' Volnewmer Receives Class III Medical Device Approval from China's NMPA 파이낸셜뉴스",
-   "image": "/news/c-2928b90381.jpg",
    "kind": "news"
   }
  ]
