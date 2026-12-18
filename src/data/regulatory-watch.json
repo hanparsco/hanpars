@@ -1,7 +1,70 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "items": [
+    {
+      "id": "20261217-nmpa-ich-e14-s7b-qa-r1",
+      "date": "2026-12-17",
+      "agency": "NMPA",
+      "tag": "final",
+      "url": "https://www.nmpa.gov.cn/xxgk/ggtg/zhggtg/",
+      "title": {
+        "en": "NMPA adopts ICH E14/S7B Q&A (R1) on QT prolongation and proarrhythmic risk",
+        "fa": "NMPA پرسش و پاسخ ICH E14/S7B (R1) دربارهٔ طولانی‌شدن QT و خطر آریتمی را پذیرفت",
+        "zh": "NMPA 采纳 ICH E14/S7B 问答（R1），涉及 QT 间期延长与致心律失常风险",
+        "tr": "NMPA, QT uzaması ve proaritmik riske ilişkin ICH E14/S7B S&C (R1) belgesini benimsedi",
+        "ru": "NMPA вводит ICH E14/S7B «Вопросы и ответы» (R1) по удлинению QT и проаритмическому риску"
+      },
+      "summary": {
+        "en": "Announcement 2026 No. 123 brings into force the revised Q&A on integrated clinical and nonclinical QT/proarrhythmia assessment, following a CDE consultation earlier this year.",
+        "fa": "اطلاعیهٔ شمارهٔ 123 سال 2026، پس از نظرخواهی CDE در اوایل سال، پرسش و پاسخ بازنگری‌شده دربارهٔ ارزیابی یکپارچهٔ بالینی و غیربالینی QT و خطر آریتمی را لازم‌الاجرا می‌کند.",
+        "zh": "2026 年第 123 号公告在 CDE 年内征求意见后，正式实施关于临床与非临床 QT/致心律失常风险综合评价的修订版问答。",
+        "tr": "2026/123 sayılı duyuru, yıl başında CDE’nin yürüttüğü görüş alma sürecinin ardından klinik ve klinik dışı QT/proaritmi değerlendirmesine ilişkin revize S&C’yi yürürlüğe koyuyor.",
+        "ru": "Объявление № 123 (2026) вводит в действие пересмотренные «Вопросы и ответы» по интегрированной клинической и доклинической оценке QT и проаритмического риска после консультации CDE в начале года."
+      }
+    },
+    {
+      "id": "20261217-mfds-ich-m14-rwd-safety-guidance",
+      "date": "2026-12-17",
+      "agency": "MFDS",
+      "tag": "final",
+      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16052",
+      "title": {
+        "en": "MFDS issues guidance adopting ICH M14 for real-world-data safety studies",
+        "fa": "MFDS رهنمود مبتنی بر ICH M14 برای مطالعات ایمنی با داده‌های دنیای واقعی را منتشر کرد",
+        "zh": "MFDS 发布采纳 ICH M14 的真实世界数据安全性研究指南",
+        "tr": "MFDS, gerçek dünya verisiyle güvenlilik çalışmaları için ICH M14’ü benimseyen kılavuz yayımladı",
+        "ru": "MFDS выпустило руководство на основе ICH M14 по исследованиям безопасности с реальными данными"
+      },
+      "summary": {
+        "en": "The guidance sets principles for planning, analysing and reporting non-interventional pharmacoepidemiological studies that use real-world data to assess medicine safety.",
+        "fa": "این رهنمود اصول طراحی، تحلیل و گزارش مطالعات فارماکواپیدمیولوژیک غیرمداخله‌ای را که برای ارزیابی ایمنی دارو از داده‌های دنیای واقعی استفاده می‌کنند، تعیین می‌کند.",
+        "zh": "该指南规定了利用真实世界数据评估药品安全性的非干预性药物流行病学研究在设计、分析和报告方面的原则。",
+        "tr": "Kılavuz, ilaç güvenliliğini değerlendirmek için gerçek dünya verisi kullanan girişimsel olmayan farmakoepidemiyolojik çalışmaların planlanması, analizi ve raporlanmasına ilişkin ilkeleri belirliyor.",
+        "ru": "Руководство устанавливает принципы планирования, анализа и представления неинтервенционных фармакоэпидемиологических исследований, использующих реальные данные для оценки безопасности."
+      }
+    },
+    {
+      "id": "20261216-ema-biosimilar-qa",
+      "date": "2026-12-16",
+      "agency": "EMA",
+      "tag": "final",
+      "url": "https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products",
+      "title": {
+        "en": "EMA biosimilar Q&A: most biosimilar mAbs can skip a comparative efficacy trial",
+        "fa": "پرسش و پاسخ EMA: بیشتر آنتی‌بادی‌های مونوکلونال بیوسیمیلار از کارآزمایی اثربخشی مقایسه‌ای معاف‌اند",
+        "zh": "EMA 生物类似药问答：多数单抗生物类似药可免做比较性疗效试验",
+        "tr": "EMA biyobenzer S&C: biyobenzer mAb’lerin çoğu karşılaştırmalı etkililik çalışmasından muaf tutulabilir",
+        "ru": "Вопросы и ответы EMA: для большинства биоаналогов mAb сравнительное исследование эффективности не требуется"
+      },
+      "summary": {
+        "en": "EMA's first Q&A page on biosimilars says that, under the tailored clinical approach, most biosimilar monoclonal antibodies can normally omit an efficacy trial, with product-specific justification in the MAA.",
+        "fa": "نخستین صفحهٔ پرسش و پاسخ EMA دربارهٔ بیوسیمیلارها تصریح می‌کند که در رویکرد بالینی متناسب‌سازی‌شده، معمولاً می‌توان برای بیشتر آنتی‌بادی‌های مونوکلونال بیوسیمیلار از کارآزمایی اثربخشی صرف‌نظر کرد، مشروط به ارائهٔ توجیه اختصاصی فرآورده در درخواست مجوز.",
+        "zh": "EMA 首个生物类似药问答页面指出，按照定制化临床策略，多数单克隆抗体生物类似药通常可不开展疗效试验，但须在上市申请中提供针对具体产品的论证。",
+        "tr": "EMA’nın biyobenzerlere ilişkin ilk S&C sayfası, uyarlanmış klinik yaklaşım çerçevesinde biyobenzer monoklonal antikorların çoğunun, ruhsat başvurusunda ürüne özgü gerekçe sunulması koşuluyla, etkililik çalışması olmadan ilerleyebileceğini belirtiyor.",
+        "ru": "Первая страница EMA с вопросами и ответами о биоаналогах указывает, что при адаптированном клиническом подходе для большинства биоаналогов моноклональных антител исследование эффективности обычно не требуется при обосновании в заявке."
+      }
+    },
     {
       "id": "20261216-pmda-ich-e2d-r1-japan",
       "date": "2026-12-16",
@@ -45,87 +108,24 @@
       }
     },
     {
-      "id": "20261214-mhra-mrna-cancer-immunotherapies",
-      "date": "2026-12-14",
-      "agency": "MHRA",
+      "id": "20261215-ec-edqm-endotoxin-5-1-10-rfc",
+      "date": "2026-12-15",
+      "agency": "EDQM · Ph. Eur.",
       "tag": "final",
-      "url": "https://www.gov.uk/government/publications/individualised-mrna-cancer-immunotherapies",
+      "url": "https://www.edqm.eu/en/-/revised-general-chapter-5.1.10.-guidelines-for-using-the-test-for-bacterial-endotoxins-soon-to-be-published-in-the-ph.-eur.",
       "title": {
-        "en": "MHRA finalises guidance on individualised mRNA cancer immunotherapies",
-        "fa": "MHRA رهنمود نهایی ایمنی‌درمانی‌های شخصی‌سازی‌شدهٔ mRNA برای سرطان را منتشر کرد",
-        "zh": "MHRA 发布个体化 mRNA 肿瘤免疫治疗最终指南",
-        "tr": "MHRA, kişiye özel mRNA kanser immünoterapileri kılavuzunu kesinleştirdi",
-        "ru": "MHRA утвердило окончательное руководство по индивидуализированной мРНК-иммунотерапии рака"
+        "en": "Ph. Eur. revises endotoxin chapter 5.1.10 to add recombinant factor C",
+        "fa": "فارماکوپهٔ اروپا فصل 5.1.10 آزمون اندوتوکسین را با افزودن روش فاکتور C نوترکیب بازنگری کرد",
+        "zh": "《欧洲药典》修订内毒素通则 5.1.10，新增重组 C 因子法",
+        "tr": "Ph. Eur., endotoksin bölümü 5.1.10’u rekombinant faktör C yöntemini ekleyerek revize etti",
+        "ru": "Ph. Eur. пересмотрела главу 5.1.10 по эндотоксинам, добавив рекомбинантный фактор C"
       },
       "summary": {
-        "en": "The framework sets expectations for classification, AI-assisted neoantigen selection under GMP, quality, non-clinical, clinical and post-authorisation work, and confirms a single marketing authorisation can cover a patient-specific active component.",
-        "fa": "این چارچوب الزامات طبقه‌بندی، انتخاب نئوآنتی‌ژن با کمک هوش مصنوعی در چارچوب GMP، کیفیت، مطالعات غیربالینی و بالینی و مرحلهٔ پس از صدور مجوز را مشخص می‌کند و تصریح دارد که یک مجوز بازاریابی می‌تواند جزء فعال اختصاصی هر بیمار را نیز پوشش دهد.",
-        "zh": "该框架明确了产品分类、在 GMP 下借助 AI 进行新抗原筛选、质量、非临床、临床及上市后的要求，并确认单一上市许可可涵盖患者特异性活性成分。",
-        "tr": "Çerçeve; sınıflandırma, GMP kapsamında yapay zekâ destekli neoantijen seçimi, kalite, klinik dışı, klinik ve ruhsat sonrası beklentileri belirliyor ve hastaya özgü etkin bileşenin tek bir pazarlama izniyle kapsanabileceğini teyit ediyor.",
-        "ru": "Документ определяет требования к классификации, отбору неоантигенов с помощью ИИ в условиях GMP, качеству, доклиническим, клиническим и пострегистрационным данным и подтверждает, что одно регистрационное удостоверение может охватывать пациент-специфичный активный компонент."
-      }
-    },
-    {
-      "id": "20261214-who-pq-semaglutide-first-btp",
-      "date": "2026-12-14",
-      "agency": "WHO · PQ",
-      "tag": "approval",
-      "url": "https://extranet.who.int/prequal/news/first-semaglutide-biotherapeutic-products-indicated-management-diabetes-prequalified",
-      "title": {
-        "en": "WHO prequalifies its first semaglutide products via the abridged biotherapeutic route",
-        "fa": "WHO نخستین فرآورده‌های semaglutide را از مسیر خلاصهٔ پیش‌صلاحیت داروهای زیستی تأیید کرد",
-        "zh": "WHO 通过简化生物治疗产品路径首次预认证 semaglutide 产品",
-        "tr": "WHO, ilk semaglutide ürünlerini kısaltılmış biyoterapötik yoluyla ön yeterlilik listesine aldı",
-        "ru": "ВОЗ впервые преквалифицировала препараты semaglutide по сокращённой процедуре для биотерапевтических средств"
-      },
-      "summary": {
-        "en": "Seven semaglutide pre-filled syringe and pen presentations (0.25–2 mg) were prequalified by relying on EMA authorisations plus transport validation and an RMP addendum – the first GLP-1 in WHO's biotherapeutic stream.",
-        "fa": "هفت شکل عرضهٔ semaglutide در سرنگ و قلم ازپیش‌پرشده (0.25 تا 2 میلی‌گرم) با اتکا به مجوزهای EMA، به‌همراه اعتبارسنجی حمل و پیوست برنامهٔ مدیریت خطر (RMP)، پیش‌صلاحیت گرفتند؛ این نخستین GLP-1 در مسیر داروهای زیستی WHO است.",
-        "zh": "七种 semaglutide 预充式注射器和注射笔规格（0.25–2 mg）依托 EMA 上市许可，并补充运输验证和 RMP 附录后获得预认证，是 WHO 生物治疗产品通道中的首个 GLP-1。",
-        "tr": "Yedi semaglutide kullanıma hazır şırınga ve kalem sunumu (0,25–2 mg), EMA ruhsatlarına dayanılarak, taşıma validasyonu ve RMP ekiyle ön yeterlilik aldı; WHO biyoterapötik akışındaki ilk GLP-1 oldu.",
-        "ru": "Семь форм semaglutide в предзаполненных шприцах и шприц-ручках (0,25–2 мг) преквалифицированы с опорой на регистрации EMA, валидацию транспортировки и дополнение к RMP — первый GLP-1 в биотерапевтическом направлении ВОЗ."
-      }
-    },
-    {
-      "id": "20261211-ec-critical-medicines-act-adopted",
-      "date": "2026-12-11",
-      "agency": "EU Council",
-      "tag": "final",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
-      "title": {
-        "en": "EU Council gives final approval to the Critical Medicines Act",
-        "fa": "شورای اتحادیهٔ اروپا قانون داروهای حیاتی (Critical Medicines Act) را به‌طور نهایی تصویب کرد",
-        "zh": "欧盟理事会最终通过《关键药品法案》（Critical Medicines Act）",
-        "tr": "AB Konseyi Kritik İlaçlar Yasası’na (Critical Medicines Act) nihai onay verdi",
-        "ru": "Совет ЕС окончательно утвердил Закон о критически важных лекарствах (Critical Medicines Act)"
-      },
-      "summary": {
-        "en": "The regulation targets supply security through diversified supply chains, joint and collaborative procurement and support for EU manufacturing of critical medicines and APIs; it enters into force after publication in the Official Journal.",
-        "fa": "این مقررات با تنوع‌بخشی به زنجیرهٔ تأمین، خرید مشترک و هماهنگ، و حمایت از تولید داروهای حیاتی و مواد مؤثرهٔ دارویی در اتحادیهٔ اروپا، امنیت تأمین را هدف گرفته است و پس از انتشار در روزنامهٔ رسمی اتحادیه لازم‌الاجرا می‌شود.",
-        "zh": "该法规通过供应链多元化、联合及协作采购以及支持欧盟本土生产关键药品和原料药来保障供应安全，将在《欧盟官方公报》发布后生效。",
-        "tr": "Düzenleme; tedarik zincirlerinin çeşitlendirilmesi, ortak ve iş birliğine dayalı alımlar ile kritik ilaç ve etkin maddelerin AB’de üretiminin desteklenmesi yoluyla arz güvenliğini hedefliyor; Resmî Gazete’de yayımlanmasının ardından yürürlüğe girecek.",
-        "ru": "Регламент направлен на надёжность поставок за счёт диверсификации цепочек снабжения, совместных закупок и поддержки производства критически важных лекарств и АФИ в ЕС; он вступит в силу после публикации в Официальном журнале."
-      }
-    },
-    {
-      "id": "20261211-ema-ich-q1-step5",
-      "date": "2026-12-11",
-      "agency": "EMA · CHMP",
-      "tag": "final",
-      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf",
-      "title": {
-        "en": "EMA publishes final consolidated ICH Q1 stability guideline, replacing Q1A–Q1F and Q5C",
-        "fa": "EMA نسخهٔ نهایی و یکپارچهٔ رهنمود پایداری ICH Q1 را منتشر کرد؛ جایگزین Q1A تا Q1F و Q5C",
-        "zh": "EMA 发布最终版整合 ICH Q1 稳定性指导原则，取代 Q1A–Q1F 及 Q5C",
-        "tr": "EMA, Q1A–Q1F ve Q5C’nin yerini alan birleşik ICH Q1 stabilite kılavuzunun nihai metnini yayımladı",
-        "ru": "EMA опубликовало окончательное сводное руководство ICH Q1 по стабильности взамен Q1A–Q1F и Q5C"
-      },
-      "summary": {
-        "en": "Adopted by CHMP on 10 December and applying from 10 June 2027, the single guideline covers chemical and biological substances and products, including vaccines, biosimilars and ATMPs, plus in-use stability and lifecycle changes.",
-        "fa": "این رهنمود واحد که CHMP در 10 دسامبر تصویب کرد و از 10 ژوئن 2027 اجرا می‌شود، مواد و فرآورده‌های شیمیایی و بیولوژیک، از جمله واکسن‌ها، بیوسیمیلارها و ATMPها را در بر می‌گیرد و پایداری حین مصرف و تغییرات چرخهٔ عمر را نیز پوشش می‌دهد.",
-        "zh": "该指导原则由 CHMP 于 12 月 10 日通过，自 2027 年 6 月 10 日起实施，统一涵盖化学及生物原料药和制剂（含疫苗、生物类似药和 ATMP），并包括使用中稳定性及生命周期变更内容。",
-        "tr": "CHMP tarafından 10 Aralık’ta kabul edilen ve 10 Haziran 2027’den itibaren uygulanacak tek kılavuz; aşılar, biyobenzerler ve ATMP’ler dahil kimyasal ve biyolojik madde ve ürünleri, kullanım sırası stabilite ve yaşam döngüsü değişikliklerini kapsıyor.",
-        "ru": "Единое руководство, принятое CHMP 10 декабря и применяемое с 10 июня 2027 г., охватывает химические и биологические субстанции и препараты, включая вакцины, биоаналоги и ВТЛП, а также стабильность при использовании и изменения жизненного цикла."
+        "en": "The revised chapter adds the rFC method, separates lysate-specific provisions and lets recombinant reagents replace monograph methods. It appears in Ph. Eur. 14.1 and applies from 1 January 2028.",
+        "fa": "فصل بازنگری‌شده روش rFC را اضافه می‌کند، الزامات ویژهٔ لیزات را جدا می‌سازد و جایگزینی روش‌های مندرج در مونوگراف‌ها با معرف‌های نوترکیب را مجاز می‌داند. این متن در ویرایش 14.1 منتشر و از 1 ژانویهٔ 2028 اجرا می‌شود.",
+        "zh": "修订后的通则新增 rFC 方法，将鲎试剂专属条款单列，并允许以重组试剂替代各论规定的方法；将收载于 Ph. Eur. 14.1，自 2028 年 1 月 1 日起实施。",
+        "tr": "Revize bölüm rFC yöntemini ekliyor, lizata özgü hükümleri ayırıyor ve monograf yöntemlerinin yerine rekombinant reaktiflerin kullanılmasına izin veriyor. Ph. Eur. 14.1’de yer alacak ve 1 Ocak 2028’den itibaren uygulanacak.",
+        "ru": "Пересмотренная глава добавляет метод rFC, выделяет положения для лизатов и допускает замену методов монографий рекомбинантными реагентами; войдёт в Ph. Eur. 14.1 и применяется с 1 января 2028 г."
       }
     }
   ]
