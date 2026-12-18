@@ -41,7 +41,7 @@
   regulatory watch as of 2026-12-18: 6 items
   news updated 2026-12-17T23:53:08Z
   WARN 412 [watch] https://www.nmpa.gov.cn/xxgk/ggtg/zhggtg/
-  ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16052
+  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16052
   ok  200 [watch] https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products
   ok  200 [watch] https://www.pmda.go.jp/int-activities/int-harmony/ich/0024.html
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
@@ -53,5 +53,5 @@
   ok  200 [news] https://pharma.economictimes.indiatimes.com/amp/news/pharma-industry/beyond-production-incentives-breaking-the-api-dependence-on-china/136757783
   ok  200 [news] https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/mabwell-receives-nmpa-approval-for-phase-ii-trial-of-nectin-4-adc-9mw2821-in-combination-with-other-anti-tumor-drugs-and-concurrent-chemoradiotherapy-for-cervical-cancer/2490139
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  1 external link warning(s)
+  2 external link warning(s)
 == result: OK
