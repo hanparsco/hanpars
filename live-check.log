@@ -34,22 +34,22 @@
   200 https://hanpars.com/sitemap-ru-api.xml: 1502 URLs
   total 27090 URLs, 27090 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 896 alternates
+  checked 200 pages and 891 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-17: 6 items
-  news updated 2026-12-17T01:36:43Z
+  news updated 2026-12-17T23:53:08Z
   ok  200 [watch] https://www.pmda.go.jp/int-activities/int-harmony/ich/0024.html
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
   ok  200 [watch] https://www.gov.uk/government/publications/individualised-mrna-cancer-immunotherapies
   ok  200 [watch] https://extranet.who.int/prequal/news/first-semaglutide-biotherapeutic-products-indicated-management-diabetes-prequalified
   blocked 403 [watch] https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf
-  ok  200 [news] https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/
-  ok  200 [news] https://pharma.economictimes.indiatimes.com/news/pharma-industry/generics-api-to-remain-tariff-exempted-under-indo-us-trade-pact/136760827
+  ok  200 [news] https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/
   ok  200 [news] https://www.pharmexec.com/view/biosimilars-turning-point-or-ceiling-
-  ok  200 [news] https://finance.biggo.com/news/e2323a95-6bb1-4a81-bf73-a35c0acb0e20
+  ok  200 [news] https://www.pharmaceutical-technology.com/news/fda-commissioner-sara-brenner-vaccine-politicisation-return/
+  ok  200 [news] https://www.briefs.co/news/gyre-s-conpray-approved-by-nmpa-for-chb-associated-liver-fib/
   ok  200 [news] https://pharma.economictimes.indiatimes.com/amp/news/pharma-industry/beyond-production-incentives-breaking-the-api-dependence-on-china/136757783
   ok  200 [news] https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/mabwell-receives-nmpa-approval-for-phase-ii-trial-of-nectin-4-adc-9mw2821-in-combination-with-other-anti-tumor-drugs-and-concurrent-chemoradiotherapy-for-cervical-cancer/2490139
   ok  200 [webmail] https://secureserver.titan.email/mail/
