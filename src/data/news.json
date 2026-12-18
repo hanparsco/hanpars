@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-17T23:53:08Z",
+ "updated": "2026-12-18T23:53:55Z",
  "global": [
   {
-   "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+   "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
    "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
    "source": "Endpoints News",
    "date": "2026-12-17",
-   "summary": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ...",
+   "summary": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch. But puzzlingly it will allow other providers to sell ...",
    "image": "/news/g-26eba86a4e.jpg",
    "kind": "news"
   },
   {
-   "title": "Biosimilars: Turning Point or Ceiling?",
-   "url": "https://www.pharmexec.com/view/biosimilars-turning-point-or-ceiling-",
+   "title": "FDA Approves Glemway for Weight Loss",
+   "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss",
    "source": "Pharmaceutical Executive",
-   "date": "2026-12-16",
-   "summary": "Record approvals and billions in market share gains in 2026 are colliding with warnings that the pricing model behind them may not survive its own success.",
-   "image": "/news/g-2d33c8ce4e.jpg",
+   "date": "2026-12-18",
+   "summary": "Novo's semaglutide-cagrilintide combination, drove 22.7% average weight loss in Phase III trials and improved physical function versus placebo.",
+   "image": "/news/g-f61c4fe971.jpg",
    "kind": "news"
   },
   {
-   "title": "New FDA commissioner Brenner could spell vaccine politicisation return",
-   "url": "https://www.pharmaceutical-technology.com/news/fda-commissioner-sara-brenner-vaccine-politicisation-return/",
-   "source": "Pharmaceutical Technology",
-   "date": "2026-12-17",
-   "summary": "MAHA ally Brenner has held several roles across the White House the FDA and the HHS, and was previously involved in delaying the approval of Novavax’s Covid-19 vaccine.",
-   "image": "/news/g-bd52caba3f.jpg",
+   "title": "Faron Pharmaceuticals: Survival data and FDA feedback open a second path to approval",
+   "url": "https://www.tradingview.com/news/modular_finance:841ee998048d2:0-faron-pharmaceuticals-survival-data-and-fda-feedback-open-a-second-path-to-approval/",
+   "source": "TradingView",
+   "date": "2026-12-18",
+   "summary": "Faron Pharmaceuticals: Survival data and FDA feedback open a second path to approval TradingView",
+   "image": "/news/g-a5cff2962c.jpg",
    "kind": "news"
   }
  ],
@@ -40,21 +40,21 @@
    "kind": "news"
   },
   {
-   "title": "Beyond production incentives: Breaking the API dependence on China",
-   "url": "https://pharma.economictimes.indiatimes.com/amp/news/pharma-industry/beyond-production-incentives-breaking-the-api-dependence-on-china/136757783",
-   "source": "ETPharma",
-   "date": "2026-12-15",
-   "summary": "Beyond production incentives: Breaking the API dependence on China ETPharma",
-   "image": "/news/c-29f5f3ef17.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer",
    "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/mabwell-receives-nmpa-approval-for-phase-ii-trial-of-nectin-4-adc-9mw2821-in-combination-with-other-anti-tumor-drugs-and-concurrent-chemoradiotherapy-for-cervical-cancer/2490139",
    "source": "The Manila Times",
    "date": "2026-12-15",
    "summary": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer The Manila Times",
    "image": "/news/c-604fb82d2e.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "India’s API Self-Reliance Push Gains Ground Under PLI Amid Strong Chinese Competition",
+   "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/indias-api-self-reliance-push-gains-ground-under-pli-45996",
+   "source": "ChemAnalyst",
+   "date": "2026-12-18",
+   "summary": "India’s API Self-Reliance Push Gains Ground Under PLI Amid Strong Chinese Competition ChemAnalyst",
+   "image": "",
    "kind": "news"
   }
  ]
