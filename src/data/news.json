@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:53:55Z",
+ "updated": "2026-12-19T23:31:32Z",
  "global": [
   {
    "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
@@ -11,21 +11,21 @@
    "kind": "news"
   },
   {
+   "title": "Zero duty on $14 billion pharma exports to US, 98% of tariff lines duty-free in Canada: Piyush Goyal",
+   "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/zero-duty-on-14-billion-pharma-exports-to-us-98-of-tariff-lines-duty-free-in-canada-piyush-goyal/136846285",
+   "source": "ET Manufacturing",
+   "date": "2026-12-19",
+   "summary": "Zero duty on $14 billion pharma exports to US, 98% of tariff lines duty-free in Canada: Piyush Goyal ET Manufacturing",
+   "image": "/news/g-87bef4bdcb.jpg",
+   "kind": "news"
+  },
+  {
    "title": "FDA Approves Glemway for Weight Loss",
    "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss",
    "source": "Pharmaceutical Executive",
    "date": "2026-12-18",
    "summary": "Novo's semaglutide-cagrilintide combination, drove 22.7% average weight loss in Phase III trials and improved physical function versus placebo.",
    "image": "/news/g-f61c4fe971.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Faron Pharmaceuticals: Survival data and FDA feedback open a second path to approval",
-   "url": "https://www.tradingview.com/news/modular_finance:841ee998048d2:0-faron-pharmaceuticals-survival-data-and-fda-feedback-open-a-second-path-to-approval/",
-   "source": "TradingView",
-   "date": "2026-12-18",
-   "summary": "Faron Pharmaceuticals: Survival data and FDA feedback open a second path to approval TradingView",
-   "image": "/news/g-a5cff2962c.jpg",
    "kind": "news"
   }
  ],
@@ -40,20 +40,20 @@
    "kind": "news"
   },
   {
-   "title": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer",
-   "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/mabwell-receives-nmpa-approval-for-phase-ii-trial-of-nectin-4-adc-9mw2821-in-combination-with-other-anti-tumor-drugs-and-concurrent-chemoradiotherapy-for-cervical-cancer/2490139",
-   "source": "The Manila Times",
-   "date": "2026-12-15",
-   "summary": "Mabwell Receives NMPA Approval for Phase II Trial of Nectin-4 ADC 9MW2821 in Combination with Other Anti-Tumor Drugs and Concurrent Chemoradiotherapy for Cervical Cancer The Manila Times",
-   "image": "/news/c-604fb82d2e.jpg",
-   "kind": "news"
-  },
-  {
    "title": "India’s API Self-Reliance Push Gains Ground Under PLI Amid Strong Chinese Competition",
    "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/indias-api-self-reliance-push-gains-ground-under-pli-45996",
    "source": "ChemAnalyst",
    "date": "2026-12-18",
    "summary": "India’s API Self-Reliance Push Gains Ground Under PLI Amid Strong Chinese Competition ChemAnalyst",
+   "image": "",
+   "kind": "news"
+  },
+  {
+   "title": "PharmaEssentia Secures NMPA Approval for Ropeg in China for Essential Thrombocythemia, Expanding Global MPN Footprint｜Institute for Biotechnology and Medicine Industry│IBMI",
+   "url": "https://ibmi.taiwan-healthcare.org/en/news_detail.php?REFDOCTYPID=0o4dd9ctwhtyumw0&REFDOCID=0tq67o2y3cdpph0l&PageNO=0",
+   "source": "全球醫療採購網",
+   "date": "2026-12-17",
+   "summary": "PharmaEssentia Secures NMPA Approval for Ropeg in China for Essential Thrombocythemia, Expanding Global MPN Footprint｜Institute for Biotechnology and Medicine Industry│IBMI 全球醫療採購網",
    "image": "",
    "kind": "news"
   }
