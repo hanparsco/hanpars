@@ -1,47 +1,89 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "items": [
     {
-      "id": "20261217-nmpa-ich-e14-s7b-qa-r1",
-      "date": "2026-12-17",
-      "agency": "NMPA",
-      "tag": "final",
-      "url": "https://www.nmpa.gov.cn/xxgk/ggtg/zhggtg/",
+      "id": "20261218-fda-trialblazer-proposed-rule",
+      "date": "2026-12-18",
+      "agency": "FDA",
+      "tag": "draft",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
       "title": {
-        "en": "NMPA adopts ICH E14/S7B Q&A (R1) on QT prolongation and proarrhythmic risk",
-        "fa": "NMPA پرسش و پاسخ ICH E14/S7B (R1) دربارهٔ طولانی‌شدن QT و خطر آریتمی را پذیرفت",
-        "zh": "NMPA 采纳 ICH E14/S7B 问答（R1），涉及 QT 间期延长与致心律失常风险",
-        "tr": "NMPA, QT uzaması ve proaritmik riske ilişkin ICH E14/S7B S&C (R1) belgesini benimsedi",
-        "ru": "NMPA вводит ICH E14/S7B «Вопросы и ответы» (R1) по удлинению QT и проаритмическому риску"
+        "en": "FDA proposes overhaul of sponsor and investigator rules for clinical trials",
+        "fa": "FDA بازنگری گسترده در مقررات حامیان و پژوهشگران کارآزمایی‌های بالینی را پیشنهاد کرد",
+        "zh": "FDA 提议全面修订临床试验申办者与研究者相关法规",
+        "tr": "FDA, klinik araştırmalarda sponsor ve araştırmacı kurallarının kapsamlı revizyonunu önerdi",
+        "ru": "FDA предлагает масштабный пересмотр правил для спонсоров и исследователей клинических испытаний"
       },
       "summary": {
-        "en": "Announcement 2026 No. 123 brings into force the revised Q&A on integrated clinical and nonclinical QT/proarrhythmia assessment, following a CDE consultation earlier this year.",
-        "fa": "اطلاعیهٔ شمارهٔ 123 سال 2026، پس از نظرخواهی CDE در اوایل سال، پرسش و پاسخ بازنگری‌شده دربارهٔ ارزیابی یکپارچهٔ بالینی و غیربالینی QT و خطر آریتمی را لازم‌الاجرا می‌کند.",
-        "zh": "2026 年第 123 号公告在 CDE 年内征求意见后，正式实施关于临床与非临床 QT/致心律失常风险综合评价的修订版问答。",
-        "tr": "2026/123 sayılı duyuru, yıl başında CDE’nin yürüttüğü görüş alma sürecinin ardından klinik ve klinik dışı QT/proaritmi değerlendirmesine ilişkin revize S&C’yi yürürlüğe koyuyor.",
-        "ru": "Объявление № 123 (2026) вводит в действие пересмотренные «Вопросы и ответы» по интегрированной клинической и доклинической оценке QT и проаритмического риска после консультации CDE в начале года."
+        "en": "The Operation TrialBlazer proposed rule on 21 CFR 312 and Part 54 adds risk-based quality management, swaps Form 1572 for an investigator agreement and allows direct-to-participant shipment. Comments due around 21 March 2027.",
+        "fa": "این پیش‌نویس قاعده در قالب طرح Operation TrialBlazer، بخش 312 و 54 از 21 CFR را اصلاح می‌کند: مدیریت کیفیت مبتنی بر ریسک افزوده می‌شود، توافق‌نامهٔ پژوهشگر جای فرم 1572 را می‌گیرد و ارسال مستقیم دارو به شرکت‌کنندگان مجاز می‌شود. مهلت نظرات حدود 21 مارس 2027 است.",
+        "zh": "“Operation TrialBlazer”拟议规则修订 21 CFR 312 及第 54 部分，引入基于风险的质量管理，以研究者协议取代 1572 表，并允许直接向受试者寄送试验用药；意见征集预计截至 2027 年 3 月 21 日前后。",
+        "tr": "Operation TrialBlazer kapsamındaki öneri kural, 21 CFR 312 ve Part 54’e risk temelli kalite yönetimi ekliyor, Form 1572 yerine araştırmacı sözleşmesi getiriyor ve ürünün katılımcıya doğrudan gönderimine izin veriyor. Görüşler 21 Mart 2027 civarına kadar alınacak.",
+        "ru": "Проект правила в рамках Operation TrialBlazer по 21 CFR 312 и Part 54 вводит риск-ориентированное управление качеством, заменяет форму 1572 соглашением исследователя и допускает прямую доставку препарата участникам. Комментарии — примерно до 21 марта 2027 г."
       }
     },
     {
-      "id": "20261217-mfds-ich-m14-rwd-safety-guidance",
-      "date": "2026-12-17",
+      "id": "20261218-mfds-imp-gmp-annex11",
+      "date": "2026-12-18",
       "agency": "MFDS",
       "tag": "final",
-      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16052",
+      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50617",
       "title": {
-        "en": "MFDS issues guidance adopting ICH M14 for real-world-data safety studies",
-        "fa": "MFDS رهنمود مبتنی بر ICH M14 برای مطالعات ایمنی با داده‌های دنیای واقعی را منتشر کرد",
-        "zh": "MFDS 发布采纳 ICH M14 的真实世界数据安全性研究指南",
-        "tr": "MFDS, gerçek dünya verisiyle güvenlilik çalışmaları için ICH M14’ü benimseyen kılavuz yayımladı",
-        "ru": "MFDS выпустило руководство на основе ICH M14 по исследованиям безопасности с реальными данными"
+        "en": "MFDS rewrites GMP annex for investigational medicines to align with PIC/S",
+        "fa": "MFDS پیوست GMP داروهای تحقیقاتی را در هماهنگی با PIC/S بازنویسی کرد",
+        "zh": "MFDS 参照 PIC/S 重写临床试验用药品 GMP 附录",
+        "tr": "MFDS, araştırma ürünlerine ilişkin GMP ekini PIC/S ile uyumlu hale getirdi",
+        "ru": "MFDS переработало приложение GMP для исследуемых препаратов в соответствии с PIC/S"
       },
       "summary": {
-        "en": "The guidance sets principles for planning, analysing and reporting non-interventional pharmacoepidemiological studies that use real-world data to assess medicine safety.",
-        "fa": "این رهنمود اصول طراحی، تحلیل و گزارش مطالعات فارماکواپیدمیولوژیک غیرمداخله‌ای را که برای ارزیابی ایمنی دارو از داده‌های دنیای واقعی استفاده می‌کنند، تعیین می‌کند.",
-        "zh": "该指南规定了利用真实世界数据评估药品安全性的非干预性药物流行病学研究在设计、分析和报告方面的原则。",
-        "tr": "Kılavuz, ilaç güvenliliğini değerlendirmek için gerçek dünya verisi kullanan girişimsel olmayan farmakoepidemiyolojik çalışmaların planlanması, analizi ve raporlanmasına ilişkin ilkeleri belirliyor.",
-        "ru": "Руководство устанавливает принципы планирования, анализа и представления неинтервенционных фармакоэпидемиологических исследований, использующих реальные данные для оценки безопасности."
+        "en": "The amended Annex 11 requires a product specification file, deviation investigations, starting-material supply-chain control, written outsourcing contracts and stage-appropriate validation. It takes effect on publication.",
+        "fa": "پیوست 11 اصلاح‌شده تهیهٔ پروندهٔ مشخصات فرآورده، بررسی انحرافات، کنترل زنجیرهٔ تأمین مواد اولیه، قرارداد مکتوب برای برون‌سپاری و اعتبارسنجی متناسب با مرحلهٔ توسعه را الزامی می‌کند و از زمان انتشار لازم‌الاجراست.",
+        "zh": "修订后的附录 11 要求建立产品质量标准文件、开展偏差调查、管控起始物料供应链、签订书面委托合同并实施与研发阶段相适应的验证，自发布之日起施行。",
+        "tr": "Değiştirilen Ek 11; ürün spesifikasyon dosyası, sapma soruşturması, başlangıç maddesi tedarik zinciri kontrolü, yazılı dış kaynak sözleşmeleri ve geliştirme aşamasına uygun validasyon şartı getiriyor. Yayımlandığı gün yürürlüğe girdi.",
+        "ru": "Обновлённое приложение 11 требует досье спецификации продукта, расследования отклонений, контроля цепочки поставок исходных материалов, письменных договоров аутсорсинга и валидации по стадии разработки; вступает в силу с момента публикации."
+      }
+    },
+    {
+      "id": "20261218-mhra-uniphyllin-class1-natpsa",
+      "date": "2026-12-18",
+      "agency": "MHRA",
+      "tag": "gmp",
+      "url": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+      "title": {
+        "en": "MHRA escalates Uniphyllin theophylline recall to Class 1 with a patient safety alert",
+        "fa": "MHRA فراخوان قرص‌های تئوفیلین Uniphyllin را به سطح 1 ارتقا داد و هشدار ایمنی بیمار صادر کرد",
+        "zh": "MHRA 将 Uniphyllin 茶碱召回升级为一级，并发布国家患者安全警报",
+        "tr": "MHRA, Uniphyllin teofilin geri çağırmasını hasta güvenliği uyarısıyla Sınıf 1’e yükseltti",
+        "ru": "MHRA повысило отзыв теофиллина Uniphyllin до класса 1 и выпустило предупреждение для пациентов"
+      },
+      "summary": {
+        "en": "Two batches of Ennogen's Uniphyllin 200 mg prolonged-release tablets released drug faster than intended on stability testing; after five Yellow Card reports, two fatal, the recall was upgraded. Causality is not yet established.",
+        "fa": "آزمون پایداری نشان داد دو بچ از قرص‌های پیوسته‌رهش 200 میلی‌گرمی Uniphyllin ساخت Ennogen دارو را سریع‌تر از حد مقرر آزاد می‌کنند. پس از دریافت پنج گزارش کارت زرد که دو مورد آن به مرگ انجامید، سطح فراخوان ارتقا یافت؛ رابطهٔ علّی هنوز تأیید نشده است.",
+        "zh": "稳定性试验显示 Ennogen 两批 Uniphyllin 200 mg 缓释片释放速度快于设计；在收到五份黄卡报告（其中两例死亡）后召回级别被提升，因果关系尚未确定。",
+        "tr": "Stabilite testleri, Ennogen’in Uniphyllin 200 mg uzatılmış salımlı tabletlerinin iki serisinde etkin maddenin beklenenden hızlı salındığını gösterdi; ikisi ölümcül beş Yellow Card bildiriminin ardından geri çağırma yükseltildi. Nedensellik henüz kanıtlanmadı.",
+        "ru": "Испытания стабильности показали ускоренное высвобождение у двух серий таблеток пролонгированного действия Uniphyllin 200 мг (Ennogen); после пяти сообщений Yellow Card, из них двух летальных, отзыв был повышен. Причинная связь не установлена."
+      }
+    },
+    {
+      "id": "20261218-nmpa-biochemical-improved-new-drug-draft",
+      "date": "2026-12-18",
+      "agency": "NMPA · CDE",
+      "tag": "draft",
+      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010",
+      "title": {
+        "en": "CDE consults on CMC rules for re-filing biochemical drugs as improved new drugs",
+        "fa": "CDE پیش‌نویس الزامات CMC برای ثبت مجدد داروهای بیوشیمیایی به‌عنوان داروی جدید بهبودیافته را به نظرخواهی گذاشت",
+        "zh": "CDE 就已上市多组分生化药按改良型新药申报的药学要求征求意见",
+        "tr": "CDE, biyokimyasal ilaçların geliştirilmiş yeni ilaç olarak yeniden başvurusuna ilişkin CMC taslağını görüşe açtı",
+        "ru": "CDE обсуждает требования CMC к перерегистрации биохимических препаратов как улучшенных новых лекарств"
+      },
+      "summary": {
+        "en": "The draft sets quality expectations for marketed, tissue-derived multi-component biochemical products registered as class 2 improved chemical new drugs. Comments are open for about one month.",
+        "fa": "این پیش‌نویس انتظارات کیفی برای فرآورده‌های بیوشیمیایی چندجزئی با منشأ بافتی را که در بازار حضور دارند و در ردهٔ 2 داروهای شیمیایی جدید بهبودیافته ثبت می‌شوند، مشخص می‌کند. مهلت ارسال نظرات حدود یک ماه است.",
+        "zh": "草案明确了已上市组织来源多组分生化药品按化学药品 2 类改良型新药注册时的质量要求，征求意见期约一个月。",
+        "tr": "Taslak, piyasadaki doku kaynaklı çok bileşenli biyokimyasal ürünlerin 2. sınıf geliştirilmiş kimyasal yeni ilaç olarak ruhsatlandırılmasında beklenen kalite şartlarını belirliyor. Görüşler yaklaşık bir ay boyunca alınacak.",
+        "ru": "Проект устанавливает требования к качеству для зарегистрированных многокомпонентных биохимических препаратов тканевого происхождения при регистрации как улучшенных химических новых лекарств класса 2. Комментарии принимаются около месяца."
       }
     },
     {
@@ -66,27 +108,6 @@
       }
     },
     {
-      "id": "20261216-pmda-ich-e2d-r1-japan",
-      "date": "2026-12-16",
-      "agency": "PMDA · MHLW",
-      "tag": "final",
-      "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0024.html",
-      "title": {
-        "en": "Japan implements ICH E2D(R1) on post-approval individual case safety reports",
-        "fa": "ژاپن رهنمود ICH E2D(R1) دربارهٔ گزارش‌های موردی ایمنی پس از تأیید را اجرایی کرد",
-        "zh": "日本实施 ICH E2D(R1) 上市后个例安全性报告指导原则",
-        "tr": "Japonya, ruhsat sonrası bireysel olgu güvenlilik raporlarına ilişkin ICH E2D(R1)’i uygulamaya aldı",
-        "ru": "Япония вводит ICH E2D(R1) по пострегистрационным индивидуальным сообщениям о безопасности"
-      },
-      "summary": {
-        "en": "An MHLW notification of 11 December adopts E2D(R1), adding rules for solicited reports from patient-support and market-research programmes and for screening digital platforms; it replaces the 2005 notice.",
-        "fa": "ابلاغیهٔ 11 دسامبر MHLW رهنمود E2D(R1) را جایگزین ابلاغیهٔ سال 2005 می‌کند و قواعدی برای گزارش‌های حاصل از برنامه‌های حمایت از بیمار و پژوهش بازار و نیز پایش بسترهای دیجیتال در نظر می‌گیرد.",
-        "zh": "MHLW 12 月 11 日发布通知采纳 E2D(R1)，新增患者支持和市场调研项目中主动收集报告以及数字平台筛查的规则，并取代 2005 年通知。",
-        "tr": "MHLW’nin 11 Aralık tarihli bildirimi E2D(R1)’i benimsiyor; hasta destek ve pazar araştırması programlarından gelen talep edilmiş raporlar ile dijital platform taramasına kurallar ekliyor ve 2005 tarihli bildirimin yerini alıyor.",
-        "ru": "Уведомление MHLW от 11 декабря вводит E2D(R1): добавлены правила для запрошенных сообщений из программ поддержки пациентов и маркетинговых исследований и для мониторинга цифровых платформ; документ заменяет уведомление 2005 года."
-      }
-    },
-    {
       "id": "20261215-fda-stability-draft-guidance",
       "date": "2026-12-15",
       "agency": "FDA",
@@ -105,27 +126,6 @@
         "zh": "草案涵盖批次数量、申报时所需数据、使用中稳定性及统一的贮藏条件表述，拟取代 2013 年 ANDA 稳定性指南；意见截止日期为 2027 年 2 月 16 日（案卷号 FDA-2026-D-11617）。",
         "tr": "Taslak; seri sayısı, başvuruda sunulacak veriler, kullanım sırası stabilite ve standart saklama ifadelerini kapsıyor ve 2013 tarihli ANDA stabilite kılavuzunun yerini alacak. Görüşler 16 Şubat 2027’ye kadar (FDA-2026-D-11617) iletilebilir.",
         "ru": "Проект охватывает число серий, данные на момент подачи, стабильность при использовании и единые формулировки условий хранения и заменит руководство 2013 г. по стабильности для ANDA. Комментарии принимаются до 16 февраля 2027 г. (досье FDA-2026-D-11617)."
-      }
-    },
-    {
-      "id": "20261215-ec-edqm-endotoxin-5-1-10-rfc",
-      "date": "2026-12-15",
-      "agency": "EDQM · Ph. Eur.",
-      "tag": "final",
-      "url": "https://www.edqm.eu/en/-/revised-general-chapter-5.1.10.-guidelines-for-using-the-test-for-bacterial-endotoxins-soon-to-be-published-in-the-ph.-eur.",
-      "title": {
-        "en": "Ph. Eur. revises endotoxin chapter 5.1.10 to add recombinant factor C",
-        "fa": "فارماکوپهٔ اروپا فصل 5.1.10 آزمون اندوتوکسین را با افزودن روش فاکتور C نوترکیب بازنگری کرد",
-        "zh": "《欧洲药典》修订内毒素通则 5.1.10，新增重组 C 因子法",
-        "tr": "Ph. Eur., endotoksin bölümü 5.1.10’u rekombinant faktör C yöntemini ekleyerek revize etti",
-        "ru": "Ph. Eur. пересмотрела главу 5.1.10 по эндотоксинам, добавив рекомбинантный фактор C"
-      },
-      "summary": {
-        "en": "The revised chapter adds the rFC method, separates lysate-specific provisions and lets recombinant reagents replace monograph methods. It appears in Ph. Eur. 14.1 and applies from 1 January 2028.",
-        "fa": "فصل بازنگری‌شده روش rFC را اضافه می‌کند، الزامات ویژهٔ لیزات را جدا می‌سازد و جایگزینی روش‌های مندرج در مونوگراف‌ها با معرف‌های نوترکیب را مجاز می‌داند. این متن در ویرایش 14.1 منتشر و از 1 ژانویهٔ 2028 اجرا می‌شود.",
-        "zh": "修订后的通则新增 rFC 方法，将鲎试剂专属条款单列，并允许以重组试剂替代各论规定的方法；将收载于 Ph. Eur. 14.1，自 2028 年 1 月 1 日起实施。",
-        "tr": "Revize bölüm rFC yöntemini ekliyor, lizata özgü hükümleri ayırıyor ve monograf yöntemlerinin yerine rekombinant reaktiflerin kullanılmasına izin veriyor. Ph. Eur. 14.1’de yer alacak ve 1 Ocak 2028’den itibaren uygulanacak.",
-        "ru": "Пересмотренная глава добавляет метод rFC, выделяет положения для лизатов и допускает замену методов монографий рекомбинантными реагентами; войдёт в Ph. Eur. 14.1 и применяется с 1 января 2028 г."
       }
     }
   ]
