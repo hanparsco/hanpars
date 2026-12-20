@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "items": [
     {
       "id": "20261218-fda-trialblazer-proposed-rule",
@@ -66,24 +66,24 @@
       }
     },
     {
-      "id": "20261218-nmpa-biochemical-improved-new-drug-draft",
-      "date": "2026-12-18",
-      "agency": "NMPA · CDE",
-      "tag": "draft",
-      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010",
+      "id": "20261217-ema-wholesaler-falsification-guidance",
+      "date": "2026-12-17",
+      "agency": "EMA",
+      "tag": "final",
+      "url": "https://www.ema.europa.eu/en/documents/other/guidance-wholesalers-identifying-products-risk-falsification_en.pdf",
       "title": {
-        "en": "CDE consults on CMC rules for re-filing biochemical drugs as improved new drugs",
-        "fa": "CDE پیش‌نویس الزامات CMC برای ثبت مجدد داروهای بیوشیمیایی به‌عنوان داروی جدید بهبودیافته را به نظرخواهی گذاشت",
-        "zh": "CDE 就已上市多组分生化药按改良型新药申报的药学要求征求意见",
-        "tr": "CDE, biyokimyasal ilaçların geliştirilmiş yeni ilaç olarak yeniden başvurusuna ilişkin CMC taslağını görüşe açtı",
-        "ru": "CDE обсуждает требования CMC к перерегистрации биохимических препаратов как улучшенных новых лекарств"
+        "en": "EU network issues guidance for wholesalers on spotting products at risk of falsification",
+        "fa": "شبکهٔ نظارتی اتحادیهٔ اروپا رهنمود شناسایی فرآورده‌های در معرض جعل را برای توزیع‌کنندگان عمده منتشر کرد",
+        "zh": "欧盟监管网络发布批发商识别高伪造风险产品的指南",
+        "tr": "AB ağı, toptancıların sahtecilik riski taşıyan ürünleri tespit etmesine yönelik kılavuz yayımladı",
+        "ru": "Сеть регуляторов ЕС выпустила руководство для оптовиков по выявлению продукции с риском фальсификации"
       },
       "summary": {
-        "en": "The draft sets quality expectations for marketed, tissue-derived multi-component biochemical products registered as class 2 improved chemical new drugs. Comments are open for about one month.",
-        "fa": "این پیش‌نویس انتظارات کیفی برای فرآورده‌های بیوشیمیایی چندجزئی با منشأ بافتی را که در بازار حضور دارند و در ردهٔ 2 داروهای شیمیایی جدید بهبودیافته ثبت می‌شوند، مشخص می‌کند. مهلت ارسال نظرات حدود یک ماه است.",
-        "zh": "草案明确了已上市组织来源多组分生化药品按化学药品 2 类改良型新药注册时的质量要求，征求意见期约一个月。",
-        "tr": "Taslak, piyasadaki doku kaynaklı çok bileşenli biyokimyasal ürünlerin 2. sınıf geliştirilmiş kimyasal yeni ilaç olarak ruhsatlandırılmasında beklenen kalite şartlarını belirliyor. Görüşler yaklaşık bir ay boyunca alınacak.",
-        "ru": "Проект устанавливает требования к качеству для зарегистрированных многокомпонентных биохимических препаратов тканевого происхождения при регистрации как улучшенных химических новых лекарств класса 2. Комментарии принимаются около месяца."
+        "en": "A GDP-based checklist helps wholesalers decide when a product, supplier, offer or supply route needs extra scrutiny, covering EudraGMDP and GDP-certificate checks, due diligence, non-EEA re-exports and offers made via messaging apps.",
+        "fa": "این فهرست وارسی مبتنی بر GDP به توزیع‌کنندگان کمک می‌کند تشخیص دهند چه زمانی یک فرآورده، تأمین‌کننده، پیشنهاد فروش یا مسیر تأمین نیازمند بررسی بیشتر است؛ از جمله استعلام از EudraGMDP و گواهی GDP، ارزیابی اعتبار طرف تجاری، صادرات مجدد به خارج از EEA و پیشنهادهایی که از طریق پیام‌رسان‌ها می‌رسد.",
+        "zh": "这份基于 GDP 的问题清单帮助批发商判断产品、供应商、报价或供应渠道何时需要额外核查，涵盖 EudraGMDP 与 GDP 证书核验、尽职调查、向 EEA 以外再出口以及通过即时通讯软件发出的报价。",
+        "tr": "GDP temelli soru listesi, toptancıların bir ürün, tedarikçi, teklif veya tedarik yolunun ne zaman ek kontrol gerektirdiğine karar vermesine yardımcı oluyor; EudraGMDP ve GDP sertifikası doğrulaması, durum tespiti, AEA dışına yeniden ihracat ve mesajlaşma uygulamaları üzerinden gelen teklifleri kapsıyor.",
+        "ru": "Перечень вопросов на основе GDP помогает оптовикам определить, когда продукт, поставщик, предложение или канал поставки требуют дополнительной проверки: сверка с EudraGMDP и сертификатами GDP, due diligence, реэкспорт за пределы ЕЭЗ и предложения через мессенджеры."
       }
     },
     {
