@@ -39,7 +39,7 @@
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-20: 6 items
-  news updated 2026-12-19T23:31:32Z
+  news updated 2026-12-20T23:50:43Z
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
   ok  200 [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50617
   ok  200 [watch] https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m
@@ -50,7 +50,6 @@
   ok  200 [news] https://manufacturing.economictimes.indiatimes.com/news/life-sciences/zero-duty-on-14-billion-pharma-exports-to-us-98-of-tariff-lines-duty-free-in-canada-piyush-goyal/136846285
   ok  200 [news] https://www.pharmexec.com/view/fda-approves-glemway-weight-loss
   ok  200 [news] https://www.briefs.co/news/gyre-s-conpray-approved-by-nmpa-for-chb-associated-liver-fib/
-  ok  200 [news] https://www.chemanalyst.com/NewsAndDeals/NewsDetails/indias-api-self-reliance-push-gains-ground-under-pli-45996
   blocked 403 [news] https://ibmi.taiwan-healthcare.org/en/news_detail.php?REFDOCTYPID=0o4dd9ctwhtyumw0&REFDOCID=0tq67o2y3cdpph0l&PageNO=0
   ok  200 [webmail] https://secureserver.titan.email/mail/
 == result: OK
