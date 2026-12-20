@@ -4,29 +4,28 @@ global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 41 items
+  Google News: 25 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 45 items
+  Google News: 56 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 41 items
+  Google News: 25 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 45 items
-  Google News: 52 items
-  Google News: 1 items
-  Google News: 36 items
+  Google News: 56 items
   Google News: 51 items
+  Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
+  Google News: 34 items
+  Google News: 44 items
 global
   - Endpoints News | Updated: Novo wins approval for CagriSema, gets aggressive on pricing | img
   - ET Manufacturing | Zero duty on $14 billion pharma exports to US, 98% of tariff lines dut | img
   - Pharmaceutical Executive | FDA Approves Glemway for Weight Loss | img
 china
   - Briefs Finance | Gyre's CONPRAY Approved by NMPA for CHB-Associated Liver Fibrosis in C | img
-  - ChemAnalyst | India’s API Self-Reliance Push Gains Ground Under PLI Amid Strong Chin | no image
   - 全球醫療採購網 | PharmaEssentia Secures NMPA Approval for Ropeg in China for Essential  | no image
