@@ -42,7 +42,7 @@
   news updated 2026-12-20T23:50:43Z
   ok  200 [watch] https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
-  ok  200 [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50617
+  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50617
   ok  200 [watch] https://www.ema.europa.eu/en/documents/other/guidance-wholesalers-identifying-products-risk-falsification_en.pdf
   ok  200 [watch] https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products
   blocked 404 [watch] https://www.fda.gov/apology_objects/abuse-detection-apology.html
@@ -52,4 +52,5 @@
   ok  200 [news] https://www.briefs.co/news/gyre-s-conpray-approved-by-nmpa-for-chb-associated-liver-fib/
   blocked 403 [news] https://ibmi.taiwan-healthcare.org/en/news_detail.php?REFDOCTYPID=0o4dd9ctwhtyumw0&REFDOCID=0tq67o2y3cdpph0l&PageNO=0
   ok  200 [webmail] https://secureserver.titan.email/mail/
+  1 external link warning(s)
 == result: OK
