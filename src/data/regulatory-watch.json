@@ -1,7 +1,28 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "items": [
+    {
+      "id": "20261223-ec-edqm-eu-pharma-package-in-force",
+      "date": "2026-12-23",
+      "agency": "EU · EC",
+      "tag": "final",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation",
+      "title": {
+        "en": "New EU pharmaceutical legislation enters into force on 23 December",
+        "fa": "قانون‌گذاری جدید دارویی اتحادیهٔ اروپا از 23 دسامبر لازم‌الاجرا می‌شود",
+        "zh": "欧盟新药品立法于 12 月 23 日生效",
+        "tr": "Yeni AB ilaç mevzuatı 23 Aralık’ta yürürlüğe giriyor",
+        "ru": "Новое фармацевтическое законодательство ЕС вступает в силу 23 декабря"
+      },
+      "summary": {
+        "en": "Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 take effect. Regulatory sandboxes, transferable data-exclusivity vouchers and some shortage-prevention duties apply at once; most provisions apply from December 2028.",
+        "fa": "مقررهٔ (EU) 2026/2648 و دستورالعمل (EU) 2026/2649 نافذ می‌شوند. برخی احکام، از جمله محیط‌های آزمایشی نظارتی، کوپن‌های قابل‌انتقال حمایت از داده‌ها و بخشی از تدابیر پیشگیری از کمبود، بی‌درنگ اجرا می‌شوند و بیشتر مفاد از دسامبر 2028 به اجرا درمی‌آید.",
+        "zh": "条例 (EU) 2026/2648 与指令 (EU) 2026/2649 正式生效；监管沙盒、可转让数据保护凭证及部分短缺预防措施即时适用，其余大部分条款自 2028 年 12 月起适用。",
+        "tr": "(EU) 2026/2648 sayılı Tüzük ve (EU) 2026/2649 sayılı Direktif yürürlüğe giriyor; düzenleyici deneme alanları, devredilebilir veri münhasırlığı kuponları ve bazı tedarik eksikliği önlemleri hemen uygulanırken hükümlerin çoğu Aralık 2028’den itibaren geçerli olacak.",
+        "ru": "Вступают в силу Регламент (EU) 2026/2648 и Директива (EU) 2026/2649. Регуляторные песочницы, передаваемые ваучеры эксклюзивности данных и часть мер против дефицита применяются сразу, большинство положений — с декабря 2028 г."
+      }
+    },
     {
       "id": "20261218-fda-trialblazer-proposed-rule",
       "date": "2026-12-18",
@@ -42,27 +63,6 @@
         "zh": "修订后的附录 11 要求建立产品质量标准文件、开展偏差调查、管控起始物料供应链、签订书面委托合同并实施与研发阶段相适应的验证，自发布之日起施行。",
         "tr": "Değiştirilen Ek 11; ürün spesifikasyon dosyası, sapma soruşturması, başlangıç maddesi tedarik zinciri kontrolü, yazılı dış kaynak sözleşmeleri ve geliştirme aşamasına uygun validasyon şartı getiriyor. Yayımlandığı gün yürürlüğe girdi.",
         "ru": "Обновлённое приложение 11 требует досье спецификации продукта, расследования отклонений, контроля цепочки поставок исходных материалов, письменных договоров аутсорсинга и валидации по стадии разработки; вступает в силу с момента публикации."
-      }
-    },
-    {
-      "id": "20261218-mhra-uniphyllin-class1-natpsa",
-      "date": "2026-12-18",
-      "agency": "MHRA",
-      "tag": "gmp",
-      "url": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
-      "title": {
-        "en": "MHRA escalates Uniphyllin theophylline recall to Class 1 with a patient safety alert",
-        "fa": "MHRA فراخوان قرص‌های تئوفیلین Uniphyllin را به سطح 1 ارتقا داد و هشدار ایمنی بیمار صادر کرد",
-        "zh": "MHRA 将 Uniphyllin 茶碱召回升级为一级，并发布国家患者安全警报",
-        "tr": "MHRA, Uniphyllin teofilin geri çağırmasını hasta güvenliği uyarısıyla Sınıf 1’e yükseltti",
-        "ru": "MHRA повысило отзыв теофиллина Uniphyllin до класса 1 и выпустило предупреждение для пациентов"
-      },
-      "summary": {
-        "en": "Two batches of Ennogen's Uniphyllin 200 mg prolonged-release tablets released drug faster than intended on stability testing; after five Yellow Card reports, two fatal, the recall was upgraded. Causality is not yet established.",
-        "fa": "آزمون پایداری نشان داد دو بچ از قرص‌های پیوسته‌رهش 200 میلی‌گرمی Uniphyllin ساخت Ennogen دارو را سریع‌تر از حد مقرر آزاد می‌کنند. پس از دریافت پنج گزارش کارت زرد که دو مورد آن به مرگ انجامید، سطح فراخوان ارتقا یافت؛ رابطهٔ علّی هنوز تأیید نشده است.",
-        "zh": "稳定性试验显示 Ennogen 两批 Uniphyllin 200 mg 缓释片释放速度快于设计；在收到五份黄卡报告（其中两例死亡）后召回级别被提升，因果关系尚未确定。",
-        "tr": "Stabilite testleri, Ennogen’in Uniphyllin 200 mg uzatılmış salımlı tabletlerinin iki serisinde etkin maddenin beklenenden hızlı salındığını gösterdi; ikisi ölümcül beş Yellow Card bildiriminin ardından geri çağırma yükseltildi. Nedensellik henüz kanıtlanmadı.",
-        "ru": "Испытания стабильности показали ускоренное высвобождение у двух серий таблеток пролонгированного действия Uniphyllin 200 мг (Ennogen); после пяти сообщений Yellow Card, из них двух летальных, отзыв был повышен. Причинная связь не установлена."
       }
     },
     {
