@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T16:19:30Z",
+ "updated": "2026-12-21T23:17:01Z",
  "items": [
+  {
+   "title": "FDA撤回23个仿制药批件",
+   "url": "https://bydrug.pharmcube.com/news/detail/8578ed1bbf4cd7552320ea48f2913d80",
+   "source": "医药魔方",
+   "date": "2026-12-21",
+   "summary": "",
+   "image": "",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-21T23:17:01Z",
+   "imageSource": "",
+   "imageBasis": ""
+  },
   {
    "title": "全球首次！Claude亲自操刀，新药申报获FDA放行，3小时完成4周工作",
    "url": "https://bydrug.pharmcube.com/news/detail/716ab48f0f100e2b913530713e6e134f",
@@ -60,18 +72,6 @@
    "retrieved": "2026-12-21T16:19:30Z",
    "imageSource": "https://zy.yaozh.com/newdb/upload/image/20260824/602a9d767d597636ac2a7488ab91cd84.png",
    "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
-  },
-  {
-   "title": "信达生物15亿现金收购浦合医药",
-   "url": "https://bydrug.pharmcube.com/news/detail/a4c00d0041d63d998c560d98d2a25f1a",
-   "source": "医药魔方",
-   "date": "2026-12-21",
-   "summary": "",
-   "image": "",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-21T16:19:30Z",
-   "imageSource": "",
-   "imageBasis": ""
   }
  ]
 }
