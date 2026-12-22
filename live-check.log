@@ -50,8 +50,8 @@
   ok  200 [news] https://www.drugtopics.com/view/fda-approves-first-generic-esketamine-nasal-spray-for-depression
   ok  200 [news] https://medreps.com/news/edwards-stryker-medtronic-medical-device-news/
   ok  200 [news] https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply
-  ok  200 [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
-  WARN ERR TimeoutError [news] https://investinchina.chinaservicesinfo.com/s/202612/14/WS6b1f9bec498e23165e0757c1/bayer-to-invest-500-million-euros-in-beijing-to-expand-drug-plant.html
+  WARN ERR TimeoutError [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
+  ok  200 [news] https://investinchina.chinaservicesinfo.com/s/202612/14/WS6b1f9bec498e23165e0757c1/bayer-to-invest-500-million-euros-in-beijing-to-expand-drug-plant.html
   ok  200 [webmail] https://secureserver.titan.email/mail/
   1 external link warning(s)
 == result: OK
