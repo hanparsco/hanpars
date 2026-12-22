@@ -1,7 +1,28 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "items": [
+    {
+      "id": "20261228-fda-genome-editing-draft-closing",
+      "date": "2026-12-28",
+      "agency": "FDA · CBER",
+      "tag": "closing",
+      "url": "https://public-inspection.federalregister.gov/2026-24021.pdf",
+      "title": {
+        "en": "Comments on FDA draft for individualised genome-editing products close 28 December",
+        "fa": "مهلت ارسال نظرات دربارهٔ پیش‌نویس FDA برای فرآورده‌های ویرایش ژنوم فردمحور 28 دسامبر پایان می‌یابد",
+        "zh": "FDA 个体化基因组编辑产品指南草案意见征集于 12 月 28 日截止",
+        "tr": "FDA’nın kişiye özel genom düzenleme ürünleri taslağına görüşler 28 Aralık’ta kapanıyor",
+        "ru": "Приём комментариев к проекту FDA по индивидуализированным продуктам редактирования генома завершается 28 декабря"
+      },
+      "summary": {
+        "en": "The extended comment period on CBER's draft on BLA content and post-approval management for individualised genome-editing products (docket FDA-2026-D-11783) ends at 11:59 pm ET on 28 December.",
+        "fa": "مهلت تمدیدشدهٔ اظهارنظر دربارهٔ پیش‌نویس CBER در خصوص محتوای پروندهٔ BLA و مدیریت پس از تأیید فرآورده‌های ویرایش ژنوم فردمحور (پروندهٔ FDA-2026-D-11783) ساعت 23:59 به وقت شرق آمریکا در 28 دسامبر به پایان می‌رسد.",
+        "zh": "CBER 关于个体化基因组编辑产品 BLA 申报内容及批准后管理的指南草案（案卷号 FDA-2026-D-11783）延长的意见征集期将于美东时间 12 月 28 日 23:59 结束。",
+        "tr": "CBER’in kişiye özel genom düzenleme ürünlerinde BLA içeriği ve onay sonrası yönetime ilişkin taslağı (FDA-2026-D-11783) için uzatılan görüş süresi 28 Aralık’ta ABD Doğu saatiyle 23:59’da sona eriyor.",
+        "ru": "Продлённый срок комментариев к проекту CBER о содержании BLA и пострегистрационном управлении индивидуализированными продуктами редактирования генома (досье FDA-2026-D-11783) истекает 28 декабря в 23:59 по восточному времени США."
+      }
+    },
     {
       "id": "20261223-ec-edqm-eu-pharma-package-in-force",
       "date": "2026-12-23",
@@ -21,6 +42,48 @@
         "zh": "条例 (EU) 2026/2648 与指令 (EU) 2026/2649 正式生效；监管沙盒、可转让数据保护凭证及部分短缺预防措施即时适用，其余大部分条款自 2028 年 12 月起适用。",
         "tr": "(EU) 2026/2648 sayılı Tüzük ve (EU) 2026/2649 sayılı Direktif yürürlüğe giriyor; düzenleyici deneme alanları, devredilebilir veri münhasırlığı kuponları ve bazı tedarik eksikliği önlemleri hemen uygulanırken hükümlerin çoğu Aralık 2028’den itibaren geçerli olacak.",
         "ru": "Вступают в силу Регламент (EU) 2026/2648 и Директива (EU) 2026/2649. Регуляторные песочницы, передаваемые ваучеры эксклюзивности данных и часть мер против дефицита применяются сразу, большинство положений — с декабря 2028 г."
+      }
+    },
+    {
+      "id": "20261222-who-gbs-conjugate-vaccine-pc3",
+      "date": "2026-12-22",
+      "agency": "WHO",
+      "tag": "draft",
+      "url": "https://cdn.who.int/media/docs/default-source/biologicals/bs-documents-(ecbs)/guidelines-2026/who-gbs-conjugate-vaccines-guidelines_pc3-(bs2522)_dec-2026.pdf",
+      "title": {
+        "en": "WHO opens third consultation on group B streptococcus conjugate vaccine guidelines",
+        "fa": "WHO سومین دور نظرخواهی دربارهٔ رهنمود واکسن‌های کونژوگهٔ استرپتوکوک گروه B را آغاز کرد",
+        "zh": "WHO 就 B 族链球菌结合疫苗指南启动第三轮公开征求意见",
+        "tr": "WHO, B grubu streptokok konjuge aşı kılavuzu için üçüncü görüş turunu başlattı",
+        "ru": "ВОЗ открыла третий раунд консультаций по руководству для конъюгированных вакцин против стрептококка группы B"
+      },
+      "summary": {
+        "en": "The third-round draft WHO/BS/2027.2522 sets quality, safety and efficacy expectations for GBS conjugate vaccines intended for maternal immunisation. Comments are due 15 February 2027.",
+        "fa": "پیش‌نویس دور سوم با کد WHO/BS/2027.2522 الزامات کیفیت، ایمنی و اثربخشی واکسن‌های کونژوگهٔ GBS را که برای ایمن‌سازی مادران در نظر گرفته شده‌اند تعیین می‌کند. مهلت ارسال نظرات 15 فوریهٔ 2027 است.",
+        "zh": "第三轮草案 WHO/BS/2027.2522 规定了用于孕产妇免疫的 GBS 结合疫苗的质量、安全性和有效性要求，意见截止日期为 2027 年 2 月 15 日。",
+        "tr": "Üçüncü tur taslak WHO/BS/2027.2522, anne aşılamasına yönelik GBS konjuge aşıları için kalite, güvenlilik ve etkililik beklentilerini belirliyor. Görüşler 15 Şubat 2027’ye kadar iletilebilir.",
+        "ru": "Проект третьего раунда WHO/BS/2027.2522 устанавливает требования к качеству, безопасности и эффективности конъюгированных вакцин против GBS для иммунизации беременных. Комментарии принимаются до 15 февраля 2027 г."
+      }
+    },
+    {
+      "id": "20261221-nmpa-influenza-vaccine-cmc-guideline",
+      "date": "2026-12-21",
+      "agency": "NMPA · CDE",
+      "tag": "final",
+      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0",
+      "title": {
+        "en": "CDE finalises CMC research and evaluation guideline for influenza vaccines",
+        "fa": "CDE رهنمود نهایی مطالعات و ارزیابی CMC واکسن‌های آنفلوانزا را منتشر کرد",
+        "zh": "CDE 发布流感疫苗药学研究与评价技术指导原则（定稿）",
+        "tr": "CDE, grip aşılarına yönelik CMC araştırma ve değerlendirme kılavuzunu kesinleştirdi",
+        "ru": "CDE утвердил руководство по фармацевтической разработке и оценке (CMC) гриппозных вакцин"
+      },
+      "summary": {
+        "en": "Issued as Notice 2026 No. 65 after the July 2026 draft, the guideline covers seasonal and pandemic vaccines across inactivated, live-attenuated, recombinant and nucleic-acid platforms.",
+        "fa": "این رهنمود که پس از پیش‌نویس ژوئیهٔ 2026 با اطلاعیهٔ شمارهٔ 65 سال 2026 منتشر شد، واکسن‌های فصلی و پاندمی را در بسترهای غیرفعال، زندهٔ ضعیف‌شده، نوترکیب و مبتنی بر اسید نوکلئیک در بر می‌گیرد.",
+        "zh": "该指导原则在 2026 年 7 月草案基础上以 2026 年第 65 号通告发布，覆盖季节性和大流行流感疫苗，涉及灭活、减毒活、重组及核酸疫苗等技术路线。",
+        "tr": "Temmuz 2026 taslağının ardından 2026/65 sayılı Duyuru ile yayımlanan kılavuz; inaktive, canlı atenüe, rekombinant ve nükleik asit platformlarındaki mevsimsel ve pandemik aşıları kapsıyor.",
+        "ru": "Руководство, выпущенное уведомлением № 65 от 2026 г. после проекта июля 2026 г., охватывает сезонные и пандемические вакцины на инактивированной, живой аттенуированной, рекомбинантной и нуклеиновой платформах."
       }
     },
     {
@@ -45,48 +108,6 @@
       }
     },
     {
-      "id": "20261218-mfds-imp-gmp-annex11",
-      "date": "2026-12-18",
-      "agency": "MFDS",
-      "tag": "final",
-      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50617",
-      "title": {
-        "en": "MFDS rewrites GMP annex for investigational medicines to align with PIC/S",
-        "fa": "MFDS پیوست GMP داروهای تحقیقاتی را در هماهنگی با PIC/S بازنویسی کرد",
-        "zh": "MFDS 参照 PIC/S 重写临床试验用药品 GMP 附录",
-        "tr": "MFDS, araştırma ürünlerine ilişkin GMP ekini PIC/S ile uyumlu hale getirdi",
-        "ru": "MFDS переработало приложение GMP для исследуемых препаратов в соответствии с PIC/S"
-      },
-      "summary": {
-        "en": "The amended Annex 11 requires a product specification file, deviation investigations, starting-material supply-chain control, written outsourcing contracts and stage-appropriate validation. It takes effect on publication.",
-        "fa": "پیوست 11 اصلاح‌شده تهیهٔ پروندهٔ مشخصات فرآورده، بررسی انحرافات، کنترل زنجیرهٔ تأمین مواد اولیه، قرارداد مکتوب برای برون‌سپاری و اعتبارسنجی متناسب با مرحلهٔ توسعه را الزامی می‌کند و از زمان انتشار لازم‌الاجراست.",
-        "zh": "修订后的附录 11 要求建立产品质量标准文件、开展偏差调查、管控起始物料供应链、签订书面委托合同并实施与研发阶段相适应的验证，自发布之日起施行。",
-        "tr": "Değiştirilen Ek 11; ürün spesifikasyon dosyası, sapma soruşturması, başlangıç maddesi tedarik zinciri kontrolü, yazılı dış kaynak sözleşmeleri ve geliştirme aşamasına uygun validasyon şartı getiriyor. Yayımlandığı gün yürürlüğe girdi.",
-        "ru": "Обновлённое приложение 11 требует досье спецификации продукта, расследования отклонений, контроля цепочки поставок исходных материалов, письменных договоров аутсорсинга и валидации по стадии разработки; вступает в силу с момента публикации."
-      }
-    },
-    {
-      "id": "20261217-ema-wholesaler-falsification-guidance",
-      "date": "2026-12-17",
-      "agency": "EMA",
-      "tag": "final",
-      "url": "https://www.ema.europa.eu/en/documents/other/guidance-wholesalers-identifying-products-risk-falsification_en.pdf",
-      "title": {
-        "en": "EU network issues guidance for wholesalers on spotting products at risk of falsification",
-        "fa": "شبکهٔ نظارتی اتحادیهٔ اروپا رهنمود شناسایی فرآورده‌های در معرض جعل را برای توزیع‌کنندگان عمده منتشر کرد",
-        "zh": "欧盟监管网络发布批发商识别高伪造风险产品的指南",
-        "tr": "AB ağı, toptancıların sahtecilik riski taşıyan ürünleri tespit etmesine yönelik kılavuz yayımladı",
-        "ru": "Сеть регуляторов ЕС выпустила руководство для оптовиков по выявлению продукции с риском фальсификации"
-      },
-      "summary": {
-        "en": "A GDP-based checklist helps wholesalers decide when a product, supplier, offer or supply route needs extra scrutiny, covering EudraGMDP and GDP-certificate checks, due diligence, non-EEA re-exports and offers made via messaging apps.",
-        "fa": "این فهرست وارسی مبتنی بر GDP به توزیع‌کنندگان کمک می‌کند تشخیص دهند چه زمانی یک فرآورده، تأمین‌کننده، پیشنهاد فروش یا مسیر تأمین نیازمند بررسی بیشتر است؛ از جمله استعلام از EudraGMDP و گواهی GDP، ارزیابی اعتبار طرف تجاری، صادرات مجدد به خارج از EEA و پیشنهادهایی که از طریق پیام‌رسان‌ها می‌رسد.",
-        "zh": "这份基于 GDP 的问题清单帮助批发商判断产品、供应商、报价或供应渠道何时需要额外核查，涵盖 EudraGMDP 与 GDP 证书核验、尽职调查、向 EEA 以外再出口以及通过即时通讯软件发出的报价。",
-        "tr": "GDP temelli soru listesi, toptancıların bir ürün, tedarikçi, teklif veya tedarik yolunun ne zaman ek kontrol gerektirdiğine karar vermesine yardımcı oluyor; EudraGMDP ve GDP sertifikası doğrulaması, durum tespiti, AEA dışına yeniden ihracat ve mesajlaşma uygulamaları üzerinden gelen teklifleri kapsıyor.",
-        "ru": "Перечень вопросов на основе GDP помогает оптовикам определить, когда продукт, поставщик, предложение или канал поставки требуют дополнительной проверки: сверка с EudraGMDP и сертификатами GDP, due diligence, реэкспорт за пределы ЕЭЗ и предложения через мессенджеры."
-      }
-    },
-    {
       "id": "20261216-ema-biosimilar-qa",
       "date": "2026-12-16",
       "agency": "EMA",
@@ -105,27 +126,6 @@
         "zh": "EMA 首个生物类似药问答页面指出，按照定制化临床策略，多数单克隆抗体生物类似药通常可不开展疗效试验，但须在上市申请中提供针对具体产品的论证。",
         "tr": "EMA’nın biyobenzerlere ilişkin ilk S&C sayfası, uyarlanmış klinik yaklaşım çerçevesinde biyobenzer monoklonal antikorların çoğunun, ruhsat başvurusunda ürüne özgü gerekçe sunulması koşuluyla, etkililik çalışması olmadan ilerleyebileceğini belirtiyor.",
         "ru": "Первая страница EMA с вопросами и ответами о биоаналогах указывает, что при адаптированном клиническом подходе для большинства биоаналогов моноклональных антител исследование эффективности обычно не требуется при обосновании в заявке."
-      }
-    },
-    {
-      "id": "20261215-fda-stability-draft-guidance",
-      "date": "2026-12-15",
-      "agency": "FDA",
-      "tag": "draft",
-      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements",
-      "title": {
-        "en": "FDA draft guidance sets one stability framework for NDAs, ANDAs, BLAs and DMFs",
-        "fa": "پیش‌نویس رهنمود FDA: چارچوبی واحد برای مطالعات پایداری در پرونده‌های NDA، ANDA، BLA و DMF",
-        "zh": "FDA 发布稳定性指南草案，为 NDA、ANDA、BLA 和 DMF 建立统一框架",
-        "tr": "FDA taslak kılavuzu NDA, ANDA, BLA ve DMF’ler için tek bir stabilite çerçevesi öneriyor",
-        "ru": "Проект руководства FDA вводит единые требования к стабильности для NDA, ANDA, BLA и DMF"
-      },
-      "summary": {
-        "en": "The draft covers batch numbers, data needed at filing, in-use stability and harmonised storage statements, and would replace the 2013 ANDA stability guidance. Comments are due 16 February 2027 (docket FDA-2026-D-11617).",
-        "fa": "این پیش‌نویس تعداد بچ‌ها، داده‌های لازم در زمان ارسال پرونده، پایداری حین مصرف و یکسان‌سازی عبارات شرایط نگهداری را در بر می‌گیرد و جایگزین رهنمود پایداری ANDA مصوب 2013 خواهد شد. مهلت ارسال نظرات 16 فوریهٔ 2027 است (پروندهٔ FDA-2026-D-11617).",
-        "zh": "草案涵盖批次数量、申报时所需数据、使用中稳定性及统一的贮藏条件表述，拟取代 2013 年 ANDA 稳定性指南；意见截止日期为 2027 年 2 月 16 日（案卷号 FDA-2026-D-11617）。",
-        "tr": "Taslak; seri sayısı, başvuruda sunulacak veriler, kullanım sırası stabilite ve standart saklama ifadelerini kapsıyor ve 2013 tarihli ANDA stabilite kılavuzunun yerini alacak. Görüşler 16 Şubat 2027’ye kadar (FDA-2026-D-11617) iletilebilir.",
-        "ru": "Проект охватывает число серий, данные на момент подачи, стабильность при использовании и единые формулировки условий хранения и заменит руководство 2013 г. по стабильности для ANDA. Комментарии принимаются до 16 февраля 2027 г. (досье FDA-2026-D-11617)."
       }
     }
   ]
