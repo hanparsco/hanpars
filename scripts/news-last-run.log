@@ -4,28 +4,29 @@ global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 25 items
+  Google News: 30 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 56 items
+  Google News: 51 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 25 items
+  Google News: 30 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 56 items
   Google News: 51 items
-  Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
-  Google News: 34 items
+  Google News: 52 items
+  Google News: 3 items
+  Google News: 43 items
   Google News: 44 items
 global
-  - Endpoints News | Updated: Novo wins approval for CagriSema, gets aggressive on pricing | img
-  - ET Manufacturing | Zero duty on $14 billion pharma exports to US, 98% of tariff lines dut | img
-  - Pharmaceutical Executive | FDA Approves Glemway for Weight Loss | img
+  - Endpoints News | FDA rejects Hansa's imlifidase for highly sensitized kidney transplant | img
+  - Drug Topics | FDA Approves First Generic Esketamine Nasal Spray for Depression | img
+  - MedReps | Edwards Lifesciences Recalls ECLIPTIS, Stryker Wins FDA Clearance for  | img
 china
-  - Briefs Finance | Gyre's CONPRAY Approved by NMPA for CHB-Associated Liver Fibrosis in C | img
-  - 全球醫療採購網 | PharmaEssentia Secures NMPA Approval for Ropeg in China for Essential  | no image
+  - Mexico Business News | China, India API Risks Test Mexico's 2027–2028 Drug Supply | img
+  - BigGo Finance | China's Innovative Drug "Price Cut Upon Launch" Curse May Be Broken, F | img
+  - China Daily Global Edition | Bayer to invest 500 million euros in Beijing to expand drug plant | img

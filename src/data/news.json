@@ -1,51 +1,60 @@
 {
- "updated": "2026-12-20T23:50:43Z",
+ "updated": "2026-12-22T02:24:09Z",
  "global": [
   {
-   "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
-   "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+   "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+   "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
    "source": "Endpoints News",
-   "date": "2026-12-17",
-   "summary": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch. But puzzlingly it will allow other providers to sell ...",
-   "image": "/news/g-26eba86a4e.jpg",
+   "date": "2026-12-21",
+   "summary": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants. Hansa Biopharma had sought approval for imlifidase to treat highly sensitized kidney transplant patients — those who have ...",
+   "image": "/news/g-40907a0765.jpg",
    "kind": "news"
   },
   {
-   "title": "Zero duty on $14 billion pharma exports to US, 98% of tariff lines duty-free in Canada: Piyush Goyal",
-   "url": "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/zero-duty-on-14-billion-pharma-exports-to-us-98-of-tariff-lines-duty-free-in-canada-piyush-goyal/136846285",
-   "source": "ET Manufacturing",
-   "date": "2026-12-19",
-   "summary": "Zero duty on $14 billion pharma exports to US, 98% of tariff lines duty-free in Canada: Piyush Goyal ET Manufacturing",
-   "image": "/news/g-87bef4bdcb.jpg",
+   "title": "FDA Approves First Generic Esketamine Nasal Spray for Depression",
+   "url": "https://www.drugtopics.com/view/fda-approves-first-generic-esketamine-nasal-spray-for-depression",
+   "source": "Drug Topics",
+   "date": "2026-12-21",
+   "summary": "FDA Approves First Generic Esketamine Nasal Spray for Depression Drug Topics",
+   "image": "/news/g-c11a0efbca.jpg",
    "kind": "news"
   },
   {
-   "title": "FDA Approves Glemway for Weight Loss",
-   "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss",
-   "source": "Pharmaceutical Executive",
-   "date": "2026-12-18",
-   "summary": "Novo's semaglutide-cagrilintide combination, drove 22.7% average weight loss in Phase III trials and improved physical function versus placebo.",
-   "image": "/news/g-f61c4fe971.jpg",
+   "title": "Edwards Lifesciences Recalls ECLIPTIS, Stryker Wins FDA Clearance for Amplified IVL, and Medtronic Completes Contego Acquisition",
+   "url": "https://medreps.com/news/edwards-stryker-medtronic-medical-device-news",
+   "source": "MedReps",
+   "date": "2026-12-21",
+   "summary": "Edwards Lifesciences Recalls ECLIPTIS, Stryker Wins FDA Clearance for Amplified IVL, and Medtronic Completes Contego Acquisition MedReps",
+   "image": "/news/g-ea48a4ecf1.jpg",
    "kind": "news"
   }
  ],
  "china": [
   {
-   "title": "Gyre's CONPRAY Approved by NMPA for CHB-Associated Liver Fibrosis in China",
-   "url": "https://www.briefs.co/news/gyre-s-conpray-approved-by-nmpa-for-chb-associated-liver-fib/",
-   "source": "Briefs Finance",
-   "date": "2026-12-17",
-   "summary": "Gyre's CONPRAY Approved by NMPA for CHB-Associated Liver Fibrosis in China Briefs Finance",
-   "image": "/news/c-d0fce7cb6f.jpg",
+   "title": "China, India API Risks Test Mexico's 2027–2028 Drug Supply",
+   "url": "https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply",
+   "source": "Mexico Business News",
+   "date": "2026-12-21",
+   "summary": "China, India API Risks Test Mexico's 2027–2028 Drug Supply Mexico Business News",
+   "image": "/news/c-60a64c5f96.jpg",
    "kind": "news"
   },
   {
-   "title": "PharmaEssentia Secures NMPA Approval for Ropeg in China for Essential Thrombocythemia, Expanding Global MPN Footprint｜Institute for Biotechnology and Medicine Industry│IBMI",
-   "url": "https://ibmi.taiwan-healthcare.org/en/news_detail.php?REFDOCTYPID=0o4dd9ctwhtyumw0&REFDOCID=0tq67o2y3cdpph0l&PageNO=0",
-   "source": "全球醫療採購網",
-   "date": "2026-12-17",
-   "summary": "PharmaEssentia Secures NMPA Approval for Ropeg in China for Essential Thrombocythemia, Expanding Global MPN Footprint｜Institute for Biotechnology and Medicine Industry│IBMI 全球醫療採購網",
-   "image": "",
+   "title": "China's Innovative Drug \"Price Cut Upon Launch\" Curse May Be Broken, First-Launch Prices Stable for Up to 6 Years",
+   "url": "https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22",
+   "source": "BigGo Finance",
+   "date": "2026-12-21",
+   "summary": "China's Innovative Drug \"Price Cut Upon Launch\" Curse May Be Broken, First-Launch Prices Stable for Up to 6 Years BigGo Finance",
+   "image": "/news/c-1518e7d371.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Bayer to invest 500 million euros in Beijing to expand drug plant",
+   "url": "https://global.chinadaily.com.cn/a/202612/21/WS6b28e986e4b03ebf851a393b.html",
+   "source": "China Daily Global Edition",
+   "date": "2026-12-21",
+   "summary": "Bayer to invest 500 million euros in Beijing to expand drug plant China Daily Global Edition",
+   "image": "/news/c-c14d978a02.jpg",
    "kind": "news"
   }
  ]
