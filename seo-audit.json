@@ -30,13 +30,12 @@
   },
   {
    "name": "title < 25 chars",
-   "count": 20,
+   "count": 19,
    "sample": [
     "/ru/about-us О Hanpars | Hanpars",
     "/zh/blog-1 文章存档 | 汉帕斯",
-    "/zh/contact-us-1 联系我们 | 汉帕斯",
+    "/zh/contact-us-1 联系伊朗药品进口商汉帕斯：药品、原料药与注册咨询",
     "/zh/culture 合作原则 | 汉帕斯",
-    "/zh/excipient 药用辅料 | 汉帕斯",
     "/zh/fdf/erythrocytes-red-blood-cell-leucocyte-reduced-52981 去白细胞红细胞 注射液 | 汉帕斯",
     "/zh/fdf/erythrocytes-red-blood-cell-washed-53189 洗涤红细胞 注射液 270 mL | 汉帕斯",
     "/zh/fdf/erythrocytes-red-blood-cell-washed-and-irradiated-52977 洗涤辐照红细胞 注射液 270 mL | 汉帕斯",
@@ -46,7 +45,8 @@
     "/zh/fdf/thrombocytes-platelet-phresis-and-irradiated-52967 单采辐照血小板 注射液 | 汉帕斯",
     "/zh/import-activity 进口动态 | 汉帕斯",
     "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side IMPD 与 CTD：质量要求对照 | 汉帕斯",
-    "/zh/news 今日医药资讯 | 汉帕斯"
+    "/zh/news 今日医药资讯 | 汉帕斯",
+    "/zh/nutrition 营养与保健品原料 | 汉帕斯"
    ]
   },
   {
@@ -226,5 +226,5 @@
    "sample": []
   }
  ],
- "sha": "a12c5bd29a88e5ea6fc9c3e44296b95aeaf4d9bd"
+ "sha": "fed767a1e1f1f7a4d0c3fc8020bca721fb489457"
 }
