@@ -1,32 +1,33 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Fierce Pharma: HTTP Error 403: Forbidden
+  ! image https://news-images.dhan.co/zydus-lifesciences-desidustat-receives-nmpa-approval: HTTP Error 403: Forbidden
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 30 items
+  Google News: 33 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 51 items
+  Google News: 54 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 30 items
+  Google News: 33 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 51 items
-  Google News: 52 items
+  Google News: 54 items
+  Google News: 47 items
   Google News: 3 items
-  Google News: 43 items
-  Google News: 44 items
+  Google News: 25 items
+  Google News: 38 items
 global
   - Endpoints News | FDA rejects Hansa's imlifidase for highly sensitized kidney transplant | img
-  - Drug Topics | FDA Approves First Generic Esketamine Nasal Spray for Depression | img
-  - MedReps | Edwards Lifesciences Recalls ECLIPTIS, Stryker Wins FDA Clearance for  | img
+  - Pharmaceutical Executive | Your Questions Answered: Glemway, Rhythm, Khondaya and Other Biopharma | img
+  - BCBusiness | Ian Mortimer on Xenon Pharmaceuticals’ push for FDA approval | img
 china
   - Mexico Business News | China, India API Risks Test Mexico's 2027–2028 Drug Supply | img
   - BigGo Finance | China's Innovative Drug "Price Cut Upon Launch" Curse May Be Broken, F | img
-  - China Daily Global Edition | Bayer to invest 500 million euros in Beijing to expand drug plant | img
+  - scanx.trade | Zydus Lifesciences' Desidustat Receives NMPA Approval for Renal Anaemi | no image
