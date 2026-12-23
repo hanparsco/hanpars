@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Submit all sitemap URLs to IndexNow (Bing, Yandex, Seznam, Naver...). Key file: /073e322f6bc03ab18362bf345339bfa9.txt"""
-import json, re, sys, urllib.request
+"""Submit new and changed sitemap URLs to IndexNow (Bing, Yandex, Seznam, Naver...); IndexNow asks for changed pages only. Key file: /073e322f6bc03ab18362bf345339bfa9.txt"""
+import datetime, json, re, sys, urllib.request
 KEY = '073e322f6bc03ab18362bf345339bfa9'
 get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'HanparsBot/1.0'}), timeout=60).read().decode()
 sm = get('https://hanpars.com/sitemap.xml')
-urls = []
-if '<sitemapindex' in sm:
-    for child in re.findall(r'<loc>([^<]+)</loc>', sm): urls += re.findall(r'<loc>([^<]+)</loc>', get(child))
-else:
-    urls = re.findall(r'<loc>([^<]+)</loc>', sm)
-print(len(urls), 'urls')
-for i in range(0, len(urls), 10000):
-    body = json.dumps({'host': 'hanpars.com', 'key': KEY, 'keyLocation': f'https://hanpars.com/{KEY}.txt', 'urlList': urls[i:i+10000]}).encode()
+docs = [get(child) for child in re.findall(r'<loc>([^<]+)</loc>', sm)] if '<sitemapindex' in sm else [sm]
+pairs = [p for d in docs for p in re.findall(r'<url><loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?', d)]
+urls = [u for u, _ in pairs]
+# <lastmod> moves only when a page's own content changes (integrations/seo.mjs); two days cover a late or failed run
+since = (datetime.datetime.now(datetime.timezone.utc).date() - datetime.timedelta(days=1)).isoformat()
+changed = [u for u, m in pairs if not m or m[:10] >= since]
+print(len(urls), 'urls,', len(changed), 'changed since', since)
+for i in range(0, len(changed), 10000):
+    body = json.dumps({'host': 'hanpars.com', 'key': KEY, 'keyLocation': f'https://hanpars.com/{KEY}.txt', 'urlList': changed[i:i+10000]}).encode()
     req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
     try:
         with urllib.request.urlopen(req, timeout=60) as r: print('batch', i, r.status)

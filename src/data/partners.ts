@@ -176,7 +176,7 @@ export const partners: Record<'en' | 'fa' | 'zh' | 'tr' | 'ru', PartnersContent>
     offices: [
       { city: '德黑兰', role: '总部', text: '许可持有人、注册团队、进口运营。' },
       { city: '杭州', role: '合作伙伴办事处', text: '对接中国制剂企业和 CDMO 合作方。' },
-      { city: '镇江', role: '合作伙伴办事处', text: '中国采购和质量跟进。' },
+      { city: '镇江', role: '独家批发合作方办事处', text: '中国采购和质量跟进。' },
       { city: '伊斯坦布尔', role: '合作伙伴办事处', text: '对接土耳其生产企业，经陆路通往伊朗。' },
     ],
     limits: '汉帕斯不拥有生产工厂，审批时限和注册结果由监管机构决定，我们不作承诺；各方职责均以书面形式约定。',
