@@ -1,16 +1,16 @@
   医药魔方: 100 results, 100 from the source itself
   医药经济报: 0 results, 0 from the source itself
-  同写意: 2 results, 0 from the source itself
-  E药经理人: 7 results, 0 from the source itself
-  动脉网: 48 results, 48 from the source itself
-  药智网: 10 results, 10 from the source itself
+  同写意: query failed: HTTPError: HTTP Error 429: Too Many Requests
+  E药经理人: 11 results, 0 from the source itself
+  动脉网: query failed: HTTPError: HTTP Error 429: Too Many Requests
+  药智网: 9 results, 9 from the source itself
   生物谷: 100 results, 100 from the source itself
   财新: 5 results, 5 from the source itself
   界面新闻: 100 results, 100 from the source itself
   36氪: 100 results, 100 from the source itself
+  2026-12-23 医药魔方: 全球首款个体化mRNA肿瘤疫苗上市在望！Moderna与默沙东获FDA优先审评，明年6月见分晓  [no img]
   2026-12-22 36氪: 兄弟科技：全资子公司甲磺酸沙非胺原料药上市申请获批  [no img]
   2026-12-22 界面新闻: 出海日报｜众生药业达成最高22亿美元创新药海外授权协议，中企参与的三个联合体中标印尼垃圾发电项目  [no img]
-  2026-12-23 动脉网: 动物毒理一票否决！一款中国BD出海新药停止研发  [no img]
-  2026-12-23 动脉网: 单项目2.5亿美元！成都药企又拿下出海大单  [no img]
+  2026-12-23 医药魔方: FDA受理！首款mRNA癌症疫苗冲刺上市  [no img]
   2026-12-23 界面新闻: 兄弟科技：全资子公司获甲磺酸沙非胺原料药上市批准  [no img]
-  2026-12-23 医药魔方: 迈新前列腺病理图像处理软件获批二类医疗器械注册证  [no img]
+  2026-12-21 36氪: 智飞生物终止与GSK合作 百亿HPV疫苗代理生意迎退潮变局  [img]
