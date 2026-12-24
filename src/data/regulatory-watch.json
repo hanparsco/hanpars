@@ -1,7 +1,28 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "items": [
+    {
+      "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
+      "date": "2026-12-31",
+      "agency": "EDQM",
+      "tag": "closing",
+      "url": "https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique",
+      "title": {
+        "en": "Comments on Pharmeuropa 38.4 draft Ph. Eur. texts close 31 December",
+        "fa": "مهلت اظهارنظر دربارهٔ متون پیش‌نویس Ph. Eur. در Pharmeuropa 38.4 روز 31 دسامبر پایان می‌یابد",
+        "zh": "Pharmeuropa 38.4 欧洲药典草案文本意见征集于 12 月 31 日截止",
+        "tr": "Pharmeuropa 38.4 Ph. Eur. taslak metinlerine görüşler 31 Aralık’ta kapanıyor",
+        "ru": "Приём комментариев к проектам текстов Ph. Eur. в Pharmeuropa 38.4 завершается 31 декабря"
+      },
+      "summary": {
+        "en": "The public enquiry opened on 1 October ends at year end. It covers draft monographs and general chapters, including a revised 2.5.32 on coulometric Karl Fischer water determination; comments go through the Pharmeuropa platform.",
+        "fa": "نظرخواهی عمومی که از 1 اکتبر آغاز شده بود در پایان سال بسته می‌شود. این دور شامل پیش‌نویس تک‌نگاری‌ها و فصل‌های عمومی، از جمله بازنگری فصل 2.5.32 دربارهٔ تعیین آب به روش کولومتری Karl Fischer است؛ نظرات از طریق سامانهٔ Pharmeuropa ارسال می‌شود.",
+        "zh": "自 10 月 1 日开始的公开征求意见将于年底结束，内容包括各论草案和通则，如修订的 2.5.32 库仑法 Karl Fischer 水分测定；意见通过 Pharmeuropa 平台提交。",
+        "tr": "1 Ekim’de açılan kamuoyu görüşü yıl sonunda kapanıyor. Taslak monografları ve genel bölümleri, bu arada kulometrik Karl Fischer su tayinine ilişkin revize 2.5.32’yi kapsıyor; görüşler Pharmeuropa platformu üzerinden iletiliyor.",
+        "ru": "Публичное обсуждение, открытое 1 октября, завершается в конце года. Оно охватывает проекты монографий и общих статей, включая пересмотренную 2.5.32 о кулонометрическом определении воды по Karl Fischer; комментарии подаются через платформу Pharmeuropa."
+      }
+    },
     {
       "id": "20261228-fda-genome-editing-draft-closing",
       "date": "2026-12-28",
@@ -45,6 +66,48 @@
       }
     },
     {
+      "id": "20261223-mfds-16-advanced-biotech-guidelines",
+      "date": "2026-12-23",
+      "agency": "MFDS · NIFDS",
+      "tag": "final",
+      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50630",
+      "title": {
+        "en": "MFDS issues 16 new and revised guidelines for advanced biopharmaceuticals",
+        "fa": "MFDS شانزده رهنمود جدید و بازنگری‌شده برای فرآورده‌های زیستی پیشرفته منتشر کرد",
+        "zh": "MFDS 发布 16 项新增及修订的先进生物制品指南",
+        "tr": "MFDS, ileri biyofarmasötikler için 16 yeni ve revize kılavuz yayımladı",
+        "ru": "MFDS выпустило 16 новых и пересмотренных руководств по передовым биопрепаратам"
+      },
+      "summary": {
+        "en": "NIFDS published 14 new and 2 revised guidelines, spanning hepatitis A and pneumococcal vaccine quality, rare-disease gene therapy, small-population trial designs, organoid and phage therapies, preventive mRNA vaccines and cell-bank characterisation.",
+        "fa": "NIFDS چهارده رهنمود جدید و دو رهنمود بازنگری‌شده منتشر کرد که کیفیت واکسن‌های هپاتیت A و پنوموکوک، ژن‌درمانی بیماری‌های نادر، طراحی کارآزمایی در جمعیت‌های کوچک، درمان‌های مبتنی بر ارگانوئید و فاژ، واکسن‌های پیشگیرانهٔ mRNA و تعیین ویژگی بانک‌های سلولی را در بر می‌گیرد.",
+        "zh": "NIFDS 发布 14 项新指南和 2 项修订指南，涵盖甲肝及肺炎球菌疫苗质量、罕见病基因治疗、小样本人群试验设计、类器官与噬菌体疗法、预防性 mRNA 疫苗及细胞库表征。",
+        "tr": "NIFDS; hepatit A ve pnömokok aşısı kalitesi, nadir hastalık gen tedavisi, küçük popülasyon çalışma tasarımları, organoid ve faj tedavileri, koruyucu mRNA aşıları ile hücre bankası karakterizasyonunu kapsayan 14 yeni ve 2 revize kılavuz yayımladı.",
+        "ru": "NIFDS опубликовал 14 новых и 2 пересмотренных руководства: качество вакцин против гепатита A и пневмококка, генная терапия редких заболеваний, дизайн исследований на малых популяциях, органоидная и фаговая терапия, профилактические мРНК-вакцины и характеристика клеточных банков."
+      }
+    },
+    {
+      "id": "20261223-nmpa-api-holder-change-requirements",
+      "date": "2026-12-23",
+      "agency": "NMPA · CDE",
+      "tag": "final",
+      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b",
+      "title": {
+        "en": "CDE sets dossier requirements for changing a chemical API's registration holder",
+        "fa": "CDE الزامات پرونده برای تغییر دارندهٔ ثبت مادهٔ مؤثرهٔ شیمیایی را تعیین کرد",
+        "zh": "CDE 发布化学原料药登记人变更申报资料要求",
+        "tr": "CDE, kimyasal etkin madde ruhsat sahibi değişikliği için dosya gerekliliklerini belirledi",
+        "ru": "CDE установил требования к досье при смене держателя регистрации химической АФИ"
+      },
+      "summary": {
+        "en": "Notice 2026 No. 67 sets out what to file when a registered chemical API moves to a new registrant, implementing NMPA's API registrant-change rules adopted on 13 November 2026.",
+        "fa": "اطلاعیهٔ شمارهٔ 67 سال 2026 مدارک لازم برای انتقال مادهٔ مؤثرهٔ شیمیایی ثبت‌شده به دارندهٔ جدید را مشخص می‌کند و در راستای اجرای مقررات NMPA دربارهٔ تغییر ثبت‌کنندهٔ مادهٔ مؤثره، مصوب 13 نوامبر 2026، صادر شده است.",
+        "zh": "2026 年第 67 号通告明确已登记化学原料药转让至新登记人时的申报资料要求，以落实 NMPA 于 2026 年 11 月 13 日通过的原料药登记人变更规定。",
+        "tr": "2026/67 sayılı Duyuru, kayıtlı bir kimyasal etkin maddenin yeni bir kayıt sahibine devrinde sunulacak belgeleri belirliyor ve NMPA’nın 13 Kasım 2026’da kabul ettiği etkin madde kayıt sahibi değişikliği kurallarını uyguluyor.",
+        "ru": "Уведомление № 67 от 2026 г. определяет состав документов при передаче зарегистрированной химической АФИ новому регистранту во исполнение правил NMPA о смене регистранта АФИ, принятых 13 ноября 2026 г."
+      }
+    },
+    {
       "id": "20261222-who-gbs-conjugate-vaccine-pc3",
       "date": "2026-12-22",
       "agency": "WHO",
@@ -63,69 +126,6 @@
         "zh": "第三轮草案 WHO/BS/2027.2522 规定了用于孕产妇免疫的 GBS 结合疫苗的质量、安全性和有效性要求，意见截止日期为 2027 年 2 月 15 日。",
         "tr": "Üçüncü tur taslak WHO/BS/2027.2522, anne aşılamasına yönelik GBS konjuge aşıları için kalite, güvenlilik ve etkililik beklentilerini belirliyor. Görüşler 15 Şubat 2027’ye kadar iletilebilir.",
         "ru": "Проект третьего раунда WHO/BS/2027.2522 устанавливает требования к качеству, безопасности и эффективности конъюгированных вакцин против GBS для иммунизации беременных. Комментарии принимаются до 15 февраля 2027 г."
-      }
-    },
-    {
-      "id": "20261222-fda-bayesian-pediatric-draft",
-      "date": "2026-12-22",
-      "agency": "FDA · CDER/CBER",
-      "tag": "draft",
-      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials",
-      "title": {
-        "en": "FDA draft guidance on informative Bayesian methods in paediatric trials",
-        "fa": "پیش‌نویس رهنمود FDA دربارهٔ روش‌های بیزی آگاهی‌بخش در کارآزمایی‌های کودکان",
-        "zh": "FDA 发布儿科临床试验中信息性贝叶斯方法指南草案",
-        "tr": "FDA’dan pediatrik çalışmalarda bilgilendirici Bayesçi yöntemlere ilişkin taslak kılavuz",
-        "ru": "Проект руководства FDA по информативным байесовским методам в педиатрических исследованиях"
-      },
-      "summary": {
-        "en": "A joint CDER/CBER draft sets out how sponsors can borrow adult or other external data through pre-agreed informative priors when paediatric extrapolation is justified, complementing ICH E11A. Comments are due 22 February 2027 (FDA-2026-D-10265).",
-        "fa": "این پیش‌نویس مشترک CDER و CBER توضیح می‌دهد که در صورت توجیه‌پذیر بودن تعمیم داده‌ها به کودکان، حامیان مطالعه چگونه می‌توانند از طریق توزیع‌های پیشین آگاهی‌بخشِ ازپیش‌توافق‌شده از داده‌های بزرگسالان یا سایر منابع خارجی بهره بگیرند؛ این سند مکمل ICH E11A است. مهلت ارسال نظرات 22 فوریهٔ 2027 است (FDA-2026-D-10265).",
-        "zh": "CDER 与 CBER 联合发布的草案说明，在儿科外推合理的情况下，申办方如何通过预先商定的信息性先验借用成人或其他外部数据，作为 ICH E11A 的补充；意见征集截至 2027 年 2 月 22 日（FDA-2026-D-10265）。",
-        "tr": "CDER ve CBER’in ortak taslağı, pediatrik ekstrapolasyon gerekçelendirildiğinde sponsorların önceden üzerinde uzlaşılan bilgilendirici önsel dağılımlarla yetişkin veya diğer harici verilerden nasıl yararlanabileceğini açıklıyor ve ICH E11A’yı tamamlıyor. Görüşler 22 Şubat 2027’ye kadar (FDA-2026-D-10265).",
-        "ru": "Совместный проект CDER и CBER описывает, как спонсоры могут заимствовать данные взрослых или иные внешние данные через заранее согласованные информативные априорные распределения при обоснованной педиатрической экстраполяции, дополняя ICH E11A. Комментарии принимаются до 22 февраля 2027 г. (FDA-2026-D-10265)."
-      }
-    },
-    {
-      "id": "20261222-ec-edqm-cep-withdrawals-gmp",
-      "date": "2026-12-22",
-      "agency": "EDQM",
-      "tag": "gmp",
-      "url": "https://www.edqm.eu/en/actions-ceps",
-      "title": {
-        "en": "EDQM withdraws four CEPs for GMP non-compliance, incl. azithromycin and clarithromycin",
-        "fa": "EDQM چهار گواهی CEP را به‌دلیل عدم انطباق با GMP، از جمله azithromycin و clarithromycin، لغو کرد",
-        "zh": "EDQM 因 GMP 不合规撤销四份 CEP，涉及 azithromycin 和 clarithromycin",
-        "tr": "EDQM, azithromycin ve clarithromycin dahil dört CEP’i GMP uygunsuzluğu nedeniyle geri çekti",
-        "ru": "EDQM отозвал четыре CEP из-за несоответствия GMP, включая azithromycin и clarithromycin"
-      },
-      "summary": {
-        "en": "Certificates for lincomycin hydrochloride, veterinary tylosin tartrate, azithromycin and clarithromycin were permanently cancelled after the sites were found non-compliant with GMP. Holders and deficiencies are not published; check your API sources.",
-        "fa": "گواهی‌های lincomycin hydrochloride، tylosin tartrate دامپزشکی، azithromycin و clarithromycin پس از احراز عدم انطباق محل‌های تولید با GMP برای همیشه لغو شدند. نام دارندگان و جزئیات نواقص منتشر نشده است؛ بازبینی منابع تأمین مادهٔ مؤثره توصیه می‌شود.",
-        "zh": "因生产场地被判定不符合 GMP，lincomycin hydrochloride、兽用 tylosin tartrate、azithromycin 和 clarithromycin 的 CEP 被永久撤销；持有人及缺陷详情未公布，建议核查原料药供应来源。",
-        "tr": "Üretim tesislerinin GMP’ye uygun olmadığının tespit edilmesi üzerine lincomycin hydrochloride, veteriner tylosin tartrate, azithromycin ve clarithromycin CEP’leri kalıcı olarak iptal edildi. Sertifika sahipleri ve eksiklikler açıklanmadı; etkin madde tedarikçilerinizi kontrol edin.",
-        "ru": "CEP на lincomycin hydrochloride, ветеринарный tylosin tartrate, azithromycin и clarithromycin окончательно аннулированы после выявления несоответствия площадок GMP. Держатели и недостатки не раскрываются; рекомендуется проверить поставщиков АФИ."
-      }
-    },
-    {
-      "id": "20261221-nmpa-influenza-vaccine-cmc-guideline",
-      "date": "2026-12-21",
-      "agency": "NMPA · CDE",
-      "tag": "final",
-      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0",
-      "title": {
-        "en": "CDE finalises CMC research and evaluation guideline for influenza vaccines",
-        "fa": "CDE رهنمود نهایی مطالعات و ارزیابی CMC واکسن‌های آنفلوانزا را منتشر کرد",
-        "zh": "CDE 发布流感疫苗药学研究与评价技术指导原则（定稿）",
-        "tr": "CDE, grip aşılarına yönelik CMC araştırma ve değerlendirme kılavuzunu kesinleştirdi",
-        "ru": "CDE утвердил руководство по фармацевтической разработке и оценке (CMC) гриппозных вакцин"
-      },
-      "summary": {
-        "en": "Issued as Notice 2026 No. 65 after the July 2026 draft, the guideline covers seasonal and pandemic vaccines across inactivated, live-attenuated, recombinant and nucleic-acid platforms.",
-        "fa": "این رهنمود که پس از پیش‌نویس ژوئیهٔ 2026 با اطلاعیهٔ شمارهٔ 65 سال 2026 منتشر شد، واکسن‌های فصلی و پاندمی را در بسترهای غیرفعال، زندهٔ ضعیف‌شده، نوترکیب و مبتنی بر اسید نوکلئیک در بر می‌گیرد.",
-        "zh": "该指导原则在 2026 年 7 月草案基础上以 2026 年第 65 号通告发布，覆盖季节性和大流行流感疫苗，涉及灭活、减毒活、重组及核酸疫苗等技术路线。",
-        "tr": "Temmuz 2026 taslağının ardından 2026/65 sayılı Duyuru ile yayımlanan kılavuz; inaktive, canlı atenüe, rekombinant ve nükleik asit platformlarındaki mevsimsel ve pandemik aşıları kapsıyor.",
-        "ru": "Руководство, выпущенное уведомлением № 65 от 2026 г. после проекта июля 2026 г., охватывает сезонные и пандемические вакцины на инактивированной, живой аттенуированной, рекомбинантной и нуклеиновой платформах."
       }
     }
   ]
