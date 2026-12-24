@@ -43,7 +43,7 @@
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
   ok  200 [watch] https://public-inspection.federalregister.gov/2026-24021.pdf
   ok  200 [watch] https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50630
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50630
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b
   ok  200 [watch] https://cdn.who.int/media/docs/default-source/biologicals/bs-documents-(ecbs)/guidelines-2026/who-gbs-conjugate-vaccines-guidelines_pc3-(bs2522)_dec-2026.pdf
   ok  200 [news] https://biz.chosun.com/en/en-science/2026/12/23/VJYTX7IAPJC63FRRJ53Q4CUVEU/
@@ -53,5 +53,5 @@
   ok  200 [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
   blocked 403 [news] https://www.tipranks.com/news/company-announcements/nmpa-issues-dec-21-2026-clinical-trial-approval-for-hansohs-hs-20169-injection
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  2 external link warning(s)
+  1 external link warning(s)
 == result: OK
