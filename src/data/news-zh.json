@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T19:21:06Z",
+ "updated": "2026-12-24T00:56:12Z",
  "items": [
+  {
+   "title": "刚刚！NMPA发布《化学原料药登记主体变更管理规定》及政策解读",
+   "url": "https://bydrug.pharmcube.com/news/detail/b0dbe138535d2f46ca5f50d2db8616fd",
+   "source": "医药魔方",
+   "date": "2026-12-23",
+   "summary": "",
+   "image": "",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-24T00:56:12Z",
+   "imageSource": "",
+   "imageBasis": ""
+  },
   {
    "title": "全球首款个体化mRNA肿瘤疫苗上市在望！Moderna与默沙东获FDA优先审评，明年6月见分晓",
    "url": "https://bydrug.pharmcube.com/news/detail/363fd5f88692a5583e2ef5fc2b22579e",
@@ -12,6 +24,18 @@
    "retrieved": "2026-12-23T19:21:06Z",
    "imageSource": "",
    "imageBasis": ""
+  },
+  {
+   "title": "手握13.3亿美元BD大单，一家ADC新药企业将被春雨收购",
+   "url": "https://www.vbdata.cn/1519111014",
+   "source": "动脉网",
+   "date": "2026-12-24",
+   "summary": "",
+   "image": "/news/zh-ca34faae18.jpg",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-24T00:56:12Z",
+   "imageSource": "https://cdn.vbdata.cn/upload/source/94/41/99/23/6566e6a86f84c.jpg",
+   "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   },
   {
    "title": "兄弟科技：全资子公司甲磺酸沙非胺原料药上市申请获批",
@@ -38,40 +62,16 @@
    "imageBasis": ""
   },
   {
-   "title": "FDA受理！首款mRNA癌症疫苗冲刺上市",
-   "url": "https://bydrug.pharmcube.com/news/detail/61ae67fe590d265e39fce6f0bf2ed4c9",
-   "source": "医药魔方",
+   "title": "动物毒理一票否决！一款中国BD出海新药停止研发",
+   "url": "https://www.vbdata.cn/1519111013",
+   "source": "动脉网",
    "date": "2026-12-23",
    "summary": "",
    "image": "",
    "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-23T19:21:06Z",
+   "retrieved": "2026-12-24T00:56:12Z",
    "imageSource": "",
    "imageBasis": ""
-  },
-  {
-   "title": "兄弟科技：全资子公司获甲磺酸沙非胺原料药上市批准",
-   "url": "https://www.jiemian.com/article/15480534.html",
-   "source": "界面新闻",
-   "date": "2026-12-23",
-   "summary": "",
-   "image": "",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-23T11:52:28Z",
-   "imageSource": "",
-   "imageBasis": ""
-  },
-  {
-   "title": "智飞生物终止与GSK合作 百亿HPV疫苗代理生意迎退潮变局",
-   "url": "https://eu.36kr.com/zh/p/4123059358046085",
-   "source": "36氪",
-   "date": "2026-12-21",
-   "summary": "",
-   "image": "/news/zh-510cbbd49e.jpg",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-23T19:21:06Z",
-   "imageSource": "https://img.36krcdn.com/hsossms/20261222/v2_9814623cfc89452c9c7d1cb0b3139001@46958@ai_oswg719645oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-   "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   }
  ]
 }
