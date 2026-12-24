@@ -1,33 +1,32 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! image https://news-images.dhan.co/zydus-lifesciences-desidustat-receives-nmpa-approval: HTTP Error 403: Forbidden
+  ! Google News: HTTP Error 429: Too Many Requests
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 33 items
+  Google News: 29 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 54 items
+  Google News: 46 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 33 items
+  Google News: 29 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 54 items
-  Google News: 47 items
-  Google News: 3 items
-  Google News: 25 items
-  Google News: 38 items
+  Google News: 46 items
+  Google News: 45 items
+  Google News: 4 items
+  Google News: 27 items
 global
-  - Endpoints News | FDA rejects Hansa's imlifidase for highly sensitized kidney transplant | img
-  - Pharmaceutical Executive | Your Questions Answered: Glemway, Rhythm, Khondaya and Other Biopharma | img
-  - BCBusiness | Ian Mortimer on Xenon Pharmaceuticals’ push for FDA approval | img
+  - Chosunbiz | Kolon Life Science prepares US expansion with P&G deal, FDA inspection | img
+  - bsinews.id | FDA Psilocybin Approval Could Trigger Limited DEA Rescheduling | img
+  - Pharmaceutical Executive | FDA Grants Priority Review for Merck and Moderna's Intismeran Autogene | img
 china
   - Mexico Business News | China, India API Risks Test Mexico's 2027–2028 Drug Supply | img
   - BigGo Finance | China's Innovative Drug "Price Cut Upon Launch" Curse May Be Broken, F | img
-  - scanx.trade | Zydus Lifesciences' Desidustat Receives NMPA Approval for Renal Anaemi | no image
+  - TipRanks | NMPA Issues Dec. 21, 2026 Clinical Trial Approval for Hansoh’s HS-2016 | no image
