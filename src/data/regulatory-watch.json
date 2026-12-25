@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "items": [
     {
       "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
@@ -45,6 +45,27 @@
       }
     },
     {
+      "id": "20261224-nmpa-ich-m13b-implementation-draft",
+      "date": "2026-12-24",
+      "agency": "NMPA · CDE",
+      "tag": "draft",
+      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67",
+      "title": {
+        "en": "CDE consults on adopting ICH M13B biowaivers for additional strengths",
+        "fa": "CDE دربارهٔ پذیرش رهنمود ICH M13B برای معافیت از مطالعهٔ هم‌ارزی دوزهای دیگر نظرخواهی می‌کند",
+        "zh": "CDE 就 ICH M13B 附加规格生物等效性豁免的中文版及实施征求意见",
+        "tr": "CDE, ek dozlar için ICH M13B biyomuafiyetinin uygulanmasını görüşe açtı",
+        "ru": "CDE обсуждает внедрение ICH M13B о биовейверах для дополнительных дозировок"
+      },
+      "summary": {
+        "en": "CDE has published its Chinese text of ICH M13B and its Q&A, with an implementation proposal, covering BE study waivers for additional strengths of immediate-release oral solid products.",
+        "fa": "CDE متن چینی رهنمود ICH M13B و پرسش‌وپاسخ آن را همراه با پیشنهاد نحوهٔ اجرا منتشر کرده است؛ این رهنمود شرایط معافیت از مطالعهٔ هم‌ارزی زیستی برای دوزهای دیگر فرآورده‌های جامد خوراکی با رهایش فوری را تعیین می‌کند.",
+        "zh": "CDE 发布 ICH M13B 及其问答的中文版和实施建议，涉及口服速释固体制剂附加规格豁免生物等效性研究的要求。",
+        "tr": "CDE, ICH M13B ve soru-cevap belgesinin Çince metnini uygulama önerisiyle birlikte yayımladı; belge, hemen salımlı oral katı ürünlerin ek dozları için BE çalışması muafiyetini kapsıyor.",
+        "ru": "CDE опубликовал китайский текст ICH M13B и вопросов-ответов к нему с предложением по внедрению: речь об освобождении от исследований БЭ для дополнительных дозировок пероральных твёрдых форм с немедленным высвобождением."
+      }
+    },
+    {
       "id": "20261223-ec-edqm-eu-pharma-package-in-force",
       "date": "2026-12-23",
       "agency": "EU · EC",
@@ -63,27 +84,6 @@
         "zh": "条例 (EU) 2026/2648 与指令 (EU) 2026/2649 正式生效；监管沙盒、可转让数据保护凭证及部分短缺预防措施即时适用，其余大部分条款自 2028 年 12 月起适用。",
         "tr": "(EU) 2026/2648 sayılı Tüzük ve (EU) 2026/2649 sayılı Direktif yürürlüğe giriyor; düzenleyici deneme alanları, devredilebilir veri münhasırlığı kuponları ve bazı tedarik eksikliği önlemleri hemen uygulanırken hükümlerin çoğu Aralık 2028’den itibaren geçerli olacak.",
         "ru": "Вступают в силу Регламент (EU) 2026/2648 и Директива (EU) 2026/2649. Регуляторные песочницы, передаваемые ваучеры эксклюзивности данных и часть мер против дефицита применяются сразу, большинство положений — с декабря 2028 г."
-      }
-    },
-    {
-      "id": "20261223-mfds-16-advanced-biotech-guidelines",
-      "date": "2026-12-23",
-      "agency": "MFDS · NIFDS",
-      "tag": "final",
-      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50630",
-      "title": {
-        "en": "MFDS issues 16 new and revised guidelines for advanced biopharmaceuticals",
-        "fa": "MFDS شانزده رهنمود جدید و بازنگری‌شده برای فرآورده‌های زیستی پیشرفته منتشر کرد",
-        "zh": "MFDS 发布 16 项新增及修订的先进生物制品指南",
-        "tr": "MFDS, ileri biyofarmasötikler için 16 yeni ve revize kılavuz yayımladı",
-        "ru": "MFDS выпустило 16 новых и пересмотренных руководств по передовым биопрепаратам"
-      },
-      "summary": {
-        "en": "NIFDS published 14 new and 2 revised guidelines, spanning hepatitis A and pneumococcal vaccine quality, rare-disease gene therapy, small-population trial designs, organoid and phage therapies, preventive mRNA vaccines and cell-bank characterisation.",
-        "fa": "NIFDS چهارده رهنمود جدید و دو رهنمود بازنگری‌شده منتشر کرد که کیفیت واکسن‌های هپاتیت A و پنوموکوک، ژن‌درمانی بیماری‌های نادر، طراحی کارآزمایی در جمعیت‌های کوچک، درمان‌های مبتنی بر ارگانوئید و فاژ، واکسن‌های پیشگیرانهٔ mRNA و تعیین ویژگی بانک‌های سلولی را در بر می‌گیرد.",
-        "zh": "NIFDS 发布 14 项新指南和 2 项修订指南，涵盖甲肝及肺炎球菌疫苗质量、罕见病基因治疗、小样本人群试验设计、类器官与噬菌体疗法、预防性 mRNA 疫苗及细胞库表征。",
-        "tr": "NIFDS; hepatit A ve pnömokok aşısı kalitesi, nadir hastalık gen tedavisi, küçük popülasyon çalışma tasarımları, organoid ve faj tedavileri, koruyucu mRNA aşıları ile hücre bankası karakterizasyonunu kapsayan 14 yeni ve 2 revize kılavuz yayımladı.",
-        "ru": "NIFDS опубликовал 14 новых и 2 пересмотренных руководства: качество вакцин против гепатита A и пневмококка, генная терапия редких заболеваний, дизайн исследований на малых популяциях, органоидная и фаговая терапия, профилактические мРНК-вакцины и характеристика клеточных банков."
       }
     },
     {
@@ -108,24 +108,24 @@
       }
     },
     {
-      "id": "20261222-who-gbs-conjugate-vaccine-pc3",
-      "date": "2026-12-22",
-      "agency": "WHO",
-      "tag": "draft",
-      "url": "https://cdn.who.int/media/docs/default-source/biologicals/bs-documents-(ecbs)/guidelines-2026/who-gbs-conjugate-vaccines-guidelines_pc3-(bs2522)_dec-2026.pdf",
+      "id": "20261221-who-pq-nitrosamine-policy-update",
+      "date": "2026-12-21",
+      "agency": "WHO · PQ",
+      "tag": "final",
+      "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy",
       "title": {
-        "en": "WHO opens third consultation on group B streptococcus conjugate vaccine guidelines",
-        "fa": "WHO سومین دور نظرخواهی دربارهٔ رهنمود واکسن‌های کونژوگهٔ استرپتوکوک گروه B را آغاز کرد",
-        "zh": "WHO 就 B 族链球菌结合疫苗指南启动第三轮公开征求意见",
-        "tr": "WHO, B grubu streptokok konjuge aşı kılavuzu için üçüncü görüş turunu başlattı",
-        "ru": "ВОЗ открыла третий раунд консультаций по руководству для конъюгированных вакцин против стрептококка группы B"
+        "en": "WHO Prequalification updates its nitrosamine policy with less-than-lifetime limits",
+        "fa": "پیش‌صلاحیت WHO سیاست خود دربارهٔ ناخالصی‌های نیتروزآمین را با حدود کمتر از طول عمر به‌روز کرد",
+        "zh": "WHO 预认证更新亚硝胺政策，引入短于终生暴露限度",
+        "tr": "WHO Ön Yeterlilik, nitrozamin politikasını yaşam boyu altı limitlerle güncelledi",
+        "ru": "Преквалификация ВОЗ обновила политику по нитрозаминам, добавив пределы для экспозиции короче пожизненной"
       },
       "summary": {
-        "en": "The third-round draft WHO/BS/2027.2522 sets quality, safety and efficacy expectations for GBS conjugate vaccines intended for maternal immunisation. Comments are due 15 February 2027.",
-        "fa": "پیش‌نویس دور سوم با کد WHO/BS/2027.2522 الزامات کیفیت، ایمنی و اثربخشی واکسن‌های کونژوگهٔ GBS را که برای ایمن‌سازی مادران در نظر گرفته شده‌اند تعیین می‌کند. مهلت ارسال نظرات 15 فوریهٔ 2027 است.",
-        "zh": "第三轮草案 WHO/BS/2027.2522 规定了用于孕产妇免疫的 GBS 结合疫苗的质量、安全性和有效性要求，意见截止日期为 2027 年 2 月 15 日。",
-        "tr": "Üçüncü tur taslak WHO/BS/2027.2522, anne aşılamasına yönelik GBS konjuge aşıları için kalite, güvenlilik ve etkililik beklentilerini belirliyor. Görüşler 15 Şubat 2027’ye kadar iletilebilir.",
-        "ru": "Проект третьего раунда WHO/BS/2027.2522 устанавливает требования к качеству, безопасности и эффективности конъюгированных вакцин против GBS для иммунизации беременных. Комментарии принимаются до 15 февраля 2027 г."
+        "en": "WHO PQ has consolidated its nitrosamine guidance for API and finished-product applications and introduced the less-than-lifetime approach, replacing its December 2022 policy for FPPs.",
+        "fa": "واحد پیش‌صلاحیت WHO رهنمودهای خود دربارهٔ نیتروزآمین‌ها را برای پرونده‌های مادهٔ مؤثره و فرآوردهٔ نهایی یکپارچه کرده و رویکرد کمتر از طول عمر را افزوده است؛ این سیاست جایگزین سیاست دسامبر 2022 برای فرآورده‌های نهایی می‌شود.",
+        "zh": "WHO 预认证整合了原料药和制剂申请的亚硝胺指导原则，引入短于终生暴露方法，取代 2022 年 12 月的制剂政策。",
+        "tr": "WHO PQ, etkin madde ve bitmiş ürün başvurularına yönelik nitrozamin rehberini birleştirerek yaşam boyu altı yaklaşımını getirdi ve bitmiş ürünler için Aralık 2022 politikasının yerini aldı.",
+        "ru": "Преквалификация ВОЗ объединила рекомендации по нитрозаминам для заявок на АФИ и готовые продукты и ввела подход для экспозиции короче пожизненной, заменив политику для ГЛС от декабря 2022 г."
       }
     }
   ]
