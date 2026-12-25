@@ -34,23 +34,22 @@
   200 https://hanpars.com/sitemap-ru-api.xml: 1502 URLs
   total 27090 URLs, 27090 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 891 alternates
+  checked 200 pages and 901 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-24: 6 items
-  news updated 2026-12-24T00:49:03Z
+  news updated 2026-12-25T00:45:54Z
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
   ok  200 [watch] https://public-inspection.federalregister.gov/2026-24021.pdf
   ok  200 [watch] https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation
   ok  200 [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50630
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b
   ok  200 [watch] https://cdn.who.int/media/docs/default-source/biologicals/bs-documents-(ecbs)/guidelines-2026/who-gbs-conjugate-vaccines-guidelines_pc3-(bs2522)_dec-2026.pdf
-  ok  200 [news] https://biz.chosun.com/en/en-science/2026/12/23/VJYTX7IAPJC63FRRJ53Q4CUVEU/
-  ok  200 [news] https://bsinews.id/en/psilocybin-fda-dea-rescheduling
-  ok  200 [news] https://www.pharmexec.com/view/fda-grants-priority-review-merck-moderna-intismeran-keytruda
+  ok  200 [news] https://www.pharmexec.com/view/jp-morgan-2027-preview-merck-keeps-building-ahead-patent-cliff
+  ok  200 [news] https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/
+  ok  200 [news] https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/
   ok  200 [news] https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply
   ok  200 [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
-  blocked 403 [news] https://www.tipranks.com/news/company-announcements/nmpa-issues-dec-21-2026-clinical-trial-approval-for-hansohs-hs-20169-injection
   ok  200 [webmail] https://secureserver.titan.email/mail/
 == result: OK
