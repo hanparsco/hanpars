@@ -42,9 +42,9 @@
   news updated 2026-12-25T00:45:54Z
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
   ok  200 [watch] https://public-inspection.federalregister.gov/2026-24021.pdf
-  blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
+  WARN ERR gaierror [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   ok  200 [watch] https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation
-  blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b
+  WARN ERR gaierror [watch] https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b
   ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
   ok  200 [news] https://www.pharmexec.com/view/jp-morgan-2027-preview-merck-keeps-building-ahead-patent-cliff
   ok  200 [news] https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/
@@ -52,4 +52,5 @@
   ok  200 [news] https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply
   ok  200 [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
   ok  200 [webmail] https://secureserver.titan.email/mail/
+  2 external link warning(s)
 == result: OK
