@@ -1,32 +1,62 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Google News: HTTP Error 429: Too Many Requests
+  ! Google News: HTTP Error 429: Too Many Requests
+  ! Google News: HTTP Error 429: Too Many Requests
+  ! Google News: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 29 items
+  Google News: 23 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 46 items
+  Google News: 45 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 29 items
+  Google News: 23 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 46 items
   Google News: 45 items
-  Google News: 4 items
-  Google News: 27 items
 global
-  - Chosunbiz | Kolon Life Science prepares US expansion with P&G deal, FDA inspection | img
-  - bsinews.id | FDA Psilocybin Approval Could Trigger Limited DEA Rescheduling | img
-  - Pharmaceutical Executive | FDA Grants Priority Review for Merck and Moderna's Intismeran Autogene | img
+  - Pharmaceutical Executive | JP Morgan 2027 Preview: Merck Keeps Building Ahead of the Patent Cliff | img
+  - Pharmaceutical Technology | Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood can | img
+  - Endpoints News | Congress passes year-end healthcare bill benefiting biosimilars and ge | img
 china
   - Mexico Business News | China, India API Risks Test Mexico's 2027–2028 Drug Supply | img
   - BigGo Finance | China's Innovative Drug "Price Cut Upon Launch" Curse May Be Broken, F | img
-  - TipRanks | NMPA Issues Dec. 21, 2026 Clinical Trial Approval for Hansoh’s HS-2016 | no image
