@@ -1,35 +1,44 @@
 {
- "updated": "2026-12-25T00:45:54Z",
+ "updated": "2026-12-26T00:34:43Z",
  "global": [
   {
-   "title": "JP Morgan 2027 Preview: Merck Keeps Building Ahead of the Patent Cliff",
-   "url": "https://www.pharmexec.com/view/jp-morgan-2027-preview-merck-keeps-building-ahead-patent-cliff",
-   "source": "Pharmaceutical Executive",
+   "title": "Dr. Reddy’s Receives U.S. FDA Approval For Denosumab Biosimilars SYBDENSI And FIDONCY",
+   "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/dr-reddys-receives-us-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy",
+   "source": "Legal 500",
+   "date": "2026-12-25",
+   "summary": "Dr. Reddy’s Receives U.S. FDA Approval For Denosumab Biosimilars SYBDENSI And FIDONCY Legal 500",
+   "image": "/news/g-112f8dbdf7.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "IOL Chemicals And Pharmaceuticals US FDA Inspection At Co's Manufacturing Facility In Punjab",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z02L:0-iol-chemicals-and-pharmaceuticals-us-fda-inspection-at-co-s-manufacturing-facility-in-punjab/",
+   "source": "TradingView",
+   "date": "2026-12-25",
+   "summary": "IOL Chemicals And Pharmaceuticals US FDA Inspection At Co's Manufacturing Facility In Punjab TradingView",
+   "image": "/news/g-8a2935344f.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "FDA logs 437 Class I recalls as food pathogens and device flaws rise",
+   "url": "https://mlq.ai/news/fda-logs-437-class-i-recalls-in-2000-recent-actions-as-food-pathogens-and-device-flaws-surge/",
+   "source": "MLQ.ai",
    "date": "2026-12-24",
-   "summary": "Merck heads into J.P. Morgan 2027 with Keytruda's 2028 patent cliff ahead, new approvals for Idvynso and Lipfendra, and deals to fill the gap.",
-   "image": "/news/g-cce5c592d7.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer",
-   "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/",
-   "source": "Pharmaceutical Technology",
-   "date": "2026-12-23",
-   "summary": "The US FDA has granted accelerated approval to Gilead Sciences and its subsidiary Kite for Zenddmya, a CAR T-cell therapy for adults with RRMM.",
-   "image": "/news/g-79360e09e7.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
-   "url": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
-   "source": "Endpoints News",
-   "date": "2026-12-21",
-   "summary": "The Senate passed a sweeping healthcare package Sunday that strengthens protections around generic drug approvals and cuts down on requirements for clinical assessments of biosimilars coming to market. The legislation is a win for the ...",
-   "image": "/news/g-019ab5bd59.jpg",
+   "summary": "FDA logs 437 Class I recalls as food pathogens and device flaws rise MLQ.ai",
+   "image": "/news/g-fd1afbb92c.jpg",
    "kind": "news"
   }
  ],
  "china": [
+  {
+   "title": "Ellipses Pharma Welcomes EP0031 (Lunbotinib) Approval by China NMPA for Treatment of RET Fusion Positive NSCLC",
+   "url": "https://www.biospace.com/press-releases/ellipses-pharma-welcomes-ep0031-lunbotinib-approval-by-china-nmpa-for-treatment-of-ret-fusion-positive-nsclc",
+   "source": "BioSpace",
+   "date": "2026-12-25",
+   "summary": "Ellipses Pharma Welcomes EP0031 (Lunbotinib) Approval by China NMPA for Treatment of RET Fusion Positive NSCLC BioSpace",
+   "image": "/news/c-24b84b62a1.jpg",
+   "kind": "news"
+  },
   {
    "title": "China, India API Risks Test Mexico's 2027–2028 Drug Supply",
    "url": "https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply",

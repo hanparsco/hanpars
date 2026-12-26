@@ -1,62 +1,32 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! Google News: HTTP Error 429: Too Many Requests
-  ! Google News: HTTP Error 429: Too Many Requests
-  ! Google News: HTTP Error 429: Too Many Requests
-  ! Google News: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 23 items
+  Google News: 11 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 45 items
+  Google News: 50 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 23 items
+  Google News: 11 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 45 items
+  Google News: 50 items
+  Google News: 47 items
+  Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
+  Google News: 17 items
+  Google News: 38 items
 global
-  - Pharmaceutical Executive | JP Morgan 2027 Preview: Merck Keeps Building Ahead of the Patent Cliff | img
-  - Pharmaceutical Technology | Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood can | img
-  - Endpoints News | Congress passes year-end healthcare bill benefiting biosimilars and ge | img
+  - Legal 500 | Dr. Reddy’s Receives U.S. FDA Approval For Denosumab Biosimilars SYBDE | img
+  - TradingView | IOL Chemicals And Pharmaceuticals US FDA Inspection At Co's Manufactur | img
+  - MLQ.ai | FDA logs 437 Class I recalls as food pathogens and device flaws rise | img
 china
+  - BioSpace | Ellipses Pharma Welcomes EP0031 (Lunbotinib) Approval by China NMPA fo | img
   - Mexico Business News | China, India API Risks Test Mexico's 2027–2028 Drug Supply | img
   - BigGo Finance | China's Innovative Drug "Price Cut Upon Launch" Curse May Be Broken, F | img
