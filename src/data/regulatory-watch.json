@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "items": [
     {
       "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
@@ -21,6 +21,27 @@
         "zh": "自 10 月 1 日开始的公开征求意见将于年底结束，内容包括各论草案和通则，如修订的 2.5.32 库仑法 Karl Fischer 水分测定；意见通过 Pharmeuropa 平台提交。",
         "tr": "1 Ekim’de açılan kamuoyu görüşü yıl sonunda kapanıyor. Taslak monografları ve genel bölümleri, bu arada kulometrik Karl Fischer su tayinine ilişkin revize 2.5.32’yi kapsıyor; görüşler Pharmeuropa platformu üzerinden iletiliyor.",
         "ru": "Публичное обсуждение, открытое 1 октября, завершается в конце года. Оно охватывает проекты монографий и общих статей, включая пересмотренную 2.5.32 о кулонометрическом определении воды по Karl Fischer; комментарии подаются через платформу Pharmeuropa."
+      }
+    },
+    {
+      "id": "20261231-other-hsa-miv-checklists-closing",
+      "date": "2026-12-31",
+      "agency": "HSA",
+      "tag": "closing",
+      "url": "https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/",
+      "title": {
+        "en": "HSA consultation on revised minor-variation checklists closes 31 December",
+        "fa": "مهلت نظرخواهی HSA دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ تغییرات جزئی 31 دسامبر پایان می‌یابد",
+        "zh": "HSA 修订版次要变更（MIV）核查清单意见征集于 12 月 31 日截止",
+        "tr": "HSA’nın revize minör varyasyon kontrol listelerine ilişkin danışma 31 Aralık’ta kapanıyor",
+        "ru": "Консультация HSA по пересмотренным чек-листам незначительных изменений завершается 31 декабря"
+      },
+      "summary": {
+        "en": "Singapore's HSA takes comments until year end on its revised MIV checklists for chemical (Appendix 13) and biological (Appendix 14) therapeutic products, together with a survey on FHIR-based ePI.",
+        "fa": "سازمان علوم سلامت سنگاپور (HSA) تا پایان سال نظرات را دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ تغییرات جزئی (MIV) برای فرآورده‌های شیمیایی (پیوست 13) و زیستی (پیوست 14) دریافت می‌کند؛ نظرسنجی دربارهٔ ePI مبتنی بر FHIR نیز هم‌زمان باز است.",
+        "zh": "新加坡 HSA 就化学药品（附录 13）和生物治疗产品（附录 14）的修订版 MIV 核查清单征求意见至年底，同时开展基于 FHIR 的电子产品信息（ePI）调查。",
+        "tr": "Singapur HSA, kimyasal (Ek 13) ve biyolojik (Ek 14) tedavi edici ürünlere yönelik revize MIV kontrol listeleri ile FHIR tabanlı ePI anketine yıl sonuna kadar görüş kabul ediyor.",
+        "ru": "HSA Сингапура до конца года принимает комментарии к пересмотренным чек-листам MIV для химических (Приложение 13) и биологических (Приложение 14) препаратов, а также к опросу по ePI на основе FHIR."
       }
     },
     {
@@ -84,27 +105,6 @@
         "zh": "条例 (EU) 2026/2648 与指令 (EU) 2026/2649 正式生效；监管沙盒、可转让数据保护凭证及部分短缺预防措施即时适用，其余大部分条款自 2028 年 12 月起适用。",
         "tr": "(EU) 2026/2648 sayılı Tüzük ve (EU) 2026/2649 sayılı Direktif yürürlüğe giriyor; düzenleyici deneme alanları, devredilebilir veri münhasırlığı kuponları ve bazı tedarik eksikliği önlemleri hemen uygulanırken hükümlerin çoğu Aralık 2028’den itibaren geçerli olacak.",
         "ru": "Вступают в силу Регламент (EU) 2026/2648 и Директива (EU) 2026/2649. Регуляторные песочницы, передаваемые ваучеры эксклюзивности данных и часть мер против дефицита применяются сразу, большинство положений — с декабря 2028 г."
-      }
-    },
-    {
-      "id": "20261223-nmpa-api-holder-change-requirements",
-      "date": "2026-12-23",
-      "agency": "NMPA · CDE",
-      "tag": "final",
-      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b",
-      "title": {
-        "en": "CDE sets dossier requirements for changing a chemical API's registration holder",
-        "fa": "CDE الزامات پرونده برای تغییر دارندهٔ ثبت مادهٔ مؤثرهٔ شیمیایی را تعیین کرد",
-        "zh": "CDE 发布化学原料药登记人变更申报资料要求",
-        "tr": "CDE, kimyasal etkin madde ruhsat sahibi değişikliği için dosya gerekliliklerini belirledi",
-        "ru": "CDE установил требования к досье при смене держателя регистрации химической АФИ"
-      },
-      "summary": {
-        "en": "Notice 2026 No. 67 sets out what to file when a registered chemical API moves to a new registrant, implementing NMPA's API registrant-change rules adopted on 13 November 2026.",
-        "fa": "اطلاعیهٔ شمارهٔ 67 سال 2026 مدارک لازم برای انتقال مادهٔ مؤثرهٔ شیمیایی ثبت‌شده به دارندهٔ جدید را مشخص می‌کند و در راستای اجرای مقررات NMPA دربارهٔ تغییر ثبت‌کنندهٔ مادهٔ مؤثره، مصوب 13 نوامبر 2026، صادر شده است.",
-        "zh": "2026 年第 67 号通告明确已登记化学原料药转让至新登记人时的申报资料要求，以落实 NMPA 于 2026 年 11 月 13 日通过的原料药登记人变更规定。",
-        "tr": "2026/67 sayılı Duyuru, kayıtlı bir kimyasal etkin maddenin yeni bir kayıt sahibine devrinde sunulacak belgeleri belirliyor ve NMPA’nın 13 Kasım 2026’da kabul ettiği etkin madde kayıt sahibi değişikliği kurallarını uyguluyor.",
-        "ru": "Уведомление № 67 от 2026 г. определяет состав документов при передаче зарегистрированной химической АФИ новому регистранту во исполнение правил NMPA о смене регистранта АФИ, принятых 13 ноября 2026 г."
       }
     },
     {
