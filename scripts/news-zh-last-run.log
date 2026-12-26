@@ -1,16 +1,17 @@
+  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
   医药魔方: 100 results, 100 from the source itself
-  医药经济报: query failed: HTTPError: HTTP Error 429: Too Many Requests
+  医药经济报: 0 results, 0 from the source itself
   同写意: 0 results, 0 from the source itself
-  E药经理人: 11 results, 0 from the source itself
-  动脉网: 37 results, 37 from the source itself
-  药智网: query failed: HTTPError: HTTP Error 429: Too Many Requests
-  生物谷: query failed: HTTPError: HTTP Error 429: Too Many Requests
-  财新: query failed: HTTPError: HTTP Error 429: Too Many Requests
+  E药经理人: 10 results, 0 from the source itself
+  动脉网: 34 results, 34 from the source itself
+  药智网: 96 results, 96 from the source itself
+  生物谷: 100 results, 100 from the source itself
+  财新: 5 results, 5 from the source itself
   界面新闻: 100 results, 100 from the source itself
   36氪: 100 results, 100 from the source itself
   2026-12-25 医药魔方: 重磅！全球首个个性化mRNA癌症疫苗获FDA优先审批，有望2027年上市！  [no img]
   2026-12-25 动脉网: 【首发】匠鑫医疗获数千万元B轮融资，核心旋磨产品获批三类证并达成海外授权  [img]
-  2026-12-22 36氪: 兄弟科技：全资子公司甲磺酸沙非胺原料药上市申请获批  [no img]
+  2026-12-23 36氪: 兄弟科技：全资子公司甲磺酸沙非胺原料药上市申请获批  [no img]
   2026-12-25 医药魔方: 2026创新药全景复盘：1397.5亿美元出海，89.25亿美元融资，中国资产议价权增强  [no img]
+  2026-12-25 药智网: (±)-DehydrovomifolidolCAS号_生产厂家_原料药供应  [img]
   2026-12-23 动脉网: 单项目2.5亿美元！成都药企又拿下出海大单  [no img]
-  2026-12-23 界面新闻: 津药药业：收到乙酰半胱氨酸原料药上市申请批准通知书  [no img]
