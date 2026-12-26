@@ -48,10 +48,9 @@
   ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
   ok  200 [news] https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/dr-reddys-receives-us-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy
   ok  200 [news] https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z02L:0-iol-chemicals-and-pharmaceuticals-us-fda-inspection-at-co-s-manufacturing-facility-in-punjab/
-  blocked 403 [news] https://mlq.ai/news/fda-logs-437-class-i-recalls-in-2000-recent-actions-as-food-pathogens-and-device-flaws-surge/
+  ok  200 [news] https://mlq.ai/news/fda-logs-437-class-i-recalls-in-2000-recent-actions-as-food-pathogens-and-device-flaws-surge/
   ok  200 [news] https://www.biospace.com/press-releases/ellipses-pharma-welcomes-ep0031-lunbotinib-approval-by-china-nmpa-for-treatment-of-ret-fusion-positive-nsclc
   ok  200 [news] https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply
-  WARN ERR TimeoutError [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
+  ok  200 [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  1 external link warning(s)
 == result: OK
