@@ -1,24 +1,130 @@
-// hanpars.com front door (11 Dec 2026): www → apex, then the static build (see ../wrangler.jsonc).
+// Canonical hanpars.com front door and approved presentation.
+// The source-controlled presentation is regenerated and checked by `pnpm build`.
+import {
+  HP_LEAP_CSS, HP_LEAP_JS, HP_LEAP_INSERTION, HP_VASOSERC_IMAGE,
+  HP_VASOSERC_DOTS, HP_FULLSCREEN_CSS, HP_FULLSCREEN_JS,
+  HP_CAROUSEL_ORIGINAL, HP_CAROUSEL_REFINED, HP_MEDIA_PREFIX, HP_FDF_CSS
+} from './presentation.generated.js';
+
 const SEC = { 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'x-frame-options': 'SAMEORIGIN' };
+const versionMedia = value => value.replace(/\/images\/hero\/(?!nb3-)([^\s"',]+\.webp)/g, `${HP_MEDIA_PREFIX}$1`);
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.hostname === 'www.hanpars.com') { url.hostname = 'hanpars.com'; return Response.redirect(url.toString(), 301); }
-    // Old folder-style addresses (/x/ and /x/index.html) move permanently to /x, as the GitHub Pages stubs pointed.
-    // The assets layer would answer them with a temporary 307; search engines should see a 301.
     const p = url.pathname;
     if (p !== '/' && (p.endsWith('/') || p.endsWith('/index.html'))) {
       const to = p.replace(/\/index\.html$/, '').replace(/\/+$/, '') || '/';
       if (to !== p) { url.pathname = to; return Response.redirect(url.toString(), 301); }
     }
-    // Country registration guides were folded into one overview page on 24 Nov 2026; their old addresses move there for good.
-    const reg = /^(\/(?:fa|tr|zh|ru))?\/regulatory-affairs\/drug-registration\/(?:iran|iraq|eu|uk|gcc|turkiye|russia-eaeu)$/.exec(url.pathname);
+    const reg = /^(\/(?:fa|tr|zh|ru))?\/regulatory-affairs\/drug-registration\/(?:iran|iraq|eu|uk|gcc|turkiye|russia-eaeu)$/.exec(p);
     if (reg) { url.pathname = (reg[1] || '') + '/regulatory-affairs/drug-registration'; url.search = ''; return Response.redirect(url.toString(), 301); }
-    const res = await env.ASSETS.fetch(request);
+
+    // Versioned, source-controlled artwork is independent of the image helper and of old browser caches.
+    if ((request.method === 'GET' || request.method === 'HEAD') && p.startsWith(HP_MEDIA_PREFIX) && p.endsWith('.webp')) {
+      const image = await env.ASSETS.fetch(request);
+      const out = new Response(image.body, image);
+      if (out.ok) {
+        out.headers.set('cache-control', 'public, max-age=31536000, immutable');
+        out.headers.set('x-hanpars-slideshow', 'nano-banana-3-530a2e3a');
+      }
+      for (const [k, v] of Object.entries(SEC)) if (!out.headers.has(k)) out.headers.set(k, v);
+      return out;
+    }
+    // Preserve old shared image addresses; the checked canonical artwork is also a fallback.
+    if ((request.method === 'GET' || request.method === 'HEAD') && /^\/images\/hero\/(?:(?:p(?:0[1-9]|1[0-9])|leap-(?:hero-dark|hero-light|service-sourcing|service-regulatory|service-partnerships|portfolio))-(?:900|1600)\.webp|alternatives\/(?:01-liquid-halo-butopan|02-amber-monolith-topimol|03-platinum-wave-butopan)-(?:900|1600)\.webp)$/.test(p)) {
+      let imageResponse;
+      if (env.HERO_IMAGES) {
+        try { imageResponse = await env.HERO_IMAGES.fetch(request); }
+        catch (error) { console.error('Slideshow image fallback', String(error)); }
+      }
+      if (!imageResponse?.ok) {
+        const fallback = new URL(request.url);
+        fallback.pathname = HP_MEDIA_PREFIX + p.slice('/images/hero/'.length);
+        imageResponse = await env.ASSETS.fetch(new Request(fallback, request));
+      }
+      if (imageResponse.ok) {
+        const imageOut = new Response(imageResponse.body, imageResponse);
+        imageOut.headers.set('cache-control', 'public, max-age=0, must-revalidate');
+        for (const [k, v] of Object.entries(SEC)) if (!imageOut.headers.has(k)) imageOut.headers.set(k, v);
+        return imageOut;
+      }
+    }
+
+    const heroHome = /^\/(?:fa|tr|ru|zh)?$/.test(p) && (request.method === 'GET' || request.method === 'HEAD');
+    const fdfPage = ['/fdf', '/fa/fdf', '/tr/fdf', '/ru/fdf', '/zh/fdf'].includes(p) && (request.method === 'GET' || request.method === 'HEAD');
+    let assetRequest = request;
+    if (heroHome || fdfPage) {
+      const headers = new Headers(request.headers);
+      headers.delete('if-none-match'); headers.delete('if-modified-since');
+      assetRequest = new Request(request, { headers });
+    }
+    const res = await env.ASSETS.fetch(assetRequest);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SEC)) if (!out.headers.has(k)) out.headers.set(k, v);
-    if (url.pathname === '/build-id.txt') out.headers.set('cache-control', 'no-store');
-    if (url.pathname === '/sw.js') out.headers.set('cache-control', 'no-cache');
+    if (p === '/build-id.txt') out.headers.set('cache-control', 'no-store');
+    if (p === '/sw.js') out.headers.set('cache-control', 'no-cache');
+    if (fdfPage && out.ok && (out.headers.get('content-type') || '').includes('text/html')) {
+      out.headers.delete('etag'); out.headers.delete('last-modified'); out.headers.delete('content-length');
+      out.headers.set('cache-control', 'no-cache, max-age=0, must-revalidate');
+      out.headers.set('x-hanpars-fdf-photo', 'contain-20261228');
+      return new HTMLRewriter()
+        .on('head', { element(e) { e.append('<style id="hanpars-fdf-photo-fix">' + HP_FDF_CSS + '</style>', { html: true }); } })
+        .on('body', { element(e) { e.setAttribute('data-hanpars-fdf', '20261228'); } })
+        .transform(out);
+    }
+    if (heroHome && out.ok && (out.headers.get('content-type') || '').includes('text/html')) {
+      out.headers.delete('etag'); out.headers.delete('last-modified'); out.headers.delete('content-length');
+      out.headers.set('cache-control', 'no-cache, max-age=0, must-revalidate');
+      out.headers.set('x-hanpars-hero', 'fullscreen-20261227');
+      out.headers.set('x-hanpars-slides', '19');
+      out.headers.set('x-hanpars-leap', 'precision-worlds-20261227');
+      out.headers.set('x-hanpars-first-product', 'vasoserc');
+      out.headers.set('x-hanpars-presentation', 'canonical-calm-vasoserc-first-530a2e3a');
+      let hpOut = out;
+      if (request.method === 'GET') {
+        const hpHTML = await out.text();
+        const hpParts = hpHTML.split(HP_CAROUSEL_ORIGINAL);
+        const hpBody = hpParts.length === 2 ? hpParts[0] + HP_CAROUSEL_REFINED + hpParts[1] : hpHTML;
+        if (hpParts.length !== 2) console.error('Native homepage carousel source not matched; original content retained');
+        hpOut = new Response(hpBody, out);
+      }
+      return new HTMLRewriter()
+        .on('head', { element(e) { e.append('<style id="hanpars-fullscreen-hero">' + HP_FULLSCREEN_CSS + '</style><style id="hanpars-leap-style">' + HP_LEAP_CSS + '</style>', { html: true }); } })
+        .on('body', { element(e) {
+          e.setAttribute('data-hanpars-fullscreen', '20261227');
+          e.setAttribute('data-hanpars-leap', 'precision-worlds-20261227');
+          e.setAttribute('data-hanpars-slide-theme', 'light');
+          e.append('<script id="hanpars-fullscreen-behavior" type="module">' + HP_FULLSCREEN_JS + '</script>', { html: true });
+          e.append('<script id="hanpars-leap-behavior">' + HP_LEAP_JS + '</script>', { html: true });
+        } })
+        .on('.hero.hero-split > .hero-grid', { element(e) { e.prepend(HP_LEAP_INSERTION.hero, { html: true }); } })
+        .on('.trio-section .trio-card:nth-child(1) > .trio-top', { element(e) { e.before(HP_LEAP_INSERTION.services[0], { html: true }); } })
+        .on('.trio-section .trio-card:nth-child(2) > .trio-top', { element(e) { e.before(HP_LEAP_INSERTION.services[1], { html: true }); } })
+        .on('.trio-section .trio-card:nth-child(3) > .trio-top', { element(e) { e.before(HP_LEAP_INSERTION.services[2], { html: true }); } })
+        .on('.section.section-navy .sp2 > .sp2-areas', { element(e) { e.before(HP_LEAP_INSERTION.portfolio, { html: true }); } })
+        .on('[data-hero-slides]', { element(e) { e.prepend(HP_VASOSERC_IMAGE, { html: true }); } })
+        .on('[data-hero-slides] .hs-dots', { element(e) { e.prepend(HP_VASOSERC_DOTS[p.slice(1) || 'en'] || HP_VASOSERC_DOTS.en, { html: true }); } })
+        .on('[data-hero-slides] [data-hs-dot]', { element(e) {
+          const index = Number(e.getAttribute('data-hs-dot')) + 1;
+          e.setAttribute('data-hs-dot', String(index));
+          e.setAttribute('aria-label', (e.getAttribute('aria-label') || '').replace(/\d+$/, String(index + 1)));
+          e.setAttribute('class', 'hs-dot'); e.removeAttribute('aria-current');
+        } })
+        .on('[data-hero-slides] img.hs-slide', { element(e) {
+          e.setAttribute('sizes', '100vw');
+          if ((e.getAttribute('src') || '').includes('/p01-')) {
+            e.setAttribute('class', 'hs-slide'); e.setAttribute('aria-hidden', 'true');
+            e.setAttribute('loading', 'lazy'); e.setAttribute('fetchpriority', 'low');
+          }
+          for (const name of ['src', 'srcset', 'data-src', 'data-srcset']) {
+            const value = e.getAttribute(name);
+            if (value) e.setAttribute(name, versionMedia(value));
+          }
+        } })
+        .transform(hpOut);
+    }
     return out;
-  },
+  }
 };

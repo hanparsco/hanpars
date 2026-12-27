@@ -6,7 +6,9 @@
   "packageManager": "pnpm@11.25.0",
   "scripts": {
     "dev": "astro dev --host 0.0.0.0 --port 3000",
-    "build": "astro build",
+    "build": "node scripts/build-presentation.mjs && astro build && node scripts/check-presentation.mjs",
+    "check:presentation": "node scripts/check-presentation.mjs",
+    "check:presentation:live": "node scripts/check-presentation.mjs --live",
     "check": "astro check",
     "preview": "astro preview --host 0.0.0.0 --port 3000"
   },

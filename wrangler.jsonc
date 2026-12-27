@@ -11,6 +11,9 @@
     { "pattern": "hanpars.com/*", "zone_name": "hanpars.com" },
     { "pattern": "www.hanpars.com/*", "zone_name": "hanpars.com" }
   ],
+  "services": [
+    { "binding": "HERO_IMAGES", "service": "hanpars-hero-assets", "environment": "production" }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",

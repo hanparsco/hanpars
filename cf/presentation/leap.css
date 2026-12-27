@@ -1,0 +1,546 @@
+/* Precision Worlds — additive, removable presentation layer.
+   The approved hero text/art geometry, masks, native 19-slide carousel,
+   6s/7s timing and fullscreen theme behavior are intentionally not restated. */
+body[data-hanpars-leap="precision-worlds-20261227"] {
+  --leap-paper: #f3f4f0;
+  --leap-surface: #fcfcf9;
+  --leap-ink: #14282f;
+  --leap-line: #d4dedf;
+}
+body[data-hanpars-leap] .hp-leap-visual {
+  pointer-events: none;
+  user-select: none;
+}
+body[data-hanpars-leap] .hp-leap-visual img {
+  display: block;
+  max-width: 100%;
+}
+/* Only this absolutely positioned decorative world is mirrored in RTL. */
+body[data-hanpars-leap] .hero-grid > .hp-leap-world {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  contain: paint;
+}
+body[data-hanpars-leap] .hp-leap-world > picture {
+  display: block;
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+  transition: opacity 850ms ease;
+}
+body[data-hanpars-leap] .hp-leap-world > picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 64%;
+}
+body[data-hanpars-leap] .hp-leap-world > .hp-leap-world-light { opacity: 0; }
+body[data-hanpars-leap][data-hanpars-slide-theme="light"] .hp-leap-world > .hp-leap-world-dark { opacity: 0; }
+body[data-hanpars-leap][data-hanpars-slide-theme="light"] .hp-leap-world > .hp-leap-world-light { opacity: 1; }
+html[dir="rtl"] body[data-hanpars-leap] .hp-leap-world { transform: scaleX(-1); }
+/* Clear only the old solid canvas so the new environment is BEHIND the
+   existing contained product images; no product-image rule is overridden. */
+body[data-hanpars-fullscreen][data-hanpars-leap] main > .hero.hero-split .hero-slides {
+  background: transparent;
+}
+body[data-hanpars-leap] .hero-meta {
+  box-shadow: inset 0 1px 0 #d9edf018;
+}
+body[data-hanpars-leap] .hero-meta strong { color: #e8f4f6; }
+body[data-hanpars-leap] .hero-meta span { color: #b3c1c6; }
+
+/* Three large, edge-clean still-life plates, with the original icon, number,
+   paragraph, links and regulatory sublist all retained below each plate. */
+body[data-hanpars-leap] main > .trio-section {
+  padding-block: clamp(48px, 5.5vw, 80px);
+  background: var(--leap-paper);
+}
+body[data-hanpars-leap] .trio-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  text-align: start;
+  max-width: none;
+  margin: 0 0 38px;
+}
+body[data-hanpars-leap] .trio-head h2 {
+  margin: 0;
+  max-width: 17em;
+  font-size: clamp(28px, 2.8vw, 40px);
+  color: var(--leap-ink);
+}
+body[data-hanpars-leap] .trio-head .lede {
+  max-width: 36em;
+  margin: 0;
+  color: #526369;
+  font-size: 18px;
+  line-height: 1.65;
+}
+body[data-hanpars-leap] .trio {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px !important;
+  margin-inline: 0 !important;
+  padding: 0 !important;
+  overflow: visible;
+  scroll-snap-type: none;
+}
+body[data-hanpars-leap] .trio::before { border-color: #bccdd1; }
+body[data-hanpars-leap] main .trio .trio-card {
+  min-width: 0;
+  padding: 0 0 26px;
+  margin: 0 !important;
+  background: var(--leap-surface);
+  border: 1px solid var(--leap-line);
+  border-radius: 12px;
+  box-shadow: 0 12px 28px -24px #183d4c66;
+  transition: border-color 250ms ease, box-shadow 250ms ease;
+}
+body[data-hanpars-leap] main .trio .trio-card:hover {
+  transform: none;
+  border-color: #90abb4;
+  box-shadow: 0 20px 32px -26px #183d4c80;
+}
+body[data-hanpars-leap] .trio-card > .hp-leap-service {
+  display: block;
+  flex: none;
+  height: clamp(195px, 18vw, 258px);
+  margin: 0 0 24px;
+  overflow: hidden;
+  border-radius: 11px 11px 0 0;
+  border-bottom: 1px solid #d4dedf;
+  background: #e8eff0;
+}
+body[data-hanpars-leap] .hp-leap-service > picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+body[data-hanpars-leap] .hp-leap-service img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+body[data-hanpars-leap] main .trio-card > :not(.hp-leap-visual) {
+  margin-inline: 26px;
+}
+body[data-hanpars-leap] .trio-card .trio-top {
+  align-items: center;
+  margin-bottom: 19px;
+}
+body[data-hanpars-leap] .trio-card .trio-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  color: #bce4ed;
+  background: #142b33;
+}
+body[data-hanpars-leap] .trio-card:hover .trio-icon { transform: none; }
+body[data-hanpars-leap] .trio-icon svg { width: 26px; height: 26px; }
+body[data-hanpars-leap] .trio-num {
+  font-size: 38px;
+  font-weight: 600;
+  color: #99adb4;
+}
+body[data-hanpars-leap] main .trio-card h3 {
+  margin-bottom: 13px;
+  color: var(--leap-ink);
+  font-size: clamp(21px, 1.65vw, 24px);
+  line-height: 1.28;
+  overflow-wrap: anywhere;
+}
+body[data-hanpars-leap] main .trio-card p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #53646a;
+  margin-bottom: 24px;
+}
+body[data-hanpars-leap] .trio-card .trio-links { gap: 9px; }
+body[data-hanpars-leap] .trio-link {
+  gap: 12px;
+  padding: 13px 15px;
+  border: 1px solid #dbe5e6;
+  border-radius: 6px;
+  color: #163842;
+  background: #edf3f2;
+  font-size: 14px;
+  line-height: 1.5;
+}
+body[data-hanpars-leap] .trio-link > span:first-child { min-width: 0; }
+body[data-hanpars-leap] .trio-link .trio-arrow { flex: none; }
+body[data-hanpars-leap] .trio-link:hover {
+  background: #17353e;
+  border-color: #17353e;
+  color: #fff;
+}
+body[data-hanpars-leap] .trio-card .trio-sub {
+  border-color: #d8e3e3;
+  padding-top: 16px;
+  gap: 7px;
+}
+body[data-hanpars-leap] .trio-sub a {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #2d6473;
+}
+body[data-hanpars-leap] .trio-card:not(:last-child)::after {
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  font-size: 17px;
+  inset-inline-end: -26px;
+  box-shadow: 0 0 0 4px var(--leap-paper);
+  background: #d4e9ec;
+  color: #17414f;
+}
+body[data-hanpars-leap] .partner-band {
+  margin-top: 26px;
+  padding: 25px 28px;
+  gap: 23px;
+  border: 1px solid #31515d;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #152a32, #10232b);
+  box-shadow: none;
+}
+body[data-hanpars-leap] .partner-band:hover { transform: none; box-shadow: none; border-color: #7da7b3; }
+body[data-hanpars-leap] .partner-band-ico { border-radius: 8px; background: #254550; }
+body[data-hanpars-leap] .partner-band-text strong { font-size: 18px; }
+body[data-hanpars-leap] .partner-band-text span { color: #b9c9cf; line-height: 1.6; }
+body[data-hanpars-leap] .partner-band-cta { white-space: normal; font-size: 14px; }
+
+/* A full-width product frieze forms a second grid row; the nine original
+   area links remain in row one alongside the original copy and 47/30/17. */
+body[data-hanpars-leap] main > .section.section-navy {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(48px, 5vw, 76px) 22px;
+  background-color: #08151d;
+  background-image:
+    linear-gradient(90deg, #06131bf2 0%, #06131bc4 43%, #06131b4d 100%),
+    url('/images/hero/leap-portfolio-1600.webp');
+  background-image:
+    linear-gradient(90deg, #06131bf2 0%, #06131bc4 43%, #06131b4d 100%),
+    image-set(url('/images/hero/leap-portfolio-900.webp') 1x, url('/images/hero/leap-portfolio-1600.webp') 2x);
+  background-size: cover;
+  background-position: center;
+  border-block: 1px solid #29434d;
+  color: #d8e5ea;
+}
+body[data-hanpars-leap] .spotlight.sp2 {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr);
+  gap: 24px 56px;
+  align-items: center;
+}
+body[data-hanpars-leap] .sp2 > .sp2-main { grid-column: 1; grid-row: 1; min-width: 0; }
+body[data-hanpars-leap] .sp2 > .sp2-areas { grid-column: 2; grid-row: 1; min-width: 0; }
+body[data-hanpars-leap] .sp2 > .hp-leap-frieze {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  height: clamp(190px, 20vw, 268px);
+  margin: 0;
+  overflow: hidden;
+  direction: ltr;
+}
+body[data-hanpars-leap] .hp-leap-frieze > picture {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent), linear-gradient(180deg, transparent, #000 12%, #000 90%, transparent);
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent), linear-gradient(180deg, transparent, #000 12%, #000 90%, transparent);
+  -webkit-mask-composite: source-in;
+}
+body[data-hanpars-leap] .hp-leap-frieze img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+body[data-hanpars-leap] .sp2 h2 {
+  max-width: 15em;
+  color: #f4f9fb;
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.15;
+  margin-bottom: 26px;
+}
+body[data-hanpars-leap] .sp2 h2::after {
+  width: 72px;
+  background: #addce8;
+  margin-top: 24px;
+}
+body[data-hanpars-leap] .sp2-stats { gap: 0; margin-bottom: 26px; }
+body[data-hanpars-leap] .sp2-stat {
+  padding: 8px 18px 10px;
+  border: 0;
+  border-inline-start: 1px solid #a7d6e247;
+  border-radius: 0;
+  background: none;
+  gap: 10px;
+  overflow: visible;
+}
+body[data-hanpars-leap] .sp2-stat:first-child { padding-inline-start: 0; border-inline-start: 0; }
+body[data-hanpars-leap] .sp2-stat dd .num {
+  color: #bde8f3;
+  font-size: clamp(38px, 4.1vw, 58px);
+  line-height: 1;
+}
+body[data-hanpars-leap] .sp2-stat dt { color: #c4d4db; line-height: 1.5; }
+body[data-hanpars-leap] .sp2 .sp2-text { color: #d3e1e7; line-height: 1.8; }
+body[data-hanpars-leap] .sp2 .actions { gap: 16px 22px; }
+body[data-hanpars-leap] .sp2 .actions .button { white-space: normal; text-align: center; border-radius: 4px; }
+body[data-hanpars-leap] .sp2 .actions .text-link { line-height: 1.6; }
+body[data-hanpars-leap] .sp2-areas {
+  padding: 17px;
+  gap: 8px;
+  border-radius: 10px;
+  border-color: #82b6c32e;
+  background: #0b1e28d9;
+  box-shadow: 0 22px 55px -38px #000;
+}
+body[data-hanpars-leap] .sp2-areas a {
+  min-height: 69px;
+  padding: 12px 12px 18px;
+  gap: 10px;
+  border-radius: 5px;
+  border-color: #a0cbd81c;
+  background: #d8eff809;
+  color: #f2f7fa;
+  font-size: 14px;
+  line-height: 1.45;
+}
+body[data-hanpars-leap] .sp2-areas a:hover { transform: none; border-color: #8ebdcb88; background: #a8d4e61c; }
+body[data-hanpars-leap] .sp2-areas .area-ico { flex: none; color: #b5e3ee; }
+body[data-hanpars-leap] .sp2-count { color: #d7f1f7; background: #719eac26; }
+body[data-hanpars-leap] .sp2-bar { background: #a5c8d51c; }
+
+/* The authentic Tehran photograph stays a photograph, not a simulated
+   facility. An editorial split replaces the old floating rounded card. */
+body[data-hanpars-leap] .section:has(> .company-note) {
+  padding-block: 64px;
+  background: #eaf0ef;
+}
+body[data-hanpars-leap] .company-note.container {
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
+  gap: 0;
+  border: 1px solid #d3dfe0;
+  border-radius: 8px;
+  background: #fcfcf9;
+  box-shadow: none;
+}
+body[data-hanpars-leap] main .company-note .cn-media {
+  display: block;
+  min-height: 380px;
+  aspect-ratio: auto;
+}
+body[data-hanpars-leap] .cn-media .company-photo img {
+  filter: none;
+  object-position: center;
+}
+body[data-hanpars-leap] main .company-note .cn-copy { padding: 40px 38px; }
+body[data-hanpars-leap] .cn-copy .cn-name {
+  padding: 0;
+  margin-bottom: 20px;
+  background: none;
+  border-radius: 0;
+  color: #397082;
+}
+body[data-hanpars-leap] main .company-note h2 {
+  margin-bottom: 22px;
+  font-size: clamp(27px, 2.4vw, 34px);
+  color: var(--leap-ink);
+}
+body[data-hanpars-leap] main .company-note .cn-copy p { color: #526168; font-size: 16px; line-height: 1.8; }
+body[data-hanpars-leap] .cn-badge {
+  border-radius: 5px;
+  background: #0b2635e8;
+  backdrop-filter: none;
+  border: 1px solid #c8e3e62e;
+  padding: 9px 13px;
+}
+body[data-hanpars-leap] .cn-facts { border-color: #d4dfe0; }
+body[data-hanpars-leap] .cn-ico { border-radius: 6px; background: #eaf1f1; }
+body[data-hanpars-leap] .cn-more { border-radius: 4px; white-space: normal; }
+
+/* Quiet surface continuity; native steps/news/FAQ interactions are unchanged. */
+body[data-hanpars-leap] .steps2 { border-color: #d3dedf; border-radius: 8px; background: #fcfcfa; box-shadow: none; }
+body[data-hanpars-leap] .step2-ico { border-radius: 7px; background: #19313b; }
+body[data-hanpars-leap] .step2-num { color: #b6c8cd; }
+body[data-hanpars-leap] .news-card { border-top-color: #bfced1; }
+body[data-hanpars-leap] .news-figure { border-radius: 6px; }
+body[data-hanpars-leap] .faq2-ico { border-radius: 8px; background: #19313b; }
+body[data-hanpars-leap] .faq2-list details { border-color: #d3dedf; border-radius: 7px; }
+body[data-hanpars-leap] .invite {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-top: 1px solid #d2dfe0;
+  background: #f8faf7;
+}
+body[data-hanpars-leap] .invite::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url('/images/hero/leap-hero-light-1600.webp') right center / cover no-repeat;
+  opacity: .7;
+  mask-image: linear-gradient(90deg, transparent 15%, #000 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 15%, #000 100%);
+}
+html[dir="rtl"] body[data-hanpars-leap] .invite::before { transform: scaleX(-1); }
+body[data-hanpars-leap] main .invite .invite-inner { padding-block: 64px; }
+body[data-hanpars-leap] .invite .invite-inner > div { max-width: 710px; }
+body[data-hanpars-leap] .invite .lede { color: #465d66; }
+body[data-hanpars-leap] .invite .actions .button { white-space: normal; border-radius: 4px; }
+body[data-hanpars-leap] .invite .actions .text-link { line-height: 1.6; }
+
+@media (max-width: 1100px) {
+  body[data-hanpars-leap] .trio-head { gap: 30px; }
+  body[data-hanpars-leap] main .trio-card > :not(.hp-leap-visual) { margin-inline: 20px; }
+  body[data-hanpars-leap] .spotlight.sp2 { gap: 20px 32px; }
+  body[data-hanpars-leap] .sp2-areas { padding: 12px; }
+  body[data-hanpars-leap] .sp2-areas a { font-size: 13px; gap: 8px; }
+  body[data-hanpars-leap] main .company-note .cn-copy { padding: 30px 28px; }
+}
+@media (max-width: 900px) {
+  body[data-hanpars-leap] .trio { grid-template-columns: minmax(0, 1fr); gap: 22px !important; }
+  body[data-hanpars-leap] .trio-head { grid-template-columns: minmax(0, 1fr); gap: 18px; margin-bottom: 28px; }
+  body[data-hanpars-leap] .trio-head .lede { font-size: 17px; }
+  body[data-hanpars-leap] .trio-card > .hp-leap-service { height: 200px; }
+  body[data-hanpars-leap] .trio::before { border: 0; }
+  body[data-hanpars-leap] main .trio .trio-card { padding-bottom: 24px; }
+  body[data-hanpars-leap] main .trio-card > :not(.hp-leap-visual) { margin-inline: 24px; }
+  body[data-hanpars-leap] .trio-card:not(:last-child)::after { display: none; }
+  body[data-hanpars-leap] .trio-card .trio-links { margin-top: auto; }
+  body[data-hanpars-leap] .trio-card .trio-sub { margin-top: 16px; }
+  body[data-hanpars-leap] .partner-band { padding: 22px; gap: 16px; }
+  body[data-hanpars-leap] .spotlight.sp2 { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  body[data-hanpars-leap] .sp2 > .sp2-main { grid-column: 1; grid-row: 1; }
+  body[data-hanpars-leap] .sp2 > .hp-leap-frieze { grid-column: 1; grid-row: 2; height: 180px; }
+  body[data-hanpars-leap] .sp2 > .sp2-areas { grid-column: 1; grid-row: 3; }
+  body[data-hanpars-leap] .sp2 .sp2-text { max-width: 44em; }
+  body[data-hanpars-leap] .sp2-stat dd .num { font-size: 46px; }
+  body[data-hanpars-leap] .company-note.container { grid-template-columns: minmax(0, 1fr); }
+  body[data-hanpars-leap] main .company-note .cn-media { min-height: 0; height: 260px; }
+  body[data-hanpars-leap] .sp2-areas a { font-size: 14px; }
+}
+@media (max-width: 860px) {
+  body[data-hanpars-leap] .hp-leap-world > picture { transition-duration: 650ms; }
+  body[data-hanpars-leap] .hp-leap-world > picture > img { object-position: 67% center; }
+  /* Retain the exact approved compact mobile copy and 245px product art.
+     A quiet top veil is applied only to the NEW environment underneath it. */
+  body[data-hanpars-leap] .hp-leap-world::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(var(--hp-rgb), .94), rgba(var(--hp-rgb), .88) 40%, rgba(var(--hp-rgb), .1) 76%);
+  }
+}
+@media (max-width: 600px) {
+  body[data-hanpars-leap] main > .trio-section { padding-block: 38px; }
+  body[data-hanpars-leap] .trio-head h2 { font-size: 28px; }
+  body[data-hanpars-leap] .trio-head .lede { font-size: 16px; line-height: 1.65; }
+  body[data-hanpars-leap] .trio-card > .hp-leap-service { height: 170px; margin-bottom: 20px; }
+  body[data-hanpars-leap] main .trio-card > :not(.hp-leap-visual) { margin-inline: 20px; }
+  body[data-hanpars-leap] main .trio-card h3 { font-size: 22px; }
+  body[data-hanpars-leap] main .trio-card p { font-size: 15.5px; margin-bottom: 20px; }
+  body[data-hanpars-leap] .trio-card .trio-top { margin-bottom: 16px; }
+  body[data-hanpars-leap] .trio-num { font-size: 34px; }
+  body[data-hanpars-leap] .partner-band { padding: 21px 18px; gap: 13px; }
+  body[data-hanpars-leap] .partner-band-text strong { font-size: 16px; }
+  body[data-hanpars-leap] .partner-band-text span { font-size: 14px; }
+  body[data-hanpars-leap] .partner-band-ico { width: 36px; height: 36px; }
+  body[data-hanpars-leap] .partner-band-cta { font-size: 13px; }
+  body[data-hanpars-leap] main > .section.section-navy { padding-block: 42px; background-position: 68% center; }
+  body[data-hanpars-leap] .spotlight.sp2 { gap: 22px; }
+  body[data-hanpars-leap] .sp2 h2 { font-size: 30px; margin-bottom: 22px; }
+  body[data-hanpars-leap] .sp2-stats { grid-template-columns: 1.25fr 1fr 1fr; margin-bottom: 22px; }
+  body[data-hanpars-leap] .sp2-stat { padding-inline: 12px; gap: 9px; }
+  body[data-hanpars-leap] .sp2-stat dd .num { font-size: 40px; }
+  body[data-hanpars-leap] .sp2-stat dt { font-size: 12px; }
+  body[data-hanpars-leap] .sp2 .sp2-text { font-size: 15.5px; }
+  body[data-hanpars-leap] .sp2 > .hp-leap-frieze { height: 108px; }
+  body[data-hanpars-leap] .sp2-areas { padding: 10px; gap: 7px; }
+  body[data-hanpars-leap] .sp2-areas a { min-height: 83px; padding: 12px 9px 17px; gap: 7px; font-size: 12.5px; }
+  body[data-hanpars-leap] .sp2-areas .sp2-name { padding-inline-end: 16px; }
+  body[data-hanpars-leap] .sp2-areas .area-ico { width: 24px; height: 28px; }
+  body[data-hanpars-leap] .sp2-areas .area-ico svg { width: 18px; height: 18px; }
+  body[data-hanpars-leap] .section:has(> .company-note) { padding-block: 36px; }
+  body[data-hanpars-leap] main .company-note .cn-media { height: 210px; }
+  body[data-hanpars-leap] main .company-note .cn-copy { padding: 26px 22px; }
+  body[data-hanpars-leap] main .company-note h2 { font-size: 26px; margin-bottom: 18px; }
+  body[data-hanpars-leap] main .company-note .cn-copy p { font-size: 15.5px; }
+  body[data-hanpars-leap] .cn-badge { inset-inline-start: 14px; bottom: 14px; font-size: 12px; }
+  body[data-hanpars-leap] .cn-name { font-size: 14px; }
+  body[data-hanpars-leap] main .invite .invite-inner { padding-block: 42px; }
+  body[data-hanpars-leap] .invite::before { opacity: .3; mask-image: linear-gradient(90deg, transparent 40%, #000); -webkit-mask-image: linear-gradient(90deg, transparent 40%, #000); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(body[data-hanpars-leap]) { scroll-behavior: auto !important; }
+  body[data-hanpars-leap] *,
+  body[data-hanpars-leap] *::before,
+  body[data-hanpars-leap] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Calm hierarchy: product art leads; new worlds remain quiet atmosphere. */
+body[data-hanpars-leap] .hero-grid > .hp-leap-world { opacity: .18; }
+body[data-hanpars-leap] .sp2 > .hp-leap-frieze { display: none; }
+body[data-hanpars-leap] main > .section.section-navy {
+  background-image:
+    linear-gradient(90deg, #06131bf7 0%, #06131beb 100%),
+    image-set(url('/images/hero/leap-portfolio-900.webp') 1x, url('/images/hero/leap-portfolio-1600.webp') 2x);
+  padding-bottom: clamp(48px, 5vw, 76px);
+}
+body[data-hanpars-leap] .invite::before { opacity: .12; }
+@media (max-width: 900px) {
+  body[data-hanpars-leap] .sp2 > .sp2-areas { grid-row: 2; }
+}
+@media (max-width: 860px) {
+  body[data-hanpars-leap] .hero-grid > .hp-leap-world { opacity: .08; }
+}
+
+/* Service artwork becomes a quiet, edge-faded card background; all copy and links stay intact. */
+body[data-hanpars-leap] main .trio .trio-card {
+  position: relative;
+  isolation: isolate;
+  padding-top: 26px;
+}
+body[data-hanpars-leap] .trio-card > .hp-leap-service {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  opacity: .32;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 32%, #000 0%, rgba(0,0,0,.85) 42%, transparent 88%);
+  mask-image: radial-gradient(ellipse at 50% 32%, #000 0%, rgba(0,0,0,.85) 42%, transparent 88%);
+}
+body[data-hanpars-leap] main .trio-card > :not(.hp-leap-visual) {
+  position: relative;
+  z-index: 1;
+}
+body[data-hanpars-leap] main .trio-card p { color: #3b525b; }
+body[data-hanpars-leap] .trio-card .trio-link { background: rgba(237,243,242,.96); }
+body[data-hanpars-leap] .trio-card .trio-link:hover { background: #17353e; }
+@media (max-width: 600px) {
+  body[data-hanpars-leap] main .trio .trio-card { padding-top: 22px; }
+  body[data-hanpars-leap] .trio-card > .hp-leap-service { opacity: .28; }
+}
