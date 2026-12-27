@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:02:42Z",
+ "updated": "2026-12-27T19:12:34Z",
  "items": [
   {
    "title": "益方生物：签订诺美昔替尼商业化合作协议，获2.5亿元首付款及最高12.45亿元里程碑款项",
@@ -26,6 +26,18 @@
    "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   },
   {
+   "title": "利润涨16.7%、成本降0.36元：原料药企业迎新信号",
+   "url": "https://bydrug.pharmcube.com/news/detail/4b3ecfe445be9c4857ff58e19a2d47c6",
+   "source": "医药魔方",
+   "date": "2026-12-27",
+   "summary": "",
+   "image": "",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-27T19:12:34Z",
+   "imageSource": "",
+   "imageBasis": ""
+  },
+  {
    "title": "NMPA最新发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
    "url": "https://bydrug.pharmcube.com/news/detail/2bac5db2ab81228cf0e05d7bf946f31a",
    "source": "医药魔方",
@@ -50,28 +62,16 @@
    "imageBasis": ""
   },
   {
-   "title": "国家药监局关于发布仿制药参比制剂目录（第一百一十二批）的通告（2026年第46号）",
-   "url": "https://bydrug.pharmcube.com/news/detail/c0fa7b5c80491c25da8fd38cc957f707",
-   "source": "医药魔方",
+   "title": "(±)-DehydrovomifolidolCAS号_生产厂家_原料药供应",
+   "url": "https://db.yaozh.com/yuanliaoxinxi?englishname=(%C2%B1)-Dehydrovomifolidol&pageSize=10",
+   "source": "药智网",
    "date": "2026-12-25",
    "summary": "",
-   "image": "",
+   "image": "/news/zh-dc37547b81.jpg",
    "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-27T06:39:47Z",
-   "imageSource": "",
-   "imageBasis": ""
-  },
-  {
-   "title": "津药药业：收到乙酰半胱氨酸原料药上市申请批准通知书",
-   "url": "https://www.jiemian.com/article/15485111.html",
-   "source": "界面新闻",
-   "date": "2026-12-23",
-   "summary": "",
-   "image": "",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-27T00:09:24Z",
-   "imageSource": "",
-   "imageBasis": ""
+   "retrieved": "2026-12-27T19:12:34Z",
+   "imageSource": "https://zy.yaozh.com/newdb/upload/image/20260824/602a9d767d597636ac2a7488ab91cd84.png",
+   "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   }
  ]
 }
