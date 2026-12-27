@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "items": [
     {
       "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
@@ -24,24 +24,24 @@
       }
     },
     {
-      "id": "20261231-other-hsa-miv-checklists-closing",
-      "date": "2026-12-31",
-      "agency": "HSA",
+      "id": "20261229-mfds-biologics-approval-amendment-closing",
+      "date": "2026-12-29",
+      "agency": "MFDS",
       "tag": "closing",
-      "url": "https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/",
+      "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44341",
       "title": {
-        "en": "HSA consultation on revised minor-variation checklists closes 31 December",
-        "fa": "مهلت نظرخواهی HSA دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ تغییرات جزئی 31 دسامبر پایان می‌یابد",
-        "zh": "HSA 修订版次要变更（MIV）核查清单意见征集于 12 月 31 日截止",
-        "tr": "HSA’nın revize minör varyasyon kontrol listelerine ilişkin danışma 31 Aralık’ta kapanıyor",
-        "ru": "Консультация HSA по пересмотренным чек-листам незначительных изменений завершается 31 декабря"
+        "en": "MFDS draft amendment to the biological products approval regulation: comments close 29 December",
+        "fa": "پیش‌نویس اصلاحیهٔ مقررات تأیید فرآورده‌های بیولوژیک MFDS؛ مهلت اظهارنظر 29 دسامبر",
+        "zh": "MFDS 生物制品审批规定修订草案意见征集于 12 月 29 日截止",
+        "tr": "MFDS biyolojik ürün onay yönetmeliği değişiklik taslağı: görüşler 29 Aralık’ta kapanıyor",
+        "ru": "Проект поправок MFDS к положению об одобрении биопрепаратов: приём комментариев до 29 декабря"
       },
       "summary": {
-        "en": "Singapore's HSA takes comments until year end on its revised MIV checklists for chemical (Appendix 13) and biological (Appendix 14) therapeutic products, together with a survey on FHIR-based ePI.",
-        "fa": "سازمان علوم سلامت سنگاپور (HSA) تا پایان سال نظرات را دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ تغییرات جزئی (MIV) برای فرآورده‌های شیمیایی (پیوست 13) و زیستی (پیوست 14) دریافت می‌کند؛ نظرسنجی دربارهٔ ePI مبتنی بر FHIR نیز هم‌زمان باز است.",
-        "zh": "新加坡 HSA 就化学药品（附录 13）和生物治疗产品（附录 14）的修订版 MIV 核查清单征求意见至年底，同时开展基于 FHIR 的电子产品信息（ePI）调查。",
-        "tr": "Singapur HSA, kimyasal (Ek 13) ve biyolojik (Ek 14) tedavi edici ürünlere yönelik revize MIV kontrol listeleri ile FHIR tabanlı ePI anketine yıl sonuna kadar görüş kabul ediyor.",
-        "ru": "HSA Сингапура до конца года принимает комментарии к пересмотренным чек-листам MIV для химических (Приложение 13) и биологических (Приложение 14) препаратов, а также к опросу по ePI на основе FHIR."
+        "en": "Draft notice 2026-589 would let rename-only changes to test methods be filed in the annual report, align RMP wording with the Pharmaceutical Affairs Act and remove duplicate tests for blood products.",
+        "fa": "بر پایهٔ پیش‌نویس اطلاعیهٔ 2026-589، تغییراتی که تنها نام روش آزمون را عوض می‌کنند در گزارش سالانه اعلام می‌شوند، متن RMP با قانون امور دارویی هماهنگ می‌شود و آزمون‌های تکراری فرآورده‌های خونی حذف می‌گردد.",
+        "zh": "第 2026-589 号公告草案拟将仅涉及检验方法名称变更的事项纳入年度报告管理，使 RMP 表述与《药事法》一致，并取消血液制品的重复检验。",
+        "tr": "2026-589 sayılı taslak duyuru, test yöntemlerinde yalnızca ad değişikliğinin yıllık raporla bildirilmesini, RMP metninin İlaç İşleri Kanunu ile uyumlu hâle getirilmesini ve kan ürünlerinde mükerrer testlerin kaldırılmasını öngörüyor.",
+        "ru": "Проект уведомления 2026-589 позволит сообщать об изменениях, касающихся лишь названия методов испытаний, в годовом отчёте, согласует формулировки RMP с Законом о фармацевтической деятельности и исключит дублирующие испытания препаратов крови."
       }
     },
     {
@@ -87,6 +87,27 @@
       }
     },
     {
+      "id": "20261223-mfds-16-advanced-biotech-guidelines",
+      "date": "2026-12-23",
+      "agency": "MFDS · NIFDS",
+      "tag": "final",
+      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50630",
+      "title": {
+        "en": "MFDS issues 16 new and revised guidelines for advanced biopharmaceuticals",
+        "fa": "انتشار 16 راهنمای جدید و بازنگری‌شده برای داروهای بیولوژیک پیشرفته از سوی MFDS",
+        "zh": "MFDS 发布 16 项新制定和修订的先进生物药指导原则",
+        "tr": "MFDS ileri biyofarmasötikler için 16 yeni ve revize kılavuz yayımladı",
+        "ru": "MFDS выпустило 16 новых и пересмотренных руководств по передовым биопрепаратам"
+      },
+      "summary": {
+        "en": "NIFDS published 14 new and 2 revised guidelines, covering hepatitis A and pneumococcal vaccine quality, rare-disease gene therapy, small-population trial designs, organoid and phage therapies, mRNA vaccines and cell-bank characterisation.",
+        "fa": "NIFDS چهارده راهنمای جدید و دو راهنمای بازنگری‌شده منتشر کرد که کیفیت واکسن‌های هپاتیت A و پنوموکوک، ژن‌درمانی بیماری‌های نادر، طراحی کارآزمایی در جمعیت‌های کوچک، درمان‌های ارگانوئیدی و فاژی، واکسن‌های mRNA و تعیین ویژگی بانک سلولی را در بر می‌گیرد.",
+        "zh": "NIFDS 发布 14 项新指导原则和 2 项修订版，涵盖甲肝和肺炎球菌疫苗质量、罕见病基因治疗、小样本人群试验设计、类器官和噬菌体疗法、mRNA 疫苗以及细胞库表征。",
+        "tr": "NIFDS, hepatit A ve pnömokok aşısı kalitesi, nadir hastalık gen tedavisi, küçük popülasyon çalışma tasarımları, organoid ve faj tedavileri, mRNA aşıları ve hücre bankası karakterizasyonunu kapsayan 14 yeni ve 2 revize kılavuz yayımladı.",
+        "ru": "NIFDS опубликовал 14 новых и 2 пересмотренных руководства: качество вакцин против гепатита A и пневмококка, генная терапия редких заболеваний, дизайн исследований на малых популяциях, органоидная и фаговая терапия, мРНК-вакцины и характеристика клеточных банков."
+      }
+    },
+    {
       "id": "20261223-ec-edqm-eu-pharma-package-in-force",
       "date": "2026-12-23",
       "agency": "EU · EC",
@@ -105,27 +126,6 @@
         "zh": "条例 (EU) 2026/2648 与指令 (EU) 2026/2649 正式生效；监管沙盒、可转让数据保护凭证及部分短缺预防措施即时适用，其余大部分条款自 2028 年 12 月起适用。",
         "tr": "(EU) 2026/2648 sayılı Tüzük ve (EU) 2026/2649 sayılı Direktif yürürlüğe giriyor; düzenleyici deneme alanları, devredilebilir veri münhasırlığı kuponları ve bazı tedarik eksikliği önlemleri hemen uygulanırken hükümlerin çoğu Aralık 2028’den itibaren geçerli olacak.",
         "ru": "Вступают в силу Регламент (EU) 2026/2648 и Директива (EU) 2026/2649. Регуляторные песочницы, передаваемые ваучеры эксклюзивности данных и часть мер против дефицита применяются сразу, большинство положений — с декабря 2028 г."
-      }
-    },
-    {
-      "id": "20261221-who-pq-nitrosamine-policy-update",
-      "date": "2026-12-21",
-      "agency": "WHO · PQ",
-      "tag": "final",
-      "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy",
-      "title": {
-        "en": "WHO Prequalification updates its nitrosamine policy with less-than-lifetime limits",
-        "fa": "پیش‌صلاحیت WHO سیاست خود دربارهٔ ناخالصی‌های نیتروزآمین را با حدود کمتر از طول عمر به‌روز کرد",
-        "zh": "WHO 预认证更新亚硝胺政策，引入短于终生暴露限度",
-        "tr": "WHO Ön Yeterlilik, nitrozamin politikasını yaşam boyu altı limitlerle güncelledi",
-        "ru": "Преквалификация ВОЗ обновила политику по нитрозаминам, добавив пределы для экспозиции короче пожизненной"
-      },
-      "summary": {
-        "en": "WHO PQ has consolidated its nitrosamine guidance for API and finished-product applications and introduced the less-than-lifetime approach, replacing its December 2022 policy for FPPs.",
-        "fa": "واحد پیش‌صلاحیت WHO رهنمودهای خود دربارهٔ نیتروزآمین‌ها را برای پرونده‌های مادهٔ مؤثره و فرآوردهٔ نهایی یکپارچه کرده و رویکرد کمتر از طول عمر را افزوده است؛ این سیاست جایگزین سیاست دسامبر 2022 برای فرآورده‌های نهایی می‌شود.",
-        "zh": "WHO 预认证整合了原料药和制剂申请的亚硝胺指导原则，引入短于终生暴露方法，取代 2022 年 12 月的制剂政策。",
-        "tr": "WHO PQ, etkin madde ve bitmiş ürün başvurularına yönelik nitrozamin rehberini birleştirerek yaşam boyu altı yaklaşımını getirdi ve bitmiş ürünler için Aralık 2022 politikasının yerini aldı.",
-        "ru": "Преквалификация ВОЗ объединила рекомендации по нитрозаминам для заявок на АФИ и готовые продукты и ввела подход для экспозиции короче пожизненной, заменив политику для ГЛС от декабря 2022 г."
       }
     }
   ]
