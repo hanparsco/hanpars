@@ -41,17 +41,17 @@
   regulatory watch as of 2026-12-27: 6 items
   news updated 2026-12-27T00:03:26Z
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
-  ok  200 [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
+  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
   ok  200 [watch] https://public-inspection.federalregister.gov/2026-24021.pdf
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
-  ok  200 [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50630
+  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_99/view.do?seq=50630
   ok  200 [watch] https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation
   ok  200 [news] https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/dr-reddys-receives-us-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy
   ok  200 [news] https://drugscontrol.org/news-detail.php?newsid=46768
   ok  200 [news] https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z02L:0-iol-chemicals-and-pharmaceuticals-us-fda-inspection-at-co-s-manufacturing-facility-in-punjab/
   ok  200 [news] https://www.biospace.com/press-releases/ellipses-pharma-welcomes-ep0031-lunbotinib-approval-by-china-nmpa-for-treatment-of-ret-fusion-positive-nsclc
-  WARN ERR TimeoutError [news] https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply
+  ok  200 [news] https://mexicobusiness.news/health/news/china-india-api-risks-test-mexicos-2027-2028-drug-supply
   ok  200 [news] https://finance.biggo.com/news/c7ce592f-295c-4796-94f8-2eafedafbc22
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  1 external link warning(s)
+  2 external link warning(s)
 == result: OK
