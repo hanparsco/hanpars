@@ -1,9 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import AzIndex from '../../../components/AzIndex.astro';
-import { azPaths } from '../../../data/az';
+import { azGroups, azPaths } from '../../../data/az';
 export function getStaticPaths() { return azPaths('api'); }
 const { letter } = Astro.params;
 const label = letter === '0-9' ? '0–9' : String(letter).toUpperCase();
+const items = azGroups('api').get(letter!)!;
+const seoDescription = `${items.length} active pharmaceutical ingredients starting with ${label}, ${items[0].name} to ${items[items.length - 1].name}: CAS numbers, structures and sourcing for Iran.`;
 ---
-<Layout noindex title={`Active ingredients A–Z: ${label} | Hanpars`} description={`Active pharmaceutical ingredients starting with ${label}`}><AzIndex type="api" letter={letter!} /></Layout>
+<Layout onlyLang="en" title={`Active ingredients A–Z: ${label} | Hanpars`} description={seoDescription}><AzIndex type="api" letter={letter!} /></Layout>

@@ -84,6 +84,12 @@ for pre in ('', '/fa', '/zh', '/tr', '/ru'):
         h = body.decode('utf-8', 'replace'); canon = re.search(r'<link rel="canonical" href="([^"]+)"', h)
         if st != 200 or not canon or canon.group(1) != BASE + pre + '/contact-us-1' or 'noindex' in h: problems.append(f'contact query canonical {pre}: {st} {canon.group(1) if canon else None}')
     except Exception as e: problems.append(f'contact query {pre}: {e}')
+    # our own medicines: one page per language; the old address of a presentation leads to it in the same language
+    u = f'{BASE}{pre}/fdf/iohexol-700'
+    try:
+        st, loc, body = req(u)
+        if st != 301 or loc not in (f'{BASE}{pre}/fdf/iohexol', f'{pre}/fdf/iohexol'): problems.append(f'own medicine {u}: {st} {loc}')
+    except Exception as e: problems.append(f'own medicine {u}: {e}')
     # one English page per medicine: old addresses in every language lead there with a 301; our own medicines keep their pages
     for old, new in (('cream-base-52309', 'cream-base'), ('ulipristal-acetate-52699', 'ulipristal-acetate')):
         u = f'{BASE}{pre}/fdf/{old}'

@@ -1,7 +1,6 @@
 /** A–Z browse pages: plain-HTML links to every product / API page (the big catalogues load rows with JavaScript). */
 import molecules from './molecules.json';
-import { fdfSlug } from './fdf-parse';
-import { medicines, ownEntries } from './medicines';
+import { allMedicines } from './medicines';
 import { canonicalMolecule } from './seo-schema';
 import { catalogueName } from './locale';
 import type { Lang } from '../i18n';
@@ -15,8 +14,7 @@ export function azGroups(type: 'fdf' | 'api'): Map<string, AzItem[]> {
   const m = new Map<string, AzItem[]>();
   const push = (it: AzItem) => { const k = keyOf(it.name); if (!m.has(k)) m.set(k, []); m.get(k)!.push(it); };
   if (type === 'fdf') {
-    for (const e of ownEntries) push({ name: e.name, slug: fdfSlug(e), code: e.code });
-    for (const m of medicines) push({ name: m.title, slug: m.slug, en: `/fdf/${m.slug}`, raw: m.entries[0].name });
+    for (const m of allMedicines) push({ name: m.title, slug: m.slug, en: m.own ? undefined : `/fdf/${m.slug}`, raw: m.entries[0].name });
   } else {
     // every indexable substance page (the routes come from molecules.json; alias pages are noindex and skipped)
     for (const [sl, mol] of Object.entries(molecules as Record<string, { name?: string; cas?: string; cid?: number | null }>)) {

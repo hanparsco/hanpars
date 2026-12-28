@@ -17,3 +17,9 @@ export function labelSectionText(field: string, value?: string): string {
       !/\b(?:stor(?:e|age)|temperature|refrigerat\w*|protect\w*|humidity)\b|°\s*[CF]/iu.test(value)) return '';
   return value;
 }
+
+/** Text in the page language, or the English label when the translation is missing or only an extraction artifact. */
+export function localizedSection(field: string, localized?: string, english?: string): { text: string; loc: boolean } {
+  const own = labelSectionText(field, localized);
+  return own ? { text: own, loc: true } : { text: labelSectionText(field, english), loc: false };
+}

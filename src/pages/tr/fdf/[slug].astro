@@ -1,21 +1,14 @@
 ---
 import { fdfHasInfo } from '../../../data/fdf-hasinfo';
 import Layout from '../../../layouts/Layout.astro';
-import ProductPage from '../../../components/ProductPage.astro';
-import { ownEntries } from '../../../data/medicines';
-import info from '../../../data/fdf-info.json';
-import { infoL } from '../../../data/locale-info';
-import { fdfSlug } from '../../../data/fdf-parse';
-import { productSeo } from '../../../data/seo-schema';
+import MedicinePage from '../../../components/MedicinePage.astro';
+import { ownMedicines, type Medicine } from '../../../data/medicines';
+import { medicineSeo } from '../../../data/seo-schema';
 import { t } from '../../../i18n';
-export function getStaticPaths() {
-  return ownEntries.map(entry => ({ params: { slug: fdfSlug(entry) }, props: { entry } }));
-}
-const { entry } = Astro.props;
-const lang = 'tr' as const;
-const s = t(lang);
-const seo = productSeo(entry, lang, info as any, infoL[lang] as any);
-const fdfName = s.groups[0].items[0].label;
-const crumbs = [{ name: s.breadcrumbHome, path: '/tr' }, { name: fdfName, path: '/tr/fdf' }, { name: seo.nameFa || seo.name, path: '/tr/fdf/' + fdfSlug(entry) }];
+export function getStaticPaths() { return ownMedicines.map(m => ({ params: { slug: m.slug }, props: { medicine: m } })); }
+const { medicine } = Astro.props as { medicine: Medicine };
+const s = t('tr');
+const seo = medicineSeo(medicine, 'tr');
+const crumbs = [{ name: s.breadcrumbHome, path: '/tr' }, { name: s.groups[0].items[0].label, path: '/tr/fdf' }, { name: seo.nameL || seo.name, path: '/tr/fdf/' + medicine.slug }];
 ---
-<Layout noindex={!fdfHasInfo(entry)} title={seo.title} description={seo.description} keywords={seo.keywords} schema={[seo.schema]} breadcrumbs={crumbs} ogType="product"><ProductPage entry={entry} /></Layout>
+<Layout noindex={!medicine.entries.some(fdfHasInfo)} title={seo.title} description={seo.description} keywords={seo.keywords} schema={[seo.schema]} breadcrumbs={crumbs} ogType="product"><MedicinePage medicine={medicine} /></Layout>

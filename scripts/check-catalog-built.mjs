@@ -60,38 +60,32 @@ for (const lang of apiLanguages) {
     assert.equal(result.relinked, 1);
   }
 }
-for (const name of ['ProductPage.astro', 'MedicinePage.astro']) {
+for (const name of ['MedicinePage.astro']) {
   const component = fs.readFileSync(path.join(root, 'src/components', name), 'utf8');
   assert.ok(component.includes('href={l.href} data-catalog-identity="exact"'), `${name}: missing exact marker`);
   assert.match(component, /import\s*\{\s*resolveCatalogMolecule\s*\}\s*from\s*['"]\.\.\/data\/molecule-resolver['"]/);
   assert.match(component, /import\s*\{\s*labelSectionText\s*\}\s*from\s*['"]\.\.\/data\/label-sections['"]/);
   assert.doesNotMatch(component, /sl\.startsWith\(k|k\.startsWith\(sl/, `${name}: unsafe prefix matcher returned`);
   assert.match(component, /import\s*\{[^}]*\bapiPath\b[^}]*\}\s*from\s*['"]\.\.\/data\/api-lang['"]/);
-  if (name === 'MedicinePage.astro') {
-    assert.ok(component.includes("apiPath(mol.slug, 'en')"));
-    assert.ok(component.includes('const text = labelSectionText(k, x[k]);'));
-    assert.ok(component.includes('if (!text || (limited && !dose.length)) return null;'));
-    assert.ok(component.includes('<p>{text}</p>'));
-    assert.ok(component.includes("labelSectionText('boxed', x.boxed)"));
-  } else {
     assert.ok(component.includes('apiPath(mol.slug, lang)'));
     assert.ok(component.includes('hreflang={apiHreflang(lang)}'));
-    assert.ok(component.includes('labelSectionText(k, fa[k])'));
-    assert.ok(component.includes('labelSectionText(k, en)'));
-  }
+    assert.ok(component.includes('localizedSection(k, tr?.[k], en[k])'));
+    assert.ok(component.includes('const text = labelSectionText(k, x[k]);'));
+    assert.ok(component.includes('if (!text || (limited && !dose.length)) return null;'));
+    assert.ok(component.includes('<p {...at(x.isLoc[k])}>{text}</p>'));
+    assert.ok(component.includes("labelSectionText('boxed', x.boxed)"));
 }
 const integration = fs.readFileSync(path.join(root, 'integrations/seo.mjs'), 'utf8');
 assert.ok(integration.includes('rewriteCanonicalApiLinks(h, dupTo)'));
 
 const { parseFdf, fdfSlug, slugify } = load(path.join(data, 'fdf-parse.ts'));
-const { ownEntries, medicines } = load(path.join(data, 'medicines.ts'));
+const { ownMedicines, medicines } = load(path.join(data, 'medicines.ts'));
 const { fdfHasInfo } = load(path.join(data, 'fdf-hasinfo.ts'));
 const { productsForMolecule } = load(path.join(data, 'api-products.ts'));
 const catalog = readJson(path.join(data, 'molecules.json'));
 const fdf = readJson(path.join(data, 'fdf.json'));
 const byEntry = new Map(fdf.map(e => [fdfSlug(e), e]));
-const ownSlugs = new Set(ownEntries.map(fdfSlug));
-const groupedByEntry = new Map(medicines.flatMap(m => m.entries.map(e => [fdfSlug(e), m])));
+const groupedByEntry = new Map([...ownMedicines, ...medicines].flatMap(m => m.entries.map(e => [fdfSlug(e), m])));
 const fixtures = readJson(path.join(root, 'scripts/fixtures/catalog-exact-associations.json')).associations;
 assert.equal(fixtures.length, 81, 'Never reduce the audit association fixture');
 const plans = new Map();
@@ -104,17 +98,17 @@ for (const row of fixtures) {
   assert.equal(slugify(row.ingredient), row.exact);
   assert(catalog[row.exact]?.cid, `Audit exact record must remain eligible: ${row.exact}`);
   identities.add(`${row.slug}\0${row.ingredient}`);
-  const own = ownSlugs.has(row.slug);
   const medicine = groupedByEntry.get(row.slug);
-  assert(own !== !!medicine, `${row.slug}: presentation must have exactly one canonical route kind`);
-  const slug = own ? row.slug : medicine.slug;
+  assert(medicine, `${row.slug}: presentation must have a canonical page`);
+  const own = medicine.own;
+  const slug = medicine.slug;
   if (own) ownFixtureAssociations++; else groupedFixtureAssociations++;
-  const represented = own ? [entry] : medicine.entries;
+  const represented = medicine.entries;
   const reverse = productsForMolecule(row.exact).find(p => p.slug === slug);
   assert.equal(!!reverse, represented.some(fdfHasInfo), `${row.slug}: canonical reverse eligibility changed`);
   if (reverse) {
     assert.equal(reverse.en, own ? undefined : true, `${row.slug}: reverse route language flag changed`);
-    if (medicine) assert.equal(reverse.label, medicine.title);
+    assert.equal(reverse.label, medicine.title);
   }
   if (!parseFdf(entry.name).ingredients.some(i => slugify(i) === row.hit)) {
     assert(!productsForMolecule(row.hit).some(p => p.slug === slug), `${row.slug}: prefix identity leaked into reverse links`);
@@ -164,7 +158,7 @@ console.log(JSON.stringify({
   status: 'PASS', fixturesOnly,
   seoRelinkFixtures: 4,
   ordinaryCanonicalRelinkingPreserved: true,
-  rendererMarkerAndGuardSourcesChecked: 2,
+  rendererMarkerAndGuardSourcesChecked: 1,
   auditFixtureAssociations: fixtures.length,
   auditFixtureIdentitiesCovered: plannedCoverage.size,
   ownFixtureAssociations, groupedFixtureAssociations,

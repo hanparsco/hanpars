@@ -1,9 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import AzIndex from '../../../components/AzIndex.astro';
-import { azPaths } from '../../../data/az';
+import { azGroups, azPaths } from '../../../data/az';
 export function getStaticPaths() { return azPaths('fdf'); }
 const { letter } = Astro.params;
 const label = letter === '0-9' ? '0–9' : String(letter).toUpperCase();
+const items = azGroups('fdf').get(letter!)!;
+const seoDescription = `${items.length} medicines starting with ${label} in the Hanpars reference list, ${items[0].name} to ${items[items.length - 1].name}: forms, strengths and import into Iran.`;
 ---
-<Layout noindex title={`Finished products A–Z: ${label} | Hanpars`} description={`Finished product reference list, entries starting with ${label}`}><AzIndex type="fdf" letter={letter!} /></Layout>
+<Layout onlyLang="en" title={`Finished products A–Z: ${label} | Hanpars`} description={seoDescription}><AzIndex type="fdf" letter={letter!} /></Layout>
