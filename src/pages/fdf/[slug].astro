@@ -2,18 +2,20 @@
 import { fdfHasInfo } from '../../data/fdf-hasinfo';
 import Layout from '../../layouts/Layout.astro';
 import ProductPage from '../../components/ProductPage.astro';
-import fdf from '../../data/fdf.json';
+import MedicinePage from '../../components/MedicinePage.astro';
+import { medicines, ownEntries, type Medicine, type Entry } from '../../data/medicines';
 import info from '../../data/fdf-info.json';
 import infoFa from '../../data/fdf-info.fa.json';
 import { fdfSlug } from '../../data/fdf-parse';
-import { productSeo } from '../../data/seo-schema';
+import { productSeo, medicineSeo } from '../../data/seo-schema';
 export function getStaticPaths() {
-  return (fdf as { name: string; code: string }[]).map(entry => ({ params: { slug: fdfSlug(entry) }, props: { entry } }));
+  // our own medicines: a page per presentation; every other medicine: one page (src/data/medicines.ts)
+  return [...ownEntries.map(entry => ({ params: { slug: fdfSlug(entry) }, props: { entry, medicine: undefined as Medicine | undefined } })), ...medicines.map(m => ({ params: { slug: m.slug }, props: { entry: m.entries[0], medicine: m as Medicine | undefined } }))];
 }
-const { entry } = Astro.props;
+const { entry, medicine } = Astro.props as { entry: Entry; medicine?: Medicine };
 const lang = 'en' as 'en' | 'fa';
-const seo = productSeo(entry, lang, info as any, infoFa as any);
+const seo = medicine ? medicineSeo(medicine, info as any) : productSeo(entry, lang, info as any, infoFa as any);
 const base = lang === 'fa' ? '/fa' : '';
-const crumbs = [{ name: lang === 'fa' ? 'خانه' : 'Home', path: base || '/' }, { name: lang === 'fa' ? 'فرآورده‌های دارویی' : 'Finished dosage forms', path: base + '/fdf' }, { name: seo.name, path: base + '/fdf/' + fdfSlug(entry) }];
+const crumbs = [{ name: lang === 'fa' ? 'خانه' : 'Home', path: base || '/' }, { name: lang === 'fa' ? 'فرآورده‌های دارویی' : 'Finished dosage forms', path: base + '/fdf' }, { name: seo.name, path: base + '/fdf/' + (medicine ? medicine.slug : fdfSlug(entry)) }];
 ---
-<Layout noindex={!fdfHasInfo(entry)} title={seo.title} description={seo.description} keywords={seo.keywords} schema={[seo.schema]} breadcrumbs={crumbs} ogType="product"><ProductPage entry={entry} /></Layout>
+<Layout noindex={!(medicine ? medicine.entries : [entry]).some(fdfHasInfo)} onlyLang={medicine ? 'en' : undefined} title={seo.title} description={seo.description} keywords={seo.keywords} schema={[seo.schema]} breadcrumbs={crumbs} ogType="product">{medicine ? <MedicinePage medicine={medicine} /> : <ProductPage entry={entry} />}</Layout>

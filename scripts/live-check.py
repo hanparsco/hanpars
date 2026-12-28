@@ -84,13 +84,15 @@ for pre in ('', '/fa', '/zh', '/tr', '/ru'):
         h = body.decode('utf-8', 'replace'); canon = re.search(r'<link rel="canonical" href="([^"]+)"', h)
         if st != 200 or not canon or canon.group(1) != BASE + pre + '/contact-us-1' or 'noindex' in h: problems.append(f'contact query canonical {pre}: {st} {canon.group(1) if canon else None}')
     except Exception as e: problems.append(f'contact query {pre}: {e}')
-    for code in ('52309', '51992', '51993'):
-        u = f'{BASE}{pre}/fdf/cream-base-{code}'
+    # one English page per medicine: old addresses in every language lead there with a 301; our own medicines keep their pages
+    for old, new in (('cream-base-52309', 'cream-base'), ('ulipristal-acetate-52699', 'ulipristal-acetate')):
+        u = f'{BASE}{pre}/fdf/{old}'
         try:
-            st, loc, body = req(u); h = body.decode('utf-8', 'replace')
-            if st != 200 or 'noindex' not in h: problems.append(f'placeholder {u}: {st} should be 200+noindex')
-            if u in urls: problems.append(f'placeholder {u} listed in sitemap')
-        except Exception as e: problems.append(f'placeholder {u}: {e}')
+            st, loc, body = req(u)
+            if st != 301 or loc not in (f'{BASE}/fdf/{new}', f'/fdf/{new}'): problems.append(f'merged medicine {u}: {st} {loc}')
+        except Exception as e: problems.append(f'merged medicine {u}: {e}')
+st, loc, body = req(BASE + '/fdf/cream-base')
+if st != 200 or b'noindex' not in body or BASE + '/fdf/cream-base' in urls: problems.append(f'placeholder cream-base: {st} should be 200+noindex and out of the sitemap')
 print(f'  compat stubs, contact-query canonicals and placeholder policy checked in 4 languages')
 # External links shown on the site (regulatory watch, news, webmail): warnings only — many agency sites block bots,
 # so a 403/429 is reported as "blocked" rather than as a problem.

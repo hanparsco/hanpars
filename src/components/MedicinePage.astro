@@ -1,0 +1,86 @@
+---
+/** One English page for a medicine that is not in our own range: all presentations, plus its name in the other four languages. */
+import RaPromo from './RaPromo.astro';
+import Icon from './Icon.astro';
+import CTA from './CTA.astro';
+import info from '../data/fdf-info.json';
+import editorial from '../data/fdf-editorial.json';
+import molecules from '../data/molecules.json';
+import { parseFdf, infoKey, prettyName, slugify, labelUsable, labelFormFits } from '../data/fdf-parse';
+import { medicineName, relatedMedicines, type Medicine } from '../data/medicines';
+import { t, htmlLang, dir, langNames, type Lang } from '../i18n';
+interface Props { medicine: Medicine }
+const { medicine: md } = Astro.props;
+const s = t('en'); const m = s.product;
+const unit = (x: string) => x.replace(/(\d)(dose|puff)/g, '$1 $2').replace(/(\d)\{dose\}/g, '$1 dose').replace(/\{dose\}/g, 'doses').replace(/\{([a-z]+)\}/g, '$1').replace(/\bug\b/g, 'µg');
+const rows = md.entries.map(e => { const p = parseFdf(e.name); return { e, p, form: prettyName(p.form), route: p.route ? prettyName(p.route) : '', strength: unit(p.strength), pack: unit(p.pack), salt: p.salt ? prettyName(p.salt) : '' }; })
+  .sort((a, b) => a.form.localeCompare(b.form) || a.route.localeCompare(b.route) || (parseFloat(a.strength) || 0) - (parseFloat(b.strength) || 0));
+type Row = typeof rows[number];
+const p0 = rows[0].p;
+const key = p0.ingredients.length > 1 ? p0.ingredients.map(i => infoKey(i)).sort().join(' + ') : infoKey(p0.ingredient);
+const label = (info as Record<string, any>)[key];
+const ed = (editorial as Record<string, any>)[key]?.en;
+// a text is shown only for the presentations it was written for: the FDA label by route, the editorial summary for the rest
+const labelRows = rows.filter(r => labelUsable(key, label, r.p));
+const restRows = rows.filter(r => !labelRows.includes(r));
+const doseRows = labelRows.filter(r => labelFormFits(label, r.p));
+const kinds = (rs: Row[]) => [...new Set(rs.map(r => `${r.form.toLowerCase()}${r.route && !r.form.toLowerCase().includes(r.route.toLowerCase()) ? ` (${r.route.toLowerCase()})` : ''}`))].join('; ');
+const texts = [
+  ...(labelRows.length ? [{ x: label, rs: labelRows, dose: doseRows, fda: true }] : []),
+  ...(restRows.length && ed ? [{ x: { ...ed, pharmClass: ed.pharmClass ? [ed.pharmClass] : [] }, rs: restRows, dose: restRows, fda: false }] : []),
+];
+const split = texts.length > 1 || (texts[0] && texts[0].rs.length < rows.length);
+const EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const eff = label?.effective ? `${+label.effective.slice(6, 8)} ${EN[+label.effective.slice(4, 6) - 1]} ${label.effective.slice(0, 4)}` : '';
+const norm = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, '');
+const brand = label?.brand && !norm(label.generic || '').includes(norm(label.brand)) && !norm(label.brand).includes(norm(label.generic || '')) ? ` (${label.brand})` : '';
+const cls = (texts[0]?.x.pharmClass || []).map((c: string) => c.replace(/\s*\[EPC\]/, '')).join(' · ');
+const names = (['fa', 'zh', 'tr', 'ru'] as Lang[]).map(l => ({ l, n: medicineName(md, l) })).filter(x => x.n);
+const forms = [...new Set(rows.map(r => r.form))];
+const mols = molecules as Record<string, { cid?: number | null; cas?: string }>;
+const molLinks = p0.ingredients.map(i => { const k = slugify(i); const hit = Object.keys(mols).find(sl => mols[sl].cid && (sl === k || sl.startsWith(k + '-') || k.startsWith(sl))); return hit ? { name: prettyName(i), href: `/api/${hit}`, cas: mols[hit].cas || '' } : null; }).filter(Boolean) as { name: string; href: string; cas: string }[];
+const related = relatedMedicines(md);
+const enquiry = `/contact-us-1?type=sourcing&product=${encodeURIComponent(md.ingredient)}`;
+const hasPack = rows.some(r => r.pack), hasSalt = rows.some(r => r.salt);
+const SEC = [['moa', 'molecule', m.what], ['indications', 'check', m.indications], ['dosage', 'capsule', m.dosage], ['contraindications', 'close', m.contra], ['warnings', 'shield', m.warnings], ['pregnancy', 'leaf', m.pregnancy], ['storage', 'box', m.storage]] as const;
+---
+<section class="hero page-hero"><div class="container"><div class="hero-main prod-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">{s.breadcrumbHome}</a><span aria-hidden="true">/</span><a href="/fdf#fdf-reference">{m.list}</a><span aria-hidden="true">/</span><span>{md.title}</span></nav>
+  <p class="ph-badges"><span class="ph-badge">{m.kicker}</span></p>
+  <h1>{md.title}</h1>
+  {names.length > 0 && <dl class="med-names">{names.map(({ l, n }) => <div><dt lang={htmlLang[l]}>{langNames[l]}</dt><dd lang={htmlLang[l]} dir={dir(l)}>{n}</dd></div>)}</dl>}
+  <ul class="ph-chips">{forms.slice(0, 6).map(f => <li>{f}</li>)}</ul>
+  {cls && <dl class="mol-keyfacts"><div><dt>{m.class}</dt><dd>{cls}</dd></div></dl>}
+  <div class="hero-actions"><a class="button button-light" href={enquiry} rel="nofollow">{m.enquire}</a><a class="text-link" href="/fdf#fdf-reference">{m.back}</a></div>
+  <p class="prod-seo-note">{md.title}: Hanpars (Haniya Parsan Darou Co.) can arrange import of this medicine into Iran on request, including emergency import. Availability and registration status are confirmed per enquiry.</p>
+</div></div></section>
+
+<section class="section"><div class="container mol-body">
+  <div class="mol-main prod-main">
+    <section class="pd-sec med-pres"><h2><span class="pd-ico"><Icon name="box" size={18}/></span>{rows.length === 1 ? 'Presentation' : `Presentations (${rows.length})`}</h2>
+      <div class="med-scroll" tabindex="0" role="region" aria-label="Presentations"><table class="med-table"><thead><tr><th scope="col">{m.form}</th><th scope="col">{m.strength}</th>{hasPack && <th scope="col">{m.pack}</th>}{hasSalt && <th scope="col">{m.salt}</th>}<th scope="col">{m.code}</th></tr></thead>
+      <tbody>{rows.map(r => <tr><td data-l={m.form}><strong>{r.form}</strong>{r.route && <small>{r.route}</small>}</td><td data-l={m.strength}>{r.strength || '—'}</td>{hasPack && <td data-l={m.pack}>{r.pack || '—'}</td>}{hasSalt && <td data-l={m.salt}>{r.salt || '—'}</td>}<td data-l={m.code} class="med-code">{r.e.code}</td></tr>)}</tbody></table></div>
+    </section>
+    {texts.map(({ x, rs, dose, fda }) => <>
+      {split && <p class="med-applies"><strong>The information below is for:</strong> {kinds(rs)}</p>}
+      {x.boxed && <div class="prod-boxed"><strong>{m.boxed}</strong><p>{x.boxed}</p></div>}
+      {SEC.map(([k, icon, h]) => {
+        const limited = k === 'dosage' || k === 'storage';
+        if (!x[k] || (limited && !dose.length)) return null;
+        return <section class={`pd-sec pd-${k}`}><h2><span class="pd-ico"><Icon name={icon} size={18}/></span>{h}</h2>{limited && dose.length < rs.length && <p class="form-hint">For: {kinds(dose)}</p>}<p>{x[k]}</p>{k === 'moa' && x.moaClass?.length > 0 && <p class="form-hint">{m.moaClass}: {x.moaClass.map((c: string) => c.replace(/\s*\[MoA\]/, '')).join(' · ')}</p>}</section>;
+      })}
+      {fda ? <p class="form-hint prod-source">{m.source}: US FDA prescribing information for {label.generic}{brand}{eff && ` (label version of ${eff})`}, via {label.setId ? <a class="text-link" href={`https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${label.setId}`} target="_blank" rel="noopener noreferrer">DailyMed</a> : 'DailyMed'}. {m.sourceNote}</p> : <p class="form-hint prod-source">{m.editorialSource}</p>}
+    </>)}
+    {!texts.length && <p class="archive-note">{m.noInfo}</p>}
+  </div>
+  <aside class="mol-aside">
+    {molLinks.length > 0 && <><h3>{m.activeIngredient}</h3><ul class="link-list prod-links">{molLinks.map(l => <li><a href={l.href}>{l.name}<small>{l.cas}</small></a></li>)}</ul></>}
+    {related.length > 0 && <><h3>Related entries</h3><ul class="link-list prod-links">{related.map(r => <li><a href={`/fdf/${r.slug}`}>{r.title}</a></li>)}</ul></>}
+    <h3>{m.sourcing}</h3>
+    <ul class="check-list mol-checks">{m.sourcingPoints.map(x => <li>{x}</li>)}</ul>
+    <a class="button button-navy" href={enquiry} rel="nofollow">{m.enquire}</a>
+    <RaPromo kind="fdf"/>
+  </aside>
+</div></section>
+<section class="section-tight"><div class="container">{Array.isArray(m.note) ? <ul class="reference-note reference-note-list">{(m.note as string[]).map((x: string) => <li>{x}</li>)}</ul> : <p class="reference-note">{m.note}</p>}</div></section>
+<CTA title={m.ctaTitle} />

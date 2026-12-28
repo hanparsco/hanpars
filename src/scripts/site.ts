@@ -110,7 +110,7 @@ async function loadCatalogueRows(catalogue: HTMLElement): Promise<CatRow[]> {
     const base = catalogue.dataset.base || ''; const type = catalogue.dataset.type || 'fdf';
     const enq = (JSON.parse(catalogue.dataset.i18n || '{}').enquire) || 'Enquire';
     return data.map(([n, c, g, sl, loc], i) => {
-      const href = sl ? `${base}/${type === 'fdf' ? 'fdf' : 'api'}/${sl}` : '';
+      const href = sl.startsWith('/') ? sl : sl ? `${base}/${type === 'fdf' ? 'fdf' : 'api'}/${sl}` : '';
       const name = '<span class="cat-ico" aria-hidden="true"></span><span class="cat-text">' + (href ? `<a class="table-link" href="${href}">${escHtml(n)}</a>` : `<span class="cat-plain">${escHtml(n)}</span>`) + (loc ? `<span class="cat-loc" lang="${locLang}" dir="auto">${escHtml(loc)}</span>` : '') + '</span>';
       const code = href && c ? `<a class="table-link table-link-muted" href="${href}">${escHtml(c)}</a>` : escHtml(c || '—');
       const search = (n + ' ' + (loc || '') + ' ' + c).toLowerCase();
@@ -188,7 +188,7 @@ async function initCatalogue(catalogue: HTMLElement) {
   (catalogue as HTMLElement & { setFilter?: (v: string) => void }).setFilter = (v: string) => { if (select) { select.value = v; select.dispatchEvent(new Event('change')); } };
   prev?.addEventListener('click', () => { if (page > 0) { page--; render(); } });
   next?.addEventListener('click', () => { if ((page+1)*pageSize < matching.length) { page++; render(); } });
-  render();
+  applyFilters(); // not render(): words typed while the list was still loading must count
 }
 
 const insightsSearch = document.getElementById('insights-search') as HTMLInputElement | null;

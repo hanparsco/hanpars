@@ -108,7 +108,7 @@ const seoNote = ({
 
 {products.length > 0 && <section class="section section-tight"><div class="container">
   <div class="section-head"><h2>{productsH}</h2></div>
-  <ul class="link-list" lang="en" dir="ltr">{products.map(x => <li><a href={L(`/fdf/${x.slug}`)}>{x.label}</a></li>)}</ul>
+  <ul class="link-list" lang="en" dir="ltr">{products.map(x => <li><a href={x.en ? `/fdf/${x.slug}` : L(`/fdf/${x.slug}`)} hreflang={x.en ? 'en' : undefined}>{x.label}</a></li>)}</ul>
 </div></section>}
 
 <section class="section-tight"><div class="container"><p class="reference-note">{m.note}</p></div></section>

@@ -2,14 +2,14 @@
 import { fdfHasInfo } from '../../../data/fdf-hasinfo';
 import Layout from '../../../layouts/Layout.astro';
 import ProductPage from '../../../components/ProductPage.astro';
-import fdf from '../../../data/fdf.json';
+import { ownEntries } from '../../../data/medicines';
 import info from '../../../data/fdf-info.json';
 import { infoL } from '../../../data/locale-info';
 import { fdfSlug } from '../../../data/fdf-parse';
 import { productSeo } from '../../../data/seo-schema';
 import { t } from '../../../i18n';
 export function getStaticPaths() {
-  return (fdf as { name: string; code: string }[]).map(entry => ({ params: { slug: fdfSlug(entry) }, props: { entry } }));
+  return ownEntries.map(entry => ({ params: { slug: fdfSlug(entry) }, props: { entry } }));
 }
 const { entry } = Astro.props;
 const lang = 'tr' as const;
