@@ -1,0 +1,815 @@
+{
+  "source": "deep-audit-20261228/areas/02-catalog-localization/affected-records.json#api_reference_mismatches",
+  "associations": [
+    {
+      "product": "ATROPINE SULFATE INJECTION PARENTERAL 0.5 mg/1mL",
+      "slug": "atropine-sulfate-119",
+      "ingredient": "ATROPINE SULFATE",
+      "key": "atropine-sulfate",
+      "hit": "atropine",
+      "exact": "atropine-sulfate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ATROPINE SULFATE INJECTION PARENTERAL 10 mg/1mL 2 mL",
+      "slug": "atropine-sulfate-52000",
+      "ingredient": "ATROPINE SULFATE",
+      "key": "atropine-sulfate",
+      "hit": "atropine",
+      "exact": "atropine-sulfate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ATROPINE SULFATE SOLUTION, DROPS OPHTHALMIC 0.5 % 10 mL",
+      "slug": "atropine-sulfate-118",
+      "ingredient": "ATROPINE SULFATE",
+      "key": "atropine-sulfate",
+      "hit": "atropine",
+      "exact": "atropine-sulfate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ATROPINE SULFATE SOLUTION, DROPS OPHTHALMIC 1 % 10 mL",
+      "slug": "atropine-sulfate-121",
+      "ingredient": "ATROPINE SULFATE",
+      "key": "atropine-sulfate",
+      "hit": "atropine",
+      "exact": "atropine-sulfate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "AZITHROMYCIN DIHYDRATE SOLUTION, DROPS OPHTHALMIC 1 % 2.5 mL",
+      "slug": "azithromycin-dihydrate-17803",
+      "ingredient": "AZITHROMYCIN DIHYDRATE",
+      "key": "azithromycin-dihydrate",
+      "hit": "azithromycin",
+      "exact": "azithromycin-dihydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "AZITHROMYCIN DIHYDRATE SOLUTION, DROPS OPHTHALMIC 1.5 % 0.25 g",
+      "slug": "azithromycin-dihydrate-52027",
+      "ingredient": "AZITHROMYCIN DIHYDRATE",
+      "key": "azithromycin-dihydrate",
+      "hit": "azithromycin",
+      "exact": "azithromycin-dihydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "BETAMETHASONE LA (BETAMETHASONE AS DISODIUM PHOSPHATE / BETAMETHASONE ACETATE) INJECTION, SUSPENSION, EXTENDED RELEASE PARENTERAL 3 mg/3 mg/1mL",
+      "slug": "betamethasone-la-betamethasone-as-disodium-phosphate-betamet-153",
+      "ingredient": "BETAMETHASONE ACETATE)",
+      "key": "betamethasone-acetate",
+      "hit": "betamethasone",
+      "exact": "betamethasone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "CALCIPOTRIOL / BETAMETHASONE DIPROPIONATE GEL TOPICAL 0.005 %/0.064 % 30 g",
+      "slug": "calcipotriol-betamethasone-dipropionate-52277",
+      "ingredient": "BETAMETHASONE DIPROPIONATE",
+      "key": "betamethasone-dipropionate",
+      "hit": "betamethasone",
+      "exact": "betamethasone-dipropionate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "CALCIPOTRIOL / BETAMETHASONE DIPROPIONATE GEL TOPICAL 0.005 %/0.064 % 40 g",
+      "slug": "calcipotriol-betamethasone-dipropionate-52524",
+      "ingredient": "BETAMETHASONE DIPROPIONATE",
+      "key": "betamethasone-dipropionate",
+      "hit": "betamethasone",
+      "exact": "betamethasone-dipropionate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "CALCIPOTRIOL / BETAMETHASONE DIPROPIONATE OINTMENT TOPICAL 0.005 %/0.064 % 30 g",
+      "slug": "calcipotriol-betamethasone-dipropionate-17677",
+      "ingredient": "BETAMETHASONE DIPROPIONATE",
+      "key": "betamethasone-dipropionate",
+      "hit": "betamethasone",
+      "exact": "betamethasone-dipropionate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROAMPHETAMINE SULFATE TABLET ORAL 5 mg",
+      "slug": "dextroamphetamine-sulfate-2236",
+      "ingredient": "DEXTROAMPHETAMINE SULFATE",
+      "key": "dextroamphetamine-sulfate",
+      "hit": "dextroamphetamine",
+      "exact": "dextroamphetamine-sulfate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROMETHORPHAN HYDROBROMIDE CAPSULE, LIQUID FILLED ORAL 15 mg",
+      "slug": "dextromethorphan-hydrobromide-18769",
+      "ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "key": "dextromethorphan-hydrobromide",
+      "hit": "dextromethorphan",
+      "exact": "dextromethorphan-hydrobromide",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROMETHORPHAN HYDROBROMIDE SOLUTION, DROPS ORAL 4 mg/1mL 15 mL",
+      "slug": "dextromethorphan-hydrobromide-406",
+      "ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "key": "dextromethorphan-hydrobromide",
+      "hit": "dextromethorphan",
+      "exact": "dextromethorphan-hydrobromide",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 100 mL",
+      "slug": "dextromethorphan-hydrobromide-53602",
+      "ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "key": "dextromethorphan-hydrobromide",
+      "hit": "dextromethorphan",
+      "exact": "dextromethorphan-hydrobromide",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL",
+      "slug": "dextromethorphan-hydrobromide-51886",
+      "ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "key": "dextromethorphan-hydrobromide",
+      "hit": "dextromethorphan",
+      "exact": "dextromethorphan-hydrobromide",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL",
+      "slug": "dextromethorphan-hydrobromide-405",
+      "ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "key": "dextromethorphan-hydrobromide",
+      "hit": "dextromethorphan",
+      "exact": "dextromethorphan-hydrobromide",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DEXTROMETHORPHAN HYDROBROMIDE TABLET ORAL 15 mg",
+      "slug": "dextromethorphan-hydrobromide-407",
+      "ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "key": "dextromethorphan-hydrobromide",
+      "hit": "dextromethorphan",
+      "exact": "dextromethorphan-hydrobromide",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC EPOLAMINE PATCH TOPICAL 1.3 %",
+      "slug": "diclofenac-epolamine-51908",
+      "ingredient": "DICLOFENAC EPOLAMINE",
+      "key": "diclofenac-epolamine",
+      "hit": "diclofenac",
+      "exact": "diclofenac-epolamine",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC POTASSIUM CAPSULE, LIQUID FILLED ORAL 25 mg",
+      "slug": "diclofenac-potassium-51105",
+      "ingredient": "DICLOFENAC POTASSIUM",
+      "key": "diclofenac-potassium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-potassium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC POTASSIUM POWDER, FOR SOLUTION ORAL 50 mg",
+      "slug": "diclofenac-potassium-53665",
+      "ingredient": "DICLOFENAC POTASSIUM",
+      "key": "diclofenac-potassium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-potassium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC POTASSIUM TABLET ORAL 50 mg",
+      "slug": "diclofenac-potassium-15917",
+      "ingredient": "DICLOFENAC POTASSIUM",
+      "key": "diclofenac-potassium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-potassium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM CAPSULE, EXTENDED RELEASE ORAL 100 mg",
+      "slug": "diclofenac-sodium-1993",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM GEL TOPICAL 3 % 60 g",
+      "slug": "diclofenac-sodium-53380",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM INJECTION PARENTERAL 25 mg/1mL 3 mL",
+      "slug": "diclofenac-sodium-425",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM SOLUTION TOPICAL 2 % 60 mL",
+      "slug": "diclofenac-sodium-52705",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM SOLUTION, DROPS OPHTHALMIC 0.1 % 5 mL",
+      "slug": "diclofenac-sodium-1847",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+      "slug": "diclofenac-sodium-427",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+      "slug": "diclofenac-sodium-428",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM TABLET, DELAYED RELEASE ORAL 25 mg",
+      "slug": "diclofenac-sodium-424",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM TABLET, DELAYED RELEASE ORAL 50 mg",
+      "slug": "diclofenac-sodium-2041",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM TABLET, EXTENDED RELEASE ORAL 100 mg",
+      "slug": "diclofenac-sodium-1464",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM TABLET, EXTENDED RELEASE ORAL 150 mg",
+      "slug": "diclofenac-sodium-53050",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "DICLOFENAC SODIUM TABLET, EXTENDED RELEASE ORAL 75 mg",
+      "slug": "diclofenac-sodium-19930",
+      "ingredient": "DICLOFENAC SODIUM",
+      "key": "diclofenac-sodium",
+      "hit": "diclofenac",
+      "exact": "diclofenac-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ESTRADIOL HEMIHYDRATE / LEVONORGESTREL PATCH TRANSDERMAL 1.5 mg/0.525 mg/15cm2",
+      "slug": "estradiol-hemihydrate-levonorgestrel-50695",
+      "ingredient": "ESTRADIOL HEMIHYDRATE",
+      "key": "estradiol-hemihydrate",
+      "hit": "estradiol",
+      "exact": "estradiol-hemihydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ESTRADIOL VALERATE INJECTION PARENTERAL 10 mg/1mL",
+      "slug": "estradiol-valerate-502",
+      "ingredient": "ESTRADIOL VALERATE",
+      "key": "estradiol-valerate",
+      "hit": "estradiol",
+      "exact": "estradiol-valerate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ESTRADIOL VALERATE TABLET ORAL 1 mg",
+      "slug": "estradiol-valerate-503",
+      "ingredient": "ESTRADIOL VALERATE",
+      "key": "estradiol-valerate",
+      "hit": "estradiol",
+      "exact": "estradiol-valerate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "ESTRADIOL VALERATE TABLET ORAL 2 mg",
+      "slug": "estradiol-valerate-504",
+      "ingredient": "ESTRADIOL VALERATE",
+      "key": "estradiol-valerate",
+      "hit": "estradiol",
+      "exact": "estradiol-valerate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "FLUORESCEIN SODIUM INJECTION PARENTERAL 10 % 5 mL",
+      "slug": "fluorescein-sodium-547",
+      "ingredient": "FLUORESCEIN SODIUM",
+      "key": "fluorescein-sodium",
+      "hit": "fluorescein",
+      "exact": "fluorescein-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "FLUORESCEIN SODIUM INJECTION PARENTERAL 200 mg/1mL 5 mL",
+      "slug": "fluorescein-sodium-52080",
+      "ingredient": "FLUORESCEIN SODIUM",
+      "key": "fluorescein-sodium",
+      "hit": "fluorescein",
+      "exact": "fluorescein-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "FUSIDIC ACID / HYDROCORTISONE ACETATE CREAM TOPICAL 2 %/1 % 15 g",
+      "slug": "fusidic-acid-hydrocortisone-acetate-53423",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "HYDROCORTISONE ACETATE CREAM TOPICAL 1 % 100 g",
+      "slug": "hydrocortisone-acetate-52544",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "HYDROCORTISONE ACETATE CREAM TOPICAL 1 % 15 g",
+      "slug": "hydrocortisone-acetate-2056",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "HYDROCORTISONE ACETATE OINTMENT OPHTHALMIC 1 % 3 g",
+      "slug": "hydrocortisone-acetate-639",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "HYDROCORTISONE ACETATE OINTMENT TOPICAL 1 % 100 g",
+      "slug": "hydrocortisone-acetate-52658",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "HYDROCORTISONE ACETATE OINTMENT TOPICAL 1 % 15 g",
+      "slug": "hydrocortisone-acetate-640",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "LEVOFLOXACIN HEMIHYDRATE SOLUTION, DROPS OPHTHALMIC 0.5 % 0.3 mL",
+      "slug": "levofloxacin-hemihydrate-50371",
+      "ingredient": "LEVOFLOXACIN HEMIHYDRATE",
+      "key": "levofloxacin-hemihydrate",
+      "hit": "levofloxacin",
+      "exact": "levofloxacin-hemihydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "LEVOFLOXACIN HEMIHYDRATE SOLUTION, DROPS OPHTHALMIC 0.5 % 0.5 mL",
+      "slug": "levofloxacin-hemihydrate-12280",
+      "ingredient": "LEVOFLOXACIN HEMIHYDRATE",
+      "key": "levofloxacin-hemihydrate",
+      "hit": "levofloxacin",
+      "exact": "levofloxacin-hemihydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "LEVOFLOXACIN HEMIHYDRATE SOLUTION, DROPS OPHTHALMIC 0.5 % 5 mL",
+      "slug": "levofloxacin-hemihydrate-18626",
+      "ingredient": "LEVOFLOXACIN HEMIHYDRATE",
+      "key": "levofloxacin-hemihydrate",
+      "hit": "levofloxacin",
+      "exact": "levofloxacin-hemihydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "LIDOCAINE / HYDROCORTISONE ACETATE OINTMENT RECTAL 5 %/0.5 % 15 g",
+      "slug": "lidocaine-hydrocortisone-acetate-762",
+      "ingredient": "HYDROCORTISONE ACETATE",
+      "key": "hydrocortisone-acetate",
+      "hit": "hydrocortisone",
+      "exact": "hydrocortisone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 10 mg/1mL 0.75 mL",
+      "slug": "methotrexate-sodium-23212",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 10 mg/1mL 1 mL",
+      "slug": "methotrexate-sodium-2388",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 10 mg/1mL 1.5 mL",
+      "slug": "methotrexate-sodium-23213",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 10 mg/1mL 2 mL",
+      "slug": "methotrexate-sodium-23214",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 10 mg/1mL 5 mL",
+      "slug": "methotrexate-sodium-2161",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 2.5 mg/1mL 2 mL",
+      "slug": "methotrexate-sodium-9431",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 20 mg/1mL 0.375 mL",
+      "slug": "methotrexate-sodium-52353",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 20 mg/1mL 0.5 mL",
+      "slug": "methotrexate-sodium-52354",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 20 mg/1mL 0.75 mL",
+      "slug": "methotrexate-sodium-52355",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 20 mg/1mL 1 mL",
+      "slug": "methotrexate-sodium-52356",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 20 mg/1mL 1.25 mL",
+      "slug": "methotrexate-sodium-52357",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 25 mg/1mL 2 mL",
+      "slug": "methotrexate-sodium-2158",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 25 mg/1mL 20 mL",
+      "slug": "methotrexate-sodium-50297",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 5 mg/1mL 1 mL",
+      "slug": "methotrexate-sodium-828",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION PARENTERAL 5 mg/1mL 3 mL",
+      "slug": "methotrexate-sodium-53125",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL 1 g",
+      "slug": "methotrexate-sodium-52398",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL 5 mg",
+      "slug": "methotrexate-sodium-10018",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION, SOLUTION PARENTERAL 100 mg/1mL 10 mL",
+      "slug": "methotrexate-sodium-826",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM INJECTION, SOLUTION PARENTERAL 100 mg/1mL 50 mL",
+      "slug": "methotrexate-sodium-51361",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHOTREXATE SODIUM TABLET ORAL 5 mg",
+      "slug": "methotrexate-sodium-52284",
+      "ingredient": "METHOTREXATE SODIUM",
+      "key": "methotrexate-sodium",
+      "hit": "methotrexate",
+      "exact": "methotrexate-sodium",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "METHYLPREDNISOLONE ACETATE INJECTION, SUSPENSION PARENTERAL 40 mg/1mL 1 mL",
+      "slug": "methylprednisolone-acetate-835",
+      "ingredient": "METHYLPREDNISOLONE ACETATE",
+      "key": "methylprednisolone-acetate",
+      "hit": "methylprednisolone",
+      "exact": "methylprednisolone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "PALIPERIDONE PALMITATE INJECTION, SUSPENSION, EXTENDED RELEASE INTRAMUSCULAR 117 mg/0.75mL",
+      "slug": "paliperidone-palmitate-51202",
+      "ingredient": "PALIPERIDONE PALMITATE",
+      "key": "paliperidone-palmitate",
+      "hit": "paliperidone",
+      "exact": "paliperidone-palmitate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "PALIPERIDONE PALMITATE INJECTION, SUSPENSION, EXTENDED RELEASE PARENTERAL 156 mg/1 mL",
+      "slug": "paliperidone-palmitate-53697",
+      "ingredient": "PALIPERIDONE PALMITATE",
+      "key": "paliperidone-palmitate",
+      "hit": "paliperidone",
+      "exact": "paliperidone-palmitate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "PALIPERIDONE PALMITATE INJECTION, SUSPENSION, EXTENDED RELEASE PARENTERAL 234 mg/1.5 mL",
+      "slug": "paliperidone-palmitate-53698",
+      "ingredient": "PALIPERIDONE PALMITATE",
+      "key": "paliperidone-palmitate",
+      "hit": "paliperidone",
+      "exact": "paliperidone-palmitate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "PALIPERIDONE PALMITATE INJECTION, SUSPENSION, EXTENDED RELEASE PARENTERAL 78 mg/0.5 mL",
+      "slug": "paliperidone-palmitate-53696",
+      "ingredient": "PALIPERIDONE PALMITATE",
+      "key": "paliperidone-palmitate",
+      "hit": "paliperidone",
+      "exact": "paliperidone-palmitate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "PREDNISOLONE ACETATE SUSPENSION, DROPS OPHTHALMIC 1 % 10 mL",
+      "slug": "prednisolone-acetate-1046",
+      "ingredient": "PREDNISOLONE ACETATE",
+      "key": "prednisolone-acetate",
+      "hit": "prednisolone",
+      "exact": "prednisolone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "PREDNISOLONE ACETATE SUSPENSION, DROPS OPHTHALMIC 1 % 5 mL",
+      "slug": "prednisolone-acetate-52376",
+      "ingredient": "PREDNISOLONE ACETATE",
+      "key": "prednisolone-acetate",
+      "hit": "prednisolone",
+      "exact": "prednisolone-acetate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "SODIUM PHOSPHATE DIBASIC HEPTAHYDRATE / SODIUM PHOSPHATE MONOBASIC MONOHYDRATE ENEMA RECTAL 7 g/19 g/118mL",
+      "slug": "sodium-phosphate-dibasic-heptahydrate-sodium-phosphate-monob-18983",
+      "ingredient": "SODIUM PHOSPHATE DIBASIC HEPTAHYDRATE",
+      "key": "sodium-phosphate-dibasic-heptahydrate",
+      "hit": "sodium-phosphate-dibasic",
+      "exact": "sodium-phosphate-dibasic-heptahydrate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "TESTOSTERONE ENANTHATE INJECTION PARENTERAL 100 mg/1mL",
+      "slug": "testosterone-enanthate-1201",
+      "ingredient": "TESTOSTERONE ENANTHATE",
+      "key": "testosterone-enanthate",
+      "hit": "testosterone",
+      "exact": "testosterone-enanthate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "TESTOSTERONE ENANTHATE INJECTION PARENTERAL 250 mg/1mL 1 mL",
+      "slug": "testosterone-enanthate-50872",
+      "ingredient": "TESTOSTERONE ENANTHATE",
+      "key": "testosterone-enanthate",
+      "hit": "testosterone",
+      "exact": "testosterone-enanthate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "TESTOSTERONE UNDECANOATE CAPSULE ORAL 40 mg",
+      "slug": "testosterone-undecanoate-51119",
+      "ingredient": "TESTOSTERONE UNDECANOATE",
+      "key": "testosterone-undecanoate",
+      "hit": "testosterone",
+      "exact": "testosterone-undecanoate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    },
+    {
+      "product": "TESTOSTERONE UNDECANOATE INJECTION, SOLUTION PARENTERAL 250 mg/1mL 4 mL",
+      "slug": "testosterone-undecanoate-51918",
+      "ingredient": "TESTOSTERONE UNDECANOATE",
+      "key": "testosterone-undecanoate",
+      "hit": "testosterone",
+      "exact": "testosterone-undecanoate",
+      "exactDisplaced": true,
+      "unboundedPrefix": false
+    }
+  ]
+}

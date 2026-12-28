@@ -1,10 +1,9 @@
 name: Daily full backup
 
-# Every day at 22:00 Tehran time (UTC+3:30, no DST) = 18:30 UTC. GitHub starts scheduled runs 0-6 h late, so the
-# archive is always ready before the Google Drive copy (Apps Script, morning Tehran time).
-# Produces one complete source archive (code, data, images, fonts, rebuild guide, change history) and
-# replaces the asset of the release "backup-latest". A Google Apps Script copies it into Google Drive
-# (folder "hanpars-com-backup") – see tools/drive-backup.gs.
+# Every day at 22:00 Tehran time (UTC+3:30, no DST) = 18:30 UTC.
+# Scheduled GitHub runs can start late; a scheduled time is not a delivery guarantee.
+# Versioned source snapshots are never overwritten/deleted by this workflow.
+# backup-latest remains the mutable compatibility copy for tools/drive-backup.gs.
 on:
   schedule:
     - cron: '30 18 * * *'
@@ -25,25 +24,58 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Build archive
+      - name: Build committed-source archive and checksum
         id: zip
+        shell: bash
         run: |
-          set -e
-          D=$(TZ=Asia/Tehran date +%F)
-          C=$(git rev-parse --short HEAD)
-          git log --date=short --pretty=format:'%h %ad %s' > HISTORY.txt
-          sed -i "s/^Backup date: .*/Backup date: $D (Tehran) · Git commit: $C (branch main) · Live site: https:\/\/hanpars.com/" REBUILD-GUIDE.md
-          cd ..
-          zip -qr -9 "$RUNNER_TEMP/hanpars-com-backup-latest.zip" hanpars \
-            -x 'hanpars/.git/*' 'hanpars/node_modules/*' 'hanpars/product-photo-bank/*' '*/__pycache__/*' 'hanpars/dist/*' 'hanpars/.astro/*'
-          ls -la "$RUNNER_TEMP/hanpars-com-backup-latest.zip"
-          echo "date=$D" >> "$GITHUB_OUTPUT"; echo "commit=$C" >> "$GITHUB_OUTPUT"
-          echo "size=$(du -h "$RUNNER_TEMP/hanpars-com-backup-latest.zip" | cut -f1)" >> "$GITHUB_OUTPUT"
-      - name: Publish to release backup-latest
+          set -euo pipefail
+          COMMIT=$(git rev-parse --verify HEAD)
+          python3 scripts/create-recovery-snapshot.py --ref "$COMMIT" --output-dir "$RUNNER_TEMP" > "$RUNNER_TEMP/recovery-result.json"
+          python3 - "$RUNNER_TEMP/recovery-result.json" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, pathlib, sys
+          result = json.loads(pathlib.Path(sys.argv[1]).read_text())
+          archive = pathlib.Path(result['zip'])
+          print(f"archive={archive}")
+          print(f"checksum={result['sha256_file']}")
+          print(f"commit={result['commit']}")
+          print(f"date={result['created_at_utc']}")
+          print(f"tag={archive.stem.replace('hanpars-com-recovery-', 'recovery-', 1)}")
+          print(f"size={archive.stat().st_size} bytes")
+          PY
+      - name: Publish new exact-commit versioned recovery release (no overwrite)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SNAPSHOT_TAG: ${{ steps.zip.outputs.tag }}
+          SNAPSHOT_COMMIT: ${{ steps.zip.outputs.commit }}
+          SNAPSHOT_DATE: ${{ steps.zip.outputs.date }}
+          SNAPSHOT_ARCHIVE: ${{ steps.zip.outputs.archive }}
+          SNAPSHOT_CHECKSUM: ${{ steps.zip.outputs.checksum }}
+        shell: bash
         run: |
-          NOTES="Complete source backup of hanpars.com — ${{ steps.zip.outputs.date }}, commit ${{ steps.zip.outputs.commit }}, ${{ steps.zip.outputs.size }}. Read REBUILD-GUIDE.md inside the archive. Refreshed nightly (22:00 Tehran, GitHub may start it a few hours late)."
-          gh release view backup-latest >/dev/null 2>&1 || gh release create backup-latest --target main --title "Full backup (latest)" --notes "$NOTES" --latest=false
-          gh release upload backup-latest "$RUNNER_TEMP/hanpars-com-backup-latest.zip" --clobber
+          set -euo pipefail
+          # Creating the ref fails if the tag exists. Do not reuse, move, or delete it.
+          # This pins the tag before release creation; --target alone cannot override an existing tag.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" \
+            -f "ref=refs/tags/$SNAPSHOT_TAG" -f "sha=$SNAPSHOT_COMMIT" > "$RUNNER_TEMP/recovery-tag.json"
+          NOTES="Committed source recovery snapshot of hanpars.com — $SNAPSHOT_DATE, full commit $SNAPSHOT_COMMIT. Verify the adjacent SHA256 and hanpars/RECOVERY-MANIFEST.json, then read REBUILD-GUIDE.md. Includes all 56 approved artworks and all 65 locked presentation/artwork files. This workflow never overwrites versioned assets or deletes past snapshots. This is a no-overwrite policy; ordinary GitHub tag/release mutability is not provider-enforced WORM."
+          gh release create "$SNAPSHOT_TAG" "$SNAPSHOT_ARCHIVE" "$SNAPSHOT_CHECKSUM" \
+            --verify-tag --target "$SNAPSHOT_COMMIT" --title "Recovery $SNAPSHOT_DATE" --notes "$NOTES" --latest=false
+      - name: Publish to release backup-latest (mutable Drive compatibility copy)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SNAPSHOT_TAG: ${{ steps.zip.outputs.tag }}
+          SNAPSHOT_COMMIT: ${{ steps.zip.outputs.commit }}
+          SNAPSHOT_DATE: ${{ steps.zip.outputs.date }}
+          SNAPSHOT_SIZE: ${{ steps.zip.outputs.size }}
+          SNAPSHOT_ARCHIVE: ${{ steps.zip.outputs.archive }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          LATEST="$RUNNER_TEMP/hanpars-com-backup-latest.zip"
+          cp -- "$SNAPSHOT_ARCHIVE" "$LATEST"
+          (cd "$RUNNER_TEMP" && sha256sum hanpars-com-backup-latest.zip > hanpars-com-backup-latest.zip.sha256)
+          NOTES="Mutable latest source backup of hanpars.com — $SNAPSHOT_DATE, full commit $SNAPSHOT_COMMIT, $SNAPSHOT_SIZE. Versioned recovery release: $SNAPSHOT_TAG. Read hanpars/REBUILD-GUIDE.md and RECOVERY-MANIFEST.json inside the archive. Refreshed nightly (22:00 Tehran; scheduled runs may start late). The backup-latest tag may predate this asset; use the embedded manifest for source identity."
+          gh release view backup-latest >/dev/null 2>&1 || gh release create backup-latest --target "$SNAPSHOT_COMMIT" --title "Full backup (latest)" --notes "$NOTES" --latest=false
+          # --clobber is allowed ONLY on the legacy mutable latest aliases, never versioned releases.
+          gh release upload backup-latest "$LATEST" "$LATEST.sha256" --clobber
           gh release edit backup-latest --notes "$NOTES"

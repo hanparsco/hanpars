@@ -3,6 +3,7 @@ import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { rewriteCanonicalApiLinks } from './catalog-link-hygiene.mjs';
 
 async function walk(dir, acc = []) {
   for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -34,7 +35,9 @@ export default function seo({ site }) {
         let relinked = 0;
         for (const f of files) {
           const h = await readFile(f, 'utf8');
-          let out = h.replace(/href="(\/(?:(?:fa|zh|tr|ru)\/)?api\/[^"#?]+)"/g, (m, p) => dupTo.has(p) ? (relinked++, `href="${dupTo.get(p)}"`) : m);
+          const result = rewriteCanonicalApiLinks(h, dupTo);
+          const out = result.html;
+          relinked += result.relinked;
           // (enquiry links stay followable; their canonical points to the plain contact page)
           if (out !== h) await writeFile(f, out);
         }

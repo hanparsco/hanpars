@@ -6,7 +6,8 @@
   "packageManager": "pnpm@11.25.0",
   "scripts": {
     "dev": "astro dev --host 0.0.0.0 --port 3000",
-    "build": "node scripts/build-presentation.mjs && astro build && node scripts/check-presentation.mjs",
+    "build": "node scripts/check-catalog-resolver.mjs && node scripts/check-label-sections.mjs && node scripts/check-catalog-built.mjs --fixtures-only && node scripts/build-presentation.mjs && astro build && node scripts/check-presentation.mjs && node scripts/check-catalog-built.mjs",
+    "check:catalog": "node scripts/check-catalog-resolver.mjs && node scripts/check-label-sections.mjs && node scripts/check-catalog-built.mjs --fixtures-only",
     "check:presentation": "node scripts/check-presentation.mjs",
     "check:presentation:live": "node scripts/check-presentation.mjs --live",
     "check": "astro check",

@@ -1,0 +1,67 @@
+{
+  "reviewedAt": "2026-12-28T12:35:22.241569+00:00",
+  "scope": "Six previously malformed source fields only; exact stored DailyMed label versions. English source fallback replaces stale artifact translations.",
+  "records": [
+    {
+      "key": "acitretin",
+      "field": "pregnancy",
+      "setId": "08ce9fdd-1e84-4043-b085-91053f975b64",
+      "effective": "20240126",
+      "version": "DailyMed version 101 (published 2024-01-29; page updated 2024-01-26; XML label effective date 20240126)",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08ce9fdd-1e84-4043-b085-91053f975b64",
+      "previousValue": "Pregnancy:",
+      "sha256": "14d24083edeecf63b40dc591879538f261c7358332ada4c1c55b7b03fc72e00a"
+    },
+    {
+      "key": "bisoprolol + hydrochlorothiazide",
+      "field": "pregnancy",
+      "setId": "27d52b23-e3e2-4339-b00e-cd0fec43ffbb",
+      "effective": "20260811",
+      "version": "15",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/27d52b23-e3e2-4339-b00e-cd0fec43ffbb.xml",
+      "previousValue": "Pregnancy",
+      "sha256": "016b674be79cf80fdd5dffdb8f83299813450c9b35e79611081fe6e498769825"
+    },
+    {
+      "key": "bisoprolol + hydrochlorothiazide",
+      "field": "storage",
+      "setId": "27d52b23-e3e2-4339-b00e-cd0fec43ffbb",
+      "effective": "20260811",
+      "version": "15",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/27d52b23-e3e2-4339-b00e-cd0fec43ffbb.xml",
+      "previousValue": "Manufactured for: Teva Pharmaceuticals Parsippany, NJ 07054 BFHCTZ-005 Rev. 08/2026",
+      "sha256": "b3d94e13bf5ecda7ab8d7764905bdb8b89867d7858b557e03a253d61ffb62c21"
+    },
+    {
+      "key": "dextromethorphan + guaifenesin",
+      "field": "warnings",
+      "setId": "04334889-f75e-4a19-a8b4-47b8db18b9aa",
+      "effective": "20230802",
+      "version": "3; archive_id 733121; archived XML independently parsed",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=733121",
+      "previousValue": "Warnings",
+      "sha256": "c4f2fd2a7cc3c0a974f54f823a55480fcba5c0f62f76cf7ff9ab3da0a66b8f4d"
+    },
+    {
+      "key": "echothiophate iodide",
+      "field": "dosage",
+      "setId": "8afc8951-db76-4f27-8752-7c0d6aa47244",
+      "effective": "20250707",
+      "version": "5",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/8afc8951-db76-4f27-8752-7c0d6aa47244.xml",
+      "previousValue": "DOSAGE AND ADMINISTRATION",
+      "sha256": "3c51ba813011a250e263d22ad8d57d1fc0d8f9a02f9bf894272806fab1b46028"
+    },
+    {
+      "key": "mefloquine",
+      "field": "pregnancy",
+      "setId": "09716a24-d7da-42b2-af29-c03a1b6670bd",
+      "effective": "20250926",
+      "version": "Rev. F 9/2025; DailyMed updated 2025-09-26",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09716a24-d7da-42b2-af29-c03a1b6670bd",
+      "previousValue": "Pregnancy",
+      "sha256": "f6f7ad467afddda17bc957344b996f2ac806d9e6483a87dbfd1bb2db92b25e80"
+    }
+  ],
+  "removedTranslatedArtifactFields": 19
+}
