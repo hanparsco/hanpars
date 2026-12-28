@@ -1,6 +1,6 @@
 {
- "pages": 10934,
- "indexable": 10194,
+ "pages": 6188,
+ "indexable": 5688,
  "issues": [
   {
    "name": "title missing",
@@ -9,7 +9,7 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 147,
+   "count": 146,
    "sample": [
     "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
     "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
@@ -207,5 +207,5 @@
    "sample": []
   }
  ],
- "sha": "223987eead54d56f4c171152f6608ea91f05c06a"
+ "sha": "3092801675f5142de0b751220df771988d406c5f"
 }
