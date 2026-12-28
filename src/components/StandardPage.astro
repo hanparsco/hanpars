@@ -39,14 +39,14 @@ const photo = 'photo' in en ? en.photo : undefined;
 const photoAlt = lang === 'fa' ? `${data.title} — هانیا پرسان دارو` : lang !== 'en' ? `${data.title} — Hanpars` : ('photoAlt' in en ? en.photoAlt : '');
 const preorder = ['api','excipient','nutrition','precursors','supplies'].includes(page) ? ({
   en: { t: 'Pre-order only', p: 'All products listed in this section are available on pre-order only.' },
-  fa: { t: 'فقط پیش‌سفارش', p: 'تمامی محصولات مندرج در این بخش فقط بر اساس پیش‌سفارش در دسترس خواهند بود.' },
+  fa: { t: 'تنها با پیش‌سفارش', p: 'تمامی محصولات این بخش تنها به صورت پیش‌سفارش تأمین می‌شوند.' },
   zh: { t: '按单采购', p: '本栏目所列产品均按订单采购，不备现货，供货情况以询盘确认为准。' },
   tr: { t: 'Yalnızca ön sipariş', p: 'Bu bölümde yer alan tüm ürünler yalnızca ön sipariş ile temin edilebilir.' },
   ru: { t: 'Только под заказ', p: 'Вся продукция этого раздела поставляется только по предварительному заказу.' },
 } as const)[lang] : null;
-const jump = page === 'fdf' ? (() => { const n = portfolioData.counts.total.toLocaleString('en-US'), m = fdf.length.toLocaleString('en-US'); return ({
+const jump = page === 'fdf' ? (() => { const n = portfolioData.counts.total.toLocaleString('en-US'), m = fdf.length.toLocaleString('en-US'), nFa = portfolioData.counts.total.toLocaleString('fa-IR'), mFa = fdf.length.toLocaleString('fa-IR'); return ({
   en: [['The Hanpars portfolio', `${n} registered medicines`], ['Reference list', `${m} finished products`]],
-  fa: [['سبد محصولات', `${n} داروی ثبت‌شده`], ['فهرست مرجع', `${m} فرآوردهٔ دارویی`]],
+  fa: [['سبد محصولات', `${nFa} داروی ثبت‌شده`], ['فهرست مرجع', `${mFa} فرآوردهٔ دارویی`]],
   zh: [['汉帕斯产品组合', `${n} 个已注册药品`], ['参考清单', `${m} 个成品药`]],
   tr: [['Hanpars portföyü', `${n} ruhsatlı ilaç`], ['Referans listesi', `${m} bitmiş ürün`]],
   ru: [['Портфель Hanpars', `Зарегистрированных препаратов: ${n}`], ['Справочный перечень', `ГЛФ: ${m}`]],

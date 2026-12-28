@@ -3,7 +3,7 @@
 import type { Lang } from '../i18n';
 const FDA: Record<Lang, [string, string]> = {
   en: ['condensed from US FDA prescribing information (public domain, via openFDA and DailyMed)', 'condensed from the source named above'],
-  fa: ['از برچسب‌های رسمی FDA آمریکا (در دسترس عموم، از طریق openFDA و DailyMed) خلاصه شده', 'از منبع ذکرشده در بالا خلاصه شده'],
+  fa: ['از بروشورهای رسمی FDA آمریکا (از طریق openFDA و DailyMed) خلاصه شده', 'از منبع ذکرشده در بالا خلاصه شده'],
   zh: ['精简自美国 FDA 处方信息（公有领域，来自 openFDA 和 DailyMed）', '精简自上文所列来源'],
   tr: ['ABD FDA reçeteleme bilgilerinden (kamu malı; openFDA ve DailyMed üzerinden) özetlenmiştir', 'yukarıda belirtilen kaynaktan özetlenmiştir'],
   ru: ['по инструкциям, утверждённым FDA США (общественное достояние; через openFDA и DailyMed)', 'по источнику, указанному выше'],

@@ -6,4 +6,4 @@ export function getStaticPaths() { return azPaths('api'); }
 const { letter } = Astro.params;
 const label = letter === '0-9' ? '0–9' : String(letter).toUpperCase();
 ---
-<Layout noindex title={`فهرست الفبایی مواد مؤثره: ${label} | Hanpars`} description={`مواد مؤثرهٔ دارویی با حرف ${label}`}><AzIndex type="api" letter={letter!} /></Layout>
+<Layout noindex title={`فهرست الفبایی مواد مؤثره: ${label} | هانیا پرسان دارو`} description={`مواد مؤثرهٔ دارویی با حرف ${label}`}><AzIndex type="api" letter={letter!} /></Layout>

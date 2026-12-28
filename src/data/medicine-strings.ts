@@ -4,7 +4,7 @@ export const MED: Record<Lang, { pres: string; presOne: string; applies: string;
   en: { pres: 'Presentations', presOne: 'Presentation', applies: 'The information below is for:', only: 'For:', related: 'Related entries',
     note: n => `${n}: Hanpars (Haniya Parsan Darou Co.) can arrange import of this medicine into Iran on request, including emergency import. Availability and registration status are confirmed per enquiry.` },
   fa: { pres: 'شکل‌های دارویی و دوزها', presOne: 'شکل دارویی و دوز', applies: 'اطلاعات زیر مربوط است به:', only: 'مربوط به:', related: 'موارد مرتبط',
-    note: n => `${n}: امکان واردات و تأمین این داروی خارجی برای بازار ایران از طریق شرکت هانیا پرسان دارو، در صورت استعلام؛ از جمله به‌صورت فوریتی. موجود بودن و وضعیت ثبت هر دارو هنگام استعلام اعلام می‌شود.` },
+    note: n => `${n}: هانیا پرسان دارو امکان تأمین و واردات این دارو به ایران (از جمله به‌صورت فوریتی) را بر اساس استعلام دارد؛ موجودی و وضعیت ثبت هنگام استعلام اعلام می‌شود.` },
   zh: { pres: '剂型与规格', presOne: '剂型与规格', applies: '以下信息适用于：', only: '适用于：', related: '相关条目',
     note: n => `${n}：可应要求由汉帕斯（汉尼亚帕尔桑药业有限公司）安排进口至伊朗市场，包括紧急进口；供应情况与注册状态以询盘确认为准。` },
   tr: { pres: 'Farmasötik formlar ve dozlar', presOne: 'Farmasötik form ve doz', applies: 'Aşağıdaki bilgiler şunlar içindir:', only: 'Şunlar için:', related: 'İlgili kayıtlar',
@@ -28,7 +28,7 @@ export function labelDate(raw: string | undefined, lang: Lang): string {
 export function fdaSource(lang: Lang, source: string, note: string, label: string, date: string): [string, string] {
   return ({
     en: [`${source}: US FDA prescribing information for ${label}${date ? ` (label version of ${date})` : ''}, via `, `. ${note}`],
-    fa: [`${source}: بروشور رسمی (اطلاعات تجویز) مصوب سازمان غذا و داروی آمریکا (FDA) برای ${label}${date ? `، نسخهٔ ${date}` : ''}، به نقل از `, `. این متن خلاصه‌شده است و متن کامل بروشور ملاک است. ثبت، موارد مصرف و برچسب‌گذاری این دارو در ایران ممکن است متفاوت باشد.`],
+    fa: [`${source}: بروشور رسمی (اطلاعات تجویز) FDA آمریکا برای ${label}${date ? `، نسخهٔ ${date}` : ''}، به نقل از `, `. این متن خلاصه‌شده است و بروشور کامل ملاک است؛ ثبت، موارد مصرف و برچسب‌گذاری در ایران ممکن است متفاوت باشد.`],
     zh: [`${source}：美国 FDA 批准的 ${label} 处方信息${date ? `（${date}版）` : ''}，引自 `, `。${note}`],
     tr: [`${source}: ${label} için ABD FDA tarafından onaylı reçeteleme bilgisi${date ? ` (${date} tarihli etiket)` : ''}, `, ` üzerinden. ${note}`],
     ru: [`${source}: инструкция по медицинскому применению ${label}, утверждённая FDA США${date ? ` (редакция от ${date})` : ''}, по данным `, `. ${note}`],

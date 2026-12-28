@@ -8,7 +8,7 @@ const lang = langFromPath(Astro.url.pathname) as 'en' | 'fa' | 'zh' | 'tr' | 'ru
 const L = (p: string) => localePath(p, lang);
 const T = {
   en: { api: 'Registering a medicine with this API in another market?', fdf: 'Registering this product in another market?', ctd: 'CTD/eCTD dossiers', reg: 'Drug registration by country' },
-  fa: { api: 'برای ثبت داروی حاوی این ماده در بازارهای دیگر یا تهیهٔ پروندهٔ CTD', fdf: 'برای ثبت این دارو در بازارهای دیگر یا تهیهٔ پروندهٔ CTD', ctd: 'تهیهٔ پروندهٔ CTD/eCTD', reg: 'ثبت دارو در کشورهای مختلف' },
+  fa: { api: 'قصد ثبت داروی حاوی این ماده در بازارهای دیگر را دارید؟', fdf: 'قصد ثبت این دارو در بازارهای دیگر را دارید؟', ctd: 'پروندهٔ CTD/eCTD', reg: 'ثبت دارو به تفکیک کشور' },
   zh: { api: '生产该原料药，希望出口伊朗？', fdf: '生产该产品，希望出口伊朗？', ctd: '出口伊朗指南：流程与所需资料', reg: '伊朗药品注册与进口合作' },
   tr: { api: 'Bu etkin maddeyi içeren bir ilacı başka bir pazarda ruhsatlandırmak mı istiyorsunuz?', fdf: 'Bu ürünü başka bir pazarda ruhsatlandırmak mı istiyorsunuz?', ctd: 'CTD/eCTD dosyaları', reg: 'Ülkelere göre ilaç ruhsatı' },
   ru: { api: 'Планируете зарегистрировать препарат с этой субстанцией на другом рынке?', fdf: 'Планируете зарегистрировать этот препарат на другом рынке?', ctd: 'Досье в формате CTD/eCTD', reg: 'Регистрация лекарств по странам' },

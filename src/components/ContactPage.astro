@@ -27,14 +27,14 @@ const icons: Record<string, string> = {
 };
 const vMsg = ({
   en: { required: 'This field is required.', email: 'Please enter a valid email address.', corp: 'Please use your company email address; personal addresses (Gmail, Yahoo, Outlook, etc.) are not accepted.', captcha: 'Please tick the “I am human” box.', fix: 'Please complete the highlighted fields.' },
-  fa: { required: 'پر کردن این فیلد الزامی است.', email: 'نشانی ایمیل معتبر وارد کنید.', corp: 'فقط ایمیل سازمانی پذیرفته می‌شود؛ ایمیل‌های شخصی (Gmail، Yahoo، Outlook و مانند آن) قابل قبول نیست.', captcha: 'لطفاً گزینهٔ «من ربات نیستم» را تأیید کنید.', fix: 'لطفاً فیلدهای مشخص‌شده را کامل کنید.' },
+  fa: { required: 'تکمیل این فیلد الزامی است.', email: 'نشانی ایمیل معتبر وارد کنید.', corp: 'تنها ایمیل سازمانی پذیرفته می‌شود؛ ایمیل‌های شخصی (Gmail، Yahoo، Outlook و مانند آن) مجاز نیست.', captcha: 'لطفاً گزینهٔ «من ربات نیستم» را تأیید کنید.', fix: 'لطفاً فیلدهای مشخص‌شده را تکمیل کنید.' },
   zh: { required: '此项为必填。', email: '请输入有效的电子邮箱。', captcha: '请完成人机验证。', fix: '请填写标出的必填项。' },
   tr: { required: 'Bu alan zorunludur.', email: 'Geçerli bir e-posta adresi girin.', corp: 'Lütfen kurumsal e-posta adresinizi kullanın; kişisel adresler (Gmail, Yahoo, Outlook vb.) kabul edilmez.', captcha: 'Lütfen “Ben robot değilim” kutusunu işaretleyin.', fix: 'Lütfen işaretli alanları doldurun.' },
   ru: { required: 'Обязательное поле.', email: 'Укажите корректный адрес электронной почты.', corp: 'Пожалуйста, укажите корпоративный адрес электронной почты; личные адреса (Gmail, Yahoo, Outlook, Mail.ru, Яндекс и т. п.) не принимаются.', captcha: 'Пожалуйста, отметьте поле «Я не робот».', fix: 'Пожалуйста, заполните отмеченные поля.' },
 } as Record<string, Record<string, string>>)[lang];
 const urg = ({
   en: { label: 'Why is this urgent?', ph: 'For example: a shortage in the market, a hospital tender deadline, a patient on treatment, or a licence that expires soon.' },
-  fa: { label: 'دلیل فوریت چیست؟', ph: 'برای مثال: کمبود در بازار، مهلت مناقصهٔ بیمارستان، بیمار تحت درمان، یا مجوزی که به‌زودی منقضی می‌شود.' },
+  fa: { label: 'دلیل فوریت چیست؟', ph: 'مثلاً کمبود بازار، مهلت مناقصهٔ بیمارستانی، بیمار تحت درمان یا مجوز در شرف انقضا.' },
   zh: { label: '紧急原因是什么？', ph: '例如：市场短缺、医院招标截止日期、患者正在治疗中，或许可证即将到期。' },
   tr: { label: 'Neden acil?', ph: 'Örneğin: piyasada yokluk, hastane ihalesi için son tarih, tedavideki bir hasta veya yakında dolacak bir ruhsat.' },
   ru: { label: 'Почему это срочно?', ph: 'Например: дефектура на рынке, срок подачи на госпитальный тендер, пациент на лечении или истекающее регистрационное удостоверение.' },
@@ -42,8 +42,8 @@ const urg = ({
 const ra = ({
   en: { need: 'What you need', pick: 'Select a service', other: 'Others: please specify', otherPh: 'Describe the service you need', product: 'Product / product category', productPh: 'For example an API, a finished dosage form, a biologic or a therapeutic category', market: 'Target market', marketPh: 'Country or region', explain: 'Please explain your service', explainPh: 'Scope, current status, documents available and what you expect from us.',
     items: ['Product development strategy', 'Study plan for product development', 'Gap analysis', 'Technical / medical writing', 'Advice on national / regional regulatory requirements', 'Meeting with regulators / scientific advice', 'Regulatory training', 'eCTD publishing', 'Access and direct communication with EDQM/EP, USP and PDA'] },
-  fa: { need: 'چه خدمتی نیاز دارید', pick: 'یک خدمت را انتخاب کنید', other: 'سایر: لطفاً مشخص کنید', otherPh: 'خدمت مورد نیاز خود را شرح دهید', product: 'محصول / دستهٔ محصول', productPh: 'برای مثال مادهٔ مؤثره، فرآوردهٔ دارویی، بیولوژیک یا یک گروه درمانی', market: 'بازار هدف', marketPh: 'کشور یا منطقه', explain: 'لطفاً خدمت مورد نظر را توضیح دهید', explainPh: 'دامنهٔ کار، وضعیت فعلی، مستندات موجود و انتظار شما از ما.',
-    items: ['استراتژی توسعهٔ محصول', 'طرح مطالعاتی برای توسعهٔ محصول', 'تجزیه و تحلیل مدارک و پروندهٔ دارو و بررسی نقص‌های احتمالی', 'نگارش حرفه‌ای مدارک', 'مشاوره دربارهٔ الزامات رگولاتوری ملی / منطقه‌ای', 'جلسه با مراجع رگولاتوری / مشاورهٔ علمی', 'آموزش رگولاتوری', 'انتشار eCTD', 'دسترسی و ارتباط مستقیم با EDQM/EP، USP و PDA'] },
+  fa: { need: 'خدمت مورد نیاز', pick: 'انتخاب خدمت', other: 'سایر (لطفاً مشخص کنید)', otherPh: 'خدمت مورد نیاز را شرح دهید', product: 'محصول یا گروه محصول', productPh: 'مثلاً مادهٔ مؤثره، فرآوردهٔ دارویی، بیولوژیک یا گروه درمانی', market: 'بازار هدف', marketPh: 'کشور یا منطقه', explain: 'شرح خدمت مورد نظر', explainPh: 'دامنهٔ کار، وضعیت فعلی، مستندات موجود و انتظار شما.',
+    items: ['راهبرد توسعهٔ محصول', 'طرح مطالعاتی توسعهٔ محصول', 'تحلیل پروندهٔ دارو و بررسی نقص‌های احتمالی (Gap Analysis)', 'نگارش فنی و تخصصی مدارک', 'مشاورهٔ الزامات رگولاتوری ملی و منطقه‌ای', 'جلسه با مراجع رگولاتوری و مشاورهٔ علمی', 'آموزش رگولاتوری', 'انتشار eCTD', 'ارتباط مستقیم با EDQM/EP، USP و PDA'] },
   zh: { need: '您需要的服务', pick: '请选择一项服务', other: '其他：请说明', otherPh: '请描述您需要的服务', product: '产品 / 产品类别', productPh: '例如原料药、制剂、生物制品或某一治疗类别', market: '目标市场', marketPh: '国家或地区', explain: '请说明您的需求', explainPh: '工作范围、当前状态、已有文件以及您对我们的期望。',
     items: ['产品开发策略', '产品开发研究计划', '差距分析', '技术 / 医学写作', '国家 / 地区法规要求咨询', '与监管机构会议 / 科学建议', '法规培训', 'eCTD 发布', '与 EDQM/EP、USP 和 PDA 的直接沟通渠道'] },
   tr: { need: 'İhtiyacınız olan hizmet', pick: 'Bir hizmet seçin', other: 'Diğer: lütfen belirtin', otherPh: 'İhtiyaç duyduğunuz hizmeti açıklayın', product: 'Ürün / ürün kategorisi', productPh: 'Örneğin bir API, bitmiş ürün, biyolojik ürün veya tedavi kategorisi', market: 'Hedef pazar', marketPh: 'Ülke veya bölge', explain: 'Lütfen hizmeti açıklayın', explainPh: 'Kapsam, mevcut durum, eldeki belgeler ve bizden beklentiniz.',
@@ -54,7 +54,7 @@ const ra = ({
 const i18n = JSON.stringify({ labels: c.labels, notConnected: c.notConnected, sent: c.sent, failed: c.failed, sending: c.sending, send: c.send, v: vMsg, corpOnly: lang !== 'zh' });
 const privacyNote = ({
         en: 'Privacy: the details you enter are sent through Web3Forms, a form-relay service, to the office e-mail of Haniya Parsan Darou Co. (Hanpars) in Tehran; supply requests are also filed in Hanpars’ internal project tracker. They are used only to answer your enquiry. To ask what we hold about you, or to have it deleted, send a request through this form.',
-        fa: 'حریم خصوصی: اطلاعاتی که وارد می‌کنید از طریق سرویس ارسال فرم Web3Forms به ایمیل دفتر شرکت هانیا پرسان دارو در تهران فرستاده می‌شود و درخواست‌های تأمین در سامانهٔ داخلی پیگیری پروژه‌های هانپارس نیز ثبت می‌شود؛ این اطلاعات فقط برای پاسخ به درخواست شما به کار می‌رود. برای اطلاع از اطلاعات ثبت‌شده یا درخواست حذف آن، از همین فرم استفاده کنید.',
+        fa: 'حریم خصوصی: اطلاعات واردشده از طریق سرویس Web3Forms به ایمیل دفتر تهران هانیا پرسان دارو ارسال و درخواست‌های تأمین در سامانهٔ داخلی پیگیری پروژه‌ها ثبت می‌شود. این اطلاعات تنها برای پاسخ به درخواست شما به کار می‌رود. برای اطلاع از داده‌های ثبت‌شده یا حذف آن‌ها از همین فرم استفاده کنید.',
         zh: '隐私说明：您填写的信息将通过表单转发服务 Web3Forms 发送至德黑兰 汉尼亚帕尔桑药业有限公司（汉帕斯）的办公邮箱；采购询盘还会记录在汉帕斯内部的项目跟踪系统中。这些信息仅用于答复您的询盘。如需了解我们保存的信息或要求删除，请通过本表单提出。',
         tr: 'Gizlilik: Girdiğiniz bilgiler Web3Forms form aktarım hizmeti aracılığıyla Tahran’daki Haniya Parsan Darou Co. (Hanpars) ofis e-postasına gönderilir; tedarik talepleri ayrıca Hanpars’ın dahili proje takip sistemine kaydedilir. Bilgiler yalnızca talebinizi yanıtlamak için kullanılır. Hakkınızda tutulan bilgileri öğrenmek veya silinmesini istemek için bu formu kullanın.',
         ru: 'Конфиденциальность: введённые вами данные передаются через сервис пересылки форм Web3Forms на офисную почту Haniya Parsan Darou Co. (Hanpars) в Тегеране; запросы на поставку также фиксируются во внутренней системе учёта проектов Hanpars. Данные используются только для ответа на ваш запрос. Чтобы узнать, какие сведения о вас хранятся, или запросить их удаление, направьте запрос через эту форму.',
@@ -70,8 +70,8 @@ const privacyNote = ({
     {lang === 'fa' && <aside class="form-notice" role="note" aria-label="توجه">
       <strong>توجه</strong>
       <ol>
-        <li>شرکت هانیا پرسان دارو امکان فروش مستقیم دارو به غیر از پخش‌های سراسری (اعم از دانشگاه‌ها، داروخانه‌ها و افراد) را ندارد.</li>
-        <li>شرکت هانیا پرسان دارو امکان فروش مواد اولیهٔ دارویی به غیر از شرکت‌های داروسازی (اعم از دانشگاه‌ها و افراد) را ندارد.</li>
+        <li>فروش مستقیم دارو تنها به شرکت‌های پخش سراسری انجام می‌شود و فروش به دانشگاه‌ها، داروخانه‌ها و اشخاص امکان‌پذیر نیست.</li>
+        <li>فروش مواد اولیهٔ دارویی تنها به شرکت‌های داروسازی انجام می‌شود و فروش به دانشگاه‌ها و اشخاص امکان‌پذیر نیست.</li>
       </ol>
     </aside>}
     <form id="brief-form" aria-labelledby="enquiry-sourcing" role="tabpanel" data-action={formEndpoint} method="POST" data-access-key={formAccessKey} data-i18n={i18n} data-email={mEnc(contactEmail)} data-ra-email={mEnc(raEmail)} data-t0="0" novalidate>
