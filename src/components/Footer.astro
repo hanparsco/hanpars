@@ -1,4 +1,5 @@
 ---
+import { switchHref } from '../data/lang-switch';
 import Icon from './Icon.astro';
 import WeChatIcon from './WeChatIcon.astro';
 interface Props { brand?: 'default' | 'regulatory' }
@@ -18,11 +19,10 @@ const f = ({
   ru: { name: 'Haniya Parsan Darou Co.', reach: 'Связаться с нами', phone: 'Телефон', email: 'Эл. почта', office: 'Головной офис', hoursLabel: 'Часы работы', offices: 'Наши офисы', hq: 'Головной офис', partner: 'Партнёрский офис', wholesaler: 'Офис эксклюзивного оптового партнёра', cities: ['Тегеран', 'Стамбул', 'Ханчжоу', 'Чжэньцзян'], countries: ['Иран', 'Турция', 'Китай', 'Китай'], top: 'Наверх', enquire: 'Отправить запрос' },
 } as const)[lang];
 const path0 = stripLang(Astro.url.pathname);
-const switchPath = /^\/(home|404|verify)(\.html)?\/?$/.test(path0) ? '/' : path0;  // keep the same page when switching language
 const langs = ([
   { l: 'en', label: 'English' }, { l: 'fa', label: 'فارسی' },
   { l: 'zh', label: '中文' }, { l: 'tr', label: 'Türkçe' }, { l: 'ru', label: 'Русский' },
-] as const).map(x => ({ ...x, href: localePath(switchPath, x.l) }));
+] as const).map(x => ({ ...x, href: switchHref(path0, x.l) }));
 ---
 <footer class:list={['site-footer', { 'hanpars-zh-hans': lang === 'zh' }]} dir={dir(lang)}>
   <img class="ft-watermark" src={brand === 'regulatory' ? '/brand/hanpars-regulatory-light.png' : lang === 'zh' ? '/brand/hanpars-logo-zh.png' : '/brand/hanpars-logo-transparent.png'} alt="" aria-hidden="true" width="222" height="123" loading="lazy" decoding="async" />

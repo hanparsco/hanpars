@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import MoleculePage from '../../components/MoleculePage.astro';
 import molecules from '../../data/molecules.json';
 import moleculesFa from '../../data/molecules.fa.json';
+import { API_NO_PAGE } from '../../data/api-lang';
 import { moleculeSeo, canonicalMolecule } from '../../data/seo-schema';
 export function getStaticPaths() {
   return Object.keys(molecules).map(slug => ({ params: { slug } }));
@@ -17,4 +18,4 @@ const isDup = primary !== slug;
 const base = lang === 'fa' ? '/fa' : '';
 const crumbs = [{ name: lang === 'fa' ? 'خانه' : 'Home', path: base || '/' }, { name: lang === 'fa' ? 'مواد مؤثرهٔ دارویی' : 'Active pharmaceutical ingredients', path: base + '/api' }, { name: seo.name, path: base + '/api/' + slug }];
 ---
-<Layout title={seo.title} description={seo.description} keywords={seo.keywords} noindex={isDup} canonicalPath={isDup ? `/api/${primary}` : undefined} schema={seo.schema ? [seo.schema] : []} breadcrumbs={crumbs} image={mol.image || undefined}><MoleculePage slug={slug!} /></Layout>
+<Layout title={seo.title} description={seo.description} keywords={seo.keywords} noindex={isDup} skipLangs={API_NO_PAGE} canonicalPath={isDup ? `/api/${primary}` : undefined} schema={seo.schema ? [seo.schema] : []} breadcrumbs={crumbs} image={mol.image || undefined}><MoleculePage slug={slug!} /></Layout>

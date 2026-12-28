@@ -173,7 +173,7 @@ export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) 
     : compose(`${name}${mol.cas ? ', CAS ' + mol.cas : ''}${mol.formula ? ', ' + mol.formula : ''}.`, mol.description, ['Sourced from GMP manufacturers in China, India, Türkiye and Europe, with DMF/CEP, GMP certificate and CoA. Import and IFDA support for Iran: Hanpars.', 'GMP manufacturers in China, India, Türkiye and Europe, with DMF/CEP and CoA: Hanpars.'], 160);
   const schema = mol.cid ? {
     '@context': 'https://schema.org', '@type': 'ChemicalSubstance', name, identifier: mol.cas || undefined,
-    alternateName: [...(nameFa ? [nameFa] : []), ...(mol.synonyms || []).slice(0, 5)], molecularFormula: mol.formula || undefined, molecularWeight: mol.mw ? `${mol.mw} g/mol` : undefined,
+    alternateName: [...(lang === 'en' ? [...new Set((['fa', 'zh', 'tr', 'ru'] as Lang[]).map(l => locName(l, name).trim() || locName(l, mol.name).trim()).filter(Boolean))] : nameFa ? [nameFa] : []), ...(mol.synonyms || []).slice(0, 5)], molecularFormula: mol.formula || undefined, molecularWeight: mol.mw ? `${mol.mw} g/mol` : undefined,
     iupacName: mol.iupac || undefined, inChIKey: mol.inchikey || undefined, image: mol.image ? `https://hanpars.com${mol.image}` : undefined,
     description: (lang !== 'en' && faDesc ? faDesc : mol.description) ? clip(lang !== 'en' && faDesc ? faDesc : mol.description, 300) : undefined,
     sameAs: [`https://pubchem.ncbi.nlm.nih.gov/compound/${mol.cid}`], inLanguage: lang !== 'en' && faDesc ? hreflangOf[lang] : 'en',

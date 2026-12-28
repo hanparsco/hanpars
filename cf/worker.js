@@ -63,6 +63,11 @@ export default {
     let res = await env.ASSETS.fetch(assetRequest);
     // One English page per medicine (28 Dec 2026, src/data/medicines.ts): the old address of each presentation, in any language,
     // goes for good to the medicine's page. Only addresses that no longer have a page of their own reach this.
+    // Substance pages exist in English and Chinese only (src/data/api-lang.ts): the other languages go to the English page.
+    const api = res.status === 404 && /^\/(?:fa|tr|ru)(\/api\/[^/]+?)(?:\.html)?$/.exec(p);
+    if (api && (await env.ASSETS.fetch(new Request(new URL(api[1], url), { method: 'HEAD' }))).ok) {
+      url.pathname = api[1]; url.search = ''; return Response.redirect(url.toString(), 301);
+    }
     const med = res.status === 404 && /^\/(?:(?:fa|tr|zh|ru)\/)?fdf\/([^/]+?)(?:\.html)?$/.exec(p);
     if (med) {
       const has = async slug => (await env.ASSETS.fetch(new Request(new URL('/fdf/' + slug, url), { method: 'HEAD' }))).ok;

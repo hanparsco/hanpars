@@ -4,8 +4,9 @@ import Icon from './Icon.astro';
 import CTA from './CTA.astro';
 import molecules from '../data/molecules.json';
 import { molDescL } from '../data/locale-info';
-import { langFromPath, localePath, t, htmlLang, dir } from '../i18n';
+import { langFromPath, localePath, t, htmlLang, dir, langNames, type Lang } from '../i18n';
 import { locName } from '../data/locale';
+import { apiPath } from '../data/api-lang';
 import { productsForMolecule } from '../data/api-products';
 interface Props { slug: string }
 const { slug } = Astro.props;
@@ -32,6 +33,8 @@ const products = productsForMolecule(slug).slice(0, 30);
 const num = (v: number | null | undefined, d = 1) => (v === null || v === undefined) ? '—' : Number(v).toLocaleString('en-US', { maximumFractionDigits: d });
 const locTitle0 = lang === 'en' ? '' : (locName(lang, displayName) || locName(lang, mol.name) || '');
 const locTitle = (lang === 'tr' || lang === 'ru') && locTitle0 ? locTitle0.charAt(0).toLocaleUpperCase(lang) + locTitle0.slice(1) : locTitle0;
+// the English page also serves readers of the other languages: the substance's name in each of them
+const names = lang !== 'en' ? [] : (['fa', 'zh', 'tr', 'ru'] as Lang[]).map(l => { const n = locName(l, displayName) || locName(l, mol.name) || ''; return { l, n: (l === 'tr' || l === 'ru') && n ? n.charAt(0).toLocaleUpperCase(l) + n.slice(1) : n }; }).filter(x => x.n);
 const nmL = (lang !== 'en' && locTitle) ? locTitle : displayName;
 const productsH = ({ en: `Finished medicines containing ${displayName}`, fa: `فرآورده‌های دارویی حاوی ${nmL}`, zh: `含${nmL}的制剂`, tr: `${nmL} içeren bitmiş ürünler`, ru: `Готовые лекарственные препараты, содержащие ${nmL}` } as Record<string, string>)[lang];
 const supplyH = ({ en: `${displayName} API manufacturers and suppliers`, fa: `تأمین مادهٔ مؤثرهٔ ${nmL}: تولیدکنندگان و تأمین‌کنندگان`, zh: `${nmL}原料药生产厂家与供应商`, tr: `${nmL} etkin madde üreticileri ve tedarikçileri`, ru: `${nmL}: производители и поставщики субстанции` } as Record<string, string>)[lang];
@@ -58,6 +61,7 @@ const seoNote = ({
     <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={L('/')}>{s.breadcrumbHome}</a><span aria-hidden="true">/</span><a href={L('/api')}>{m.range}</a><span aria-hidden="true">/</span><span lang="en" dir="ltr">{displayName}</span></nav>
     <p class="ph-badges"><span class="ph-badge">{m.kicker}</span></p>
     <h1>{locTitle ? <><span lang={htmlLang[lang]} dir={dir(lang)}>{locTitle}</span><span class="h1-en" lang="en" dir="ltr">{displayName}</span></> : <span lang="en" dir="ltr">{displayName}</span>}</h1>
+    {names.length > 0 && <dl class="med-names">{names.map(({ l, n }) => <div><dt lang={htmlLang[l]}>{langNames[l]}</dt><dd lang={htmlLang[l]} dir={dir(l)}>{n}</dd></div>)}</dl>}
     <dl class="mol-keyfacts">
       {mol.cas && <div><dt>{m.cas}</dt><dd lang="en" dir="ltr">{mol.cas}</dd></div>}
       {mol.formula && <div><dt>{m.formula}</dt><dd lang="en" dir="ltr" set:html={formulaHtml}/></div>}
@@ -103,7 +107,7 @@ const seoNote = ({
 
 {related.length > 0 && <section class="section section-paper section-tight"><div class="container">
   <div class="section-head"><h2>{m.related}</h2></div>
-  <ul class="link-list" lang="en" dir="ltr">{related.map(([k, v]) => <li><a href={L(`/api/${k}`)}>{/[a-z]/.test(v.name) ? v.name : pretty(v.name)}<small>{v.cas}</small></a></li>)}</ul>
+  <ul class="link-list" lang="en" dir="ltr">{related.map(([k, v]) => <li><a href={apiPath(k, lang)}>{/[a-z]/.test(v.name) ? v.name : pretty(v.name)}<small>{v.cas}</small></a></li>)}</ul>
 </div></section>}
 
 {products.length > 0 && <section class="section section-tight"><div class="container">
