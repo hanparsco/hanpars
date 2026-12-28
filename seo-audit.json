@@ -1,6 +1,6 @@
 {
- "pages": 27844,
- "indexable": 27090,
+ "pages": 10934,
+ "indexable": 10194,
  "issues": [
   {
    "name": "title missing",
@@ -9,7 +9,7 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 2351,
+   "count": 147,
    "sample": [
     "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
     "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
@@ -30,23 +30,20 @@
   },
   {
    "name": "title < 25 chars",
-   "count": 19,
+   "count": 12,
    "sample": [
     "/ru/about-us О Hanpars | Hanpars",
     "/zh/blog-1 文章存档 | 汉帕斯",
     "/zh/contact-us-1 联系伊朗药品进口商汉帕斯：药品、原料药与注册咨询",
     "/zh/culture 合作原则 | 汉帕斯",
-    "/zh/fdf/erythrocytes-red-blood-cell-leucocyte-reduced-52981 去白细胞红细胞 注射液 | 汉帕斯",
-    "/zh/fdf/erythrocytes-red-blood-cell-washed-53189 洗涤红细胞 注射液 270 mL | 汉帕斯",
-    "/zh/fdf/erythrocytes-red-blood-cell-washed-and-irradiated-52977 洗涤辐照红细胞 注射液 270 mL | 汉帕斯",
-    "/zh/fdf/potassium-aminobenzoic-acid-potaba-1026 对氨基苯甲酸钾 片 500 mg | 汉帕斯",
-    "/zh/fdf/simple-eye-1134 Simple Eye 软膏 3 g | 汉帕斯",
-    "/zh/fdf/sodium-acid-phosphate-phosphate-sodium-2397 磷酸二氢钠 泡腾片 500 mg | 汉帕斯",
-    "/zh/fdf/thrombocytes-platelet-phresis-and-irradiated-52967 单采辐照血小板 注射液 | 汉帕斯",
     "/zh/import-activity 进口动态 | 汉帕斯",
     "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side IMPD 与 CTD：质量要求对照 | 汉帕斯",
     "/zh/news 今日医药资讯 | 汉帕斯",
-    "/zh/nutrition 营养与保健品原料 | 汉帕斯"
+    "/zh/nutrition 营养与保健品原料 | 汉帕斯",
+    "/zh/precursors 医药中间体与起始物料 | 汉帕斯",
+    "/zh/regulatory-affairs/development-strategy 注册开发策略、CMC 与研究规划 | 汉帕斯",
+    "/zh/regulatory-affairs/dossier-review-deficiency-response 注册资料差距分析与缺陷信答复 | 汉帕斯",
+    "/zh/supplies 药包材与耗材 | 汉帕斯"
    ]
   },
   {
@@ -77,10 +74,8 @@
   },
   {
    "name": "description < 70 chars",
-   "count": 25,
+   "count": 23,
    "sample": [
-    "/fa/fdf/dienogest-50401 موارد مصرف دینوژست (Dienogest) قرص 2 mg: درمان آندومتریوز",
-    "/fa/fdf/methyldopa-832 موارد مصرف متیل‌دوپا (Methyldopa) قرص 250 mg: فشار خون بالا.",
     "/zh/about-us 关于汉帕斯（汉尼亚帕尔桑药业有限公司）：德黑兰的持牌药品进口企业，为伊朗采购、进口并注册原料药、药用辅料和制剂。",
     "/zh/api 检索汉帕斯收录 1,582 种物质的原料药参考品种目录，并按质量标准和目标市场提交询盘。",
     "/zh/blog-1 文章存档：中国原料药与制剂产业、供应链及监管趋势分析，面向伊朗医药市场。",
@@ -93,7 +88,9 @@
     "/zh/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye 在经常一起规划的五个市场中，谁可以申请、有哪些程序、审评需要多长时间。",
     "/zh/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for 伊朗制剂产业规模大，原料药大部分依赖进口。买方下单前查看哪些内容、哪些文件决定成交，以及进口如何进行。",
     "/zh/insights/how-to-answer-a-deficiency-letter-from-a-regulatory-agency 收到问题清单或缺陷信是审评的正常环节。如何对问题分类、判断哪些需要新数据，并撰写审评员能一次关闭的答复。",
-    "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side 临床试验 IMPD 的质量部分与上市许可资料的模块 3 采用相同标题，但所要求的深度不同。两者要求的并列对照。"
+    "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side 临床试验 IMPD 的质量部分与上市许可资料的模块 3 采用相同标题，但所要求的深度不同。两者要求的并列对照。",
+    "/zh/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist 权威机构颁发的 GMP 证书往往是进入新市场注册的前提。检查员最先关注什么、如何开展模拟检查，以及最常见的缺陷项。",
+    "/zh/markets 汉帕斯在伊朗供应并注册药品，从中国、印度、土耳其和欧洲的生产企业采购。了解询盘应包含的内容。"
    ]
   },
   {
@@ -103,24 +100,8 @@
   },
   {
    "name": "duplicate descriptions",
-   "count": 38,
-   "sample": [
-    "2× موارد مصرف واکسن دیفتری / هموفیلوس آنفلوانزای نوع b / سیاه‌سرفه / فلج اطفال / کز :: /fa/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-t-53418, /fa/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-t-53419",
-    "3× موارد مصرف واکسن توکسوئید دیفتری / توکسوئید کزاز / سیاه‌سرفه / هموفیلوس آنفلوانز :: /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-19428, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-21561, /fa/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influ-52461",
-    "2× موارد مصرف واکسن جذب‌شده توکسوئید دیفتری / توکسوئید کزاز (Td) (بزرگسالان) (Dipht :: /fa/fdf/diphtheria-toxoid-tetanus-toxoids-adsorbed-vaccine-td-adult-17874, /fa/fdf/diphtheria-toxoid-tetanus-toxoids-adsorbed-vaccine-td-adult-53309",
-    "2× موارد مصرف سلول‌های استرومایی مزانشیمی آلوژنیک مشتق از بافت بند ناف انسانی (Huma :: /fa/fdf/human-allogenic-umbilical-cord-tissue-derived-mesenchymal-st-53517, /fa/fdf/human-allogenic-umbilical-cord-tissue-derived-mesenchymal-st-53663",
-    "3× Amino Acid 10% (2) Injection, Solution 5 mg/8.9 mg/5.74 mg/3.12 mg/4.4 mg/4.7 mg :: /fdf/amino-acid-10-2-14115, /fdf/amino-acid-10-2-52272, /fdf/amino-acid-10-2-52340",
-    "2× Amino Acid 10% (3) Injection, Solution 5.8 mg/12 mg/16.925 mg/2 mg/3.5 mg/8.2 mg :: /fdf/amino-acid-10-3-52896, /fdf/amino-acid-10-3-52897",
-    "2× Amino Acid 10% Paediatric (1) Injection, Solution 8 mg/13 mg/8.51 mg/3.12 mg/3.7 :: /fdf/amino-acid-10-paediatric-1-53310, /fdf/amino-acid-10-paediatric-1-56",
-    "2× Amino Acid 10% Paediatric (2) Injection, Solution 5.1 mg/7.6 mg/8.8 mg/2 mg/3.1  :: /fdf/amino-acid-10-paediatric-2-52022, /fdf/amino-acid-10-paediatric-2-52023",
-    "2× Amino Acid 10% With Electrolyte Injection, Solution 5 mg/8.9 mg/8.56 mg/4.4 mg/4 :: /fdf/amino-acid-10-with-electrolyte-19892, /fdf/amino-acid-10-with-electrolyte-52095",
-    "2× Amino Acid 5% With Electrolyte Injection, Solution 2.5 mg/4.45 mg/4.28 mg/2.2 mg :: /fdf/amino-acid-5-with-electrolyte-19923, /fdf/amino-acid-5-with-electrolyte-19926",
-    "2× Amino Acid / Lipid / Glucose (1-1) Injection, Emulsion 32 g/8 g/6.41 g/4.34 g/1. :: /fdf/amino-acid-lipid-glucose-1-1-50180, /fdf/amino-acid-lipid-glucose-1-1-50359",
-    "3× Amino Acid / Lipid / Glucose (1-2) Injection, Emulsion 2.26 mg/3.01 mg/2.73 mg/1 :: /fdf/amino-acid-lipid-glucose-1-2-19614, /fdf/amino-acid-lipid-glucose-1-2-51054, /fdf/amino-acid-lipid-glucose-1-2-51055",
-    "2× Amino Acid / Lipid / Glucose (2-1) Injection, Emulsion 32 g/8 g/8.24 g/5.58 g/1. :: /fdf/amino-acid-lipid-glucose-2-1-50179, /fdf/amino-acid-lipid-glucose-2-1-50360",
-    "3× Amino Acid / Lipid / Glucose (2-2) Injection, Emulsion 3.28 mg/4.38 mg/3.98 mg/2 :: /fdf/amino-acid-lipid-glucose-2-2-51064, /fdf/amino-acid-lipid-glucose-2-2-51065, /fdf/amino-acid-lipid-glucose-2-2-51066",
-    "2× Amino Acid / Lipid / Glucose (3-1) Injection, Emulsion 24 g/6 g/3.66 g/2.48 g/0. :: /fdf/amino-acid-lipid-glucose-3-1-50366, /fdf/amino-acid-lipid-glucose-3-1-50367"
-   ]
+   "count": 0,
+   "sample": []
   },
   {
    "name": "h1 count != 1",
@@ -226,5 +207,5 @@
    "sample": []
   }
  ],
- "sha": "60b946e7c0ff82d765d31edbeb8ca48b1b538d2b"
+ "sha": "223987eead54d56f4c171152f6608ea91f05c06a"
 }
