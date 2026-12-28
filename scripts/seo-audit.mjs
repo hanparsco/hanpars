@@ -64,7 +64,7 @@ for (const pre of ['', '/fa', '/zh', '/tr', '/ru']) for (const q of ['', '/api',
   if (!/http-equiv="refresh"/.test(h) || !/noindex/.test(h) || !new RegExp(`<link rel="canonical" href="[^"]*${path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`).test(h)) compat.push(path + '/ (bad stub)');
 }
 const placeholders = []; // FDF pages without product information must be noindex and out of the sitemaps
-for (const p of pages) if (/^\/(?:(?:fa|zh|tr|ru)\/)?fdf\/[^/]+$/.test(p.path) && /cream-base-(?:52309|51992|51993)$/.test(p.path)) {
+for (const p of pages) if (/^\/(?:(?:fa|zh|tr|ru)\/)?fdf\/[^/]+$/.test(p.path) && /cream-base$/.test(p.path)) {
   if (!/noindex/.test(p.robots)) placeholders.push(p.path + ' (indexable)');
   if (sitemapUrls.has(p.path)) placeholders.push(p.path + ' (in sitemap)');
 }

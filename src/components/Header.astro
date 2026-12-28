@@ -5,14 +5,15 @@ const { brand = 'default' } = Astro.props;
 import Icon from './Icon.astro';
 import Flag from './Flag.astro';
 import WeChatIcon from './WeChatIcon.astro';
+import { isEnglishOnly } from '../data/medicines';
 import { wechatId } from '../data/site';
 import { langFromPath, stripLang, localePath, t, langs, langNames, htmlLang, dir } from '../i18n';
 const lang = langFromPath(Astro.url.pathname);
 const path = stripLang(Astro.url.pathname);
 const s = t(lang);
 const L = (p: string) => localePath(p, lang);
-const switchPath = /^\/(home|404|verify)(\.html)?\/?$/.test(path) ? '/' : path;  // pages that exist only in English
-const others = langs.map(l => ({ l, href: localePath(switchPath, l) }));
+const switchPath = /^\/(home|404|verify)(\.html)?\/?$/.test(path) ? '/' : isEnglishOnly(path) ? '/fdf' : path;  // pages that exist only in English
+const others = langs.map(l => ({ l, href: localePath(l === lang && isEnglishOnly(path) ? path : switchPath, l) }));
 const sv = (d: string) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const icons: Record<string, string> = {
   '/fdf': sv('<rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/>'),

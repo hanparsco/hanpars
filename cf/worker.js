@@ -60,7 +60,19 @@ export default {
       headers.delete('if-none-match'); headers.delete('if-modified-since');
       assetRequest = new Request(request, { headers });
     }
-    const res = await env.ASSETS.fetch(assetRequest);
+    let res = await env.ASSETS.fetch(assetRequest);
+    // One English page per medicine (28 Dec 2026, src/data/medicines.ts): the old address of each presentation, in any language,
+    // goes for good to the medicine's page. Only addresses that no longer have a page of their own reach this.
+    const med = res.status === 404 && /^\/(?:(?:fa|tr|zh|ru)\/)?fdf\/([^/]+?)(?:\.html)?$/.exec(p);
+    if (med) {
+      const has = async slug => (await env.ASSETS.fetch(new Request(new URL('/fdf/' + slug, url), { method: 'HEAD' }))).ok;
+      const moved = async () => { try { return await (await env.ASSETS.fetch(new Request(new URL('/data/fdf-moved.json', url)))).json(); } catch { return {}; } };
+      let to = '';
+      if (!p.startsWith('/fdf/') && await has(med[1])) to = med[1];
+      if (!to) to = (await moved())[med[1]] || '';
+      if (!to) { const cut = med[1].replace(/-\d+$/, ''); if (cut && cut !== med[1] && await has(cut)) to = cut; }
+      if (to) { url.pathname = '/fdf/' + to; url.search = ''; return Response.redirect(url.toString(), 301); }
+    }
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SEC)) if (!out.headers.has(k)) out.headers.set(k, v);
     if (p === '/build-id.txt') out.headers.set('cache-control', 'no-store');

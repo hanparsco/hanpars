@@ -1723,3 +1723,24 @@ html[lang^=zh] .brand .original-logo { width:auto; height:112px; margin:6px 0; }
 /* Russian labels are longer: tighter navigation on desktop so the enquiry button keeps its place (8 Dec 2026) */
 @media(min-width:1001px) { html[lang=ru] .nav-link { padding:0 10px; letter-spacing:0; } html[lang=ru] .main-nav { gap:0; } }
 @media(min-width:1001px) and (max-width:1140px) { html[lang=ru] .nav-link { padding:0 8px; } }
+
+/* One page per medicine: names in the other languages and the presentations table (28 Dec 2026) */
+.med-names { display:flex; flex-wrap:wrap; gap:10px 28px; margin:0 0 20px; }
+.med-names div { display:grid; gap:2px; }
+.med-names dt { font-size:12.5px; color:var(--glacier); opacity:.85; }
+.med-names { align-items:start; } .med-names div { align-content:start; justify-items:start; }
+.med-names ~ .ph-chips + .hero-actions { margin-top:26px; }
+.med-names dd { margin:0; font-size:18px; line-height:1.5; color:#fff; }
+.med-table { width:100%; border-collapse:collapse; font-size:15px; }
+.med-table th { text-align:start; font-size:13px; font-weight:500; color:var(--muted); padding:0 14px 10px 0; border-bottom:1px solid var(--line); }
+.med-table td { padding:11px 14px 11px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5; }
+.med-table tr:last-child td { border-bottom:0; }
+.med-table td strong { font-weight:600; color:var(--navy); } .med-table td small { display:block; font-size:13px; color:var(--muted); }
+.med-table .med-code { font-variant-numeric:tabular-nums; }
+.med-applies { margin:14px 2px 0 !important; }
+@media(max-width:640px) {
+  .med-names { display:grid; grid-template-columns:1fr 1fr; gap:12px 18px; } .med-names dd { font-size:16.5px; overflow-wrap:anywhere; }
+  .med-table thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; } .med-table, .med-table tbody { display:block; }
+  .med-table tr { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px 14px; padding:14px 0; border-bottom:1px solid var(--line); } .med-table tr:last-child { border-bottom:0; }
+  .med-table td { padding:0; border:0; } .med-table td:first-child { grid-column:1 / -1; } .med-table td:not(:first-child)::before { content:attr(data-l); display:block; font-size:12.5px; color:var(--muted); }
+}

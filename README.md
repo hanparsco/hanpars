@@ -6,6 +6,8 @@ Astro **5.13.2** builds static pages into `dist/`. Cloudflare Workers Builds pub
 
 The site has **five languages**: English `/`, Persian `/fa`, Chinese `/zh`, Turkish `/tr`, and Russian `/ru`. Production has **nineteen slides**, ordered **p19, p01–p18**, with **VASOSERC first**. All **56 approved images** are tracked under `public/images/hero/nb3-530a2e3a/` and served at `/images/hero/nb3-530a2e3a/`.
 
+The medicine catalogue has two routing policies, defined in `src/data/medicines.ts`: HANPARS's own/imported range keeps one page per presentation in all five languages; other reference medicines have one English `/fdf/<ingredient>` page with all presentations and names in the other four languages. `MedicinePage.astro` renders the grouped pages; `ProductPage.astro` renders the own-range pages. Both use the same exact-identity resolver and section-text guard. The Worker permanently redirects removed presentation URLs, including old language-prefixed addresses, to the grouped English page. Do not recreate the obsolete multilingual reference-product pages during recovery.
+
 ## Local checks and build
 
 Use Node **22** (observed in the recovery environment: **v22.23.4**) and the pinned **pnpm 11.25.0**. Keep `pnpm-lock.yaml` unchanged during recovery.
@@ -20,7 +22,7 @@ npx -y pnpm@11.25.0 check:presentation
 NODE_OPTIONS=--max-old-space-size=8192 node scripts/seo-audit.mjs dist --strict
 ```
 
-`check:catalog` checks exact forward/reverse identities, reviewed label sections and a fixture proving SEO relinking preserves exact-identity links. These are mandatory leading `build` guards. After Astro and its SEO transform, the build also verifies all 81 audited exact associations in all five languages. The presentation gate checks `cf/presentation/approved-lock.json` against all **65 locked files**: nine presentation sources and 56 images. It generates the ignored `cf/presentation.generated.js` and checks all five homepage integrations. Do not edit the generated file or regenerate the approved lock to bypass a failure. See [presentation ownership](cf/PRESENTATION.md).
+`check:catalog` checks exact forward/reverse identities, reviewed label sections and a fixture proving SEO relinking preserves exact-identity links. These are mandatory leading `build` guards. After Astro and its SEO transform, the build also verifies all 81 audited exact associations on their current canonical routes: grouped reference medicines in English, own-range presentations in all five languages. Reverse API links preserve that same routing policy. The presentation gate checks `cf/presentation/approved-lock.json` against all **65 locked files**: nine presentation sources and 56 images. It generates the ignored `cf/presentation.generated.js` and checks all five homepage integrations. Do not edit the generated file or regenerate the approved lock to bypass a failure. See [presentation ownership](cf/PRESENTATION.md).
 
 `npx -y pnpm@11.25.0 dev` starts the Astro development server on port 3000. Astro dev/preview does not exercise the Worker's response-time layer. Use the isolated Wrangler procedure in [REBUILD-GUIDE.md](REBUILD-GUIDE.md) for a production-shaped restore and local presentation checks.
 

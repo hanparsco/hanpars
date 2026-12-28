@@ -1,6 +1,7 @@
 import { parseFdf, infoKey, prettyName, labelUsable } from './fdf-parse';
 import fdfAll from './fdf.json';
 import editorialAll from './fdf-editorial.json';
+import { medicineName, type Medicine } from './medicines';
 import { formL, ROUTE_L, locName } from './locale';
 import { hreflangOf, type Lang } from '../i18n';
 export const faName = (en: string) => locName('fa', en).trim();
@@ -102,6 +103,30 @@ export function productSeo(entry: { name: string; code: string }, lang: Lang, in
   };
   if (nameFa && lang !== 'en') (schema.about as any).alternateName = nameFa;
   return { title, description, schema, name, nameFa, keywords };
+}
+
+/** One English page per medicine: title, description and schema (its names in the other languages are alternate names). */
+export function medicineSeo(m: Medicine, info: Record<string, any>) {
+  const p = parseFdf(m.entries[0].name);
+  const key = p.ingredients.length > 1 ? p.ingredients.map(i => infoKey(i)).sort().join(' + ') : infoKey(p.ingredient);
+  const usable = m.entries.some(e => labelUsable(key, info[key], parseFdf(e.name)));
+  const en = usable ? info[key] : (editorialAll as Record<string, any>)[key]?.en;
+  const forms = [...new Set(m.entries.map(e => prettyName(parseFdf(e.name).form).split(',')[0]).filter(Boolean))];
+  const pick = (c: string[]) => c.find(x => x.length <= 65) || c[c.length - 1];
+  const f2 = forms.slice(0, 2).join(' & ').toLowerCase();
+  const title = pick([`${m.title} ${f2} | Supplier in Iran | Hanpars`, `${m.title} | Supplier in Iran | Hanpars`, `${m.title} | Hanpars`, m.title]);
+  const ind = (en?.indications || '').replace(/^\s*Indications(?: and usage)?\s*[:：]\s*/i, '');
+  const strengths = m.entries.length > 1 ? `, ${m.entries.length} presentations` : (p.strength ? ' ' + p.strength.replace(/\bug\b/g, 'µg') : '');
+  const description = clip(`${m.title} (${forms.slice(0, 3).join(', ').toLowerCase()}${strengths}): sourcing and import into Iran by Hanpars. ${ind ? 'Indications: ' + ind : ''}`, 158);
+  const alt = [...new Set((['fa', 'zh', 'tr', 'ru'] as Lang[]).map(l => medicineName(m, l)).filter(Boolean))];
+  const schema = {
+    '@context': 'https://schema.org', '@type': 'MedicalWebPage', name: m.title, inLanguage: 'en', description: ind ? clip(ind, 300) : undefined,
+    publisher: { '@id': 'https://hanpars.com/#organization' },
+    about: { '@type': 'MedicalEntity', additionalType: 'https://schema.org/Drug', name: m.title, ...(alt.length ? { alternateName: alt } : {}),
+      code: m.entries.map(e => ({ '@type': 'MedicalCode', codeValue: e.code, codingSystem: 'Iran drug list' })) },
+    mentions: p.ingredients.map(i => ({ '@type': 'ChemicalSubstance', name: prettyName(i) })),
+  };
+  return { title, description, schema, name: m.title, nameFa: '', keywords: [m.title, ...alt, `${m.title} supplier`, 'pharmaceutical importer Iran', 'Hanpars'].join(', ') };
 }
 
 export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) {

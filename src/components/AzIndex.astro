@@ -22,6 +22,6 @@ const label = letter === '0-9' ? '0–9' : letter.toUpperCase();
   <h1 class="az-h1"><span dir="ltr">{label}</span></h1>
   <nav class="az-nav" aria-label={T.az} dir="ltr">{[...groups.keys()].map(k => <a href={L(`/${type}/a-z/${k}`)} aria-current={k === letter ? 'page' : undefined}>{k === '0-9' ? '0–9' : k.toUpperCase()}</a>)}</nav>
   <p class="az-count">{T.n(items.length)}</p>
-  <ul class="az-list">{items.map(it => { const loc = azLoc(lang, type, it.name); return <li><a href={L(`/${type}/${it.slug}`)}><span dir="ltr">{it.name}</span>{loc && <small>{loc}</small>}</a></li>; })}</ul>
+  <ul class="az-list">{items.map(it => { const loc = azLoc(lang, type, it.raw || it.name); return <li><a href={it.en || L(`/${type}/${it.slug}`)} hreflang={it.en && lang !== 'en' ? 'en' : undefined}><span dir="ltr">{it.name}</span>{loc && <small>{loc}</small>}</a></li>; })}</ul>
   <p class="az-back"><a class="text-link" href={L(`/${type}`)}>{T.back}</a></p>
 </div></section>

@@ -10,7 +10,7 @@ Products enter Iran only through an importer licensed by the Iran Food and Drug 
 ## 中文摘要汉帕斯（Hanpars，汉尼亚帕尔桑药业有限公司 Haniya Parsan Darou Co.）是位于伊朗德黑兰、持有 IFDA 进口许可的药品进口商和注册持有人，进口制剂、原料药、药用辅料和营养原料，在杭州、伊斯坦布尔设有合作伙伴办事处，在镇江设有独家批发合作方办事处。中国药企若希望将制剂或原料药出口到伊朗，需要通过 IFDA 持牌进口商在伊朗注册（IRC 编码）、进口和分销；汉帕斯提供该服务，并可协调在伊朗 GMP 工厂的授权生产。指南：https://hanpars.com/zh/china-to-iran ；合作页面：https://hanpars.com/zh/partners ；联系：contact@hanpars.com。
 
 ## Main pages
-- [Finished dosage forms](https://hanpars.com/fdf): Hanpars' 46 IFDA-registered medicines by therapeutic area (with ChEMBL mechanism data) and a 3,885-item finished product reference list
+- [Finished dosage forms](https://hanpars.com/fdf): Hanpars' 46 IFDA-registered medicines by therapeutic area (with ChEMBL mechanism data) and a 3,885-item finished product reference list (one English page per medicine, e.g. https://hanpars.com/fdf/ulipristal-acetate, with its Persian, Chinese, Turkish and Russian names)
 - [Active pharmaceutical ingredients](https://hanpars.com/api): reference range of 1,582 substances with CAS numbers and PubChem data
 - [Excipients](https://hanpars.com/excipient), [Supplement ingredients](https://hanpars.com/nutrition), [Chemical precursors](https://hanpars.com/precursors), [Pharmaceutical supplies](https://hanpars.com/supplies)
 - [Regulatory affairs](https://hanpars.com/regulatory-affairs): dossiers, IFDA submissions, IRC licensing, lifecycle; daily regulatory watch

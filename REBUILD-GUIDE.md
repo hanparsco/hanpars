@@ -1,12 +1,14 @@
 # hanpars.com source recovery and isolated rebuild
 
-Canonical source is [`hanparsco/hanpars`](https://github.com/hanparsco/hanpars), branch **main**. The baseline reviewed for this guide was `60b946e7c0ff82d765d31edbeb8ca48b1b538d2b`. A recovery archive's own `hanpars/RECOVERY-MANIFEST.json` identifies its actual full commit and creation time. A snapshot of that baseline does not include later uncommitted recovery-tool or documentation changes.
+Canonical source is [`hanparsco/hanpars`](https://github.com/hanparsco/hanpars), branch **main**. This guide includes the grouped-medicine architecture introduced in `223987eead54d56f4c171152f6608ea91f05c06a`, integrated with the four P1 audit repairs. A recovery archive's own `hanpars/RECOVERY-MANIFEST.json` identifies its actual full commit and creation time. A snapshot of an earlier commit does not include later changes, even if they are present in the working directory.
 
 Owner: Haniya Parsan Darou Co. (HANPARS), Tehran — contact@hanpars.com.
 
 ## 1. Source and runtime architecture
 
 Astro **5.13.2** uses `output: 'static'`, `build.format: 'file'` and `trailingSlash: 'never'`. It builds multilingual pages and public assets into `dist/`. The five languages are **English `/`**, **Persian `/fa`** (RTL), **Chinese `/zh`**, **Turkish `/tr`**, and **Russian `/ru`**.
+
+Catalogue routing is deliberately asymmetric. `src/data/medicines.ts` identifies the own/imported range, which keeps a page per presentation in each language. Other reference medicines have **one English page per ingredient**, rendered by `MedicinePage.astro`, with a table of all presentations and names in Persian, Chinese, Turkish and Russian. `ProductPage.astro` remains the own-range renderer. Both consume the shared exact-identity resolver and malformed-section guard. API reverse links to grouped medicines are English-only; own-range reverse links remain localized. The Worker redirects removed old presentation URLs in all five languages to their current English medicine page, using `/data/fdf-moved.json` for exceptional slugs. Preserve this policy during restoration rather than expecting old translated reference-product HTML files to exist.
 
 Production is a **Cloudflare Worker with static assets**, not GitHub Pages or a dist-only deployment. `cf/worker.js` reads the `ASSETS` binding and applies presentation HTML/CSS/JS at response time. It also handles redirects, cache policy, security headers and the FDF photograph's no-crop correction. Serving only `dist/` omits this response-time behavior, including the approved nineteen-slide homepage.
 
@@ -115,7 +117,7 @@ npx -y pnpm@11.25.0 check:presentation
 NODE_OPTIONS=--max-old-space-size=8192 node scripts/seo-audit.mjs dist --strict
 ```
 
-All commands must pass. The catalog and presentation commands make those gates explicit even though `build` already runs them. The build also checks all 81 audited exact API identities in all five languages after SEO relinking; the final-output gate must pass. Older baseline commits predate `check:catalog`; the final remediation snapshot must include the reviewed package scripts and catalogue guards. The SEO gate checks canonical URLs, hreflang, JSON-LD, sitemap/noindex policy and compatibility stubs. Its explicit heap limit avoids the default-heap failure observed on this full catalogue. Existing language audits can also be run as reports: `for l in zh tr fa ru; do node scripts/lang-audit.mjs dist "$l"; done`. Do not run news/data refreshers as part of restoring a fixed commit.
+All commands must pass. The catalog and presentation commands make those gates explicit even though `build` already runs them. The build also checks all 81 audited exact API associations after SEO relinking, on their current canonical routes: English grouped-medicine pages or five-language own-range pages as applicable. Removed multilingual reference-product addresses must be checked as **Worker redirects**, not expected as static content pages. The final-output gate must pass. Older baseline commits predate `check:catalog`; the final remediation snapshot must include the reviewed package scripts and catalogue guards. The SEO gate checks canonical URLs, hreflang, JSON-LD, sitemap/noindex policy and compatibility stubs. Its explicit heap limit avoids the default-heap failure observed on this full catalogue. Existing language audits can also be run as reports: `for l in zh tr fa ru; do node scripts/lang-audit.mjs dist "$l"; done`. Do not run news/data refreshers as part of restoring a fixed commit.
 
 The optional `PUBLIC_WEB3FORMS_KEY` is public client-side form configuration. Do not put production secrets into a restore directory. Avoid submitting contact forms during a drill because they use external services.
 
@@ -165,6 +167,8 @@ curl --fail -I http://127.0.0.1:8787/images/hero/p19-1600.webp
 ```
 
 The live-mode checker uses the explicit **local** origin, checks all five homepages and FDF landing pages, and hashes all 56 approved images. It expects nineteen slides and VASOSERC first. Check `/`, `/fa`, `/zh`, `/tr` and `/ru` in a browser too: desktop/mobile layout, RTL, slide order, image loading, menu containment and all three faded service backgrounds. Do not run the live checker without `HANPARS_TEST_ORIGIN` during this drill; its default is production.
+
+Also check representative canonical English medicine pages, all five localized own-range pages, their exact API/CAS links and the corrected label sections. Fetch old coded reference-product URLs with redirects **disabled** in each language: require a 301 to the expected unprefixed English medicine page, then require that target to return 200. Do not accept a generic 200, an unrelated redirect, or a language-prefixed grouped-medicine page as equivalent. Corrected passages without a reviewed translation intentionally retain the existing explicitly marked English fallback on localized own-range pages; no translation is manufactured during recovery.
 
 ## 7. Production publisher and acceptance
 
