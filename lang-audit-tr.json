@@ -1,9 +1,9 @@
 {
  "lang": "tr",
- "pages": 297,
+ "pages": 152,
  "issues": {
   "description not in target language": {
-   "count": 48,
+   "count": 46,
    "sample": [
     "/tr/api/a-z/a :: Etkin maddeler, harf A",
     "/tr/api/a-z/b :: Etkin maddeler, harf B",
@@ -29,8 +29,6 @@
     "/tr/api/a-z/w :: Etkin maddeler, harf W",
     "/tr/api/a-z/x :: Etkin maddeler, harf X",
     "/tr/api/a-z/z :: Etkin maddeler, harf Z",
-    "/tr/fdf/desmopressin-acetate-1747 :: Desmopressin asetat (Desmopressin Acetate), kod 1747, burun spreyi, 100 µg/1mL, 5 mL. Endikasyonlar:",
-    "/tr/fdf/desmopressin-acetate-52065 :: Desmopressin asetat (Desmopressin Acetate), kod 52065, burun spreyi, 100 µg/1mL, 2.5 mL. Endikasyonl",
     "/tr/insights/2030-vision-the-future-of-china-s-api-industry :: As we look toward 2030, China's Active Pharmaceutical Ingredient (API) industry stands at an inflect",
     "/tr/insights/beyond-generics-china-s-strategic-pivot-to-high-value-api-production :: The landscape of China's Active Pharmaceutical Ingredient (API) industry is undergoing a profound tr",
     "/tr/insights/biological-revolution-china-s-emerging-leadership-in-biologic-apis :: China's biopharmaceutical sector is undergoing a remarkable transformation, with rapid advances in b",
@@ -44,7 +42,9 @@
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for :: Iran has a large domestic pharmaceutical industry that imports most of its active ingredients. What ",
     "/tr/insights/global-impact-of-chinese-api-exports-and-supply-chain-dynamics :: Chinese APIs power 30-40% of global generics, with exports rising amid quality improvements...",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers :: Foreign medicines reach Iran through an IFDA-licensed importer that registers the product, imports i",
-    "/tr/insights/key-trends-in-china-s-api-market-for-2025-2026 :: China's API sector grows with focus on sustainability, complex molecules, and regulatory alignment.."
+    "/tr/insights/key-trends-in-china-s-api-market-for-2025-2026 :: China's API sector grows with focus on sustainability, complex molecules, and regulatory alignment..",
+    "/tr/insights/key-trends-shaping-china-s-finished-dosage-formulation-market-in-2025-2026 :: China's finished dosage form sector evolves rapidly with a shift towards high-value, complex formula",
+    "/tr/insights/leading-api-manufacturers-in-china-profiles-and-innovations :: Profiling top Chinese API producers like Zhejiang Huahai, CSPC Pharma, and their cutting-edge advanc"
    ]
   },
   "title not in target language": {
@@ -94,23 +94,20 @@
   }
  },
  "englishLines": {
-  "distinct": 1667,
+  "distinct": 1469,
   "top": [
-   "595× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
-   "297× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
+   "305× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
+   "152× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
    "27× Seyreltici / dolgu maddesi :: /tr/excipient, /tr/excipient, /tr/excipient",
    "24× Etkin maddeler · A–Z dizini :: /tr/api/a-z/a, /tr/api/a-z/b, /tr/api/a-z/c",
-   "17× Radyografik kontrast ajan :: /tr/fdf/iodixanol-2141, /tr/fdf/iodixanol-2517, /tr/fdf/iodixanol-4757",
    "12× Film kaplama sistemi :: /tr/excipient, /tr/excipient, /tr/excipient",
    "6× Antioksidan / indirgeyici ajan :: /tr/excipient, /tr/excipient, /tr/excipient",
    "5× parasetamol / kafein / ibuprofen :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
-   "5× Rifamisin grubu antibakteriyel :: /tr/fdf/rifampicin-1101, /tr/fdf/rifampicin-1103, /tr/fdf/rifampicin-14626",
    "5× Clopidogrel (as bisulfate) :: /tr/fdf, /tr/fdf, /tr/fdf",
    "4× parasetamol / klorfeniramin / dekstrometorfan / fenilefrin :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
    "4× parasetamol / kodein fosfat :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
    "4× parasetamol / difenhidramin / fenilefrin :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
    "4× parasetamol / guaifenezin / fenilefrin :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
-   "4× Antimuskarinik antispazmodik (kuaterner amonyum) :: /tr/fdf/hyoscine-n-butyl-bromide-653, /tr/fdf/hyoscine-n-butyl-bromide-654, /tr/fdf/hyoscine-n-butyl-bromide-655",
    "4× Sertraline (as hydrochloride) :: /tr/fdf, /tr/fdf, /tr/fdf",
    "4× C16H18ClNO6S2 (Clopidogrel bisulfate) :: /tr/fdf, /tr/fdf, /tr/fdf",
    "3× Iodixanol: 250 bin birim (Kontrast maddeler) :: /tr/about-us, /tr/fdf, /tr/import-activity",
@@ -125,7 +122,6 @@
    "3× Ampicillin / sulbactam: 144 bin birim (Antienfektifler) :: /tr/about-us, /tr/fdf, /tr/import-activity",
    "3× Asitlendirici, aroma verici :: /tr/excipient, /tr/excipient, /tr/excipient",
    "3× parasetamol / kafein / asetilsalisilik asit :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
-   "3× Aminopenisilin; beta-laktam antibakteriyel :: /tr/fdf/ampicillin-80, /tr/fdf/ampicillin-81, /tr/fdf/ampicillin-82",
    "3× C17H18Cl3N (Sertraline hydrochloride) :: /tr/fdf, /tr/fdf, /tr/fdf",
    "3× ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg :: /tr/fdf, /tr/fdf, /tr/fdf",
    "2× ithal edilen birim :: /tr/about-us, /tr/import-activity",
@@ -145,8 +141,7 @@
    "2× parasetamol / kafein / klorfeniramin / C vitamini :: /tr/fdf/a-z/a, /tr/fdf",
    "2× parasetamol / kafein / kodein fosfat :: /tr/fdf/a-z/a, /tr/fdf",
    "2× parasetamol / klorfeniramin / dekstrometorfan / fenilefrin / askorbik asit :: /tr/fdf/a-z/a, /tr/fdf",
-   "2× Antiepileptik Ajan; Duygudurum Dengeleyici :: /tr/fdf/carbamazepine-1420, /tr/fdf/carbamazepine-2114",
-   "2× Alfa-adrenerjik agonist · Beta-adrenerjik agonist · Katekolamin :: /tr/fdf/epinephrine-51121, /tr/fdf/epinephrine-52718",
+   "2× Radyografik kontrast ajan :: /tr/fdf/iodixanol, /tr/fdf/iohexol",
    "2× 320 mg/mL 50 mL :: /tr/fdf, /tr/fdf",
    "2× 300 mg/mL 50 mL :: /tr/fdf, /tr/fdf",
    "2× 350 mg/mL 100 mL :: /tr/fdf, /tr/fdf",
@@ -345,7 +340,12 @@
    "1× Aliphatic polyesters (PLA, PLGA) :: /tr/excipient",
    "1× alifatik poliesterler (PLA, PLGA) :: /tr/excipient",
    "1× Aluminum hydroxide adjuvant :: /tr/excipient",
-   "1× Aluminum phosphate adjuvant :: /tr/excipient"
+   "1× Aluminum phosphate adjuvant :: /tr/excipient",
+   "1× Aluminum silicate pentahydrate :: /tr/excipient",
+   "1× Aluminum starch octenylsuccinate :: /tr/excipient",
+   "1× Aluminum sulfate anhydrous :: /tr/excipient",
+   "1× Ammonio methacrylate copolymer :: /tr/excipient",
+   "1× amonyo metakrilat kopolimeri :: /tr/excipient"
   ]
  }
 }

@@ -1,6 +1,6 @@
 {
  "lang": "zh",
- "pages": 1880,
+ "pages": 1735,
  "issues": {
   "hreflang set incomplete": {
    "count": 4,
@@ -13,7 +13,7 @@
   }
  },
  "englishLines": {
-  "distinct": 1102,
+  "distinct": 906,
   "top": [
    "5× Clopidogrel (as bisulfate) :: /zh/fdf, /zh/fdf, /zh/fdf",
    "4× Sertraline (as hydrochloride) :: /zh/fdf, /zh/fdf, /zh/fdf",

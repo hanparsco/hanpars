@@ -1,6 +1,6 @@
 {
  "lang": "ru",
- "pages": 297,
+ "pages": 152,
  "issues": {
   "title not in target language": {
    "count": 22,
@@ -81,7 +81,7 @@
   }
  },
  "englishLines": {
-  "distinct": 1114,
+  "distinct": 918,
   "top": [
    "5× Clopidogrel (as bisulfate) :: /ru/fdf, /ru/fdf, /ru/fdf",
    "4× Sertraline (as hydrochloride) :: /ru/fdf, /ru/fdf, /ru/fdf",

@@ -1,6 +1,6 @@
 {
  "lang": "fa",
- "pages": 296,
+ "pages": 151,
  "issues": {
   "title not in target language": {
    "count": 22,
@@ -69,7 +69,7 @@
   }
  },
  "englishLines": {
-  "distinct": 1120,
+  "distinct": 924,
   "top": [
    "5× Clopidogrel (as bisulfate) :: /fa/fdf, /fa/fdf, /fa/fdf",
    "4× Sertraline (as hydrochloride) :: /fa/fdf, /fa/fdf, /fa/fdf",
