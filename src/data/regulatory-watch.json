@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "items": [
     {
       "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
@@ -21,6 +21,27 @@
         "zh": "自 10 月 1 日开始的公开征求意见将于年底结束，内容包括各论草案和通则，如修订的 2.5.32 库仑法 Karl Fischer 水分测定；意见通过 Pharmeuropa 平台提交。",
         "tr": "1 Ekim’de açılan kamuoyu görüşü yıl sonunda kapanıyor. Taslak monografları ve genel bölümleri, bu arada kulometrik Karl Fischer su tayinine ilişkin revize 2.5.32’yi kapsıyor; görüşler Pharmeuropa platformu üzerinden iletiliyor.",
         "ru": "Публичное обсуждение, открытое 1 октября, завершается в конце года. Оно охватывает проекты монографий и общих статей, включая пересмотренную 2.5.32 о кулонометрическом определении воды по Karl Fischer; комментарии подаются через платформу Pharmeuropa."
+      }
+    },
+    {
+      "id": "20261231-ema-gi-interactions-draft-closing",
+      "date": "2026-12-31",
+      "agency": "EMA",
+      "tag": "closing",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf",
+      "title": {
+        "en": "Comments on EMA draft guideline on gastrointestinal-tract interactions close 31 December",
+        "fa": "مهلت اظهارنظر دربارهٔ پیش‌نویس رهنمود EMA برای تداخلات در دستگاه گوارش 31 دسامبر پایان می‌یابد",
+        "zh": "EMA 胃肠道相互作用指南草案意见征集于 12 月 31 日截止",
+        "tr": "EMA’nın gastrointestinal sistem etkileşimleri taslak kılavuzuna görüşler 31 Aralık’ta kapanıyor",
+        "ru": "Приём комментариев к проекту руководства EMA по взаимодействиям в желудочно-кишечном тракте завершается 31 декабря"
+      },
+      "summary": {
+        "en": "Draft EMA/136069/2026 picks up the gastrointestinal interaction topics that ICH M12 left less fully covered when it replaced the former EU drug–drug interaction guideline.",
+        "fa": "پیش‌نویس EMA/136069/2026 به آن دسته از تداخلات گوارشی می‌پردازد که پس از جایگزینی رهنمود پیشین اتحادیهٔ اروپا دربارهٔ تداخلات دارویی با ICH M12، به‌طور کامل پوشش داده نشده بودند.",
+        "zh": "草案 EMA/136069/2026 针对 ICH M12 取代原欧盟药物相互作用指南后未充分涵盖的胃肠道相互作用问题作出规定。",
+        "tr": "EMA/136069/2026 sayılı taslak, ICH M12’nin eski AB ilaç-ilaç etkileşimi kılavuzunun yerini almasından sonra yeterince ele alınmayan gastrointestinal etkileşim konularını kapsıyor.",
+        "ru": "Проект EMA/136069/2026 охватывает вопросы взаимодействий в ЖКТ, которые ICH M12 раскрыло не полностью после замены прежнего руководства ЕС по межлекарственным взаимодействиям."
       }
     },
     {
@@ -87,45 +108,24 @@
       }
     },
     {
-      "id": "20261223-mfds-16-advanced-biotech-guidelines",
-      "date": "2026-12-23",
-      "agency": "MFDS · NIFDS",
-      "tag": "final",
-      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50630",
+      "id": "20261222-ec-edqm-cep-withdrawals-gmp",
+      "date": "2026-12-22",
+      "agency": "EDQM",
+      "tag": "gmp",
+      "url": "https://www.edqm.eu/en/actions-ceps",
       "title": {
-        "en": "MFDS issues 16 new and revised guidelines for advanced biopharmaceuticals",
-        "fa": "انتشار 16 راهنمای جدید و بازنگری‌شده برای داروهای بیولوژیک پیشرفته از سوی MFDS",
-        "zh": "MFDS 发布 16 项新制定和修订的先进生物药指导原则",
-        "tr": "MFDS ileri biyofarmasötikler için 16 yeni ve revize kılavuz yayımladı",
-        "ru": "MFDS выпустило 16 новых и пересмотренных руководств по передовым биопрепаратам"
+        "en": "EDQM withdraws four CEPs over GMP non-compliance at the manufacturing sites",
+        "fa": "EDQM چهار گواهی CEP را به دلیل عدم انطباق محل‌های تولید با GMP لغو کرد",
+        "zh": "EDQM 因生产场地不符合 GMP 撤销四份 CEP 证书",
+        "tr": "EDQM, üretim tesislerindeki GMP uyumsuzluğu nedeniyle dört CEP’i geri çekti",
+        "ru": "EDQM отозвал четыре сертификата CEP из-за несоответствия производственных площадок GMP"
       },
       "summary": {
-        "en": "NIFDS published 14 new and 2 revised guidelines, covering hepatitis A and pneumococcal vaccine quality, rare-disease gene therapy, small-population trial designs, organoid and phage therapies, mRNA vaccines and cell-bank characterisation.",
-        "fa": "NIFDS چهارده راهنمای جدید و دو راهنمای بازنگری‌شده منتشر کرد که کیفیت واکسن‌های هپاتیت A و پنوموکوک، ژن‌درمانی بیماری‌های نادر، طراحی کارآزمایی در جمعیت‌های کوچک، درمان‌های ارگانوئیدی و فاژی، واکسن‌های mRNA و تعیین ویژگی بانک سلولی را در بر می‌گیرد.",
-        "zh": "NIFDS 发布 14 项新指导原则和 2 项修订版，涵盖甲肝和肺炎球菌疫苗质量、罕见病基因治疗、小样本人群试验设计、类器官和噬菌体疗法、mRNA 疫苗以及细胞库表征。",
-        "tr": "NIFDS, hepatit A ve pnömokok aşısı kalitesi, nadir hastalık gen tedavisi, küçük popülasyon çalışma tasarımları, organoid ve faj tedavileri, mRNA aşıları ve hücre bankası karakterizasyonunu kapsayan 14 yeni ve 2 revize kılavuz yayımladı.",
-        "ru": "NIFDS опубликовал 14 новых и 2 пересмотренных руководства: качество вакцин против гепатита A и пневмококка, генная терапия редких заболеваний, дизайн исследований на малых популяциях, органоидная и фаговая терапия, мРНК-вакцины и характеристика клеточных банков."
-      }
-    },
-    {
-      "id": "20261223-ec-edqm-eu-pharma-package-in-force",
-      "date": "2026-12-23",
-      "agency": "EU · EC",
-      "tag": "final",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation",
-      "title": {
-        "en": "New EU pharmaceutical legislation enters into force on 23 December",
-        "fa": "قانون‌گذاری جدید دارویی اتحادیهٔ اروپا از 23 دسامبر لازم‌الاجرا می‌شود",
-        "zh": "欧盟新药品立法于 12 月 23 日生效",
-        "tr": "Yeni AB ilaç mevzuatı 23 Aralık’ta yürürlüğe giriyor",
-        "ru": "Новое фармацевтическое законодательство ЕС вступает в силу 23 декабря"
-      },
-      "summary": {
-        "en": "Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 take effect. Regulatory sandboxes, transferable data-exclusivity vouchers and some shortage-prevention duties apply at once; most provisions apply from December 2028.",
-        "fa": "مقررهٔ (EU) 2026/2648 و دستورالعمل (EU) 2026/2649 نافذ می‌شوند. برخی احکام، از جمله محیط‌های آزمایشی نظارتی، کوپن‌های قابل‌انتقال حمایت از داده‌ها و بخشی از تدابیر پیشگیری از کمبود، بی‌درنگ اجرا می‌شوند و بیشتر مفاد از دسامبر 2028 به اجرا درمی‌آید.",
-        "zh": "条例 (EU) 2026/2648 与指令 (EU) 2026/2649 正式生效；监管沙盒、可转让数据保护凭证及部分短缺预防措施即时适用，其余大部分条款自 2028 年 12 月起适用。",
-        "tr": "(EU) 2026/2648 sayılı Tüzük ve (EU) 2026/2649 sayılı Direktif yürürlüğe giriyor; düzenleyici deneme alanları, devredilebilir veri münhasırlığı kuponları ve bazı tedarik eksikliği önlemleri hemen uygulanırken hükümlerin çoğu Aralık 2028’den itibaren geçerli olacak.",
-        "ru": "Вступают в силу Регламент (EU) 2026/2648 и Директива (EU) 2026/2649. Регуляторные песочницы, передаваемые ваучеры эксклюзивности данных и часть мер против дефицита применяются сразу, большинство положений — с декабря 2028 г."
+        "en": "Certificates for lincomycin hydrochloride, azithromycin, clarithromycin and veterinary tylosin tartrate were permanently cancelled; holders are not named, so importers should check their API suppliers’ CEP status.",
+        "fa": "گواهی‌های لینکومایسین هیدروکلراید، آزیترومایسین، کلاریترومایسین و تایلوزین تارتارات دامی برای همیشه لغو شد. نام دارندگان اعلام نشده است؛ از این رو واردکنندگان باید وضعیت CEP تأمین‌کنندگان مادهٔ مؤثرهٔ خود را بررسی کنند.",
+        "zh": "盐酸林可霉素、阿奇霉素、克拉霉素及兽用酒石酸泰乐菌素的证书被永久撤销；持有人未公布，进口商应核查原料药供应商的 CEP 状态。",
+        "tr": "Linkomisin hidroklorür, azitromisin, klaritromisin ve veteriner tilozin tartrat sertifikaları kalıcı olarak iptal edildi; sahipleri açıklanmadığından ithalatçıların API tedarikçilerinin CEP durumunu kontrol etmesi gerekiyor.",
+        "ru": "Сертификаты на линкомицина гидрохлорид, азитромицин, кларитромицин и ветеринарный тилозина тартрат аннулированы бессрочно; держатели не названы, поэтому импортёрам стоит проверить статус CEP своих поставщиков АФИ."
       }
     }
   ]
