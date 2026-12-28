@@ -39,7 +39,7 @@
   news updated 2026-12-28T00:16:41Z
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
   ok  200 [watch] https://public-inspection.federalregister.gov/2026-24021.pdf
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   blocked 403 [watch] https://www.edqm.eu/en/actions-ceps
@@ -50,5 +50,4 @@
   blocked 202 [news] https://www.thepharmaletter.com/pharma-news/ellipses-partner-wins-approval-for-ep0031-by-chinas-nmpa
   blocked 403 [news] https://www.tipranks.com/news/company-announcements/shanghai-junshi-biosciences-js217-investigational-new-drug-application-accepted-by-chinas-nmpa
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  1 external link warning(s)
 == result: OK
