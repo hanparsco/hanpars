@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:12:34Z",
+ "updated": "2026-12-28T00:19:34Z",
  "items": [
   {
    "title": "益方生物：签订诺美昔替尼商业化合作协议，获2.5亿元首付款及最高12.45亿元里程碑款项",
@@ -12,6 +12,18 @@
    "retrieved": "2026-12-27T14:02:42Z",
    "imageSource": "",
    "imageBasis": ""
+  },
+  {
+   "title": "攻克冠脉严重钙化，匠鑫医疗首创双模式旋磨，业聚医疗抢先锁定海外授权",
+   "url": "https://www.vbdata.cn/1519111006",
+   "source": "动脉网",
+   "date": "2026-12-28",
+   "summary": "",
+   "image": "/news/zh-3c7cf69a0f.jpg",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-28T00:19:34Z",
+   "imageSource": "https://cdn.vbdata.cn/upload/source/15/83/50/23/6584f8650cdda.png",
+   "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   },
   {
    "title": "【首发】匠鑫医疗获数千万元B轮融资，核心旋磨产品获批三类证并达成海外授权",
@@ -38,40 +50,28 @@
    "imageBasis": ""
   },
   {
-   "title": "NMPA最新发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
-   "url": "https://bydrug.pharmcube.com/news/detail/2bac5db2ab81228cf0e05d7bf946f31a",
+   "title": "Moderna：mRNA胞内蛋白表达替代疗法关键性注册临床成功",
+   "url": "https://bydrug.pharmcube.com/news/detail/ddef0c95f04261b2df530bce07f5f565",
    "source": "医药魔方",
+   "date": "2026-12-27",
+   "summary": "",
+   "image": "",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-28T00:19:34Z",
+   "imageSource": "",
+   "imageBasis": ""
+  },
+  {
+   "title": "科伦药业：仑博替尼治疗RET融合阳性NSCLC获批上市",
+   "url": "https://www.jiemian.com/article/15486354.html",
+   "source": "界面新闻",
    "date": "2026-12-24",
    "summary": "",
    "image": "",
    "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-27T00:09:24Z",
+   "retrieved": "2026-12-28T00:19:34Z",
    "imageSource": "",
    "imageBasis": ""
-  },
-  {
-   "title": "2026创新药全景复盘：1397.5亿美元出海，89.25亿美元融资，中国资产议价权增强",
-   "url": "https://www.vbdata.cn/1519110657",
-   "source": "动脉网",
-   "date": "2026-12-25",
-   "summary": "",
-   "image": "",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-25T07:04:25Z",
-   "imageSource": "",
-   "imageBasis": ""
-  },
-  {
-   "title": "(±)-DehydrovomifolidolCAS号_生产厂家_原料药供应",
-   "url": "https://db.yaozh.com/yuanliaoxinxi?englishname=(%C2%B1)-Dehydrovomifolidol&pageSize=10",
-   "source": "药智网",
-   "date": "2026-12-25",
-   "summary": "",
-   "image": "/news/zh-dc37547b81.jpg",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-27T19:12:34Z",
-   "imageSource": "https://zy.yaozh.com/newdb/upload/image/20260824/602a9d767d597636ac2a7488ab91cd84.png",
-   "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   }
  ]
 }
