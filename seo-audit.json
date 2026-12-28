@@ -1,6 +1,6 @@
 {
- "pages": 6188,
- "indexable": 5688,
+ "pages": 5463,
+ "indexable": 5013,
  "issues": [
   {
    "name": "title missing",
@@ -9,7 +9,7 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 146,
+   "count": 116,
    "sample": [
     "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
     "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
@@ -30,12 +30,13 @@
   },
   {
    "name": "title < 25 chars",
-   "count": 12,
+   "count": 13,
    "sample": [
     "/ru/about-us О Hanpars | Hanpars",
     "/zh/blog-1 文章存档 | 汉帕斯",
     "/zh/contact-us-1 联系伊朗药品进口商汉帕斯：药品、原料药与注册咨询",
     "/zh/culture 合作原则 | 汉帕斯",
+    "/zh/fdf/iohexol 碘海醇（Iohexol）| 伊朗供应 | 汉帕斯",
     "/zh/import-activity 进口动态 | 汉帕斯",
     "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side IMPD 与 CTD：质量要求对照 | 汉帕斯",
     "/zh/news 今日医药资讯 | 汉帕斯",
@@ -207,5 +208,5 @@
    "sample": []
   }
  ],
- "sha": "ab77430e01ba71496b79804b4edbf7c030f33014"
+ "sha": "1304292069265cc761bac481f9e1fe76a16ce23c"
 }
