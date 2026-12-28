@@ -4,29 +4,29 @@ global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 2 items
+  Google News: 3 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 52 items
+  Google News: 44 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 2 items
+  Google News: 3 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 52 items
-  Google News: 47 items
+  Google News: 44 items
+  Google News: 53 items
   Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
-  Google News: 13 items
-  Google News: 34 items
+  Google News: 17 items
+  Google News: 20 items
 global
-  - Legal 500 | Dr. Reddy’s Receives U.S. FDA Approval For Denosumab Biosimilars SYBDE | img
-  - drugscontrol.org | US FDA Unannounced Inspections of Indian Pharma Plants Surge to 87% Am | img
-  - TradingView | IOL Chemicals And Pharmaceuticals US FDA Inspection At Co's Manufactur | img
+  - Alabama Daily News | FDA will decide next year whether to approve the first psychedelic med | img
+  - Simply Wall St | Is GRAIL (GRAL) Undervalued Following FDA Approval For Galleri? | img
+  - PharmTech.com | The Future of GLP-1s and FDA Inspections in 2027 | img
 china
-  - BioSpace | Ellipses Pharma Welcomes EP0031 (Lunbotinib) Approval by China NMPA fo | img
-  - Mexico Business News | China, India API Risks Test Mexico's 2027–2028 Drug Supply | img
-  - BigGo Finance | China's Innovative Drug "Price Cut Upon Launch" Curse May Be Broken, F | img
+  - The Manila Times | Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules  | img
+  - The Pharma Letter | Ellipses’ partner wins approval for EP0031 by China’s NMPA | no image
+  - TipRanks | Shanghai Junshi Biosciences’ JS217 Investigational New Drug Applicatio | no image
