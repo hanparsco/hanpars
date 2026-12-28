@@ -18,20 +18,20 @@
   info 200 https://hanpars.com/home
 == sitemaps
   200 https://hanpars.com/sitemap-en.xml: 52 URLs
-  200 https://hanpars.com/sitemap-en-fdf.xml: 1730 URLs
-  200 https://hanpars.com/sitemap-en-api.xml: 1502 URLs
+  200 https://hanpars.com/sitemap-en-fdf.xml: 1611 URLs
+  200 https://hanpars.com/sitemap-en-api.xml: 1526 URLs
   200 https://hanpars.com/sitemap-fa.xml: 28 URLs
-  200 https://hanpars.com/sitemap-fa-fdf.xml: 196 URLs
+  200 https://hanpars.com/sitemap-fa-fdf.xml: 51 URLs
   200 https://hanpars.com/sitemap-zh.xml: 32 URLs
-  200 https://hanpars.com/sitemap-zh-fdf.xml: 196 URLs
+  200 https://hanpars.com/sitemap-zh-fdf.xml: 51 URLs
   200 https://hanpars.com/sitemap-zh-api.xml: 1502 URLs
   200 https://hanpars.com/sitemap-tr.xml: 29 URLs
-  200 https://hanpars.com/sitemap-tr-fdf.xml: 196 URLs
+  200 https://hanpars.com/sitemap-tr-fdf.xml: 51 URLs
   200 https://hanpars.com/sitemap-ru.xml: 29 URLs
-  200 https://hanpars.com/sitemap-ru-fdf.xml: 196 URLs
-  total 5688 URLs, 5688 unique
+  200 https://hanpars.com/sitemap-ru-fdf.xml: 51 URLs
+  total 5013 URLs, 5013 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 458 alternates
+  checked 200 pages and 397 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
