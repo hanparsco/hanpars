@@ -8,6 +8,8 @@ The site has **five languages**: English `/`, Persian `/fa`, Chinese `/zh`, Turk
 
 The medicine catalogue has two routing policies, defined in `src/data/medicines.ts`: HANPARS's own/imported range keeps one page per presentation in all five languages; other reference medicines have one English `/fdf/<ingredient>` page with all presentations and names in the other four languages. `MedicinePage.astro` renders the grouped pages; `ProductPage.astro` renders the own-range pages. Both use the same exact-identity resolver and section-text guard. The Worker permanently redirects removed presentation URLs, including old language-prefixed addresses, to the grouped English page. Do not recreate the obsolete multilingual reference-product pages during recovery.
 
+API substance detail pages exist in **English and Chinese only**. `src/data/api-lang.ts` defines their addresses and link-language hints. Persian, Turkish and Russian lists remain localized but link to English API pages; old detail URLs in those languages redirect by 301 to English. Five-language own-range FDF pages use that same helper for their exact API destinations. Do not restore the intentionally removed API detail route generators or confuse localized lists with localized detail pages.
+
 ## Local checks and build
 
 Use Node **22** (observed in the recovery environment: **v22.23.4**) and the pinned **pnpm 11.25.0**. Keep `pnpm-lock.yaml` unchanged during recovery.

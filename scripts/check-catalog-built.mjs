@@ -40,16 +40,23 @@ function load(file) {
   return mod.exports;
 }
 
-const duplicates = new Map([['/api/form-specific', '/api/parent'], ['/fa/api/form-specific', '/fa/api/parent']]);
-for (const prefix of ['', '/fa']) {
+const { apiPath, apiHreflang } = load(path.join(data, 'api-lang.ts'));
+const fdfLanguages = ['en', 'fa', 'zh', 'tr', 'ru'];
+const apiLanguages = ['en', 'zh'];
+for (const lang of fdfLanguages) {
+  assert.equal(apiPath('form-specific', lang), `${lang === 'zh' ? '/zh' : ''}/api/form-specific`);
+  assert.equal(apiHreflang(lang), ['fa', 'tr', 'ru'].includes(lang) ? 'en' : undefined);
+}
+const duplicates = new Map(apiLanguages.map(lang => [apiPath('form-specific', lang), apiPath('parent', lang)]));
+for (const lang of apiLanguages) {
   for (const markerFirst of [true, false]) {
-    const href = `href="${prefix}/api/form-specific"`;
+    const href = `href="${apiPath('form-specific', lang)}"`;
     const marker = 'data-catalog-identity="exact"';
     const exact = `<a ${markerFirst ? `${marker} ${href}` : `${href} ${marker}`}>Specific form</a>`;
     const ordinary = `<a ${href}>Ordinary navigation</a>`;
     const result = rewriteCanonicalApiLinks(exact + ordinary, duplicates);
     assert.ok(result.html.includes(exact), 'Exact identity must survive SEO relinking regardless of attribute order');
-    assert.ok(result.html.includes(`href="${prefix}/api/parent">Ordinary navigation`));
+    assert.ok(result.html.includes(`href="${apiPath('parent', lang)}">Ordinary navigation`));
     assert.equal(result.relinked, 1);
   }
 }
@@ -59,12 +66,16 @@ for (const name of ['ProductPage.astro', 'MedicinePage.astro']) {
   assert.match(component, /import\s*\{\s*resolveCatalogMolecule\s*\}\s*from\s*['"]\.\.\/data\/molecule-resolver['"]/);
   assert.match(component, /import\s*\{\s*labelSectionText\s*\}\s*from\s*['"]\.\.\/data\/label-sections['"]/);
   assert.doesNotMatch(component, /sl\.startsWith\(k|k\.startsWith\(sl/, `${name}: unsafe prefix matcher returned`);
+  assert.match(component, /import\s*\{[^}]*\bapiPath\b[^}]*\}\s*from\s*['"]\.\.\/data\/api-lang['"]/);
   if (name === 'MedicinePage.astro') {
+    assert.ok(component.includes("apiPath(mol.slug, 'en')"));
     assert.ok(component.includes('const text = labelSectionText(k, x[k]);'));
     assert.ok(component.includes('if (!text || (limited && !dose.length)) return null;'));
     assert.ok(component.includes('<p>{text}</p>'));
     assert.ok(component.includes("labelSectionText('boxed', x.boxed)"));
   } else {
+    assert.ok(component.includes('apiPath(mol.slug, lang)'));
+    assert.ok(component.includes('hreflang={apiHreflang(lang)}'));
     assert.ok(component.includes('labelSectionText(k, fa[k])'));
     assert.ok(component.includes('labelSectionText(k, en)'));
   }
@@ -109,9 +120,10 @@ for (const row of fixtures) {
     assert(!productsForMolecule(row.hit).some(p => p.slug === slug), `${row.slug}: prefix identity leaked into reverse links`);
   }
   reverseFixtureAssociations++;
-  for (const prefix of own ? ['', '/fa', '/tr', '/ru', '/zh'] : ['']) {
+  for (const lang of own ? fdfLanguages : ['en']) {
+    const prefix = lang === 'en' ? '' : `/${lang}`;
     const route = `${prefix}/fdf/${slug}`;
-    const plan = plans.get(route) || { route, prefix, entry, identities: new Set(), exact: new Set() };
+    const plan = plans.get(route) || { route, lang, own, entry, identities: new Set(), exact: new Set() };
     plan.identities.add(`${row.slug}\0${row.ingredient}`);
     plan.exact.add(row.exact);
     plans.set(route, plan);
@@ -132,11 +144,15 @@ if (!fixturesOnly) {
     // Independent whole-key oracle also rejects unmarked or extra prefix-only ingredient links.
     const expected = parseFdf(plan.entry.name).ingredients.map(slugify)
       .filter(key => Object.hasOwn(catalog, key) && catalog[key].cid)
-      .map(key => `${plan.prefix}/api/${key}`).sort();
+      .map(key => apiPath(key, plan.lang)).sort();
     assert.equal(exactAnchors.length, anchors.length, `${plan.route}: active ingredient link is not marked exact`);
     assert.deepEqual(actual, expected, `${plan.route}: built ingredient identities differ from exact source keys`);
+    for (const anchor of exactAnchors) {
+      assert.equal(/\bhreflang="([^"]+)"/.exec(anchor)?.[1], plan.own ? apiHreflang(plan.lang) : undefined,
+        `${plan.route}: preserve native/English-fallback API hreflang`);
+    }
     for (const exact of plan.exact) {
-      assert.ok(actual.includes(`${plan.prefix}/api/${exact}`), `${plan.route}: audited exact identity was lost in final HTML`);
+      assert.ok(actual.includes(apiPath(exact, plan.lang)), `${plan.route}: audited exact identity was lost in final HTML`);
       exactIdentityChecks++;
     }
     for (const identity of plan.identities) builtCoverage.add(identity);
@@ -153,6 +169,10 @@ console.log(JSON.stringify({
   auditFixtureIdentitiesCovered: plannedCoverage.size,
   ownFixtureAssociations, groupedFixtureAssociations,
   reverseFixtureAssociations,
+  fdfLanguages,
+  nativeApiLanguages: apiLanguages,
+  ownFdfLanguageRoutesPlanned: [...plans.values()].filter(plan => plan.own).length,
+  englishApiFallbackRoutesPlanned: [...plans.values()].filter(plan => ['fa', 'tr', 'ru'].includes(plan.lang)).length,
   canonicalDistinctRoutesPlanned: plans.size,
   canonicalDistinctRouteChecks: checked,
   finalBuiltExactIdentityChecks: exactIdentityChecks,

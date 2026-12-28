@@ -12,6 +12,7 @@ import { resolveCatalogMolecule } from '../data/molecule-resolver';
 import portfolio from '../data/portfolio.json';
 import { parseFdf, fdfSlug, infoKey, prettyName, slugify, sameIngredientIndex, labelUsable, labelFormFits } from '../data/fdf-parse';
 import { langFromPath, localePath, t, htmlLang, dir } from '../i18n';
+import { apiPath, apiHreflang } from '../data/api-lang';
 import { locName, catalogueName, formL, ROUTE_L } from '../data/locale';
 interface Props { entry: { name: string; code: string } }
 const { entry } = Astro.props;
@@ -59,7 +60,7 @@ const formIcon = (form: string, route: string) => {
 };
 const sameIngredient = (sameIngredientIndex(fdf as { name: string; code: string }[]).get(infoKey(p.ingredient)) || []).filter(e => e.code !== entry.code).slice(0, 40);
 const mols = p.ingredients.map(i => resolveCatalogMolecule(i)).filter(mol => mol !== null);
-const molLinks = mols.map(mol => ({ name: mol.name, href: L(`/api/${mol.slug}`), cas: mol.cas }));
+const molLinks = mols.map(mol => ({ name: mol.name, href: apiPath(mol.slug, lang), cas: mol.cas }));
 const inPortfolio = (portfolio as any).groups?.some((g: any) => g.products?.some((pr: any) => infoKey(pr.name || '') === infoKey(p.ingredient)));
 const enquiry = L(`/contact-us-1?type=sourcing&product=${encodeURIComponent(entry.name)}`);
 const effective = main?.effective ? `${main.effective.slice(0,4)}-${main.effective.slice(4,6)}-${main.effective.slice(6,8)}` : '';
@@ -134,7 +135,7 @@ const seoNote = ({
       {p.pack && <div><dt>{m.pack}</dt><dd dir="ltr" lang="en">{p.pack}</dd></div>}
       <div><dt>{m.code}</dt><dd dir="ltr" lang="en">{entry.code}</dd></div>
     </dl>
-    {molLinks.length > 0 && <><h3>{m.activeIngredient}</h3><ul class="link-list prod-links" lang="en" dir="ltr">{molLinks.map(l => <li><a href={l.href} data-catalog-identity="exact">{l.name}<small>{l.cas}</small></a></li>)}</ul></>}
+    {molLinks.length > 0 && <><h3>{m.activeIngredient}</h3><ul class="link-list prod-links" lang="en" dir="ltr">{molLinks.map(l => <li><a href={l.href} data-catalog-identity="exact" hreflang={apiHreflang(lang)}>{l.name}<small>{l.cas}</small></a></li>)}</ul></>}
     <h3>{m.sourcing}</h3>
     <ul class="check-list mol-checks">{m.sourcingPoints.map(x => <li>{x}</li>)}</ul>
     <a class="button button-navy" href={enquiry} rel="nofollow">{m.enquire}</a>

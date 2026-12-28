@@ -57,12 +57,25 @@ const { fdfHasInfo } = load(path.join(data, 'fdf-hasinfo.ts'));
 const { resolveCatalogMolecule: resolve } = load(path.join(data, 'molecule-resolver.ts'));
 const { productsForMolecule } = load(path.join(data, 'api-products.ts'));
 const { medicines, ownEntries } = load(path.join(data, 'medicines.ts'));
+const { apiPath, apiHreflang, API_NO_PAGE } = load(path.join(data, 'api-lang.ts'));
+const { localePath } = load(path.join(root, 'src/i18n/index.ts'));
+const fdfLanguages = ['en', 'fa', 'zh', 'tr', 'ru'];
+const apiLanguages = ['en', 'zh'];
+assert.deepEqual(API_NO_PAGE, ['fa', 'tr', 'ru']);
+for (const lang of fdfLanguages) {
+  assert.equal(apiPath('exact-identity', lang), lang === 'zh' ? '/zh/api/exact-identity' : '/api/exact-identity');
+  assert.equal(apiHreflang(lang), ['fa', 'tr', 'ru'].includes(lang) ? 'en' : undefined);
+  assert.equal(fs.existsSync(path.join(root, 'src/pages', lang === 'en' ? '' : lang, 'api/[slug].astro')),
+    apiLanguages.includes(lang), `Native API page language: ${lang}`);
+}
 
 // Test the real declarations, not a separately implemented forward matcher.
 function rendererForward(component, parsedName) {
   const source = fs.readFileSync(path.join(root, 'src/components', component), 'utf8');
   assert.match(source, /import\s*\{\s*resolveCatalogMolecule\s*\}\s*from\s*['"]\.\.\/data\/molecule-resolver['"]/);
   assert.match(source, /href=\{l\.href\}\s+data-catalog-identity="exact"/);
+  assert.match(source, /import\s*\{[^}]*\bapiPath\b[^}]*\}\s*from\s*['"]\.\.\/data\/api-lang['"]/);
+  if (component === 'ProductPage.astro') assert.match(source, /hreflang=\{apiHreflang\(lang\)\}/);
   const ast = ts.createSourceFile(`${component}.ts`, source.split('---')[1], ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
   const declarations = ast.statements.filter(statement => ts.isVariableStatement(statement)
     && statement.declarationList.declarations.some(d => ts.isIdentifier(d.name) && ['mols', 'molLinks'].includes(d.name.text)));
@@ -70,17 +83,34 @@ function rendererForward(component, parsedName) {
   const code = declarations.map(d => d.getText(ast)).join('\n');
   assert.match(code, /resolveCatalogMolecule\(i\)/);
   assert.doesNotMatch(code, /startsWith|infoKey|\.find\(/, `${component}: no inference in identity linking`);
+  assert.match(code, component === 'ProductPage.astro' ? /apiPath\(mol\.slug, lang\)/ : /apiPath\(mol\.slug, 'en'\)/);
   const js = ts.transpileModule(code, {
     compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS },
   }).outputText;
-  return new Function(parsedName, 'L', 'resolveCatalogMolecule', `${js}\nreturn molLinks;`);
+  return new Function(parsedName, 'apiPath', 'lang', 'resolveCatalogMolecule', `${js}\nreturn molLinks;`);
 }
 const forward = rendererForward('ProductPage.astro', 'p');
 const medicineForward = rendererForward('MedicinePage.astro', 'p0');
 const reverseSource = fs.readFileSync(path.join(data, 'api-products.ts'), 'utf8');
 assert.match(reverseSource, /resolveCatalogMolecule\(i\)/);
 assert.doesNotMatch(reverseSource, /startsWith|slugify|infoKey/, 'Reverse links must use the same exact resolver');
-const identityPath = value => value;
+// Execute MoleculePage's real reverse href and hreflang expressions on native API languages only.
+const moleculeSource = fs.readFileSync(path.join(root, 'src/components/MoleculePage.astro'), 'utf8');
+const reverseMarkup = moleculeSource.split('\n').find(line => line.includes('{products.map(x =>'));
+assert(reverseMarkup, 'MoleculePage reverse markup missing');
+const reverseAst = ts.createSourceFile('api-reverse.tsx', reverseMarkup, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+assert.equal(reverseAst.parseDiagnostics.length, 0, 'MoleculePage reverse markup must parse');
+const reverseExpressions = new Map();
+function collectReverseExpressions(node) {
+  if (ts.isJsxAttribute(node) && ['href', 'hreflang'].includes(node.name.getText(reverseAst))) {
+    assert(node.initializer && ts.isJsxExpression(node.initializer) && node.initializer.expression);
+    reverseExpressions.set(node.name.getText(reverseAst), node.initializer.expression.getText(reverseAst));
+  }
+  ts.forEachChild(node, collectReverseExpressions);
+}
+collectReverseExpressions(reverseAst);
+assert.deepEqual([...reverseExpressions.keys()].sort(), ['href', 'hreflang']);
+const reverseLink = new Function('x', 'L', `return {href: (${reverseExpressions.get('href')}), hreflang: (${reverseExpressions.get('hreflang')})};`);
 const byProductSlug = new Map(fdf.map(entry => [fdfSlug(entry), entry]));
 assert.equal(fdf.length, 3885, 'Unexpected FDF coverage; review the catalog regression baseline');
 assert.equal(byProductSlug.size, fdf.length, 'FDF slugs must be unique');
@@ -136,7 +166,7 @@ for (const row of fixture.associations) {
     fixtureAssertions++;
   }
   for (const render of [forward, medicineForward]) {
-    const links = render(parseFdf(entry.name), identityPath, resolve);
+    const links = render(parseFdf(entry.name), apiPath, 'en', resolve);
     assert(links.some(link => link.href === `/api/${row.exact}` && link.name === prettyName(row.ingredient)
       && link.cas === (catalog[row.exact].cas || '')), `Forward fixture failed: ${row.slug}`);
   }
@@ -181,7 +211,7 @@ for (const [ingredient, records, expected] of boundaryCases) {
     const hit = resolve(ingredient, ordered);
     assert.equal(hit?.slug ?? null, expected, `Boundary case ${ingredient}`);
     for (const render of [forward, medicineForward]) {
-      const links = render({ ingredients: [ingredient] }, identityPath, value => resolve(value, ordered));
+      const links = render({ ingredients: [ingredient] }, apiPath, 'en', value => resolve(value, ordered));
       assert.deepEqual(links, hit ? [{ name: hit.name, href: `/api/${hit.slug}`, cas: hit.cas }] : [],
         `Renderer boundary case ${ingredient}`);
     }
@@ -191,7 +221,7 @@ const renamed = { atropine: { name: 'CATALOG DISPLAY NAME', cid: 1, cas: 'record
 const differentName = resolve('atropine', renamed);
 assert.deepEqual(differentName, { slug: 'atropine', name: 'Catalog Display Name', cas: 'record-cas' });
 for (const render of [forward, medicineForward]) {
-  assert.deepEqual(render({ ingredients: ['atropine'] }, identityPath, value => resolve(value, renamed)),
+  assert.deepEqual(render({ ingredients: ['atropine'] }, apiPath, 'en', value => resolve(value, renamed)),
     [{ name: differentName.name, href: '/api/atropine', cas: differentName.cas }], 'Name and CAS must use the same record');
 }
 assert.equal(resolve('ATROPINE SULFATE)', synthetic).name, prettyName('ATROPINE SULFATE)'));
@@ -225,6 +255,8 @@ const counts = {
   legacyCidNullFallbackAssociationsRemoved: 0,
   orderIndependenceAssociationsChecked: 0,
   localizedForwardRecordsChecked: 0,
+  ownFdfLanguageRoutesChecked: 0,
+  englishApiFallbackRecordsChecked: 0,
   localizedCanonicalReverseRoutesChecked: 0,
   reversePermutationCatalogsChecked: 0,
   reversePermutationInheritedTitleVariants: 0,
@@ -270,16 +302,19 @@ for (const entry of fdf) {
     if (oldHit && exact?.cid && oldHit !== key) counts.legacyWrongExactAssociationsCorrected++;
     if (oldHit && exact && !exact.cid) counts.legacyCidNullFallbackAssociationsRemoved++;
   }
-  const actualLinks = forward(parsed, identityPath, resolve);
+  const actualLinks = forward(parsed, apiPath, 'en', resolve);
   assert.deepEqual(actualLinks, expectedLinks, `ProductPage name/CAS identity: ${productSlug}`);
-  assert.deepEqual(medicineForward(parsed, identityPath, resolve), expectedLinks, `MedicinePage name/CAS identity: ${productSlug}`);
+  assert.deepEqual(medicineForward(parsed, apiPath, 'en', resolve), expectedLinks, `MedicinePage name/CAS identity: ${productSlug}`);
   counts.medicineRendererPresentationChecks++;
   counts.forwardLinks += actualLinks.length;
   if (actualLinks.length) counts.productsWithForwardLinks++;
-  for (const locale of ['en', 'fa', 'zh', 'tr', 'ru']) {
-    const L = value => locale === 'en' ? value : `/${locale}${value}`;
-    assert.deepEqual(forward(parsed, L, resolve), expectedLinks.map(link => ({ ...link, href: L(link.href) })));
+  for (const locale of fdfLanguages) {
+    // The expected identity still comes from independent whole-key equality, not the routing helper.
+    const expectedLocalized = expectedLinks.map(link => ({ ...link, href: locale === 'zh' ? `/zh${link.href}` : link.href }));
+    assert.deepEqual(forward(parsed, apiPath, locale, resolve), expectedLocalized, `${locale}: ProductPage exact API destination ${productSlug}`);
     counts.localizedForwardRecordsChecked++;
+    if (record.own) counts.ownFdfLanguageRoutesChecked++;
+    if (['fa', 'tr', 'ru'].includes(locale)) counts.englishApiFallbackRecordsChecked++;
   }
   // Independent oracle: union all eligible source presentations onto their canonical page.
   // This intentionally does not copy api-products' representative-entry selection.
@@ -298,8 +333,8 @@ for (const medicine of medicines) {
       || prettyName(p.route).localeCompare(prettyName(q.route))
       || (parseFloat(p.strength) || 0) - (parseFloat(q.strength) || 0);
   });
-  assert.deepEqual(medicineForward(parseFdf(sorted[0].name), identityPath, resolve),
-    forward(parseFdf(medicine.entries[0].name), identityPath, resolve), `Grouped renderer representative: ${medicine.slug}`);
+  assert.deepEqual(medicineForward(parseFdf(sorted[0].name), apiPath, 'en', resolve),
+    forward(parseFdf(medicine.entries[0].name), apiPath, 'en', resolve), `Grouped renderer representative: ${medicine.slug}`);
   counts.medicineRendererCanonicalChecks++;
 }
 const bySlug = products => [...products].sort((a, b) => a.slug.localeCompare(b.slug));
@@ -316,14 +351,20 @@ for (const [moleculeSlug] of entries) {
     assert(record, `Reverse link must target a canonical page: ${product.slug}`);
     assert.equal(product.en, record.own ? undefined : true, `English-only reverse flag: ${product.slug}`);
     if (record.own) counts.reverseOwnProductAssociations++; else counts.reverseEnglishMedicineAssociations++;
-    for (const locale of ['en', 'fa', 'zh', 'tr', 'ru']) {
-      const prefix = locale === 'en' || product.en ? '' : `/${locale}`;
-      assert.equal(`${prefix}/fdf/${product.slug}`, `${record.own && locale !== 'en' ? `/${locale}` : ''}/fdf/${record.slug}`);
+    for (const locale of apiLanguages) {
+      const actual = reverseLink(product, value => localePath(value, locale));
+      assert.deepEqual(actual, {
+        href: `${record.own && locale === 'zh' ? '/zh' : ''}/fdf/${record.slug}`,
+        hreflang: record.own ? undefined : 'en',
+      }, `Native ${locale} API reverse href/hreflang: ${product.slug}`);
       counts.localizedCanonicalReverseRoutesChecked++;
     }
   }
 }
 assert.deepEqual(productsForMolecule('unknown-substance'), []);
+assert.equal(counts.reverseProductAssociations, 852, 'Keep every canonical reverse association');
+assert.equal(counts.localizedCanonicalReverseRoutesChecked, 1704, '852 associations on two native API languages, not five fictional API pages');
+assert.equal(counts.ownFdfLanguageRoutesChecked, ownEntries.length * 5, 'Every own FDF route must use actual apiPath in all five languages');
 
 // Rebuild the real aggregation/index with two reordered catalogs AND presentation arrays.
 for (const [orderedCatalog, orderedFdf] of [
@@ -364,6 +405,9 @@ const result = {
     cid: 'Preserve truthy-CID link eligibility; an exact record without a CID returns no link and never falls through.',
     display: 'Both renderers use name and CAS from the same resolved record; preserve prettyName(ingredient) for an identical normalized name.',
     reverseEligibility: 'Own entries keep presentation routes; other medicines aggregate eligible presentations onto m.slug with m.title and en:true. No-information canonical pages stay out of the reverse index.',
+    apiLanguages,
+    forwardRouting: 'Execute actual apiPath: zh -> /zh/api/slug; en/fa/tr/ru -> /api/slug. Preserve apiHreflang en for fa/tr/ru.',
+    reverseRouting: 'Execute MoleculePage href/hreflang only on native en/zh API pages: own entries follow the API language; grouped medicines remain English with en:true.',
   },
   fullBuildRun: false,
 };

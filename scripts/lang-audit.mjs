@@ -30,7 +30,7 @@ for (const f of files) {
     const canon = g(/<link rel="canonical" href="([^"]+)"/);
     if (canon && new URL(canon).pathname !== rel) add('canonical mismatch', `${rel} -> ${canon}`);
     const hl = (h.match(/rel="alternate" hreflang="/g) || []).length;
-    if (hl < 6) add('hreflang set incomplete', `${rel} (${hl})`);
+    if (hl < (/^\/zh\/api\/[^/]+$/.test(rel) ? 3 : 6)) add('hreflang set incomplete', `${rel} (${hl})`);
   }
   // links
   for (const m of h.matchAll(/<a\b[^>]*>/g)) {

@@ -6,6 +6,7 @@ import CTA from './CTA.astro';
 import info from '../data/fdf-info.json';
 import editorial from '../data/fdf-editorial.json';
 import { resolveCatalogMolecule } from '../data/molecule-resolver';
+import { apiPath } from '../data/api-lang';
 import { labelSectionText } from '../data/label-sections';
 import { parseFdf, infoKey, prettyName, labelUsable, labelFormFits } from '../data/fdf-parse';
 import { medicineName, relatedMedicines, type Medicine } from '../data/medicines';
@@ -39,7 +40,7 @@ const cls = (texts[0]?.x.pharmClass || []).map((c: string) => c.replace(/\s*\[EP
 const names = (['fa', 'zh', 'tr', 'ru'] as Lang[]).map(l => ({ l, n: medicineName(md, l) })).filter(x => x.n);
 const forms = [...new Set(rows.map(r => r.form))];
 const mols = p0.ingredients.map(i => resolveCatalogMolecule(i)).filter(mol => mol !== null);
-const molLinks = mols.map(mol => ({ name: mol.name, href: `/api/${mol.slug}`, cas: mol.cas }));
+const molLinks = mols.map(mol => ({ name: mol.name, href: apiPath(mol.slug, 'en'), cas: mol.cas }));
 const related = relatedMedicines(md);
 const enquiry = `/contact-us-1?type=sourcing&product=${encodeURIComponent(md.ingredient)}`;
 const hasPack = rows.some(r => r.pack), hasSalt = rows.some(r => r.salt);

@@ -91,6 +91,12 @@ for pre in ('', '/fa', '/zh', '/tr', '/ru'):
             st, loc, body = req(u)
             if st != 301 or loc not in (f'{BASE}/fdf/{new}', f'/fdf/{new}'): problems.append(f'merged medicine {u}: {st} {loc}')
         except Exception as e: problems.append(f'merged medicine {u}: {e}')
+# substance pages: English and Chinese only
+for pre in ('', '/fa', '/zh', '/tr', '/ru'):
+    u = f'{BASE}{pre}/api/amlodipine-besylate'
+    st, loc, body = req(u)
+    want = 301 if pre in ('/fa', '/tr', '/ru') else 200
+    if st != want or (want == 301 and loc not in (f'{BASE}/api/amlodipine-besylate', '/api/amlodipine-besylate')): problems.append(f'substance page {u}: {st} {loc}')
 st, loc, body = req(BASE + '/fdf/cream-base')
 if st != 200 or b'noindex' not in body or BASE + '/fdf/cream-base' in urls: problems.append(f'placeholder cream-base: {st} should be 200+noindex and out of the sitemap')
 print(f'  compat stubs, contact-query canonicals and placeholder policy checked in 4 languages')
