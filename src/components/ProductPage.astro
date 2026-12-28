@@ -7,6 +7,7 @@ import fdf from '../data/fdf.json';
 import info from '../data/fdf-info.json';
 import { infoL } from '../data/locale-info';
 import { labelSectionText } from '../data/label-sections';
+import { sourceNote } from '../data/source-note';
 import editorial from '../data/fdf-editorial.json';
 import { resolveCatalogMolecule } from '../data/molecule-resolver';
 import portfolio from '../data/portfolio.json';
@@ -93,6 +94,7 @@ const seoNote = ({
   ru: `${nameBoth}${locForm ? ', ' + locForm : ''}${p.strength ? ', ' + p.strength : ''}: импорт этого препарата на рынок Ирана может быть организован по запросу через Haniya Parsan Darou Co. (Hanpars), импортёра готовых лекарственных препаратов и фармацевтических субстанций, в том числе в рамках срочного импорта. Наличие и регистрационный статус подтверждаются по каждому запросу.`,
 } as Record<string, string>)[lang];
 
+const noteLines = sourceNote(m.note, lang, isEditorial);
 ---
 <section class="hero page-hero"><div class="container">
   <div class="hero-main prod-hero">
@@ -156,5 +158,5 @@ const seoNote = ({
   </a></li>; })}</ul>
 </div></section>}
 
-<section class="section-tight"><div class="container">{Array.isArray(m.note) ? <ul class="reference-note reference-note-list">{(m.note as string[]).map((x: string) => <li>{x}</li>)}</ul> : <p class="reference-note">{m.note}</p>}</div></section>
+<section class="section-tight"><div class="container">{noteLines.length > 1 ? <ul class="reference-note reference-note-list">{noteLines.map(x => <li>{x}</li>)}</ul> : <p class="reference-note">{noteLines[0]}</p>}</div></section>
 <CTA title={m.ctaTitle} />

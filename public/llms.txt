@@ -1,6 +1,6 @@
 # Hanpars (Haniya Parsan Darou Co.)
 
-> Tehran-based pharmaceutical trading company. Hanpars imports finished dosage forms (hospital and specialty medicines, including emergency "urgent" imports), active pharmaceutical ingredients (APIs), excipients, supplement ingredients, chemical precursors and pharmaceutical supplies into Iran, and registers them with the Iran Food and Drug Administration (IFDA). Partner offices in Istanbul and Hangzhou; exclusive wholesaler office in Zhenjiang. The site is available in English, Persian (/fa), Simplified Chinese (/zh) and Turkish (/tr).
+> Tehran-based pharmaceutical trading company. Hanpars imports finished dosage forms (hospital and specialty medicines, including emergency "urgent" imports), active pharmaceutical ingredients (APIs), excipients, supplement ingredients, chemical precursors and pharmaceutical supplies into Iran, and registers them with the Iran Food and Drug Administration (IFDA). Partner offices in Istanbul and Hangzhou; exclusive wholesaler office in Zhenjiang. The site is available in English, Persian (/fa), Simplified Chinese (/zh), Turkish (/tr) and Russian (/ru). Substance pages are in English and Chinese.
 
 All product lists on this site are reference lists for enquiries, not statements of stock or price. Products other than those marked "Available in Iran" in the portfolio are supplied on pre-order only.
 

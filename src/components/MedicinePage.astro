@@ -8,6 +8,7 @@ import editorial from '../data/fdf-editorial.json';
 import { resolveCatalogMolecule } from '../data/molecule-resolver';
 import { apiPath } from '../data/api-lang';
 import { labelSectionText } from '../data/label-sections';
+import { sourceNote } from '../data/source-note';
 import { parseFdf, infoKey, prettyName, labelUsable, labelFormFits } from '../data/fdf-parse';
 import { medicineName, relatedMedicines, type Medicine } from '../data/medicines';
 import { t, htmlLang, dir, langNames, type Lang } from '../i18n';
@@ -45,6 +46,7 @@ const related = relatedMedicines(md);
 const enquiry = `/contact-us-1?type=sourcing&product=${encodeURIComponent(md.ingredient)}`;
 const hasPack = rows.some(r => r.pack), hasSalt = rows.some(r => r.salt);
 const SEC = [['moa', 'molecule', m.what], ['indications', 'check', m.indications], ['dosage', 'capsule', m.dosage], ['contraindications', 'close', m.contra], ['warnings', 'shield', m.warnings], ['pregnancy', 'leaf', m.pregnancy], ['storage', 'box', m.storage]] as const;
+const noteLines = sourceNote(m.note, 'en', texts.some(x => !x.fda));
 ---
 <section class="hero page-hero"><div class="container"><div class="hero-main prod-hero">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">{s.breadcrumbHome}</a><span aria-hidden="true">/</span><a href="/fdf#fdf-reference">{m.list}</a><span aria-hidden="true">/</span><span>{md.title}</span></nav>
@@ -85,5 +87,5 @@ const SEC = [['moa', 'molecule', m.what], ['indications', 'check', m.indications
     <RaPromo kind="fdf"/>
   </aside>
 </div></section>
-<section class="section-tight"><div class="container">{Array.isArray(m.note) ? <ul class="reference-note reference-note-list">{(m.note as string[]).map((x: string) => <li>{x}</li>)}</ul> : <p class="reference-note">{m.note}</p>}</div></section>
+<section class="section-tight"><div class="container">{noteLines.length > 1 ? <ul class="reference-note reference-note-list">{noteLines.map(x => <li>{x}</li>)}</ul> : <p class="reference-note">{noteLines[0]}</p>}</div></section>
 <CTA title={m.ctaTitle} />
