@@ -22,19 +22,16 @@
   200 https://hanpars.com/sitemap-en-api.xml: 1502 URLs
   200 https://hanpars.com/sitemap-fa.xml: 28 URLs
   200 https://hanpars.com/sitemap-fa-fdf.xml: 196 URLs
-  200 https://hanpars.com/sitemap-fa-api.xml: 1502 URLs
   200 https://hanpars.com/sitemap-zh.xml: 32 URLs
   200 https://hanpars.com/sitemap-zh-fdf.xml: 196 URLs
   200 https://hanpars.com/sitemap-zh-api.xml: 1502 URLs
   200 https://hanpars.com/sitemap-tr.xml: 29 URLs
   200 https://hanpars.com/sitemap-tr-fdf.xml: 196 URLs
-  200 https://hanpars.com/sitemap-tr-api.xml: 1502 URLs
   200 https://hanpars.com/sitemap-ru.xml: 29 URLs
   200 https://hanpars.com/sitemap-ru-fdf.xml: 196 URLs
-  200 https://hanpars.com/sitemap-ru-api.xml: 1502 URLs
-  total 10194 URLs, 10194 unique
+  total 5688 URLs, 5688 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 775 alternates
+  checked 200 pages and 458 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
