@@ -1,6 +1,6 @@
 {
  "lang": "tr",
- "pages": 156,
+ "pages": 155,
  "issues": {
   "description not in target language": {
    "count": 50,
@@ -105,8 +105,8 @@
  "englishLines": {
   "distinct": 946,
   "top": [
-   "313× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
-   "156× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
+   "311× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
+   "155× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
    "24× Etkin maddeler · A–Z dizini :: /tr/api/a-z/a, /tr/api/a-z/b, /tr/api/a-z/c",
    "5× parasetamol / kafein / ibuprofen :: /tr/fdf/a-z/a, /tr/fdf, /tr/fdf",
    "5× Clopidogrel (as bisulfate) :: /tr/fdf, /tr/fdf, /tr/fdf",

@@ -1,6 +1,6 @@
 {
  "lang": "ru",
- "pages": 156,
+ "pages": 155,
  "issues": {
   "title not in target language": {
    "count": 21,
@@ -55,11 +55,10 @@
    ]
   },
   "link leaves the language": {
-   "count": 7,
+   "count": 6,
    "sample": [
     "/ru/insights/biosimilar-comparability-what-agencies-expect-in-the-dossier -> /regulatory-affairs/development-strategy",
     "/ru/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration -> /china-to-iran",
-    "/ru/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye -> /regulatory-affairs/drug-registration",
     "/ru/insights/how-to-answer-a-deficiency-letter-from-a-regulatory-agency -> /regulatory-affairs/dossier-review-deficiency-response",
     "/ru/insights/ich-m4q-r2-what-changes-from-m4q-r1 -> /regulatory-affairs/ctd-dossier-impd",
     "/ru/insights/impd-vs-ctd-quality-requirements-side-by-side -> /regulatory-affairs/ctd-dossier-impd",
