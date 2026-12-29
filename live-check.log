@@ -43,7 +43,7 @@
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
   ok  200 [watch] https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products
-  ok  200 [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
+  blocked 429 [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
   ok  200 [news] https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/
   ok  200 [news] https://www.mt.co.kr/en/thebio/2026/12/29/2026122911020724918
   ok  200 [news] https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfrcr1-a-first-in-class-bispecific-antibody-for-namd/2497982
