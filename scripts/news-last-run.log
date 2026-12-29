@@ -4,29 +4,29 @@ global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 3 items
+  Google News: 18 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 44 items
+  Google News: 46 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 3 items
+  Google News: 18 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 44 items
-  Google News: 53 items
+  Google News: 46 items
+  Google News: 52 items
   Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
-  Google News: 17 items
-  Google News: 20 items
+  Google News: 13 items
+  Google News: 18 items
 global
-  - Alabama Daily News | FDA will decide next year whether to approve the first psychedelic med | img
-  - Simply Wall St | Is GRAIL (GRAL) Undervalued Following FDA Approval For Galleri? | img
-  - PharmTech.com | The Future of GLP-1s and FDA Inspections in 2027 | img
+  - BigGo Finance | FDA's Year-End Approval Finale: Amgen Biosimilar Pending, Cogent's New | img
+  - Pharmaceutical Technology | Incyte Japan wins approval for axatilimab in chronic GVHD | img
+  - 머니투데이 | GL Pharmtech Signs 16.7 Billion Won Supply Contract for Dry Eye Diseas | img
 china
-  - The Manila Times | Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules  | img
-  - The Pharma Letter | Ellipses’ partner wins approval for EP0031 by China’s NMPA | no image
-  - TipRanks | Shanghai Junshi Biosciences’ JS217 Investigational New Drug Applicatio | no image
+  - The Manila Times | Innovent Announces NMPA Acceptance of a New Drug Application for Efdam | img
+  - AASTOCKS.com | KINTOR PHARMA-B (09939.HK) New Drug Application for Hair Loss Drug Acc | img
+  - AllSci | CSPC wins NMPA trial clearance for in vivo CD19 CAR-T in lymphoma and  | no image
