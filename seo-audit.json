@@ -9,7 +9,7 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 115,
+   "count": 112,
    "sample": [
     "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
     "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
@@ -54,13 +54,8 @@
   },
   {
    "name": "description > 165 chars",
-   "count": 18,
+   "count": 13,
    "sample": [
-    "/china-to-iran (222)",
-    "/fdf-cdmo (208)",
-    "/partners (266)",
-    "/precursors (166)",
-    "/regulatory-affairs (207)",
     "/ru/about-us (188)",
     "/ru/fdf-cdmo (200)",
     "/ru/fdf (175)",
@@ -70,7 +65,10 @@
     "/ru/precursors (192)",
     "/ru/regulatory-affairs (200)",
     "/ru/supplies (191)",
-    "/ru (187)"
+    "/ru (187)",
+    "/tr/fdf-cdmo (170)",
+    "/tr/partners (200)",
+    "/tr/regulatory-affairs (200)"
    ]
   },
   {
@@ -208,5 +206,5 @@
    "sample": []
   }
  ],
- "sha": "89dfd04f7ab5c5aee769c89a388938e61b5eb75f"
+ "sha": "c7bc412ba3ee15a705632135718c7294e6e5b678"
 }
