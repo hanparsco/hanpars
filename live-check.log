@@ -31,23 +31,24 @@
   200 https://hanpars.com/sitemap-ru-fdf.xml: 51 URLs
   total 5013 URLs, 5013 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 397 alternates
+  checked 200 pages and 395 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-28: 6 items
-  news updated 2026-12-28T00:16:41Z
+  news updated 2026-12-29T03:13:06Z
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
-  ok  200 [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
+  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
   ok  200 [watch] https://public-inspection.federalregister.gov/2026-24021.pdf
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   blocked 403 [watch] https://www.edqm.eu/en/actions-ceps
-  ok  200 [news] https://aldailynews.com/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression/
-  ok  200 [news] https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-gral/grail/news/is-grail-gral-undervalued-following-fda-approval-for-galleri
-  ok  200 [news] https://www.pharmtech.com/view/future-of-glp-1s-and-fda-inspections-in-2027
-  ok  200 [news] https://www.manilatimes.net/2026/12/24/tmt-newswire/pr-newswire/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc/2497297
-  blocked 202 [news] https://www.thepharmaletter.com/pharma-news/ellipses-partner-wins-approval-for-ep0031-by-chinas-nmpa
-  blocked 403 [news] https://www.tipranks.com/news/company-announcements/shanghai-junshi-biosciences-js217-investigational-new-drug-application-accepted-by-chinas-nmpa
+  ok  200 [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
+  ok  200 [news] https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/
+  ok  200 [news] https://www.mt.co.kr/en/thebio/2026/12/29/2026122911020724918
+  ok  200 [news] https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfrcr1-a-first-in-class-bispecific-antibody-for-namd/2497982
+  ok  200 [news] https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1561121&newssource=AAFN
+  blocked 202 [news] https://allsci.com/news/regulatory-submissions-reviews/in-vivo-car-t-china-clears-cspc-pharmaceuticals/
   ok  200 [webmail] https://secureserver.titan.email/mail/
+  1 external link warning(s)
 == result: OK
