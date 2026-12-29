@@ -39,16 +39,15 @@
   news updated 2026-12-29T03:13:06Z
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_209/view.do?seq=44341
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
   ok  200 [watch] https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products
-  WARN ERR ConnectionResetError [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
+  ok  200 [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
   ok  200 [news] https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/
   ok  200 [news] https://www.mt.co.kr/en/thebio/2026/12/29/2026122911020724918
   ok  200 [news] https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfrcr1-a-first-in-class-bispecific-antibody-for-namd/2497982
   ok  200 [news] https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1561121&newssource=AAFN
   blocked 202 [news] https://allsci.com/news/regulatory-submissions-reviews/in-vivo-car-t-china-clears-cspc-pharmaceuticals/
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  2 external link warning(s)
 == result: OK
