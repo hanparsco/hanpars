@@ -8,7 +8,7 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
   "t": {
    "en": {
     "name": "Drug registration in Iran",
-    "text": "For foreign manufacturers: registration of finished products and APIs with the Iran Food and Drug Administration, with Hanpars as your local company or as dossier support for your existing partner."
+    "text": "IFDA registration of finished medicines and APIs for foreign manufacturers — with Hanpars as your licensed local partner or as dossier support alongside your existing partner."
    },
    "fa": {
     "name": "ثبت دارو در ایران",
@@ -29,7 +29,7 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
   "t": {
    "en": {
     "name": "Drug registration in the EU",
-    "text": "Choosing the route, preparing the eCTD dossier and supporting the procedure with the EMA and national competent authorities."
+    "text": "Route selection, eCTD dossier preparation and procedural support with the EMA and national competent authorities."
    },
    "fa": {
     "name": "ثبت دارو در اتحادیهٔ اروپا",
@@ -50,7 +50,7 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
   "t": {
    "en": {
     "name": "Drug registration in the UK",
-    "text": "UK-wide marketing authorisation through the International Recognition Procedure or the national route, with dossier, submission and assessment support."
+    "text": "UK-wide marketing authorisation via the International Recognition Procedure or national route, covering dossier preparation, filing and assessment."
    },
    "fa": {
     "name": "ثبت دارو در بریتانیا",
@@ -71,7 +71,7 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
   "t": {
    "en": {
     "name": "Drug registration in Türkiye",
-    "text": "Licensing of imported medicines with the Turkish Medicines and Medical Devices Agency, from the dossier and GMP certificate to price approval."
+    "text": "TİTCK licensing of imported medicines, from CTD/eCTD dossier and GMP certification through price approval."
    },
    "fa": {
     "name": "ثبت دارو در ترکیه",
@@ -92,7 +92,7 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
   "t": {
    "en": {
     "name": "Drug registration in Russia and the EAEU",
-    "text": "Registration under the common rules of the EAEU (Russia, Belarus, Kazakhstan, Armenia and Kyrgyzstan), with Russia or another member state as the reference state."
+    "text": "Unified EAEU registration (Russia, Belarus, Kazakhstan, Armenia and Kyrgyzstan), using Russia or another member state as reference."
    },
    "fa": {
     "name": "ثبت دارو در روسیه و اوراسیا",
@@ -113,7 +113,7 @@ export const raMarkets: { slug: string; t: Record<Exclude<RegLang, 'ru'>, { name
   "t": {
    "en": {
     "name": "Drug registration in the GCC",
-    "text": "Centralised registration through the Gulf Health Council, or national registration with the SFDA, the UAE and the other Gulf authorities."
+    "text": "Centralised registration via the Gulf Health Council or national filings with SFDA, the UAE and other Gulf authorities."
    },
    "fa": {
     "name": "ثبت دارو در کشورهای خلیج فارس",
@@ -135,13 +135,13 @@ export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDes
  "en": {
   "nav": "Drug registration by country",
   "metaTitle": "Drug registration by country: EU, UK, Iran, Türkiye, EAEU, GCC",
-  "metaDesc": "Drug and API registration in the EU, UK, Iran, Türkiye, Russia/EAEU, the GCC, the US, China, Japan, Latin America and Africa: dossiers, submissions, local partners.",
+  "metaDesc": "Drug and API registration across the EU, UK, Iran, Türkiye, EAEU, GCC, US, China, Japan, Latin America and Africa: dossiers, filings and local partners.",
   "title": "Drug registration by country and region",
-  "lead": "We register medicines and APIs in any country or region: our main markets and many others.",
+  "lead": "Medicine and API registration across our core markets and worldwide.",
   "detailTitle": "Main markets",
-  "detailLede": "Markets where we are asked most often for registration support.",
+  "detailLede": "Markets where we most frequently support registrations.",
   "otherTitle": "Other countries and regions",
-  "otherLede": "These are examples. We also prepare dossiers, manage submissions and help find local partners and agents in other markets, including:",
+  "otherLede": "Beyond our core markets, we prepare dossiers, manage submissions and help identify local partners across:",
   "regions": [
    {
     "h": "United States (FDA)",
@@ -176,7 +176,7 @@ export const raRegHub: Record<RegLang, { nav: string; metaTitle: string; metaDes
     "p": "National registrations in Central Asia, the Caucasus and South Asia."
    }
   ],
-  "note": "Your market is not listed? Tell us the country and the product; the approach is the same: route, dossier, submission and, where needed, a local partner or agent."
+  "note": "Market not listed? Share the country and product — we apply the same structured process: route selection, dossier, submission and local partner support where needed."
  },
  "fa": {
   "nav": "ثبت دارو در کشورهای مختلف",

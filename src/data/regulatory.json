@@ -1,27 +1,27 @@
 {
- "intro": "Regulatory affairs is present at every stage of a medicine's life. We shape the development plan and regulatory strategy before the first study, build the CMC, non-clinical and clinical evidence into the dossier, steer the application through authority review towards approval, and then keep the authorisation current through every variation, renewal and change.",
- "coverIntro": "End-to-end regulatory strategy for biologics, biosimilars and small molecules, from development through approval and beyond.",
+ "intro": "Regulatory affairs runs through every stage of a medicine's lifecycle. We shape the development plan and regulatory strategy before the first study, compile CMC, non-clinical and clinical evidence into the dossier, steer the application through authority review, and maintain the authorisation through every variation, renewal and change.",
+ "coverIntro": "End-to-end regulatory strategy for biologics, biosimilars and small molecules—from development through approval and lifecycle maintenance.",
  "services": [
   {
    "title": "Development & CMC strategy",
    "items": [
-    "Regulatory design and review of comparative studies: analytical and functional biosimilarity exercises for biologics; pharmaceutical equivalence and bioequivalence programmes for small molecules",
-    "Regulatory oversight of CMC development, from cell-bank characterisation or drug-substance route selection, through specification setting and stability, to process validation and technology transfer",
-    "Comparability and change-control protocols for process, site and scale changes, for both biological and synthetic products"
+    "Regulatory design and review of comparative studies: analytical and functional biosimilarity for biologics; pharmaceutical equivalence and bioequivalence programmes for small molecules",
+    "Regulatory oversight of CMC development, from cell-bank characterisation or drug-substance route selection through specification setting and stability to process validation and technology transfer",
+    "Comparability and change-control protocols for process, site and scale changes across biological and synthetic products"
    ]
   },
   {
    "title": "Dossier authoring & readiness",
    "items": [
-    "CTD technical authoring and review, Modules 1–4; eCTD preparation",
-    "Regulatory and quality gap analysis prior to filing",
-    "Pre-assessment review of dossiers from the assessor's perspective"
+    "CTD authoring and review (Modules 1–4) and eCTD preparation",
+    "Pre-filing regulatory and quality gap analysis",
+    "Assessor-perspective pre-submission dossier review"
    ]
   },
   {
    "title": "Agency interaction & intelligence",
    "items": [
-    "Scientific advice and pre-submission meeting strategy, briefing documents and preparation (EMA, MHRA, national agencies)",
+    "Scientific advice and pre-submission meetings: strategy, briefing packages and preparation (EMA, MHRA and national agencies)",
     "Structured responses to agency questions and deficiency letters",
     "Local requirement mapping and regional regulatory intelligence"
    ]
@@ -30,7 +30,7 @@
    "title": "Post-approval & lifecycle",
    "items": [
     "Variations, amendments and renewals across regions",
-    "Post-approval commitments and their follow-up with agencies",
+    "Post-approval commitments and agency follow-up",
     "Regulatory assessment of post-approval process, site and supplier changes"
    ]
   },
@@ -39,17 +39,17 @@
    "kicker": "EU GMP · PIC/S · WHO GMP · ICH Q7–Q12",
    "items": [
     "GMP gap assessment of manufacturing and testing sites against EU GMP (including Annex 1 and Annex 2), PIC/S and WHO requirements",
-    "Inspection readiness: mock inspections, pre-approval inspection preparation and front-room / back-room coaching",
-    "Response to inspection findings: root-cause analysis, CAPA plans and follow-up evidence packages for the agency",
+    "Inspection readiness: mock inspections, pre-approval preparation and front-room/back-room coaching",
+    "Inspection responses: root-cause analysis, CAPA plans and follow-up evidence packages",
     "Site Master File, GMP certificate and manufacturing-authorisation applications; QP declarations for imported products",
     "Pharmaceutical quality system design and review: change control, deviations, OOS, complaints and product quality review",
     "Data integrity assessment",
     "Supplier and CMO qualification: audits, quality and technical agreements, and ongoing oversight",
-    "Alignment of GMP documentation with the dossier: validation, stability and batch records that say the same thing the CTD says"
+    "Alignment of GMP documentation with the dossier, ensuring validation, stability and batch records match the CTD"
    ]
   }
  ],
- "fileIntro": "Select an authority to see the submission routes we handle there. Authorities are grouped the way the industry ranks them: WHO-Listed Authorities and long-standing ICH regulators first, then other ICH members and observers, regional procedures and national reliance routes.",
+ "fileIntro": "Select an authority to view the submission routes we handle. Authorities are grouped by industry standing: WHO-Listed Authorities and established ICH regulators first, followed by other ICH members and observers, regional procedures and national reliance routes.",
  "tiers": [
   {
    "num": "01",
@@ -112,7 +112,7 @@
       },
       {
        "name": "BLA — 351(a) and 351(k)",
-       "note": "Biologics License Application (the FDA's formal name); 351(k) is the biosimilar and interchangeable pathway."
+       "note": "Biologics License Application; 351(k) covers biosimilars and interchangeable products."
       },
       {
        "name": "Pre-IND / Type B–C meetings",
@@ -501,7 +501,7 @@
        "note": "Simultaneous assessment by several member states."
       },
       {
-       "name": "Bringing national registrations into line",
+       "name": "Harmonising national registrations",
        "note": "Transition of legacy national dossiers to the Union format."
       },
       {
@@ -613,32 +613,32 @@
   }
  ],
  "intelligence": {
-  "intro": "A dossier is only as good as the guidance it was written against. We track what the agencies change, and we use AI tools, under qualified human review, to turn that information into faster, more consistent regulatory work.",
+  "intro": "A dossier is only as strong as the guidance behind it. We track regulatory updates and apply AI tools—always under qualified human review—for faster, more consistent submissions.",
   "groups": [
    {
     "title": "Regulatory intelligence",
     "items": [
-     "Continuous monitoring of EMA, FDA, MHRA, WHO, PMDA, TGA and ICH guideline publications, concept papers and public consultations, with a focus on biologics, biosimilars and GMP",
-     "Impact assessment of each change on your pipeline and marketed products, with a recommended action and deadline",
+     "Continuous monitoring of EMA, FDA, MHRA, WHO, PMDA, TGA and ICH guidelines, concept papers and public consultations, focusing on biologics, biosimilars and GMP",
+     "Impact assessment of regulatory changes on your pipeline and marketed products, with recommended actions and deadlines",
      "Country requirement mapping and regulatory landscape reports for market-entry decisions",
      "Precedent analysis: EPARs, assessment reports, approval histories and public agency correspondence on comparable products",
-     "Periodic intelligence briefings tailored to your portfolio and target regions"
+     "Periodic intelligence briefings tailored to your portfolio and target markets"
     ]
    },
    {
     "title": "AI in regulatory work",
     "items": [
-     "AI-assisted screening of dossiers against current guidelines and agency expectations before filing: a faster first pass that our assessors then verify",
+     "AI-assisted pre-filing screening against current guidelines and agency expectations—a faster first pass verified by our assessors",
      "Automated consistency checks across CTD modules: specifications, batch data, stability claims and cross-references",
-     "Structured first drafts of responses to agency questions, built from your source data and finalised by a regulatory professional",
+     "Structured draft responses to agency questions, built from your source data and finalised by a regulatory specialist",
      "Advice on using AI in GxP-regulated work: validation expectations, data-integrity safeguards and documentation in line with emerging EMA and FDA guidance",
      "Regulatory data standardisation: IDMP/SPOR-ready product data and eCTD-compliant publishing"
     ]
    }
   ],
   "principleTitle": "Human accountability, always.",
-  "principle": "AI accelerates review and drafting. It never decides. Every regulatory decision and every page that reaches an agency is owned, reviewed and signed off by a qualified regulatory professional."
+  "principle": "AI accelerates review and drafting; it never decides. Every regulatory decision and every submission page is owned, reviewed and signed off by a qualified regulatory professional."
  },
- "ctaTitle": "Tell us the product and the market",
- "ctaText": "We will come back with the pathway, the document list and an indicative timeline, before any commitment."
+ "ctaTitle": "Tell us the product and target market",
+ "ctaText": "We will respond with the regulatory pathway, document list and indicative timeline—before any commitment."
 }

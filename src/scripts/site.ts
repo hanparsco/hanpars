@@ -79,9 +79,9 @@ function installTabKeys(buttons: HTMLButtonElement[]) {
 const guide = document.querySelector<HTMLElement>('[data-guide]');
 if (guide) {
   const descriptions: Record<string, {text:string;label:string;href:string}> = {
-    sourcing: { text:'Have a product or ingredient in mind? Share its name, specification, quantity and destination market.', label:'Start a sourcing enquiry', href:'/contact-us-1?type=sourcing' },
-    regulatory: { text:'Bringing a product to a market? Share the API or FDF, target market, dossier status and support needed.', label:'Start a regulatory enquiry', href:'/contact-us-1?type=regulatory' },
-    cdmo: { text:'Planning a finished dosage-form project? Include the dosage form, formulation status and development scope.', label:'Start a CDMO enquiry', href:'/contact-us-1?type=cdmo' },
+    sourcing: { text:'Sourcing a product or ingredient? Share the name, specification, quantity and target market.', label:'Start a sourcing enquiry', href:'/contact-us-1?type=sourcing' },
+    regulatory: { text:'Registering a product? Share the API or FDF, target market, dossier status and support needed.', label:'Start a regulatory enquiry', href:'/contact-us-1?type=regulatory' },
+    cdmo: { text:'Planning an FDF CDMO project? Share the dosage form, formulation stage and development scope.', label:'Start a CDMO enquiry', href:'/contact-us-1?type=cdmo' },
   };
   const tabs = Array.from(guide.querySelectorAll<HTMLButtonElement>('[data-guide-type]'));
   const result = guide.querySelector<HTMLElement>('#guide-result');
@@ -320,17 +320,17 @@ if (form) {
     const trap = form.querySelector<HTMLInputElement>('.botcheck');
     if (trap && trap.checked) {
       form.reset(); selectType(type); syncChips();
-      if (status) status.textContent = formI18n.sent || 'Thank you. Your enquiry has been sent to the Hanpars office; we reply by email.';
+      if (status) status.textContent = formI18n.sent || 'Thank you. Your enquiry has been received by our Tehran office; we will reply by email.';
       return;
     }
     // Sent within 4 s of opening the page (often autofill): keep everything and ask the visitor to send again — never a false "sent".
     if (Date.now() - formStart < 4000) {
-      const wait = ({ fa: 'لطفاً اطلاعات را دوباره بررسی کنید و چند ثانیهٔ دیگر روی «ارسال درخواست» بزنید.', zh: '请再核对一下信息，几秒钟后再次点击发送。', tr: 'Lütfen bilgileri bir kez daha kontrol edip birkaç saniye sonra yeniden gönderin.', ru: 'Пожалуйста, ещё раз проверьте данные и через несколько секунд снова нажмите «Отправить».' } as Record<string, string>)[document.documentElement.lang.slice(0, 2)] || 'Please check your details once more and press send again in a few seconds.';
+      const wait = ({ fa: 'لطفاً اطلاعات را دوباره بررسی کنید و چند ثانیهٔ دیگر روی «ارسال درخواست» بزنید.', zh: '请再核对一下信息，几秒钟后再次点击发送。', tr: 'Lütfen bilgileri bir kez daha kontrol edip birkaç saniye sonra yeniden gönderin.', ru: 'Пожалуйста, ещё раз проверьте данные и через несколько секунд снова нажмите «Отправить».' } as Record<string, string>)[document.documentElement.lang.slice(0, 2)] || 'Please review your details and submit again in a few seconds.';
       if (status) status.textContent = wait;
       return;
     }
     if (form.dataset.accessKey?.startsWith('PENDING')) {
-      if (status) status.textContent = formI18n.notConnected || 'The form is not connected yet. Please email contact@hanpars.com for now.';
+      if (status) status.textContent = formI18n.notConnected || 'The form is currently unavailable. Please email contact@hanpars.com directly.';
       return;
     }
     if (button) { button.disabled = true; button.textContent = formI18n.sending || 'Sending…'; }
@@ -350,14 +350,14 @@ if (form) {
           try { fetch('https://ra.teohan.com/api/intake', { method:'POST', mode:'cors', keepalive:true, headers:{ 'Content-Type':'text/plain' }, body: JSON.stringify(trackerCopy) }).catch(() => {}); } catch {}
         }
         form.reset(); selectType(type); syncChips(); syncUrgency(); syncRaOther(); try { (window as any).hcaptcha?.reset(); } catch {}
-        if (status) status.textContent = formI18n.sent || 'Thank you. Your enquiry has been sent to the Hanpars office; we reply by email.';
+        if (status) status.textContent = formI18n.sent || 'Thank you. Your enquiry has been received by our Tehran office; we will reply by email.';
       } else {
         throw new Error(result.message || 'Submission failed');
       }
     } catch {
-      if (status) status.textContent = formI18n.failed || 'The message could not be sent. Please try again, or email contact@hanpars.com.';
+      if (status) status.textContent = formI18n.failed || 'Your message could not be sent. Please try again or email contact@hanpars.com.';
     } finally {
-      if (button) { button.disabled = false; button.textContent = formI18n.send || 'Send the enquiry'; }
+      if (button) { button.disabled = false; button.textContent = formI18n.send || 'Send enquiry'; }
     }
   });
 }

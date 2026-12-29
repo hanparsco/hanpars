@@ -1,8 +1,8 @@
 /** Words of the medicine page that are not in the shared i18n files. */
 import type { Lang } from '../i18n';
 export const MED: Record<Lang, { pres: string; presOne: string; applies: string; only: string; related: string; note: (n: string) => string }> = {
-  en: { pres: 'Presentations', presOne: 'Presentation', applies: 'The information below is for:', only: 'For:', related: 'Related entries',
-    note: n => `${n}: Hanpars (Haniya Parsan Darou Co.) can arrange import of this medicine into Iran on request, including emergency import. Availability and registration status are confirmed per enquiry.` },
+  en: { pres: 'Presentations', presOne: 'Presentation', applies: 'Applies to:', only: 'Applies to:', related: 'Related entries',
+    note: n => `${n}: Haniya Parsan Darou Co. (Hanpars) arranges import into Iran on request, including emergency import. Availability and registration status are confirmed per enquiry.` },
   fa: { pres: 'شکل‌های دارویی و دوزها', presOne: 'شکل دارویی و دوز', applies: 'اطلاعات زیر مربوط است به:', only: 'مربوط به:', related: 'موارد مرتبط',
     note: n => `${n}: هانیا پرسان دارو امکان تأمین و واردات این دارو به ایران (از جمله به‌صورت فوریتی) را بر اساس استعلام دارد؛ موجودی و وضعیت ثبت هنگام استعلام اعلام می‌شود.` },
   zh: { pres: '剂型与规格', presOne: '剂型与规格', applies: '以下信息适用于：', only: '适用于：', related: '相关条目',
@@ -27,7 +27,7 @@ export function labelDate(raw: string | undefined, lang: Lang): string {
 /** Source sentence: [before the DailyMed link, after it] */
 export function fdaSource(lang: Lang, source: string, note: string, label: string, date: string): [string, string] {
   return ({
-    en: [`${source}: US FDA prescribing information for ${label}${date ? ` (label version of ${date})` : ''}, via `, `. ${note}`],
+    en: [`${source}: US FDA prescribing information for ${label}${date ? ` (version dated ${date})` : ''}, via `, `. ${note}`],
     fa: [`${source}: بروشور رسمی (اطلاعات تجویز) FDA آمریکا برای ${label}${date ? `، نسخهٔ ${date}` : ''}، به نقل از `, `. این متن خلاصه‌شده است و بروشور کامل ملاک است؛ ثبت، موارد مصرف و برچسب‌گذاری در ایران ممکن است متفاوت باشد.`],
     zh: [`${source}：美国 FDA 批准的 ${label} 处方信息${date ? `（${date}版）` : ''}，引自 `, `。${note}`],
     tr: [`${source}: ${label} için ABD FDA tarafından onaylı reçeteleme bilgisi${date ? ` (${date} tarihli etiket)` : ''}, `, ` üzerinden. ${note}`],

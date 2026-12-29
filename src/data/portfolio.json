@@ -1,7 +1,7 @@
 {
   "company": "Haniya Parsan Darou Co. · HANPARS",
   "title": "Product Portfolio",
-  "description": "Hospital and specialty medicines registered with the Iran Food and Drug Administration (IFDA) and imported by HANPARS from GMP-certified manufacturers in Türkiye, China and India. Listed by therapeutic area with WHO ATC codes, dosage forms and strengths.",
+  "description": "Hospital and specialty medicines registered with the Iran Food and Drug Administration (IFDA) and imported by HANPARS from GMP-certified manufacturers in Türkiye, China and India, organised by therapeutic area with WHO ATC codes, dosage forms and strengths.",
   "snapshot": "October 2026",
   "counts": {
     "total": 47,
@@ -12,7 +12,7 @@
   "trust": [
     {
       "title": "IFDA-licensed importer",
-      "description": "Marketing authorisation holder for every product listed; dossier, IRC licensing and pharmacovigilance handled in-house."
+      "description": "Marketing authorisation holder for every listed product, with dossier preparation, IRC licensing and pharmacovigilance managed in-house."
     },
     {
       "title": "Strategic Medicine Reserve supplier",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Audited supply chain",
-      "description": "GMP-certified sources, batch certificates of analysis on file for every shipment, cold chain for biologics and heparin."
+      "description": "GMP-certified sources, batch certificates of analysis on file for every shipment, and validated cold chain for biologics and heparin."
     }
   ],
   "groups": [
@@ -246,7 +246,7 @@
       "id": "area-3",
       "title": "CNS & psychiatry",
       "kicker": "Neurology and mental health",
-      "description": "Antidepressants, antipsychotics, anticonvulsants and antiparkinsonian agents — the fastest-growing part of the portfolio.",
+      "description": "Antidepressants, antipsychotics, anticonvulsants and antiparkinsonian agents—the fastest-growing segment of our portfolio.",
       "products": [
         {
           "name": "Betahistine dihydrochloride",
@@ -804,7 +804,7 @@
       "id": "area-6",
       "title": "Emergency & critical care",
       "kicker": "Anaesthesia, resuscitation and respiratory",
-      "description": "Products for emergency departments, operating theatres and ICUs, several of them supplied under the national Strategic Medicine Reserve.",
+      "description": "Medicines for emergency departments, operating theatres and ICUs, including several supplied under Iran’s Strategic Medicine Reserve.",
       "products": [
         {
           "name": "Aminophylline",
@@ -1127,10 +1127,10 @@
       ]
     }
   ],
-  "statusNote": "Status reflects IFDA licensing and import scheduling as of October 2026 and is updated regularly. Dosage forms and strengths are as licensed by the IFDA; manufacturer details and certificates are available to healthcare institutions and partners on request.",
+  "statusNote": "Status reflects IFDA licensing and import schedules as of October 2026 and is updated regularly. Dosage forms and strengths follow IFDA authorisations; manufacturer details and certificates are available to healthcare institutions and partners on request.",
   "manufacturer": {
-    "title": "Manufacturers: bring your products to Iran with one partner",
-    "description": "From Letter of Authorisation to pharmacy shelf — HANPARS prepares and submits the IFDA dossier, obtains the IRC licence, manages currency allocation and import, and places the product with national distributors. We are actively expanding our Turkish and European supplier base.",
+    "title": "For manufacturers: enter Iran with one accountable partner",
+    "description": "From Letter of Authorisation to pharmacy shelf, HANPARS prepares and submits the IFDA dossier, secures the IRC licence, manages currency allocation and import, and places products with national distributors. We are actively expanding our Turkish and European supplier network.",
     "services": [
       "Dossier preparation and IFDA submission",
       "IRC licensing and renewals",
@@ -1139,7 +1139,7 @@
       "Post-marketing surveillance and reporting"
     ],
     "contactHref": "/contact-us-1?type=regulatory",
-    "contactLabel": "Talk to our regulatory team"
+    "contactLabel": "Contact our regulatory team"
   },
   "sourceFooter": "Haniya Parsan Darou Co. (HANPARS) · 3rd floor, No. 326, Zafar Street, Africa Boulevard, Tehran 1968734974, Iran · +98 21 8888 3325 · contact@hanpars.com"
 }

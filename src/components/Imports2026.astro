@@ -14,12 +14,12 @@ const n1 = (v: number, d = 1) => digits(v.toFixed(d));
 const T = {
   en: {
     name: 'Import activity', yAxis: 'Units imported (log scale)', ticks: ['10 k', '100 k', '1 M', '10 M'], hint: 'Drag to rotate · tap a sphere', more: 'See the full import activity', title: 'Imports in 2026',
-    p: ['HANPARS began importing at the end of 2025 with two emergency products, misoprostol and naloxone. Through 2026 the portfolio has grown steadily as new IRC licences were granted, and the pace of imports accelerated markedly in the second half of the year.',
-        'In 2026 the company has imported more than 37 million euros’ worth of medicines — over 118 million units across 34 molecules, including contrast media, hormones, CNS medicines, anti-infectives and critical-care products — sourced from manufacturers in Türkiye, China and the United Kingdom. Further registered orders are scheduled for the coming months.'],
+    p: ['HANPARS began importing in late 2025 with two emergency medicines: misoprostol and naloxone. Throughout 2026, the portfolio expanded steadily as new IRC licences were granted, with import volumes accelerating sharply in the second half of the year.',
+        'In 2026, the company imported over €37 million worth of medicines—more than 118 million units across 34 molecules spanning contrast media, hormones, CNS medicines, anti-infectives and critical care—from manufacturers in Türkiye, China and the United Kingdom. Additional registered orders are scheduled for the coming months.'],
     stats: [['€37.3 M', 'total value of imports, 2026'], ['118.5 M', 'units imported'], ['34', 'molecules imported']],
     h3: 'What we import — by molecule',
-    sub: 'Each bubble is one generic molecule imported in 2026. Bubble size reflects the relative import volume; colour is the therapeutic area. Hover or tap a bubble for its quantity.',
-    note: '34 molecules and 118.5 million units imported in 2026. Hydrocortisone, iodixanol and clopidogrel are the largest lines by value, and the contrast media together form the fastest-turning part of the portfolio.',
+    sub: 'Each sphere represents one generic molecule imported in 2026. Size indicates relative import volume; colour denotes therapeutic area. Hover or tap a sphere for quantity.',
+    note: '34 molecules and 118.5 million units imported in 2026. Hydrocortisone, iodixanol and clopidogrel lead by value, while contrast media form the fastest-moving segment of the portfolio.',
     units: (u: number) => u >= 1e6 ? `${(u / 1e6).toFixed(1)} M` : `${Math.round(u / 1e3)} k`, unitWord: 'units',
     groups: { contrast: 'Contrast media', hormones: 'Hormones & endocrinology', cns: 'CNS & psychiatry', cardio: 'Cardiovascular', antiinf: 'Anti-infectives', emergency: 'Emergency & critical care', immuno: 'Immunology & oncology support', other: 'Other specialties' },
   },
