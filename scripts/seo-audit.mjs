@@ -7,13 +7,25 @@ import { existsSync } from 'node:fs';
 async function walk(d, acc = []) { for (const e of await readdir(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) await walk(p, acc); else if (e.name.endsWith('.html')) acc.push(p); } return acc; }
 const files = await walk(root);
 const pages = []; const titles = new Map(); const descs = new Map();
+const decodeHtml = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi, (m, k) => {
+  const low = k.toLowerCase();
+  if (low === 'amp') return '&';
+  if (low === 'lt') return '<';
+  if (low === 'gt') return '>';
+  if (low === 'quot') return '"';
+  if (low === 'apos') return "'";
+  if (low === 'nbsp') return '\u00A0';
+  if (low.startsWith('#x')) return String.fromCodePoint(parseInt(low.slice(2), 16));
+  if (low.startsWith('#')) return String.fromCodePoint(Number(low.slice(1)));
+  return m;
+});
 for (const f of files) {
   const rel = '/' + relative(root, f).split(sep).join('/').replace(/\.html$/, '').replace(/(^|\/)index$/, '');
   const h = await readFile(f, 'utf8');
   if (/http-equiv="refresh"/.test(h)) continue;
   const g = (re) => (re.exec(h) || [])[1] || '';
   const p = {
-    path: rel || '/', lang: g(/<html lang="([^"]+)"/), title: g(/<title>([^<]*)<\/title>/), desc: g(/<meta name="description" content="([^"]*)"/),
+    path: rel || '/', lang: g(/<html lang="([^"]+)"/), title: decodeHtml(g(/<title>([^<]*)<\/title>/)), desc: decodeHtml(g(/<meta name="description" content="([^"]*)"/)),
     canonical: g(/<link rel="canonical" href="([^"]+)"/), robots: g(/<meta name="robots" content="([^"]+)"/),
     h1: (h.match(/<h1[\s>]/g) || []).length, imgs: (h.match(/<img\b[^>]*>/g) || []).length,
     imgNoAlt: (h.match(/<img\b(?![^>]*\balt=)[^>]*>/g) || []).length,

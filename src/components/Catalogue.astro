@@ -18,7 +18,7 @@ const hasCode = true;
 const mols = molecules as Record<string, { cid?: number|null }>;
 const pageFor = (slug?: string) => !slug ? '' : slug.startsWith('/') ? slug : type==='fdf' ? L(`/fdf/${slug}`) : (mols[slug] && mols[slug].cid ? apiPath(slug, lang) : '');
 const i18n = JSON.stringify({ inList: s.inList, matching: s.matching, none: s.none, showing: s.showingTpl, enquire: s.enquire });
-const lazy = entries.length > 800 && type !== 'exc';
+const lazy = entries.length > 800;
 const shown = (lazy ? entries.slice(0, 50) : entries).map(e => ({ ...e, loc: catalogueName(lang, type, e.name), fn: type === 'exc' ? excipientFunction(lang, e.extra || '') : '' }));
 const base = lang === 'en' ? '' : `/${lang}`;
 const azKeys = type === 'exc' ? [] : [...azGroups(type).keys()];

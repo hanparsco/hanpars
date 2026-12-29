@@ -173,7 +173,7 @@ const base = {
       failed: 'Message could not be sent. Please try again or email contact@hanpars.com.',
     },
     insights: {
-      title: 'Guides and insights', category: 'Insights', action: 'Discuss a requirement',
+      title: 'Insights and practical guides', category: 'Insights', action: 'Discuss a requirement',
       lede: 'Practical regulatory guides alongside our 2025 pharmaceutical market archive. Archived articles retain their original dates for context rather than current advice.', guides: 'Current guides', archive: 'Archive 2025',
       note: 'Figures, forecasts and regulatory references in archived articles reflect their publication date and have not been updated. Verify current sources before relying on them.',
       count: (n: number) => `${n} articles`, search: 'Search by topic', empty: 'No articles match that topic.',

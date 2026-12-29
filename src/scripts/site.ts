@@ -105,21 +105,32 @@ async function loadCatalogueRows(catalogue: HTMLElement): Promise<CatRow[]> {
   const fallback = (): CatRow[] => Array.from(catalogue.querySelectorAll<HTMLTableRowElement>('[data-catalogue-row]')).map(r => ({ html: r.outerHTML, search: r.dataset.search || '', status: r.dataset.status || '' }));
   const src = catalogue.dataset.src; if (!src || !tbody) return fallback();
   try {
-    const data = await fetch(src).then(r => r.json()) as [string, string, string, string, string?][];
+    const data = await fetch(src).then(r => r.json()) as [string, string, string, string, string?, string?][];
     const locLang = catalogue.dataset.locLang || 'en';
     const base = catalogue.dataset.base || ''; const type = catalogue.dataset.type || 'fdf';
     const enq = (JSON.parse(catalogue.dataset.i18n || '{}').enquire) || 'Enquire';
-    return data.map(([n, c, g, sl, loc], i) => {
+    return data.map(([n, c, g, col4, loc, enExtra], i) => {
+      if (type === 'exc') {
+        const fn = col4 || '';
+        const name = '<span class="cat-ico" aria-hidden="true"></span><span class="cat-text">' + `<span class="cat-plain">${escHtml(n)}</span>` + (loc ? `<span class="cat-loc" lang="${locLang}" dir="auto">${escHtml(loc)}</span>` : '') + '</span>';
+        const code = escHtml(c || '—');
+        const search = (n + ' ' + (loc || '') + ' ' + c + ' ' + (enExtra || '') + ' ' + fn).toLowerCase();
+        return { search, status: g, html: `<tr data-catalogue-row data-status="${escHtml(g)}" data-index="${i}"><td dir="ltr" class="table-name cat-cell">${name}</td><td class="table-function">${escHtml(fn)}</td><td class="table-code" dir="ltr">${code}</td><td><a class="table-request" href="${base}/contact-us-1?type=sourcing&product=${encodeURIComponent(n)}" aria-label="${escHtml(enq)}: ${escHtml(n)}">${escHtml(enq)}</a></td></tr>` };
+      }
+      const sl = col4 || '';
       const href = sl.startsWith('/') ? sl : sl ? `${base}/${type === 'fdf' ? 'fdf' : 'api'}/${sl}` : '';
       const name = '<span class="cat-ico" aria-hidden="true"></span><span class="cat-text">' + (href ? `<a class="table-link" href="${href}">${escHtml(n)}</a>` : `<span class="cat-plain">${escHtml(n)}</span>`) + (loc ? `<span class="cat-loc" lang="${locLang}" dir="auto">${escHtml(loc)}</span>` : '') + '</span>';
       const code = href && c ? `<a class="table-link table-link-muted" href="${href}">${escHtml(c)}</a>` : escHtml(c || '—');
       const search = (n + ' ' + (loc || '') + ' ' + c).toLowerCase();
-      return { search, status: g, html: `<tr data-catalogue-row data-status="${escHtml(g)}" data-index="${i}"><td dir="ltr" class="cat-cell">${name}</td><td class="table-code" dir="ltr">${code}</td><td><a class="table-request" href="${base}/contact-us-1?type=sourcing&product=${encodeURIComponent(n)}">${escHtml(enq)}</a></td></tr>` };
+      return { search, status: g, html: `<tr data-catalogue-row data-status="${escHtml(g)}" data-index="${i}"><td dir="ltr" class="cat-cell">${name}</td><td class="table-code" dir="ltr">${code}</td><td><a class="table-request" href="${base}/contact-us-1?type=sourcing&product=${encodeURIComponent(n)}" aria-label="${escHtml(enq)}: ${escHtml(n)}">${escHtml(enq)}</a></td></tr>` };
     });
   } catch {
     const st = catalogue.querySelector('[data-catalogue-status]');
     const lg = document.documentElement.lang.slice(0, 2);
-    if (st) st.textContent = ({ fa: 'فهرست کامل بارگیری نشد؛ همهٔ موارد در فهرست الفبایی پایین صفحه در دسترس است.', zh: '完整列表未能加载；全部条目见下方 A–Z 索引。', tr: 'Tam liste yüklenemedi; tüm kayıtlar aşağıdaki A–Z dizininde.', ru: 'Не удалось загрузить полный перечень; все позиции есть в указателе A–Z ниже.' } as Record<string, string>)[lg] || 'The full list could not be loaded; every entry is in the A–Z index below.';
+    const isExc = catalogue.dataset.type === 'exc';
+    if (st) st.textContent = isExc
+      ? (({ fa: 'فهرست کامل بارگیری نشد؛ لطفاً صفحه را دوباره بارگیری کنید یا درخواست خود را مستقیم بفرستید.', zh: '完整列表未能加载；请刷新页面重试或直接发送询盘。', tr: 'Tam liste yüklenemedi; lütfen sayfayı yenileyin veya doğrudan talep gönderin.', ru: 'Не удалось загрузить полный перечень; обновите страницу или отправьте запрос напрямую.' } as Record<string, string>)[lg] || 'The full list could not be loaded; please reload the page or send your enquiry directly.')
+      : (({ fa: 'فهرست کامل بارگیری نشد؛ همهٔ موارد در فهرست الفبایی پایین صفحه در دسترس است.', zh: '完整列表未能加载；全部条目见下方 A–Z 索引。', tr: 'Tam liste yüklenemedi; tüm kayıtlar aşağıdaki A–Z dizininde.', ru: 'Не удалось загрузить полный перечень; все позиции есть в указателе A–Z ниже.' } as Record<string, string>)[lg] || 'The full list could not be loaded; every entry is in the A–Z index below.');
     return fallback();
   }
 }
@@ -128,6 +139,13 @@ async function loadCatalogueRows(catalogue: HTMLElement): Promise<CatRow[]> {
 for (const catalogue of document.querySelectorAll<HTMLElement>('[data-catalogue]')) {
   let started = false;
   const start = () => { if (started) return; started = true; io?.disconnect(); void initCatalogue(catalogue); };
+  const preSelect = catalogue.querySelector<HTMLSelectElement>('[data-catalogue-filter-select]');
+  const preReset = catalogue.querySelector<HTMLButtonElement>('[data-catalogue-reset]');
+  (catalogue as HTMLElement & { setFilter?: (v: string) => void }).setFilter = (v: string) => {
+    if (preSelect) { preSelect.value = v; preSelect.dispatchEvent(new Event('change')); }
+    if (preReset) preReset.hidden = !v;
+    start();
+  };
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) start(); }, { rootMargin: '900px 0px' }) : null;
   if (io) io.observe(catalogue); else start();
   catalogue.querySelector('[data-catalogue-search]')?.addEventListener('focus', start, { once: true });
@@ -144,10 +162,11 @@ async function initCatalogue(catalogue: HTMLElement) {
   const i18n = JSON.parse(catalogue.dataset.i18n || '{}') as { inList?:string; matching?:string; none?:string; showing?:string };
   let matching = rows;
   let page = 0;
-  let statusFilter = '';
   const filters = Array.from(catalogue.querySelectorAll<HTMLButtonElement>('[data-catalogue-filter]'));
   const select = catalogue.querySelector<HTMLSelectElement>('[data-catalogue-filter-select]');
   const reset = catalogue.querySelector<HTMLButtonElement>('[data-catalogue-reset]');
+  let statusFilter = select?.value || '';
+  if (reset) reset.hidden = !statusFilter;
   const status = catalogue.querySelector<HTMLElement>('[data-catalogue-status]');
   const count = catalogue.querySelector<HTMLElement>('[data-filter-count]');
   const suffix = catalogue.querySelector<HTMLElement>('[data-count-suffix]');
