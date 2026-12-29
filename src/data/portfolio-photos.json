@@ -167,5 +167,10 @@
   "slug": "desmopressin-s",
   "source": "scene: owner 2026-12-16 (Pridesmo 120 mcg, Farmatek)",
   "brand": "Pridesmo"
+ },
+ "Betahistine dihydrochloride": {
+  "slug": "betahistine-s",
+  "source": "scene: owner 2026-12-30 (Vasoserc 8 mg, Abdi Ibrahim)",
+  "brand": "Vasoserc"
  }
 }
