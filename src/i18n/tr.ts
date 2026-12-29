@@ -125,6 +125,7 @@ export const tr: UI = {
       failed: 'Mesaj gönderilemedi. Lütfen yeniden deneyin veya contact@hanpars.com adresine e-posta gönderin.',
     },
     insights: {
+      guides: 'Güncel rehberler', archive: '2025 arşivi',
       title: 'Görüşler arşivi', category: 'Görüşler', action: 'Bir ihtiyacı görüşün',
       lede: 'Hanpars’ın 2025 boyunca yayımladığı ilaç pazarı, tedarik ve regülasyon üzerine yazılar. Güncel bir tavsiye olarak değil, bağlam olarak özgün tarihleriyle burada tutulmaktadır.',
       note: 'Bu yazılardaki rakamlar, öngörüler ve regülasyon atıfları yazıldıkları dönemi yansıtır ve güncellenmemiştir. Dayanmadan önce güncel kaynakları kontrol edin.',
