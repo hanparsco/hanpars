@@ -9,23 +9,23 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 102,
+   "count": 42,
    "sample": [
-    "/api/amino-acids (66) Amino acids API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/angiotensin (66) Angiotensin API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/aripiprazole-i (69) Aripiprazole i API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/aztreonam-alfa (69) Aztreonam alfa API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/cyanocobalamin (69) Cyanocobalamin API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/desogestrel-cn (69) Desogestrel cn API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/ethiodized-oil (69) Ethiodized oil API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/fluoxetine-hci (69) Fluoxetine hci API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/heparin-sodium (69) Heparin sodium API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/iron-dextran (67) Iron dextran API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/iron-sucrose (67) Iron sucrose API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/ivermectin-fur (69) Ivermectin fur API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/macrogol-3350 (68) Macrogol 3350 API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/mebendazole-a (68) Mebendazole a API | Manufacturers &amp; suppliers for Iran | Hanpars",
-    "/api/meclizine-hcl (68) MECLIZINE HCl API | Manufacturers &amp; suppliers for Iran | Hanpars"
+    "/fa/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye (79) مقایسهٔ مسیرهای ثبت دارو در اروپا، بریتانیا، اوراسیا، کشورهای خلیج فارس و ترکیه",
+    "/fa (67) هانیا پرسان دارو | واردات دارو، مواد اولیهٔ دارویی و امور رگولاتوری",
+    "/fdf/acetaminophen-chlorpheniramine-dextromethorphan-phenylephrine-ascorbic-acid (83) Acetaminophen / Chlorpheniramine / Dextromethorphan / Phenylephrine / Ascorbic Acid",
+    "/fdf/acetaminophen-chlorpheniramine-dextromethorphan-phenylephrine (67) Acetaminophen / Chlorpheniramine / Dextromethorphan / Phenylephrine",
+    "/fdf/allogeneic-cultured-keratinocytes-and-fibroblasts-in-bovine-collagen (68) Allogeneic Cultured Keratinocytes and Fibroblasts In Bovine Collagen",
+    "/fdf/beclomethasone-dipropionate-formoterol-fumarate-glycopyrronium (66) Beclomethasone Dipropionate / Formoterol Fumarate / Glycopyrronium",
+    "/fdf/betamethasone-la-betamethasone-as-disodium-phosphate-betamethasone-acetate (78) Betamethasone La (Betamethasone as Disodium Phosphate / Betamethasone Acetate)",
+    "/fdf/diphtheria-hemophilus-influenzae-b-pertussis-poliomyelitis-tetanus-hepatitis-b-vaccine (96) Diphtheria / Hemophilus Influenzae B / Pertussis / Poliomyelitis / Tetanus / Hepatitis B Vaccine",
+    "/fdf/diphtheria-toxoid-tetanus-toxoid-adsorbed-vaccine-dt-children (67) Diphtheria Toxoid / Tetanus Toxoid Adsorbed Vaccine (Dt) (Children)",
+    "/fdf/diphtheria-toxoid-tetanus-toxoid-adsorbed-vaccine-dt-infants-children (77) Diphtheria Toxoid / Tetanus Toxoid Adsorbed Vaccine (Dt) (Infants & Children)",
+    "/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influenzae-type-b-hepatitis-b-vaccine (100) Diphtheria Toxoid / Tetanus Toxoid / Pertussis / Haemophilus Influenzae Type B / Hepatitis B Vaccine",
+    "/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influenzae-type-b-vaccine (86) Diphtheria Toxoid / Tetanus Toxoid / Pertussis / Haemophilus Influenzae Type B Vaccine",
+    "/fdf/erythrocytes-red-blood-cell-leucocyte-reduced-and-washed-and-irradiated (74) Erythrocytes (Red Blood Cell, Leucocyte Reduced and Washed and Irradiated)",
+    "/fdf/human-allogenic-umbilical-cord-tissue-derived-mesenchymal-stromal-cells (71) Human Allogenic Umbilical Cord Tissue-derived Mesenchymal Stromal Cells",
+    "/fdf/lutetium-177lu-ethylenediamine-tetramethylene-phosphate-177lu-edtmp (71) Lutetium (177lu) Ethylenediamine Tetramethylene Phosphate (177lu-edtmp)"
    ]
   },
   {
@@ -121,14 +121,8 @@
   },
   {
    "name": "heavy pages (> 600 KB)",
-   "count": 5,
-   "sample": [
-    "/excipient (797 KB)",
-    "/fa/excipient (909 KB)",
-    "/ru/excipient (946 KB)",
-    "/tr/excipient (933 KB)",
-    "/zh/excipient (832 KB)"
-   ]
+   "count": 0,
+   "sample": []
   }
  ],
  "gate": [
@@ -193,5 +187,5 @@
    "sample": []
   }
  ],
- "sha": "dc8e3fe3d83020c32696474b62fab73d516c8f19"
+ "sha": "70821db8fc69a8822b03982a73b9d74c8097524c"
 }
