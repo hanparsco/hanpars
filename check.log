@@ -1,8 +1,13 @@
 $ astro check
-15:06:19 [content] Syncing content
-15:06:19 [content] Synced content
-15:06:19 [types] Generated 92ms
-15:06:19 [check] Getting diagnostics for Astro files in /home/runner/work/hanpars/hanpars...
+08:15:37 [content] Syncing content
+08:15:37 [content] Synced content
+08:15:37 [types] Generated 83ms
+08:15:37 [check] Getting diagnostics for Astro files in /home/runner/work/hanpars/hanpars...
+[96mscripts/check-catalog-resolver.mjs[0m:[93m139[0m:[93m24[0m - [93mwarning[0m[90m ts(6133): [0m'entry' is declared but its value is never read.
+
+[7m139[0m const productRecord = (entry, record) => record.own ? { slug: record.slug, label: record.title } : { slug: record.slug, label: record.title, en: true };
+[7m   [0m [93m                       ~~~~~[0m
+
 [96mscripts/seo-audit.mjs[0m:[93m39[0m:[93m57[0m - [93mwarning[0m[90m ts(6133): [0m't' is declared but its value is never read.
 
 [7m39[0m     issue('duplicate descriptions', [...descs].filter(([t, l]) => l.length > 1).map(([t, l]) => `${l.length}× ${t.slice(0, 80)} :: ${l.slice(0, 3).join(', ')}`)),
@@ -22,9 +27,9 @@ $ astro check
 [7m13[0m const N = ALTS.length;
 [7m  [0m [93m      ~[0m
 
-[96msrc/components/Home.astro[0m:[93m119[0m:[93m75[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+[96msrc/components/Home.astro[0m:[93m121[0m:[93m75[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
 
-[7m119[0m     {todayNews.length > 0 && <div class="news-grid">{todayNews.map((item, i) => <NewsCard item={item} eager={false} fa={lang === 'fa'}/>)}</div>}
+[7m121[0m     {todayNews.length > 0 && <div class="news-grid">{todayNews.map((item, i) => <NewsCard item={item} eager={false} fa={lang === 'fa'}/>)}</div>}
 [7m   [0m [93m                                                                          ~[0m
 
 [96msrc/components/Imports2026.astro[0m:[93m87[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'grads' is declared but its value is never read.
@@ -32,25 +37,15 @@ $ astro check
 [7m87[0m const grads = Object.entries(COL).map(([k, c]) => ({ id: `imp-g-${k}`, hi: mix(c, '#ffffff', .62), mid: c, lo: mix(c, '#000000', .38) }));
 [7m  [0m [93m      ~~~~~[0m
 
-[96msrc/components/MoleculePage.astro[0m:[93m20[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'title' is declared but its value is never read.
+[96msrc/components/MoleculePage.astro[0m:[93m22[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'title' is declared but its value is never read.
 
-[7m20[0m const title = mol.name.replace(/\bHCl\b/g, 'HCl');
+[7m22[0m const title = mol.name.replace(/\bHCl\b/g, 'HCl');
 [7m  [0m [93m      ~~~~~[0m
 
 [96msrc/components/NewsPage.astro[0m:[93m18[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'fmt' is declared but its value is never read.
 
 [7m18[0m const fmt = (d: string) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString(dateLocale(lang), { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' }) : '';
 [7m  [0m [93m      ~~~[0m
-
-[96msrc/components/ProductPage.astro[0m:[93m41[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'routeLabel' is declared but its value is never read.
-
-[7m41[0m const routeLabel = p.route ? prettyName(p.route) : '';
-[7m  [0m [93m      ~~~~~~~~~~[0m
-
-[96msrc/components/RegulatoryPage.astro[0m:[93m135[0m:[93m222[0m - [91merror[0m[90m ts(2532): [0mObject is possibly 'undefined'.
-
-[7m135[0m   <ul class="ra-svc-links" aria-label={raUi[wl].servicesTitle}>{raServices.map(sv => <li><a href={L(`/regulatory-affairs/${sv.slug}`)}><span class="ra-ico" aria-hidden="true"><Icon name={sv.icon} size={20}/></span><span>{sv.t[wl].nav}</span><Icon name="arrow" size={16} class="ra-svc-arrow"/></a></li>)}</ul>
-[7m   [0m [91m                                                                                                                                                                                                                             ~~~~~~~~[0m
 
 [96msrc/components/WeChatDialog.astro[0m:[93m4[0m:[93m20[0m - [93mwarning[0m[90m ts(6133): [0m'wechatLink' is declared but its value is never read.
 
@@ -66,23 +61,19 @@ $ astro check
 [7m54[0m   return s.toLowerCase().replace(/(^|[\s(/])([a-z])/g, (m, a, b) => a + b.toUpperCase())
 [7m  [0m [93m                                                        ~[0m
 
-[96msrc/data/ra-countries.ts[0m:[93m319[0m:[93m2[0m - [91merror[0m[90m ts(1005): [0m',' expected.
+[96msrc/data/seo-schema.ts[0m:[93m55[0m:[93m29[0m - [93mwarning[0m[90m ts(6133): [0m'slug' is declared but its value is never read.
 
-[7m319[0m  ru: (ruSite as Record<string, any>)['ra-countries:raRegHub'],   // Russian (8 Dec 2026): from site.ru.json
-[7m   [0m [91m ~~[0m
-
-[96msrc/data/seo-schema.ts[0m:[93m139[0m:[93m54[0m - [93mwarning[0m[90m ts(6133): [0m'entry' is declared but its value is never read.
-
-[7m139[0m function localizedDuplicate(lang: Lang, key: string, entry: { name: string; code: string }): boolean {
-[7m   [0m [93m                                                     ~~~~~[0m
-[96msrc/data/seo-schema.ts[0m:[93m83[0m:[93m29[0m - [93mwarning[0m[90m ts(6133): [0m'slug' is declared but its value is never read.
-
-[7m83[0m export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) {
+[7m55[0m export function moleculeSeo(slug: string, mol: any, lang: Lang, faDesc: string) {
 [7m  [0m [93m                            ~~~~[0m
 
-Result (131 files): 
-- 2 errors
+[96msrc/i18n/tr.ts[0m:[93m127[0m:[93m5[0m - [91merror[0m[90m ts(2739): [0mType '{ title: string; category: string; action: string; lede: string; note: string; count: (n: number) => string; search: string; empty: string; articleCategory: string; published: (d: string, c: string) => string; ... 6 more ...; newsLink: string; }' is missing the following properties from type '{ title: string; category: string; action: string; lede: string; guides: string; archive: string; note: string; count: (n: number) => string; search: string; empty: string; articleCategory: string; published: (d: string, c: string) => string; ... 6 more ...; newsLink: string; }': guides, archive
+
+[7m127[0m     insights: {
+[7m   [0m [91m    ~~~~~~~~[0m
+
+Result (151 files): 
+- 1 error
 - 0 warnings
-- 14 hints
+- 13 hints
 
 [ELIFECYCLE] Command failed with exit code 1.
