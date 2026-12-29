@@ -30,7 +30,7 @@ export const zh: UI = {
     ] },
     { label: '资讯', items: [
       { label: '今日医药资讯', href: '/news', note: '来自中文医药媒体，每 4 小时更新' },
-      { label: '文章存档', href: '/blog-1', note: '2025 年发表的文章' },
+      { label: '指南与文章', href: '/blog-1', note: '注册、进口与资料准备指南' },
     ] },
   ],
   footer: {
@@ -126,11 +126,11 @@ export const zh: UI = {
     failed: '消息发送失败。请重试，或发送邮件至 contact@hanpars.com。',
   },
   insights: {
-    title: '文章存档', category: '资讯', action: '联系我们',
-    lede: '汉帕斯 2025 年发布的医药市场、采购和法规文章，保留原发布日期，仅供参考。',
+    title: '指南与文章', category: '资讯', action: '联系我们',
+    lede: '药品与原料药出口伊朗的注册、进口和供货指南，以及注册资料和 GMP 检查准备要点，由汉帕斯注册团队撰写。', guides: '最新指南', archive: '2025 年存档文章',
     note: '文中的数据、预测和法规引用反映撰写时的情况，未作更新，引用前请核对最新来源。',
-    count: (n: number) => `${n} 篇存档文章`, search: '按主题搜索', empty: '没有符合该主题的文章。',
-    articleCategory: '文章存档', published: (d: string, c: string) => `发布于 ${d}，分类：${c}。`, back: '返回存档',
+    count: (n: number) => `共 ${n} 篇`, search: '按主题搜索', empty: '没有符合该主题的文章。',
+    articleCategory: '指南与文章', published: (d: string, c: string) => `发布于 ${d}，分类：${c}。`, back: '全部指南与文章',
     articleNote: '本文保留原发布日期和评论。文中的市场数据、预测和法规引用反映撰写时的情况，未经重新核实。',
     all: '全部存档文章', next: '下一篇：', ctaTitle: '结合贵公司产品进一步沟通',
     englishOnly: '存档文章仅提供英文版。', newsLink: '最新资讯请查看今日医药资讯。',

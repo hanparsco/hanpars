@@ -8,6 +8,7 @@ const L = (p: string) => localePath(p, lang);
 const num = (i: number) => String(i + 1).padStart(2, '0');
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const factIcons = ['clock', 'file', 'box', 'shield', 'capsule', 'globe'];
+import GuideLinks from './GuideLinks.astro';
 ---
 <section class="section gd-quick-sec">
   <div class="container">
@@ -64,6 +65,7 @@ const factIcons = ['clock', 'file', 'box', 'shield', 'capsule', 'globe'];
   </div>
   <div class="container gd-sources"><strong>{c.sourcesTitle}</strong><ul>{c.sources.map(s => <li>{s.url.startsWith('/') ? <a class="text-link" href={L(s.url)}>{s.label}</a> : <a class="text-link" href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>}</li>)}</ul></div>
 </section>
+<GuideLinks/>
 <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
 
 <style>

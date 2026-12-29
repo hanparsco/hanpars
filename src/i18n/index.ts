@@ -77,7 +77,7 @@ const base = {
       ] },
       { label: 'Insights', items: [
         { label: 'Pharma news today', href: '/news', note: 'Daily global and China pharma briefing' },
-        { label: 'Insights archive', href: '/blog-1', note: 'Published guides and 2025 archive' },
+        { label: 'Guides and insights', href: '/blog-1', note: 'Published guides and 2025 archive' },
       ] },
     ],
     footer: {
@@ -173,13 +173,13 @@ const base = {
       failed: 'Message could not be sent. Please try again or email contact@hanpars.com.',
     },
     insights: {
-      title: 'Insights archive', category: 'Insights', action: 'Discuss a requirement',
-      lede: 'Practical regulatory guides alongside our 2025 pharmaceutical market archive. Archived articles retain their original dates for context rather than current advice.',
+      title: 'Guides and insights', category: 'Insights', action: 'Discuss a requirement',
+      lede: 'Practical regulatory guides alongside our 2025 pharmaceutical market archive. Archived articles retain their original dates for context rather than current advice.', guides: 'Current guides', archive: 'Archive 2025',
       note: 'Figures, forecasts and regulatory references in archived articles reflect their publication date and have not been updated. Verify current sources before relying on them.',
-      count: (n: number) => `${n} archived articles`, search: 'Search by topic', empty: 'No articles match that topic.',
-      articleCategory: 'Insights archive', published: (d: string, c: string) => `Published ${d} in ${c}.`, back: 'Back to the archive',
+      count: (n: number) => `${n} articles`, search: 'Search by topic', empty: 'No articles match that topic.',
+      articleCategory: 'Insights', published: (d: string, c: string) => `Published ${d} in ${c}.`, back: 'All guides and articles',
       articleNote: 'Retained with its original date and commentary. Market figures, forecasts and regulatory references reflect the time of writing.',
-      all: 'All archived articles', next: 'Next:', ctaTitle: 'Discuss your product with our team.',
+      all: 'All guides and articles', next: 'Next:', ctaTitle: 'Discuss your product with our team.',
       englishOnly: 'Archive articles are published in English.', newsLink: 'For daily headlines, see Pharma news today.',
     },
     standard: {

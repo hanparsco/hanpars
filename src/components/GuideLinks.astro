@@ -1,0 +1,21 @@
+---
+/** Current guides for manufacturers, linked from the home, partners and export pages (en, zh, ru: the languages foreign manufacturers read). */
+import InsightRow from './InsightCard.astro';
+import articles from '../data/articles.json';
+import { langFromPath, localePath } from '../i18n';
+interface Props { except?: string }
+const lang = langFromPath(Astro.url.pathname);
+const REG = 'how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers', SHORT = 'emergency-import-of-medicines-into-iran-how-the-shortage-route-works',
+  GMP = 'gmp-evidence-iran-accepts-from-foreign-manufacturing-sites', CERT = 'china-export-certificate-for-medicines-2026-rules-and-iran-registration', EAEU = 'exporting-medicines-from-russia-and-the-eaeu-to-iran';
+const pick: Record<string, { title: string; all: string; slugs: string[] }> = {
+  en: { title: 'Guides for manufacturers', all: 'All guides', slugs: [REG, SHORT, GMP, EAEU] },
+  zh: { title: '药企出口伊朗指南', all: '全部指南', slugs: [CERT, GMP, SHORT, REG] },
+  ru: { title: 'Руководства для производителей', all: 'Все руководства', slugs: [EAEU, REG, SHORT, GMP] },
+};
+const g = pick[lang];
+const list = g ? g.slugs.filter(s => s !== Astro.props.except).map(s => articles.find(a => a.slug === s)!).filter(Boolean) : [];
+---
+{g && <section class="section guide-links"><div class="container">
+  <div class="section-head"><h2>{g.title}</h2><a class="text-link" href={localePath('/blog-1', lang)}>{g.all}</a></div>
+  <div class="insight-grid">{list.map(article => <div><InsightRow article={article}/></div>)}</div>
+</div></section>}

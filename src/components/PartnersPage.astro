@@ -24,6 +24,7 @@ const links = ({
 } as const)[lang];
 const whyIcons = ['shield', 'file', 'check', 'box', 'layers', 'globe'];
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+import GuideLinks from './GuideLinks.astro';
 ---
 <section class="section pt-intro">
   <div class="container pt-intro-grid">
@@ -86,6 +87,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
     <div class="pt-cta-actions"><a class="button button-navy" href={L('/contact-us-1?type=regulatory')}>{c.cta}<Icon name="arrow" size={17} class="pt-arrow" /></a>{links.slice(2).map(([h, l]) => <a class="text-link" href={L(h)}>{l}</a>)}</div>
   </div>
 </section>
+<GuideLinks/>
 <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
 
 <style>
