@@ -1,6 +1,6 @@
 {
- "pages": 5483,
- "indexable": 5005,
+ "pages": 5478,
+ "indexable": 5000,
  "issues": [
   {
    "name": "title missing",
@@ -9,9 +9,8 @@
   },
   {
    "name": "title > 65 chars",
-   "count": 42,
+   "count": 39,
    "sample": [
-    "/fa/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye (79) مقایسهٔ مسیرهای ثبت دارو در اروپا، بریتانیا، اوراسیا، کشورهای خلیج فارس و ترکیه",
     "/fa (67) هانیا پرسان دارو | واردات دارو، مواد اولیهٔ دارویی و امور رگولاتوری",
     "/fdf/acetaminophen-chlorpheniramine-dextromethorphan-phenylephrine-ascorbic-acid (83) Acetaminophen / Chlorpheniramine / Dextromethorphan / Phenylephrine / Ascorbic Acid",
     "/fdf/acetaminophen-chlorpheniramine-dextromethorphan-phenylephrine (67) Acetaminophen / Chlorpheniramine / Dextromethorphan / Phenylephrine",
@@ -25,7 +24,8 @@
     "/fdf/diphtheria-toxoid-tetanus-toxoid-pertussis-haemophilus-influenzae-type-b-vaccine (86) Diphtheria Toxoid / Tetanus Toxoid / Pertussis / Haemophilus Influenzae Type B Vaccine",
     "/fdf/erythrocytes-red-blood-cell-leucocyte-reduced-and-washed-and-irradiated (74) Erythrocytes (Red Blood Cell, Leucocyte Reduced and Washed and Irradiated)",
     "/fdf/human-allogenic-umbilical-cord-tissue-derived-mesenchymal-stromal-cells (71) Human Allogenic Umbilical Cord Tissue-derived Mesenchymal Stromal Cells",
-    "/fdf/lutetium-177lu-ethylenediamine-tetramethylene-phosphate-177lu-edtmp (71) Lutetium (177lu) Ethylenediamine Tetramethylene Phosphate (177lu-edtmp)"
+    "/fdf/lutetium-177lu-ethylenediamine-tetramethylene-phosphate-177lu-edtmp (71) Lutetium (177lu) Ethylenediamine Tetramethylene Phosphate (177lu-edtmp)",
+    "/fdf/lutetium-177lu-prostate-specific-membrane-antigen-617-177lu-psma617 (71) Lutetium (177lu) Prostate Specific Membrane Antigen 617 (177lu-psma617)"
    ]
   },
   {
@@ -60,7 +60,7 @@
   },
   {
    "name": "description < 70 chars",
-   "count": 24,
+   "count": 23,
    "sample": [
     "/zh/about-us 关于汉帕斯（汉尼亚帕尔桑药业有限公司）：德黑兰的持牌药品进口企业，为伊朗采购、进口并注册原料药、药用辅料和制剂。",
     "/zh/api 检索汉帕斯收录 1,582 种物质的原料药参考品种目录，并按质量标准和目标市场提交询盘。",
@@ -71,12 +71,12 @@
     "/zh/fdf 浏览汉帕斯经 IFDA 注册的医院用药和专科用药产品组合，以及收录 3,885 种制剂的参考清单，并提交询盘。",
     "/zh/import-activity 汉帕斯 2026 年进口动态：逾 3,700 万欧元、超过 1.18 亿单位药品，涵盖 34 种分子，货源来自土耳其、中国和英国。",
     "/zh/insights/biosimilar-comparability-what-agencies-expect-in-the-dossier 生物类似药凭借与参比产品的可比性获批。分析研究需要证明什么、仍需多少临床数据，以及资料通常在哪些方面受到质疑。",
-    "/zh/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye 在经常一起规划的五个市场中，谁可以申请、有哪些程序、审评需要多长时间。",
     "/zh/insights/emergency-import-of-medicines-into-iran-how-the-shortage-route-works 伊朗允许持牌进口商在完成正式注册之前进口市场短缺的药品。谁可以进口、生产企业需提供哪些文件、许可有效期多长。",
     "/zh/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for 伊朗制剂产业规模大，原料药大部分依赖进口。买方下单前查看哪些内容、哪些文件决定成交，以及进口如何进行。",
     "/zh/insights/how-to-answer-a-deficiency-letter-from-a-regulatory-agency 收到问题清单或缺陷信是审评的正常环节。如何对问题分类、判断哪些需要新数据，并撰写审评员能一次关闭的答复。",
     "/zh/insights/impd-vs-ctd-quality-requirements-side-by-side 临床试验 IMPD 的质量部分与上市许可资料的模块 3 采用相同标题，但所要求的深度不同。两者要求的并列对照。",
-    "/zh/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist 权威机构颁发的 GMP 证书往往是进入新市场注册的前提。检查员最先关注什么、如何开展模拟检查，以及最常见的缺陷项。"
+    "/zh/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist 权威机构颁发的 GMP 证书往往是进入新市场注册的前提。检查员最先关注什么、如何开展模拟检查，以及最常见的缺陷项。",
+    "/zh/markets 汉帕斯在伊朗供应并注册药品，从中国、印度、土耳其和欧洲的生产企业采购。了解询盘应包含的内容。"
    ]
   },
   {
@@ -187,5 +187,5 @@
    "sample": []
   }
  ],
- "sha": "654b7c44423134a4d811aa966fea805fcf878926"
+ "sha": "afb812b270a537f447c97377ec2d7f0fc778eeba"
 }
