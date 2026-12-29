@@ -1,23 +1,22 @@
 {
  "lang": "ru",
- "pages": 152,
+ "pages": 156,
  "issues": {
   "title not in target language": {
-   "count": 22,
+   "count": 21,
    "sample": [
     "/ru/insights/2030-vision-the-future-of-china-s-api-industry :: 2030 Vision: The Future of China&#39;s API Industry | Hanpars",
     "/ru/insights/beyond-generics-china-s-strategic-pivot-to-high-value-api-production :: Beyond Generics: China&#39;s Strategic Pivot to High-Value API Production",
     "/ru/insights/biological-revolution-china-s-emerging-leadership-in-biologic-apis :: Biological Revolution: China&#39;s Emerging Leadership in Biologic APIs",
     "/ru/insights/capital-influx-major-investments-reshaping-china-s-api-manufacturing-capabilities :: Capital Influx: Major Investments Reshaping China&#39;s API Manufacturing Capabilities",
     "/ru/insights/china-as-an-innovator-in-finished-dosage-formulations-from-generics-to-cutting-edge-therapies :: China as an Innovator in Finished Dosage Formulations: From Generics to Cutting-Edge Therapies",
+    "/ru/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration :: China’s 2026 export certificate for medicines and registration in Iran",
     "/ru/insights/china-s-api-market-in-2025-a-15-97-billion-industry-poised-for-growth :: China&#39;s API Market in 2025: A $15.97 Billion Industry Poised for Growth",
     "/ru/insights/chinese-finished-dosage-formulations-going-global-export-growth-and-international-impact :: Chinese Finished Dosage Formulations Going Global: Export Growth and International Impact",
     "/ru/insights/cooperation-competition-china-s-api-industry-on-the-world-stage :: Cooperation &amp; Competition: China&#39;s API Industry on the World Stage",
     "/ru/insights/digital-transformation-how-ai-is-revolutionizing-api-development-in-china :: Digital Transformation: How AI Is Revolutionising API Development in China",
     "/ru/insights/disease-demographics-how-china-s-health-challenges-drive-api-innovation :: Disease Demographics: How China&#39;s Health Challenges Drive API Innovation",
-    "/ru/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for :: Exporting APIs to Iran: what Iranian manufacturers ask their suppliers for",
     "/ru/insights/global-impact-of-chinese-api-exports-and-supply-chain-dynamics :: Global Impact of Chinese API Exports and Supply Chain Dynamics",
-    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers :: How to register a medicine in Iran: a practical guide for foreign manufacturers",
     "/ru/insights/key-trends-in-china-s-api-market-for-2025-2026 :: Key Trends in China&#39;s API Market for 2025–2026 | Hanpars",
     "/ru/insights/key-trends-shaping-china-s-finished-dosage-formulation-market-in-2025-2026 :: Key Trends Shaping China&#39;s Finished Dosage Formulation Market in 2025–2026",
     "/ru/insights/leading-api-manufacturers-in-china-profiles-and-innovations :: Leading API Manufacturers in China: Profiles and Innovations",
@@ -30,21 +29,20 @@
    ]
   },
   "description not in target language": {
-   "count": 22,
+   "count": 21,
    "sample": [
     "/ru/insights/2030-vision-the-future-of-china-s-api-industry :: As we look toward 2030, China's Active Pharmaceutical Ingredient (API) industry stands at an inflect",
     "/ru/insights/beyond-generics-china-s-strategic-pivot-to-high-value-api-production :: The landscape of China's Active Pharmaceutical Ingredient (API) industry is undergoing a profound tr",
     "/ru/insights/biological-revolution-china-s-emerging-leadership-in-biologic-apis :: China's biopharmaceutical sector is undergoing a remarkable transformation, with rapid advances in b",
     "/ru/insights/capital-influx-major-investments-reshaping-china-s-api-manufacturing-capabilities :: The Chinese API manufacturing sector is experiencing an unprecedented wave of capital investment, fu",
     "/ru/insights/china-as-an-innovator-in-finished-dosage-formulations-from-generics-to-cutting-edge-therapies :: Chinese firms are driving finished dosage form innovation in biosimilars, complex generics, and nove",
+    "/ru/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration :: From 1 January 2026 China issues its export certificate for medicines under new rules: three-year va",
     "/ru/insights/china-s-api-market-in-2025-a-15-97-billion-industry-poised-for-growth :: China's Active Pharmaceutical Ingredient (API) market stands as a cornerstone of drug manufacturing ",
     "/ru/insights/chinese-finished-dosage-formulations-going-global-export-growth-and-international-impact :: Chinese finished dosage form manufacturers are expanding exports, gaining global share through quali",
     "/ru/insights/cooperation-competition-china-s-api-industry-on-the-world-stage :: The global Active Pharmaceutical Ingredient (API) landscape is characterised by a complex interplay ",
     "/ru/insights/digital-transformation-how-ai-is-revolutionizing-api-development-in-china :: China's Active Pharmaceutical Ingredient (API) industry is experiencing a profound digital transform",
     "/ru/insights/disease-demographics-how-china-s-health-challenges-drive-api-innovation :: China's evolving disease burden is creating a powerful domestic driver for pharmaceutical innovation",
-    "/ru/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for :: Iran’s domestic pharmaceutical industry imports most of its active ingredients. What technical buyer",
     "/ru/insights/global-impact-of-chinese-api-exports-and-supply-chain-dynamics :: Chinese APIs power 30-40% of global generics, with exports rising amid quality improvements...",
-    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers :: Foreign medicines enter Iran through an IFDA-licensed importer that registers, imports and maintains",
     "/ru/insights/key-trends-in-china-s-api-market-for-2025-2026 :: China's API sector grows with focus on sustainability, complex molecules, and regulatory alignment..",
     "/ru/insights/key-trends-shaping-china-s-finished-dosage-formulation-market-in-2025-2026 :: China's finished dosage form sector evolves rapidly with a shift towards high-value, complex formula",
     "/ru/insights/leading-api-manufacturers-in-china-profiles-and-innovations :: Profiling top Chinese API producers like Zhejiang Huahai, CSPC Pharma, and their cutting-edge advanc",
@@ -57,25 +55,25 @@
    ]
   },
   "link leaves the language": {
-   "count": 12,
+   "count": 7,
    "sample": [
     "/ru/insights/biosimilar-comparability-what-agencies-expect-in-the-dossier -> /regulatory-affairs/development-strategy",
+    "/ru/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration -> /china-to-iran",
     "/ru/insights/drug-registration-routes-compared-eu-uk-eaeu-gcc-turkiye -> /regulatory-affairs/drug-registration",
-    "/ru/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for -> /api",
-    "/ru/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for -> /china-to-iran",
     "/ru/insights/how-to-answer-a-deficiency-letter-from-a-regulatory-agency -> /regulatory-affairs/dossier-review-deficiency-response",
-    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /fdf-cdmo",
-    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /china-to-iran",
-    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /partners",
-    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /regulatory-affairs",
     "/ru/insights/ich-m4q-r2-what-changes-from-m4q-r1 -> /regulatory-affairs/ctd-dossier-impd",
     "/ru/insights/impd-vs-ctd-quality-requirements-side-by-side -> /regulatory-affairs/ctd-dossier-impd",
     "/ru/insights/preparing-for-an-eu-gmp-or-pic-s-inspection-mock-inspection-checklist -> /regulatory-affairs/gmp-inspection-readiness"
    ]
   },
   "hreflang set incomplete": {
-   "count": 1,
+   "count": 6,
    "sample": [
+    "/ru/insights/emergency-import-of-medicines-into-iran-how-the-shortage-route-works (4)",
+    "/ru/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for (4)",
+    "/ru/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran (3)",
+    "/ru/insights/gmp-evidence-iran-accepts-from-foreign-manufacturing-sites (4)",
+    "/ru/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers (4)",
     "/ru/partners (5)"
    ]
   }

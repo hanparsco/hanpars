@@ -1,9 +1,9 @@
 {
  "lang": "tr",
- "pages": 152,
+ "pages": 156,
  "issues": {
   "description not in target language": {
-   "count": 46,
+   "count": 50,
    "sample": [
     "/tr/api/a-z/a :: Etkin maddeler, harf A",
     "/tr/api/a-z/b :: Etkin maddeler, harf B",
@@ -34,21 +34,21 @@
     "/tr/insights/biological-revolution-china-s-emerging-leadership-in-biologic-apis :: China's biopharmaceutical sector is undergoing a remarkable transformation, with rapid advances in b",
     "/tr/insights/capital-influx-major-investments-reshaping-china-s-api-manufacturing-capabilities :: The Chinese API manufacturing sector is experiencing an unprecedented wave of capital investment, fu",
     "/tr/insights/china-as-an-innovator-in-finished-dosage-formulations-from-generics-to-cutting-edge-therapies :: Chinese firms are driving finished dosage form innovation in biosimilars, complex generics, and nove",
+    "/tr/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration :: From 1 January 2026 China issues its export certificate for medicines under new rules: three-year va",
     "/tr/insights/china-s-api-market-in-2025-a-15-97-billion-industry-poised-for-growth :: China's Active Pharmaceutical Ingredient (API) market stands as a cornerstone of drug manufacturing ",
     "/tr/insights/chinese-finished-dosage-formulations-going-global-export-growth-and-international-impact :: Chinese finished dosage form manufacturers are expanding exports, gaining global share through quali",
     "/tr/insights/cooperation-competition-china-s-api-industry-on-the-world-stage :: The global Active Pharmaceutical Ingredient (API) landscape is characterised by a complex interplay ",
     "/tr/insights/digital-transformation-how-ai-is-revolutionizing-api-development-in-china :: China's Active Pharmaceutical Ingredient (API) industry is experiencing a profound digital transform",
     "/tr/insights/disease-demographics-how-china-s-health-challenges-drive-api-innovation :: China's evolving disease burden is creating a powerful domestic driver for pharmaceutical innovation",
+    "/tr/insights/emergency-import-of-medicines-into-iran-how-the-shortage-route-works :: Iran lets licensed importers bring in a medicine that is short on the market before full registratio",
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for :: Iran’s domestic pharmaceutical industry imports most of its active ingredients. What technical buyer",
+    "/tr/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran :: The EAEU–Iran free trade agreement has applied since 15 May 2025. What it changes for manufacturers ",
     "/tr/insights/global-impact-of-chinese-api-exports-and-supply-chain-dynamics :: Chinese APIs power 30-40% of global generics, with exports rising amid quality improvements...",
-    "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers :: Foreign medicines enter Iran through an IFDA-licensed importer that registers, imports and maintains",
-    "/tr/insights/key-trends-in-china-s-api-market-for-2025-2026 :: China's API sector grows with focus on sustainability, complex molecules, and regulatory alignment..",
-    "/tr/insights/key-trends-shaping-china-s-finished-dosage-formulation-market-in-2025-2026 :: China's finished dosage form sector evolves rapidly with a shift towards high-value, complex formula",
-    "/tr/insights/leading-api-manufacturers-in-china-profiles-and-innovations :: Profiling top Chinese API producers like Zhejiang Huahai, CSPC Pharma, and their cutting-edge advanc"
+    "/tr/insights/gmp-evidence-iran-accepts-from-foreign-manufacturing-sites :: In October 2026 Iran’s regulator opened temporary alternatives to an on-site inspection of foreign p"
    ]
   },
   "title not in target language": {
-   "count": 23,
+   "count": 27,
    "sample": [
     "/tr/api :: Etkin maddeler (API) | Hanpars",
     "/tr/insights/2030-vision-the-future-of-china-s-api-industry :: 2030 Vision: The Future of China&#39;s API Industry | Hanpars",
@@ -56,13 +56,17 @@
     "/tr/insights/biological-revolution-china-s-emerging-leadership-in-biologic-apis :: Biological Revolution: China&#39;s Emerging Leadership in Biologic APIs",
     "/tr/insights/capital-influx-major-investments-reshaping-china-s-api-manufacturing-capabilities :: Capital Influx: Major Investments Reshaping China&#39;s API Manufacturing Capabilities",
     "/tr/insights/china-as-an-innovator-in-finished-dosage-formulations-from-generics-to-cutting-edge-therapies :: China as an Innovator in Finished Dosage Formulations: From Generics to Cutting-Edge Therapies",
+    "/tr/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration :: China’s 2026 export certificate for medicines and registration in Iran",
     "/tr/insights/china-s-api-market-in-2025-a-15-97-billion-industry-poised-for-growth :: China&#39;s API Market in 2025: A $15.97 Billion Industry Poised for Growth",
     "/tr/insights/chinese-finished-dosage-formulations-going-global-export-growth-and-international-impact :: Chinese Finished Dosage Formulations Going Global: Export Growth and International Impact",
     "/tr/insights/cooperation-competition-china-s-api-industry-on-the-world-stage :: Cooperation &amp; Competition: China&#39;s API Industry on the World Stage",
     "/tr/insights/digital-transformation-how-ai-is-revolutionizing-api-development-in-china :: Digital Transformation: How AI Is Revolutionising API Development in China",
     "/tr/insights/disease-demographics-how-china-s-health-challenges-drive-api-innovation :: Disease Demographics: How China&#39;s Health Challenges Drive API Innovation",
+    "/tr/insights/emergency-import-of-medicines-into-iran-how-the-shortage-route-works :: Emergency import of medicines into Iran: how the shortage route works",
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for :: Exporting APIs to Iran: what Iranian manufacturers ask their suppliers for",
+    "/tr/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran :: Exporting medicines from Russia and the EAEU to Iran: tariffs, registration",
     "/tr/insights/global-impact-of-chinese-api-exports-and-supply-chain-dynamics :: Global Impact of Chinese API Exports and Supply Chain Dynamics",
+    "/tr/insights/gmp-evidence-iran-accepts-from-foreign-manufacturing-sites :: Which GMP evidence does Iran accept from foreign plants? (2026 rules)",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers :: How to register a medicine in Iran: a practical guide for foreign manufacturers",
     "/tr/insights/key-trends-in-china-s-api-market-for-2025-2026 :: Key Trends in China&#39;s API Market for 2025–2026 | Hanpars",
     "/tr/insights/key-trends-shaping-china-s-finished-dosage-formulation-market-in-2025-2026 :: Key Trends Shaping China&#39;s Finished Dosage Formulation Market in 2025–2026",
@@ -76,10 +80,15 @@
    ]
   },
   "link leaves the language": {
-   "count": 6,
+   "count": 11,
    "sample": [
+    "/tr/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration -> /china-to-iran",
+    "/tr/insights/emergency-import-of-medicines-into-iran-how-the-shortage-route-works -> /partners",
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for -> /api",
     "/tr/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for -> /china-to-iran",
+    "/tr/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran -> /fdf-cdmo",
+    "/tr/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran -> /partners",
+    "/tr/insights/gmp-evidence-iran-accepts-from-foreign-manufacturing-sites -> /partners",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /fdf-cdmo",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /china-to-iran",
     "/tr/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers -> /partners",
@@ -96,8 +105,8 @@
  "englishLines": {
   "distinct": 1469,
   "top": [
-   "305× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
-   "152× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
+   "313× Etkin maddeler (API) :: /tr/about-us, /tr/about-us, /tr/api/a-z/a",
+   "156× 1.582 maddelik referans yelpazesi :: /tr/about-us, /tr/api/a-z/a, /tr/api/a-z/b",
    "27× Seyreltici / dolgu maddesi :: /tr/excipient, /tr/excipient, /tr/excipient",
    "24× Etkin maddeler · A–Z dizini :: /tr/api/a-z/a, /tr/api/a-z/b, /tr/api/a-z/c",
    "12× Film kaplama sistemi :: /tr/excipient, /tr/excipient, /tr/excipient",

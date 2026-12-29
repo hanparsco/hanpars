@@ -1,14 +1,36 @@
 {
  "lang": "zh",
- "pages": 1735,
+ "pages": 1739,
  "issues": {
   "hreflang set incomplete": {
-   "count": 4,
+   "count": 7,
    "sample": [
     "/zh/china-to-iran (3)",
-    "/zh/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for (3)",
-    "/zh/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers (3)",
+    "/zh/insights/china-export-certificate-for-medicines-2026-rules-and-iran-registration (3)",
+    "/zh/insights/emergency-import-of-medicines-into-iran-how-the-shortage-route-works (4)",
+    "/zh/insights/exporting-apis-to-iran-what-iranian-manufacturers-ask-suppliers-for (4)",
+    "/zh/insights/gmp-evidence-iran-accepts-from-foreign-manufacturing-sites (4)",
+    "/zh/insights/how-to-register-a-medicine-in-iran-guide-for-foreign-manufacturers (4)",
     "/zh/partners (5)"
+   ]
+  },
+  "title not in target language": {
+   "count": 1,
+   "sample": [
+    "/zh/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran :: Exporting medicines from Russia and the EAEU to Iran: tariffs, registration"
+   ]
+  },
+  "description not in target language": {
+   "count": 1,
+   "sample": [
+    "/zh/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran :: The EAEU–Iran free trade agreement has applied since 15 May 2025. What it changes for manufacturers "
+   ]
+  },
+  "link leaves the language": {
+   "count": 2,
+   "sample": [
+    "/zh/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran -> /fdf-cdmo",
+    "/zh/insights/exporting-medicines-from-russia-and-the-eaeu-to-iran -> /partners"
    ]
   }
  },
