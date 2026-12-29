@@ -1,28 +1,7 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "items": [
-    {
-      "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
-      "date": "2026-12-31",
-      "agency": "EDQM",
-      "tag": "closing",
-      "url": "https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique",
-      "title": {
-        "en": "Comments on Pharmeuropa 38.4 draft Ph. Eur. texts close 31 December",
-        "fa": "پایان مهلت اظهارنظر دربارهٔ پیش‌نویس‌های Ph. Eur. در Pharmeuropa 38.4 در ۳۱ دسامبر",
-        "zh": "Pharmeuropa 38.4 欧洲药典草案文本意见征集于 12 月 31 日截止",
-        "tr": "Pharmeuropa 38.4 Ph. Eur. taslak metinlerine görüşler 31 Aralık’ta kapanıyor",
-        "ru": "Приём комментариев к проектам текстов Ph. Eur. в Pharmeuropa 38.4 завершается 31 декабря"
-      },
-      "summary": {
-        "en": "The public enquiry opened on 1 October ends at year end. It covers draft monographs and general chapters, including a revised 2.5.32 on coulometric Karl Fischer water determination; comments go through the Pharmeuropa platform.",
-        "fa": "نظرخواهی عمومی آغازشده از ۱ اکتبر در پایان سال بسته می‌شود. این دور شامل پیش‌نویس مونوگراف‌ها و فصل‌های عمومی، از جمله بازنگری فصل 2.5.32 (تعیین آب به روش کولومتری Karl Fischer) است و نظرات از طریق سامانهٔ Pharmeuropa ثبت می‌شود.",
-        "zh": "自 10 月 1 日开始的公开征求意见将于年底结束，内容包括各论草案和通则，如修订的 2.5.32 库仑法 Karl Fischer 水分测定；意见通过 Pharmeuropa 平台提交。",
-        "tr": "1 Ekim’de açılan kamuoyu görüşü yıl sonunda kapanıyor. Taslak monografları ve genel bölümleri, bu arada kulometrik Karl Fischer su tayinine ilişkin revize 2.5.32’yi kapsıyor; görüşler Pharmeuropa platformu üzerinden iletiliyor.",
-        "ru": "Публичное обсуждение, открытое 1 октября, завершается в конце года. Оно охватывает проекты монографий и общих статей, включая пересмотренную 2.5.32 о кулонометрическом определении воды по Karl Fischer; комментарии подаются через платформу Pharmeuropa."
-      }
-    },
     {
       "id": "20261231-ema-gi-interactions-draft-closing",
       "date": "2026-12-31",
@@ -42,6 +21,27 @@
         "zh": "草案 EMA/136069/2026 针对 ICH M12 取代原欧盟药物相互作用指南后未充分涵盖的胃肠道相互作用问题作出规定。",
         "tr": "EMA/136069/2026 sayılı taslak, ICH M12’nin eski AB ilaç-ilaç etkileşimi kılavuzunun yerini almasından sonra yeterince ele alınmayan gastrointestinal etkileşim konularını kapsıyor.",
         "ru": "Проект EMA/136069/2026 охватывает вопросы взаимодействий в ЖКТ, которые ICH M12 раскрыло не полностью после замены прежнего руководства ЕС по межлекарственным взаимодействиям."
+      }
+    },
+    {
+      "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
+      "date": "2026-12-31",
+      "agency": "EDQM",
+      "tag": "closing",
+      "url": "https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique",
+      "title": {
+        "en": "Comments on Pharmeuropa 38.4 draft Ph. Eur. texts close 31 December",
+        "fa": "پایان مهلت اظهارنظر دربارهٔ پیش‌نویس‌های Ph. Eur. در Pharmeuropa 38.4 در ۳۱ دسامبر",
+        "zh": "Pharmeuropa 38.4 欧洲药典草案文本意见征集于 12 月 31 日截止",
+        "tr": "Pharmeuropa 38.4 Ph. Eur. taslak metinlerine görüşler 31 Aralık’ta kapanıyor",
+        "ru": "Приём комментариев к проектам текстов Ph. Eur. в Pharmeuropa 38.4 завершается 31 декабря"
+      },
+      "summary": {
+        "en": "The public enquiry opened on 1 October ends at year end. It covers draft monographs and general chapters, including a revised 2.5.32 on coulometric Karl Fischer water determination; comments go through the Pharmeuropa platform.",
+        "fa": "نظرخواهی عمومی آغازشده از ۱ اکتبر در پایان سال بسته می‌شود. این دور شامل پیش‌نویس مونوگراف‌ها و فصل‌های عمومی، از جمله بازنگری فصل 2.5.32 (تعیین آب به روش کولومتری Karl Fischer) است و نظرات از طریق سامانهٔ Pharmeuropa ثبت می‌شود.",
+        "zh": "自 10 月 1 日开始的公开征求意见将于年底结束，内容包括各论草案和通则，如修订的 2.5.32 库仑法 Karl Fischer 水分测定；意见通过 Pharmeuropa 平台提交。",
+        "tr": "1 Ekim’de açılan kamuoyu görüşü yıl sonunda kapanıyor. Taslak monografları ve genel bölümleri, bu arada kulometrik Karl Fischer su tayinine ilişkin revize 2.5.32’yi kapsıyor; görüşler Pharmeuropa platformu üzerinden iletiliyor.",
+        "ru": "Публичное обсуждение, открытое 1 октября, завершается в конце года. Оно охватывает проекты монографий и общих статей, включая пересмотренную 2.5.32 о кулонометрическом определении воды по Karl Fischer; комментарии подаются через платформу Pharmeuropa."
       }
     },
     {
@@ -66,27 +66,6 @@
       }
     },
     {
-      "id": "20261228-fda-genome-editing-draft-closing",
-      "date": "2026-12-28",
-      "agency": "FDA · CBER",
-      "tag": "closing",
-      "url": "https://public-inspection.federalregister.gov/2026-24021.pdf",
-      "title": {
-        "en": "Comments on FDA draft for individualised genome-editing products close 28 December",
-        "fa": "پایان مهلت اظهارنظر دربارهٔ پیش‌نویس FDA برای فرآورده‌های ویرایش ژنوم فردمحور در ۲۸ دسامبر",
-        "zh": "FDA 个体化基因组编辑产品指南草案意见征集于 12 月 28 日截止",
-        "tr": "FDA’nın kişiye özel genom düzenleme ürünleri taslağına görüşler 28 Aralık’ta kapanıyor",
-        "ru": "Приём комментариев к проекту FDA по индивидуализированным продуктам редактирования генома завершается 28 декабря"
-      },
-      "summary": {
-        "en": "The extended comment period on CBER's draft on BLA content and post-approval management for individualised genome-editing products (docket FDA-2026-D-11783) ends at 11:59 pm ET on 28 December.",
-        "fa": "مهلت تمدیدشدهٔ اظهارنظر دربارهٔ پیش‌نویس CBER پیرامون محتوای BLA و مدیریت پس از تأیید فرآورده‌های ویرایش ژنوم فردمحور (پروندهٔ FDA-2026-D-11783) روز ۲۸ دسامبر ساعت ۲۳:۵۹ به وقت شرق آمریکا پایان می‌یابد.",
-        "zh": "CBER 关于个体化基因组编辑产品 BLA 申报内容及批准后管理的指南草案（案卷号 FDA-2026-D-11783）延长的意见征集期将于美东时间 12 月 28 日 23:59 结束。",
-        "tr": "CBER’in kişiye özel genom düzenleme ürünlerinde BLA içeriği ve onay sonrası yönetime ilişkin taslağı (FDA-2026-D-11783) için uzatılan görüş süresi 28 Aralık’ta ABD Doğu saatiyle 23:59’da sona eriyor.",
-        "ru": "Продлённый срок комментариев к проекту CBER о содержании BLA и пострегистрационном управлении индивидуализированными продуктами редактирования генома (досье FDA-2026-D-11783) истекает 28 декабря в 23:59 по восточному времени США."
-      }
-    },
-    {
       "id": "20261224-nmpa-ich-m13b-implementation-draft",
       "date": "2026-12-24",
       "agency": "NMPA · CDE",
@@ -108,24 +87,45 @@
       }
     },
     {
-      "id": "20261222-ec-edqm-cep-withdrawals-gmp",
-      "date": "2026-12-22",
-      "agency": "EDQM",
-      "tag": "gmp",
-      "url": "https://www.edqm.eu/en/actions-ceps",
+      "id": "20261221-who-pq-nitrosamine-policy-update",
+      "date": "2026-12-21",
+      "agency": "WHO · PQ",
+      "tag": "final",
+      "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy",
       "title": {
-        "en": "EDQM withdraws four CEPs over GMP non-compliance at the manufacturing sites",
-        "fa": "EDQM چهار گواهی CEP را به دلیل عدم انطباق محل‌های تولید با GMP لغو کرد",
-        "zh": "EDQM 因生产场地不符合 GMP 撤销四份 CEP 证书",
-        "tr": "EDQM, üretim tesislerindeki GMP uyumsuzluğu nedeniyle dört CEP’i geri çekti",
-        "ru": "EDQM отозвал четыре сертификата CEP из-за несоответствия производственных площадок GMP"
+        "en": "WHO Prequalification updates its nitrosamine policy with less-than-lifetime limits",
+        "fa": "به‌روزرسانی سیاست نیتروزآمین WHO Prequalification با افزودن حدود کمتر از طول عمر",
+        "zh": "WHO 预认证更新亚硝胺污染政策，引入低于终生暴露的限度",
+        "tr": "WHO Ön Yeterlilik, nitrozamin politikasını yaşam boyu altı limitlerle güncelledi",
+        "ru": "WHO Prequalification обновляет политику по нитрозаминам, вводя пределы для воздействия короче пожизненного"
       },
       "summary": {
-        "en": "Certificates for lincomycin hydrochloride, azithromycin, clarithromycin and veterinary tylosin tartrate were permanently cancelled; holders are not named, so importers should check their API suppliers’ CEP status.",
-        "fa": "گواهی‌های لینکومایسین هیدروکلراید، آزیترومایسین، کلاریترومایسین و تایلوزین تارتارات دامی به‌طور دائم لغو شد. با توجه به اعلام نشدن نام دارندگان، واردکنندگان باید وضعیت CEP تأمین‌کنندگان مادهٔ مؤثرهٔ خود را بررسی کنند.",
-        "zh": "盐酸林可霉素、阿奇霉素、克拉霉素及兽用酒石酸泰乐菌素的证书被永久撤销；持有人未公布，进口商应核查原料药供应商的 CEP 状态。",
-        "tr": "Linkomisin hidroklorür, azitromisin, klaritromisin ve veteriner tilozin tartrat sertifikaları kalıcı olarak iptal edildi; sahipleri açıklanmadığından ithalatçıların API tedarikçilerinin CEP durumunu kontrol etmesi gerekiyor.",
-        "ru": "Сертификаты на линкомицина гидрохлорид, азитромицин, кларитромицин и ветеринарный тилозина тартрат аннулированы бессрочно; держатели не названы, поэтому импортёрам стоит проверить статус CEP своих поставщиков АФИ."
+        "en": "WHO PQ has merged its nitrosamine guidance for API and finished-product applications and now accepts the less-than-lifetime approach; the update replaces the December 2022 policy for FPP applications.",
+        "fa": "WHO PQ راهنمای نیتروزآمین برای پرونده‌های API و فرآوردهٔ نهایی را یکپارچه کرده و رویکرد کمتر از طول عمر (LTL) را نیز می‌پذیرد. این نسخه جایگزین سیاست دسامبر 2022 برای پرونده‌های FPP می‌شود.",
+        "zh": "WHO PQ 将原料药与制剂申请的亚硝胺指导合并，并接受低于终生暴露（LTL）方法；本次更新取代 2022 年 12 月针对制剂申请的政策。",
+        "tr": "WHO PQ, API ve bitmiş ürün başvurularına yönelik nitrozamin rehberini birleştirdi ve yaşam boyu altı (LTL) yaklaşımını kabul ediyor; güncelleme, FPP başvuruları için Aralık 2022 politikasının yerini alıyor.",
+        "ru": "WHO PQ объединила руководство по нитрозаминам для заявок на API и готовые продукты и теперь принимает подход less-than-lifetime; обновление заменяет политику декабря 2022 года для заявок на FPP."
+      }
+    },
+    {
+      "id": "20261216-ema-biosimilar-qa",
+      "date": "2026-12-16",
+      "agency": "EMA",
+      "tag": "final",
+      "url": "https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products",
+      "title": {
+        "en": "EMA's first biosimilar Q&A: most biosimilar mAbs can skip efficacy trials",
+        "fa": "نخستین پرسش و پاسخ EMA دربارهٔ بیوسیمیلارها: معافیت بیشتر mAbها از کارآزمایی کارایی",
+        "zh": "EMA 首份生物类似药问答：多数单抗生物类似药可免做疗效比较试验",
+        "tr": "EMA’nın ilk biyobenzer S&C’si: biyobenzer mAb’lerin çoğu etkililik çalışmasından muaf",
+        "ru": "Первые Q&A EMA по биоаналогам: для большинства биоаналогов mAb исследование эффективности не требуется"
+      },
+      "summary": {
+        "en": "Under the tailored clinical approach reflection paper, most biosimilar monoclonal antibodies can normally omit a comparative efficacy study, provided the MAA gives a product-specific justification; scientific advice is encouraged.",
+        "fa": "بر پایهٔ مقالهٔ تأملی رویکرد بالینی متناسب، بیشتر آنتی‌بادی‌های مونوکلونال بیوسیمیلار معمولاً به مطالعهٔ مقایسه‌ای کارایی نیاز ندارند، به شرط آنکه توجیه اختصاصی محصول در MAA ارائه شود. دریافت مشاورهٔ علمی توصیه شده است.",
+        "zh": "根据定制化临床方法反思文件，多数单抗生物类似药通常可省略疗效比较研究，但须在上市许可申请中提供针对产品的论证；鼓励申请科学建议。",
+        "tr": "Uyarlanmış klinik yaklaşım yansıma belgesine göre biyobenzer monoklonal antikorların çoğu, MAA’da ürüne özgü gerekçe sunulması koşuluyla karşılaştırmalı etkililik çalışmasını normalde atlayabiliyor; bilimsel danışmanlık öneriliyor.",
+        "ru": "Согласно reflection paper о дифференцированном клиническом подходе, для большинства биоаналогов моноклональных антител сравнительное исследование эффективности обычно не нужно при обосновании в MAA для конкретного продукта; рекомендуется научная консультация."
       }
     }
   ]
