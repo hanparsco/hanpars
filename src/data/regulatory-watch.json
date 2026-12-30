@@ -1,6 +1,6 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "items": [
     {
       "id": "20261231-ema-gi-interactions-draft-closing",
@@ -21,6 +21,27 @@
         "zh": "草案 EMA/136069/2026 针对 ICH M12 取代原欧盟药物相互作用指南后未充分涵盖的胃肠道相互作用问题作出规定。",
         "tr": "EMA/136069/2026 sayılı taslak, ICH M12’nin eski AB ilaç-ilaç etkileşimi kılavuzunun yerini almasından sonra yeterince ele alınmayan gastrointestinal etkileşim konularını kapsıyor.",
         "ru": "Проект EMA/136069/2026 охватывает вопросы взаимодействий в ЖКТ, которые ICH M12 раскрыло не полностью после замены прежнего руководства ЕС по межлекарственным взаимодействиям."
+      }
+    },
+    {
+      "id": "20261231-other-hsa-miv-checklists-closing",
+      "date": "2026-12-31",
+      "agency": "HSA",
+      "tag": "closing",
+      "url": "https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/",
+      "title": {
+        "en": "HSA consultation on revised minor-variation checklists closes 31 December",
+        "fa": "پایان مهلت نظرخواهی HSA دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ تغییرات جزئی در ۳۱ دسامبر",
+        "zh": "HSA 修订版次要变更核查清单征求意见于 12 月 31 日截止",
+        "tr": "HSA’nın revize minör varyasyon kontrol listeleri istişaresi 31 Aralık’ta kapanıyor",
+        "ru": "Консультация HSA по пересмотренным чек-листам малых изменений завершается 31 декабря"
+      },
+      "summary": {
+        "en": "Singapore's HSA is taking comments on revised MIV checklists for chemical (Appendix 13) and biological (Appendix 14) therapeutic products, alongside a survey on FHIR-based ePI, via its consultation form.",
+        "fa": "HSA سنگاپور دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ MIV برای فرآورده‌های درمانی شیمیایی (پیوست 13) و بیولوژیک (پیوست 14) و نیز پرسش‌نامهٔ ePI مبتنی بر FHIR از طریق فرم نظرخواهی خود نظر می‌گیرد.",
+        "zh": "新加坡 HSA 正通过征求意见表收集对化学（附录 13）和生物（附录 14）治疗产品修订版 MIV 核查清单的意见，并同步开展基于 FHIR 的 ePI 调查。",
+        "tr": "Singapur HSA, kimyasal (Ek 13) ve biyolojik (Ek 14) tedavi ürünlerine ilişkin revize MIV kontrol listeleri ile FHIR tabanlı ePI anketi için istişare formu üzerinden görüş topluyor.",
+        "ru": "HSA Сингапура принимает через форму консультации комментарии к пересмотренным чек-листам MIV для химических (приложение 13) и биологических (приложение 14) препаратов, а также ответы на опрос по ePI на базе FHIR."
       }
     },
     {
@@ -45,24 +66,24 @@
       }
     },
     {
-      "id": "20261229-mfds-biologics-approval-amendment-closing",
+      "id": "20261229-mfds-ich-q3e-el-case-collection",
       "date": "2026-12-29",
       "agency": "MFDS",
-      "tag": "closing",
-      "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44341",
+      "tag": "final",
+      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072",
       "title": {
-        "en": "MFDS draft amendment to the biological products approval regulation: comments close 29 December",
-        "fa": "پیش‌نویس اصلاحیهٔ مقررات تأیید فرآورده‌های بیولوژیک MFDS؛ مهلت اظهارنظر ۲۹ دسامبر",
-        "zh": "MFDS 生物制品审批规定修订草案意见征集于 12 月 29 日截止",
-        "tr": "MFDS biyolojik ürün onay yönetmeliği değişiklik taslağı: görüşler 29 Aralık’ta kapanıyor",
-        "ru": "Проект поправок MFDS к положению об одобрении биопрепаратов: приём комментариев до 29 декабря"
+        "en": "MFDS publishes ICH Q3E extractables and leachables case collection",
+        "fa": "انتشار مجموعهٔ موردی MFDS برای مواد استخراج‌شونده و نشت‌کننده بر پایهٔ ICH Q3E",
+        "zh": "MFDS 发布 ICH Q3E 可提取物与浸出物案例集",
+        "tr": "MFDS, ICH Q3E ekstrakte edilebilir ve sızabilir maddeler vaka derlemesini yayımladı",
+        "ru": "MFDS публикует сборник примеров по экстрагируемым и выщелачиваемым веществам по ICH Q3E"
       },
       "summary": {
-        "en": "Draft notice 2026-589 would let rename-only changes to test methods be filed in the annual report, align RMP wording with the Pharmaceutical Affairs Act and remove duplicate tests for blood products.",
-        "fa": "بر پایهٔ پیش‌نویس اطلاعیهٔ 2026-589، تغییرات صرفاً در نام روش آزمون از طریق گزارش سالانه اعلام می‌شود، متن RMP با قانون امور دارویی هماهنگ می‌گردد و آزمون‌های تکراری فرآورده‌های خونی حذف می‌شود.",
-        "zh": "第 2026-589 号公告草案拟将仅涉及检验方法名称变更的事项纳入年度报告管理，使 RMP 表述与《药事法》一致，并取消血液制品的重复检验。",
-        "tr": "2026-589 sayılı taslak duyuru, test yöntemlerinde yalnızca ad değişikliğinin yıllık raporla bildirilmesini, RMP metninin İlaç İşleri Kanunu ile uyumlu hâle getirilmesini ve kan ürünlerinde mükerrer testlerin kaldırılmasını öngörüyor.",
-        "ru": "Проект уведомления 2026-589 позволит сообщать об изменениях, касающихся лишь названия методов испытаний, в годовом отчёте, согласует формулировки RMP с Законом о фармацевтической деятельности и исключит дублирующие испытания препаратов крови."
+        "en": "A new applicant guide walks through worked E&L assessments under ICH Q3E for container-closure and device components, issued with quality guides on microneedle products.",
+        "fa": "راهنمای تازهٔ متقاضیان، ارزیابی مواد استخراج‌شونده و نشت‌کننده (E&L) را برای اجزای سیستم بسته‌بندی و وسیلهٔ تجویز بر پایهٔ ICH Q3E با نمونه‌های عملی شرح می‌دهد و همراه با راهنماهای کیفی فرآورده‌های میکروسوزنی منتشر شده است.",
+        "zh": "新发布的申请人指南以实例说明如何按 ICH Q3E 对包装密封系统及给药装置组件开展可提取物与浸出物评估，并同时发布微针产品质量指南。",
+        "tr": "Yeni başvuru sahibi rehberi, kap-kapak sistemi ve cihaz bileşenleri için ICH Q3E kapsamında E&L değerlendirmelerini örnek vakalarla açıklıyor; mikroiğne ürünlerine ilişkin kalite rehberleriyle birlikte yayımlandı.",
+        "ru": "Новое руководство для заявителей разбирает на примерах оценку E&L по ICH Q3E для компонентов упаковки и устройств введения; выпущено вместе с руководствами по качеству микроигольных продуктов."
       }
     },
     {
@@ -105,27 +126,6 @@
         "zh": "WHO PQ 将原料药与制剂申请的亚硝胺指导合并，并接受低于终生暴露（LTL）方法；本次更新取代 2022 年 12 月针对制剂申请的政策。",
         "tr": "WHO PQ, API ve bitmiş ürün başvurularına yönelik nitrozamin rehberini birleştirdi ve yaşam boyu altı (LTL) yaklaşımını kabul ediyor; güncelleme, FPP başvuruları için Aralık 2022 politikasının yerini alıyor.",
         "ru": "WHO PQ объединила руководство по нитрозаминам для заявок на API и готовые продукты и теперь принимает подход less-than-lifetime; обновление заменяет политику декабря 2022 года для заявок на FPP."
-      }
-    },
-    {
-      "id": "20261216-ema-biosimilar-qa",
-      "date": "2026-12-16",
-      "agency": "EMA",
-      "tag": "final",
-      "url": "https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products",
-      "title": {
-        "en": "EMA's first biosimilar Q&A: most biosimilar mAbs can skip efficacy trials",
-        "fa": "نخستین پرسش و پاسخ EMA دربارهٔ بیوسیمیلارها: معافیت بیشتر mAbها از کارآزمایی کارایی",
-        "zh": "EMA 首份生物类似药问答：多数单抗生物类似药可免做疗效比较试验",
-        "tr": "EMA’nın ilk biyobenzer S&C’si: biyobenzer mAb’lerin çoğu etkililik çalışmasından muaf",
-        "ru": "Первые Q&A EMA по биоаналогам: для большинства биоаналогов mAb исследование эффективности не требуется"
-      },
-      "summary": {
-        "en": "Under the tailored clinical approach reflection paper, most biosimilar monoclonal antibodies can normally omit a comparative efficacy study, provided the MAA gives a product-specific justification; scientific advice is encouraged.",
-        "fa": "بر پایهٔ مقالهٔ تأملی رویکرد بالینی متناسب، بیشتر آنتی‌بادی‌های مونوکلونال بیوسیمیلار معمولاً به مطالعهٔ مقایسه‌ای کارایی نیاز ندارند، به شرط آنکه توجیه اختصاصی محصول در MAA ارائه شود. دریافت مشاورهٔ علمی توصیه شده است.",
-        "zh": "根据定制化临床方法反思文件，多数单抗生物类似药通常可省略疗效比较研究，但须在上市许可申请中提供针对产品的论证；鼓励申请科学建议。",
-        "tr": "Uyarlanmış klinik yaklaşım yansıma belgesine göre biyobenzer monoklonal antikorların çoğu, MAA’da ürüne özgü gerekçe sunulması koşuluyla karşılaştırmalı etkililik çalışmasını normalde atlayabiliyor; bilimsel danışmanlık öneriliyor.",
-        "ru": "Согласно reflection paper о дифференцированном клиническом подходе, для большинства биоаналогов моноклональных антител сравнительное исследование эффективности обычно не нужно при обосновании в MAA для конкретного продукта; рекомендуется научная консультация."
       }
     }
   ]
