@@ -40,7 +40,7 @@
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
   ok  200 [watch] https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   WARN ERR TimeoutError [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
   ok  200 [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
@@ -50,5 +50,5 @@
   ok  200 [news] https://www.moneycontrol.com/news/trade/india-china/india-imports-apis-electronics-parts-and-machinery-from-china-govt-tells-parliament-14113099.html
   blocked 403 [news] https://www.tipranks.com/news/company-announcements/shanghai-junshi-biosciences-js217-investigational-new-drug-application-accepted-by-chinas-nmpa
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  2 external link warning(s)
+  1 external link warning(s)
 == result: OK
