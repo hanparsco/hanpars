@@ -47,7 +47,7 @@
   ok  200 [news] https://www.tampafp.com/republican-and-democratic-senators-team-up-to-change-how-the-fda-approves-drugs/
   ok  200 [news] https://www.medicaldaily.com/fda-record-61-novel-drugs-approved-2026-482903
   ok  200 [news] https://www.jurishour.in/indirect-taxes/china-cut-import-tariffs-indian-pharma-chemical-clean-energy-exporters-opportunities/
-  ok  200 [news] https://www.moneycontrol.com/news/trade/india-china/india-imports-apis-electronics-parts-and-machinery-from-china-govt-tells-parliament-14113099.html
+  blocked 403 [news] https://www.moneycontrol.com/news/trade/india-china/india-imports-apis-electronics-parts-and-machinery-from-china-govt-tells-parliament-14113099.html
   blocked 403 [news] https://www.tipranks.com/news/company-announcements/shanghai-junshi-biosciences-js217-investigational-new-drug-application-accepted-by-chinas-nmpa
   ok  200 [webmail] https://secureserver.titan.email/mail/
   1 external link warning(s)
