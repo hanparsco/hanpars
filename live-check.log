@@ -35,11 +35,11 @@
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
-  regulatory watch as of 2026-12-30: 6 items
+  regulatory watch as of 2026-12-31: 6 items
   news updated 2026-12-31T01:19:08Z
+  ok  200 [watch] https://www.sfda.gov.sa/en/guide/19755
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
-  ok  200 [watch] https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/
-  ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
+  ok  200 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
   ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
