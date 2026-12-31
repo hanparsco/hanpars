@@ -1,7 +1,28 @@
 {
   "_about": "Regulatory watch on /regulatory-affairs (all languages). Written automatically by the daily 'Regulatory Watch daily scan' scheduled task from its dashboard ledger. asOf = scan date (YYYY-MM-DD). Each item: id, date (YYYY-MM-DD), agency, url (agency's own page), tag (one of: final, draft, closing, approval, gmp, news), title/summary in en, fa, zh, tr. Keep 6 items, newest first.",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "items": [
+    {
+      "id": "20270101-sfda-submissions-guidance-effective",
+      "date": "2027-01-01",
+      "agency": "SFDA",
+      "tag": "final",
+      "url": "https://www.sfda.gov.sa/en/guide/19755",
+      "title": {
+        "en": "SFDA submissions and applications guidance DS-G-144 applies from 1 January 2027",
+        "fa": "اجرای راهنمای SFDA برای ارسال پرونده‌ها و درخواست‌ها (DS-G-144) از ۱ ژانویهٔ 2027",
+        "zh": "SFDA 申报与申请监管指南 DS-G-144 自 2027 年 1 月 1 日起施行",
+        "tr": "SFDA’nın başvuru ve dosya sunumu kılavuzu DS-G-144, 1 Ocak 2027’de yürürlüğe giriyor",
+        "ru": "Руководство SFDA по подаче заявлений и досье DS-G-144 применяется с 1 января 2027 года"
+      },
+      "summary": {
+        "en": "The guidance replaces Saudi Arabia's previous approval framework with priority-based registration pathways and review timelines for all products, biologics included; safety submissions move to the Tayaqudh channel.",
+        "fa": "این راهنما چارچوب پیشین تأیید در عربستان را با مسیرهای ثبت مبتنی بر اولویت و زمان‌بندی‌های بررسی برای همهٔ فرآورده‌ها، از جمله داروهای بیولوژیک، جایگزین می‌کند. ارسال گزارش‌های ایمنی نیز به سامانهٔ Tayaqudh منتقل می‌شود.",
+        "zh": "该指南以基于优先级的注册路径和审评时限取代沙特此前的批准框架，适用于包括生物制品在内的所有产品；安全性报告改经 Tayaqudh 渠道提交。",
+        "tr": "Kılavuz, Suudi Arabistan’ın önceki onay çerçevesinin yerine biyolojikler dahil tüm ürünler için önceliğe dayalı ruhsatlandırma yolları ve değerlendirme süreleri getiriyor; güvenlilik bildirimleri Tayaqudh kanalına taşınıyor.",
+        "ru": "Руководство заменяет прежнюю систему одобрения в Саудовской Аравии приоритетными путями регистрации и сроками экспертизы для всех продуктов, включая биологические; сообщения по безопасности переводятся в канал Tayaqudh."
+      }
+    },
     {
       "id": "20261231-ema-gi-interactions-draft-closing",
       "date": "2026-12-31",
@@ -24,45 +45,24 @@
       }
     },
     {
-      "id": "20261231-other-hsa-miv-checklists-closing",
-      "date": "2026-12-31",
-      "agency": "HSA",
-      "tag": "closing",
-      "url": "https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/",
+      "id": "20261229-ec-edqm-critical-medicines-act",
+      "date": "2026-12-29",
+      "agency": "EU · OJ",
+      "tag": "final",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2830/oj",
       "title": {
-        "en": "HSA consultation on revised minor-variation checklists closes 31 December",
-        "fa": "پایان مهلت نظرخواهی HSA دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ تغییرات جزئی در ۳۱ دسامبر",
-        "zh": "HSA 修订版次要变更核查清单征求意见于 12 月 31 日截止",
-        "tr": "HSA’nın revize minör varyasyon kontrol listeleri istişaresi 31 Aralık’ta kapanıyor",
-        "ru": "Консультация HSA по пересмотренным чек-листам малых изменений завершается 31 декабря"
+        "en": "EU Critical Medicines Act published as Regulation (EU) 2026/2830",
+        "fa": "انتشار قانون داروهای حیاتی اتحادیهٔ اروپا با عنوان مقررات (EU) 2026/2830",
+        "zh": "欧盟《关键药品法案》以法规 (EU) 2026/2830 形式正式发布",
+        "tr": "AB Kritik İlaçlar Yasası, (EU) 2026/2830 sayılı Tüzük olarak yayımlandı",
+        "ru": "Закон ЕС о критически важных лекарствах опубликован как Регламент (EU) 2026/2830"
       },
       "summary": {
-        "en": "Singapore's HSA is taking comments on revised MIV checklists for chemical (Appendix 13) and biological (Appendix 14) therapeutic products, alongside a survey on FHIR-based ePI, via its consultation form.",
-        "fa": "HSA سنگاپور دربارهٔ چک‌لیست‌های بازنگری‌شدهٔ MIV برای فرآورده‌های درمانی شیمیایی (پیوست 13) و بیولوژیک (پیوست 14) و نیز پرسش‌نامهٔ ePI مبتنی بر FHIR از طریق فرم نظرخواهی خود نظر می‌گیرد.",
-        "zh": "新加坡 HSA 正通过征求意见表收集对化学（附录 13）和生物（附录 14）治疗产品修订版 MIV 核查清单的意见，并同步开展基于 FHIR 的 ePI 调查。",
-        "tr": "Singapur HSA, kimyasal (Ek 13) ve biyolojik (Ek 14) tedavi ürünlerine ilişkin revize MIV kontrol listeleri ile FHIR tabanlı ePI anketi için istişare formu üzerinden görüş topluyor.",
-        "ru": "HSA Сингапура принимает через форму консультации комментарии к пересмотренным чек-листам MIV для химических (приложение 13) и биологических (приложение 14) препаратов, а также ответы на опрос по ePI на базе FHIR."
-      }
-    },
-    {
-      "id": "20261231-ec-edqm-pharmeuropa-38-4-closing",
-      "date": "2026-12-31",
-      "agency": "EDQM",
-      "tag": "closing",
-      "url": "https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique",
-      "title": {
-        "en": "Comments on Pharmeuropa 38.4 draft Ph. Eur. texts close 31 December",
-        "fa": "پایان مهلت اظهارنظر دربارهٔ پیش‌نویس‌های Ph. Eur. در Pharmeuropa 38.4 در ۳۱ دسامبر",
-        "zh": "Pharmeuropa 38.4 欧洲药典草案文本意见征集于 12 月 31 日截止",
-        "tr": "Pharmeuropa 38.4 Ph. Eur. taslak metinlerine görüşler 31 Aralık’ta kapanıyor",
-        "ru": "Приём комментариев к проектам текстов Ph. Eur. в Pharmeuropa 38.4 завершается 31 декабря"
-      },
-      "summary": {
-        "en": "The public enquiry opened on 1 October ends at year end. It covers draft monographs and general chapters, including a revised 2.5.32 on coulometric Karl Fischer water determination; comments go through the Pharmeuropa platform.",
-        "fa": "نظرخواهی عمومی آغازشده از ۱ اکتبر در پایان سال بسته می‌شود. این دور شامل پیش‌نویس مونوگراف‌ها و فصل‌های عمومی، از جمله بازنگری فصل 2.5.32 (تعیین آب به روش کولومتری Karl Fischer) است و نظرات از طریق سامانهٔ Pharmeuropa ثبت می‌شود.",
-        "zh": "自 10 月 1 日开始的公开征求意见将于年底结束，内容包括各论草案和通则，如修订的 2.5.32 库仑法 Karl Fischer 水分测定；意见通过 Pharmeuropa 平台提交。",
-        "tr": "1 Ekim’de açılan kamuoyu görüşü yıl sonunda kapanıyor. Taslak monografları ve genel bölümleri, bu arada kulometrik Karl Fischer su tayinine ilişkin revize 2.5.32’yi kapsıyor; görüşler Pharmeuropa platformu üzerinden iletiliyor.",
-        "ru": "Публичное обсуждение, открытое 1 октября, завершается в конце года. Оно охватывает проекты монографий и общих статей, включая пересмотренную 2.5.32 о кулонометрическом определении воды по Karl Fischer; комментарии подаются через платформу Pharmeuropa."
+        "en": "The regulation sets a framework to secure supply of medicines on the Union list of critical medicines, with strategic manufacturing projects and procurement criteria that reward supply resilience. It amends Regulation 2024/795 and is expected to enter into force in January 2027.",
+        "fa": "این مقررات چارچوبی برای تأمین پایدار داروهای فهرست داروهای حیاتی اتحادیه تعیین می‌کند و پروژه‌های راهبردی تولید و معیارهای خرید مبتنی بر تاب‌آوری زنجیرهٔ تأمین را در بر می‌گیرد. مقررات 2024/795 نیز اصلاح می‌شود و لازم‌الاجرا شدن آن در ژانویهٔ 2027 انتظار می‌رود.",
+        "zh": "该法规建立保障欧盟关键药品清单所列药品供应的框架，包括战略性生产项目及有利于供应韧性的采购标准，并修订法规 2024/795，预计于 2027 年 1 月生效。",
+        "tr": "Tüzük, Birlik kritik ilaçlar listesindeki ürünlerin arzını güvenceye almak için stratejik üretim projeleri ve arz dayanıklılığını gözeten satın alma kriterleri içeren bir çerçeve kuruyor; 2024/795 sayılı Tüzüğü değiştiriyor ve Ocak 2027’de yürürlüğe girmesi bekleniyor.",
+        "ru": "Регламент создаёт основу для обеспечения поставок препаратов из перечня критически важных лекарств Союза, включая стратегические производственные проекты и критерии закупок с учётом устойчивости поставок. Он изменяет Регламент 2024/795; вступление в силу ожидается в январе 2027 года."
       }
     },
     {
