@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:56:11Z",
+ "updated": "2026-12-31T01:22:09Z",
  "items": [
   {
    "title": "15亿元！信达生物宣布收购浦合医药|百济神州在研1类新药获批临床|齐鲁制药在研1类癌症新药获批临床",
@@ -10,18 +10,6 @@
    "image": "",
    "feed": "Google News RSS (zh-CN)",
    "retrieved": "2026-12-29T13:08:53Z",
-   "imageSource": "",
-   "imageBasis": ""
-  },
-  {
-   "title": "4亿独家中成药，首个仿制药获批",
-   "url": "https://bydrug.pharmcube.com/news/detail/41ae4a23d2df9c6d7445d11d9774d2c6",
-   "source": "医药魔方",
-   "date": "2026-12-29",
-   "summary": "",
-   "image": "",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-29T21:37:27Z",
    "imageSource": "",
    "imageBasis": ""
   },
@@ -38,18 +26,6 @@
    "imageBasis": ""
   },
   {
-   "title": "147亿元首付款，强生完成眼科生物科技企业收购",
-   "url": "https://www.vbdata.cn/intelDetail/1183925",
-   "source": "动脉网",
-   "date": "2026-12-29",
-   "summary": "",
-   "image": "",
-   "feed": "Google News RSS (zh-CN)",
-   "retrieved": "2026-12-29T21:37:27Z",
-   "imageSource": "",
-   "imageBasis": ""
-  },
-  {
    "title": "【出海头条】国产CAR-T抗癌药集体沙特“淘金”",
    "url": "https://m.jiemian.com/article/15501482.html",
    "source": "界面新闻",
@@ -60,6 +36,30 @@
    "retrieved": "2026-12-30T19:56:11Z",
    "imageSource": "",
    "imageBasis": ""
+  },
+  {
+   "title": "澳洲&欧洲资源密集加入！在BIOCHINA2027对接全球生物产业伙伴",
+   "url": "https://bydrug.pharmcube.com/news/detail/b806290b8d5411a13eac0847199a21f7",
+   "source": "医药魔方",
+   "date": "2026-12-31",
+   "summary": "",
+   "image": "",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-31T01:22:09Z",
+   "imageSource": "",
+   "imageBasis": ""
+  },
+  {
+   "title": "攻克冠脉严重钙化，匠鑫医疗首创双模式旋磨，业聚医疗抢先锁定海外授权",
+   "url": "https://www.vbdata.cn/1519111006",
+   "source": "动脉网",
+   "date": "2026-12-28",
+   "summary": "",
+   "image": "/news/zh-3c7cf69a0f.jpg",
+   "feed": "Google News RSS (zh-CN)",
+   "retrieved": "2026-12-31T01:22:09Z",
+   "imageSource": "https://cdn.vbdata.cn/upload/source/15/83/50/23/6584f8650cdda.png",
+   "imageBasis": "publisher preview image (og:image), shown as a linked thumbnail with attribution; removed on request"
   },
   {
    "title": "首次单抗全国集采落幕，罗氏狂降68%杀回牌桌，信达意外丢标",
