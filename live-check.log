@@ -31,23 +31,23 @@
   200 https://hanpars.com/sitemap-ru-fdf.xml: 51 URLs
   total 5000 URLs, 5000 unique
 == sample of 200 sitemap URLs
-  checked 200 pages and 445 alternates
+  checked 200 pages and 432 alternates
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2026-12-30: 6 items
-  news updated 2026-12-30T01:37:03Z
+  news updated 2026-12-31T01:19:08Z
   ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
   ok  200 [watch] https://www.hsa.gov.sg/announcements/regulatory-updates--16-nov-2026-/
   ok  200 [watch] https://ansm.sante.fr/vos-demarches/industriel/commenter-les-textes-en-enquete-publique
   ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
   blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
   ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
-  ok  200 [news] https://finance.biggo.com/news/ddecd19c-f04a-4f3a-aeaa-2007d706901a
-  ok  200 [news] https://www.tampafp.com/republican-and-democratic-senators-team-up-to-change-how-the-fda-approves-drugs/
-  ok  200 [news] https://www.medicaldaily.com/fda-record-61-novel-drugs-approved-2026-482903
+  ok  200 [news] https://www.briefia.fr/en/article/crunchbase-lists-73-billion-dollar-acquisition-deals
+  ok  200 [news] https://www.medicaldaily.com/medline-third-fda-warning-letter-illinois-drug-testing-lab-482980
+  ok  200 [news] https://www.biospectrumasia.com/news/25/28852/lotus-pharmas-first-oral-oncology-product-receives-us-fda-approval-under-505b2-regulatory-pathway.html
   ok  200 [news] https://www.jurishour.in/indirect-taxes/china-cut-import-tariffs-indian-pharma-chemical-clean-energy-exporters-opportunities/
-  blocked 403 [news] https://www.moneycontrol.com/news/trade/india-china/india-imports-apis-electronics-parts-and-machinery-from-china-govt-tells-parliament-14113099.html
-  blocked 403 [news] https://www.tipranks.com/news/company-announcements/shanghai-junshi-biosciences-js217-investigational-new-drug-application-accepted-by-chinas-nmpa
+  ok  200 [news] https://finance.biggo.com/news/d9bc322a-30f5-46dc-bc6d-99facf4e61f9
+  blocked 403 [news] https://www.bioworld.com/articles/736238-nmpa-clears-hlx-403-for-clinic
   ok  200 [webmail] https://secureserver.titan.email/mail/
 == result: OK
