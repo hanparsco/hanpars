@@ -1,36 +1,32 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Fierce Pharma: HTTP Error 403: Forbidden
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
-  ! google resolve: HTTPError: HTTP Error 429: Too Many Requests
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 33 items
+  Google News: 24 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 53 items
+  Google News: 50 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 33 items
+  Google News: 24 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 53 items
-  Google News: 48 items
+  Google News: 50 items
+  Google News: 56 items
   Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
-  Google News: 18 items
-  Google News: 34 items
+  Google News: 28 items
+  Google News: 43 items
 global
-  - BigGo Finance | FDA's Year-End Approval Finale: Amgen Biosimilar Pending, Cogent's New | img
-  - Tampa Free Press | Republican And Democratic Senators Team Up To Change How The FDA Appro | img
-  - Medical Daily | Record 61 New Drugs Approved by FDA in 2026, Including a Weight-Loss P | img
+  - Brief IA | Crunchbase Lists 73 Billion-Dollar Acquisition Deals | img
+  - Medical Daily | Medline Draws Third FDA Warning Letter of 2026, This Time Over Drug Te | img
+  - BioSpectrum Asia | Lotus Pharma's first oral oncology product receives US FDA approval un | img
 china
-  - Juris Hour | China to Cut Import Tariffs on 936 Product Categories from January 1,  | no image
-  - Moneycontrol.com | India imports APIs, electronics parts and machinery from China: Govt t | no image
-  - TipRanks | Shanghai Junshi Biosciences’ JS217 Investigational New Drug Applicatio | no image
+  - Juris Hour | China to Cut Import Tariffs on 936 Product Categories from January 1,  | img
+  - BigGo Finance | China Counters U.S. Semiconductor Curbs: Active Pharmaceutical Ingredi | img
+  - BioWorld News | NMPA clears HLX-403 for clinic | no image
