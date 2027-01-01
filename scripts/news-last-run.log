@@ -1,32 +1,33 @@
   ! Fierce Pharma: HTTP Error 403: Forbidden
   ! Fierce Pharma: HTTP Error 403: Forbidden
+  ! image https://cdn.rttnews.com/articleimages/ustopstories/2026/december/newyear-3112202: HTTP Error 403: Forbidden
 global feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 24 items
+  Google News: 15 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 50 items
+  Google News: 48 items
 china feeds
   Pharmaceutical Executive: 30 items
   BioPharma Dive: 10 items
   Endpoints News: 24 items
-  Google News: 24 items
+  Google News: 15 items
   Pharmaceutical Technology: 10 items
   STAT: 20 items
   Pharmaphorum: 10 items
-  Google News: 50 items
-  Google News: 56 items
-  Google News: 0 items (no <item> elements; root <rss>, 1281 bytes, start b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"China "active pharmaceutical ingredient" OR "API manufacturer" OR "API expo')
-  Google News: 28 items
-  Google News: 43 items
+  Google News: 48 items
+  Google News: 57 items
+  Google News: 2 items
+  Google News: 38 items
+  Google News: 46 items
 global
   - Brief IA | Crunchbase Lists 73 Billion-Dollar Acquisition Deals | img
-  - Medical Daily | Medline Draws Third FDA Warning Letter of 2026, This Time Over Drug Te | img
-  - BioSpectrum Asia | Lotus Pharma's first oral oncology product receives US FDA approval un | img
+  - Kalkine India | Bafna Pharmaceuticals Limited (NSE:BAFNAPH) Board Approves Acquisition | img
+  - RTTNews | 2026 Pharma Flashback: Deals, Approvals, Trial Breakthroughs & Setback | no image
 china
   - Juris Hour | China to Cut Import Tariffs on 936 Product Categories from January 1,  | img
   - BigGo Finance | China Counters U.S. Semiconductor Curbs: Active Pharmaceutical Ingredi | img
-  - BioWorld News | NMPA clears HLX-403 for clinic | no image
+  - 뉴스웍스 | [China's Bio Surge③] China Challenging CDMO and Similarity Firms…K-Bio | img
