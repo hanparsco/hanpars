@@ -42,7 +42,7 @@
   WARN ERR TimeoutError [watch] https://www.canada.ca/en/health-canada/programs/consultation-proposed-update-incorporated-reference-list-ministerial-reliance-order-antimicrobial-resistance.html
   ok  200 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
   ok  200 [watch] https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
   ok  200 [news] https://www.briefia.fr/en/article/crunchbase-lists-73-billion-dollar-acquisition-deals
   ok  200 [news] https://www.kalkine.co.in/article/m_and_a/bafna-pharmaceuticals-limited-nsebafnaph-board-approves-acquisition-of-90-of-a-japanese-pharmaceutical-maker
   ok  200 [news] https://www.rttnews.com/3726318/2026-pharma-flashback-deals-approvals-trial-breakthroughs-setbacks.aspx
@@ -50,5 +50,5 @@
   ok  200 [news] https://finance.biggo.com/news/d9bc322a-30f5-46dc-bc6d-99facf4e61f9
   ok  200 [news] https://www.newsworks.co.kr/en/articleView.html?idxno=908665
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  2 external link warning(s)
+  1 external link warning(s)
 == result: OK
