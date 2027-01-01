@@ -35,14 +35,14 @@
 == repaired cohorts (regression fixtures)
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
-  regulatory watch as of 2026-12-31: 6 items
+  regulatory watch as of 2027-01-01: 6 items
   news updated 2027-01-01T01:39:41Z
   ok  200 [watch] https://www.sfda.gov.sa/en/guide/19755
-  ok  200 [watch] https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf
+  ok  200 [watch] https://www.dmp.no/contentassets/8f2d233bc09b40afac4a1798e873a318/contents-of-the-ph.-eur.-13.1.pdf
+  WARN ERR TimeoutError [watch] https://www.canada.ca/en/health-canada/programs/consultation-proposed-update-incorporated-reference-list-ministerial-reliance-order-antimicrobial-resistance.html
   ok  200 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
-  ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
-  blocked 202 [watch] https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67
-  ok  200 [watch] https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy
+  ok  200 [watch] https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to
+  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
   ok  200 [news] https://www.briefia.fr/en/article/crunchbase-lists-73-billion-dollar-acquisition-deals
   ok  200 [news] https://www.kalkine.co.in/article/m_and_a/bafna-pharmaceuticals-limited-nsebafnaph-board-approves-acquisition-of-90-of-a-japanese-pharmaceutical-maker
   ok  200 [news] https://www.rttnews.com/3726318/2026-pharma-flashback-deals-approvals-trial-breakthroughs-setbacks.aspx
@@ -50,4 +50,5 @@
   ok  200 [news] https://finance.biggo.com/news/d9bc322a-30f5-46dc-bc6d-99facf4e61f9
   ok  200 [news] https://www.newsworks.co.kr/en/articleView.html?idxno=908665
   ok  200 [webmail] https://secureserver.titan.email/mail/
+  2 external link warning(s)
 == result: OK
