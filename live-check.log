@@ -36,19 +36,19 @@
   compat stubs, contact-query canonicals and placeholder policy checked in 4 languages
 == external links (warnings only)
   regulatory watch as of 2027-01-01: 6 items
-  news updated 2027-01-01T01:39:41Z
+  news updated 2027-01-02T01:40:46Z
   ok  200 [watch] https://www.sfda.gov.sa/en/guide/19755
   ok  200 [watch] https://www.dmp.no/contentassets/8f2d233bc09b40afac4a1798e873a318/contents-of-the-ph.-eur.-13.1.pdf
   WARN ERR TimeoutError [watch] https://www.canada.ca/en/health-canada/programs/consultation-proposed-update-incorporated-reference-list-ministerial-reliance-order-antimicrobial-resistance.html
-  blocked 202 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
-  ok  200 [watch] https://unblock.federalregister.gov
-  WARN ERR TimeoutError [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
-  ok  200 [news] https://www.briefia.fr/en/article/crunchbase-lists-73-billion-dollar-acquisition-deals
-  ok  200 [news] https://www.kalkine.co.in/article/m_and_a/bafna-pharmaceuticals-limited-nsebafnaph-board-approves-acquisition-of-90-of-a-japanese-pharmaceutical-maker
-  ok  200 [news] https://www.rttnews.com/3726318/2026-pharma-flashback-deals-approvals-trial-breakthroughs-setbacks.aspx
+  ok  200 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
+  ok  200 [watch] https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to
+  ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
+  ok  200 [news] https://money.rediff.com/news/market/cci-approves-tvs-credit-home-credit-merger-api-holdings-deal/61157920261231
+  ok  200 [news] https://www.biospectrumasia.com/analysis/25/28867/indiaus-trade-deal-what-tariff-certainty-means-for-asia-pacific-pharma-supply-chains.html
+  ok  200 [news] https://en.apa.az/finance/changes-in-utility-and-fuel-tariffs-in-azerbaijan-what-changes-and-what-remains-unchanged-545609
   ok  200 [news] https://www.jurishour.in/indirect-taxes/china-cut-import-tariffs-indian-pharma-chemical-clean-energy-exporters-opportunities/
+  ok  200 [news] https://www.newsworks.co.kr/en/articleView.html?idxno=908500
   ok  200 [news] https://finance.biggo.com/news/d9bc322a-30f5-46dc-bc6d-99facf4e61f9
-  ok  200 [news] https://www.newsworks.co.kr/en/articleView.html?idxno=908665
   ok  200 [webmail] https://secureserver.titan.email/mail/
-  2 external link warning(s)
+  1 external link warning(s)
 == result: OK
