@@ -40,7 +40,7 @@
   ok  200 [watch] https://www.sfda.gov.sa/en/guide/19755
   ok  200 [watch] https://www.dmp.no/contentassets/8f2d233bc09b40afac4a1798e873a318/contents-of-the-ph.-eur.-13.1.pdf
   WARN ERR TimeoutError [watch] https://www.canada.ca/en/health-canada/programs/consultation-proposed-update-incorporated-reference-list-ministerial-reliance-order-antimicrobial-resistance.html
-  ok  200 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
+  blocked 202 [watch] https://eur-lex.europa.eu/eli/reg/2026/2830/oj
   ok  200 [watch] https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to
   ok  200 [watch] https://www.mfds.go.kr/brd/m_1060/view.do?seq=16072
   ok  200 [news] https://money.rediff.com/news/market/cci-approves-tvs-credit-home-credit-merger-api-holdings-deal/61157920261231
